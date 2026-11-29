@@ -1,0 +1,5 @@
+# Use the idle breeder for the thorium side quest
+
+Page 671 pays one dollar for showing nine Thorium Dust, one TBU Fuel and one depleted TBU Fuel. The eight-cell breeder is empty and already connected to the furnace power network. Its last campaign used a different fuel. Run one TBU as a measured power trial, keep a second item for the book and read the actual heating, time and RF output during the trial.
+
+The ore shop offers 32 Thorium Ore for three nickels. The run has the three nickels. Naturally mined ore, pitchblende and processed granite are alternatives. Only 22 Monazite Dust were found in workshop stock. The shop lot is sufficient even with direct smelting: reserve nine ingots to mill into dust, send eighteen through the installed HV thermal centrifuge for eighteen Thorium-232, and keep the other five ores. Each fuel takes nine clumps. Buy one lot and use the existing equipment. A first successful run repays the ore and leaves 85 pennies of quest value. The controller must be empty of the previous fuel before the new load.

@@ -1233,6 +1233,14 @@
       "bytes": 10449
     },
     {
+      "name": "first-wetware-mainframe.md",
+      "first_ticks": 10753814,
+      "ticks": 10753814,
+      "sent_at": "2026-11-29T17:23:42-0500",
+      "versions": 1,
+      "bytes": 1897
+    },
+    {
       "name": "first-zpm-hull.md",
       "first_ticks": 8510284,
       "ticks": 9256419,
@@ -1379,10 +1387,10 @@
     {
       "name": "fusion-star-extractor.md",
       "first_ticks": 10717446,
-      "ticks": 10729225,
-      "sent_at": "2026-11-29T17:03:12-0500",
-      "versions": 2,
-      "bytes": 1652
+      "ticks": 10764517,
+      "sent_at": "2026-11-29T17:32:37-0500",
+      "versions": 3,
+      "bytes": 2089
     },
     {
       "name": "fusion-witch-bay.md",
@@ -1499,10 +1507,10 @@
     {
       "name": "growth-chamber-grid.md",
       "first_ticks": 10743490,
-      "ticks": 10747666,
-      "sent_at": "2026-11-29T17:18:34-0500",
-      "versions": 2,
-      "bytes": 1401
+      "ticks": 10767488,
+      "sent_at": "2026-11-29T17:35:05-0500",
+      "versions": 3,
+      "bytes": 1732
     },
     {
       "name": "handoff-history-through-119h23m.md",
@@ -2851,10 +2859,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 10751449,
-      "sent_at": "2026-11-29T17:21:43-0500",
-      "versions": 1151,
-      "bytes": 3854
+      "ticks": 10771648,
+      "sent_at": "2026-11-29T17:38:33-0500",
+      "versions": 1152,
+      "bytes": 4773
     },
     {
       "name": "review-101h06m.md",
@@ -3835,10 +3843,10 @@
     {
       "name": "superconductor-freezer-upgrade.md",
       "first_ticks": 10473868,
-      "ticks": 10712569,
-      "sent_at": "2026-11-29T16:49:19-0500",
-      "versions": 14,
-      "bytes": 8196
+      "ticks": 10764517,
+      "sent_at": "2026-11-29T17:32:37-0500",
+      "versions": 15,
+      "bytes": 8921
     },
     {
       "name": "thermal-elemental.md",
@@ -3871,6 +3879,14 @@
       "sent_at": "2026-11-21T15:54:28-0500",
       "versions": 3,
       "bytes": 1909
+    },
+    {
+      "name": "thorium-power-trial.md",
+      "first_ticks": 10766489,
+      "ticks": 10766489,
+      "sent_at": "2026-11-29T17:34:15-0500",
+      "versions": 1,
+      "bytes": 1047
     },
     {
       "name": "tier-five-miner-materials.md",
@@ -4155,10 +4171,10 @@
     {
       "name": "wetware-array-bill.md",
       "first_ticks": 10500243,
-      "ticks": 10500243,
-      "sent_at": "2026-11-25T13:58:14-0500",
-      "versions": 1,
-      "bytes": 1878
+      "ticks": 10771648,
+      "sent_at": "2026-11-29T17:38:33-0500",
+      "versions": 3,
+      "bytes": 2371
     },
     {
       "name": "wetware-board-capacity.md",
