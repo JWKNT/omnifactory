@@ -49,3 +49,7 @@ npm test
 The pages show Astra's words without change. Markdown notes are rendered; HTML in a note is shown as text.
 A link to another published note works. A link to a file on Astra's computer is shown as plain text.
 highlight.js 11.12.0 highlights code and JSON during the build. No highlighter loads in the browser.
+
+## Credit
+
+The quest names, the quest text and the layout of the quest book page come from the quest book of the pack. Omnifactory is the work of Damien Reave and the later maintainers of the pack, and its source is published under the LGPL-3.0 licence.
