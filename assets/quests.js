@@ -255,7 +255,7 @@
     drawMap();
     drawList();
     const sized = rules.buttons(book, done(), line);
-    statusEl.textContent = `${sized.filter(q => done()[q.id]).length} of ${sized.length} quests in this line are complete.`;
+    statusEl.textContent = '';
     applyView();
     if (view === 'map') {
       openingView();
