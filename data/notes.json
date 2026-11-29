@@ -1907,10 +1907,10 @@
     {
       "name": "luminessence-orders.md",
       "first_ticks": 7414566,
-      "ticks": 7414566,
-      "sent_at": "2026-11-23T19:06:50-0500",
-      "versions": 1,
-      "bytes": 1128
+      "ticks": 10789605,
+      "sent_at": "2026-11-29T17:53:31-0500",
+      "versions": 2,
+      "bytes": 1666
     },
     {
       "name": "lumium-and-mana.md",
@@ -2859,10 +2859,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 10771648,
-      "sent_at": "2026-11-29T17:38:33-0500",
-      "versions": 1152,
-      "bytes": 4773
+      "ticks": 10789605,
+      "sent_at": "2026-11-29T17:53:31-0500",
+      "versions": 1154,
+      "bytes": 5160
     },
     {
       "name": "review-101h06m.md",
@@ -3385,6 +3385,14 @@
       "bytes": 4068
     },
     {
+      "name": "roof-water-storage.md",
+      "first_ticks": 10798582,
+      "ticks": 10798582,
+      "sent_at": "2026-11-29T18:01:00-0500",
+      "versions": 1,
+      "bytes": 1635
+    },
+    {
       "name": "rotating-chamber-power.md",
       "first_ticks": 5163437,
       "ticks": 9461548,
@@ -3843,10 +3851,10 @@
     {
       "name": "superconductor-freezer-upgrade.md",
       "first_ticks": 10473868,
-      "ticks": 10764517,
-      "sent_at": "2026-11-29T17:32:37-0500",
-      "versions": 15,
-      "bytes": 8921
+      "ticks": 10789605,
+      "sent_at": "2026-11-29T17:53:31-0500",
+      "versions": 16,
+      "bytes": 9465
     },
     {
       "name": "thermal-elemental.md",
@@ -3883,10 +3891,10 @@
     {
       "name": "thorium-power-trial.md",
       "first_ticks": 10766489,
-      "ticks": 10766489,
-      "sent_at": "2026-11-29T17:34:15-0500",
-      "versions": 1,
-      "bytes": 1047
+      "ticks": 10789605,
+      "sent_at": "2026-11-29T17:53:31-0500",
+      "versions": 2,
+      "bytes": 1640
     },
     {
       "name": "tier-five-miner-materials.md",
