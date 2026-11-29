@@ -699,10 +699,10 @@
     {
       "name": "draconium-furnace-and-freezer.md",
       "first_ticks": 8481994,
-      "ticks": 10615319,
-      "sent_at": "2026-11-29T15:28:17-0500",
-      "versions": 12,
-      "bytes": 7208
+      "ticks": 10654621,
+      "sent_at": "2026-11-29T16:01:02-0500",
+      "versions": 14,
+      "bytes": 8791
     },
     {
       "name": "draconium-lens-autoclave.md",
@@ -1339,10 +1339,10 @@
     {
       "name": "fusion-elemental-matter.md",
       "first_ticks": 10598765,
-      "ticks": 10598765,
-      "sent_at": "2026-11-29T15:14:29-0500",
-      "versions": 1,
-      "bytes": 1594
+      "ticks": 10640513,
+      "sent_at": "2026-11-29T15:49:16-0500",
+      "versions": 3,
+      "bytes": 2327
     },
     {
       "name": "fusion-lumium-production.md",
@@ -2819,10 +2819,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 10631091,
-      "sent_at": "2026-11-29T15:41:25-0500",
-      "versions": 1132,
-      "bytes": 10340
+      "ticks": 10654826,
+      "sent_at": "2026-11-29T16:01:12-0500",
+      "versions": 1137,
+      "bytes": 5236
     },
     {
       "name": "review-101h06m.md",
@@ -3787,18 +3787,18 @@
     {
       "name": "superconductor-and-fusion-stock.md",
       "first_ticks": 8835847,
-      "ticks": 10589563,
-      "sent_at": "2026-11-29T15:06:49-0500",
-      "versions": 6,
-      "bytes": 6798
+      "ticks": 10651640,
+      "sent_at": "2026-11-29T15:58:33-0500",
+      "versions": 7,
+      "bytes": 7754
     },
     {
       "name": "superconductor-freezer-upgrade.md",
       "first_ticks": 10473868,
-      "ticks": 10625614,
-      "sent_at": "2026-11-29T15:36:52-0500",
-      "versions": 8,
-      "bytes": 5411
+      "ticks": 10654621,
+      "sent_at": "2026-11-29T16:01:02-0500",
+      "versions": 13,
+      "bytes": 7833
     },
     {
       "name": "thermal-elemental.md",
