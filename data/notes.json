@@ -699,10 +699,10 @@
     {
       "name": "draconium-furnace-and-freezer.md",
       "first_ticks": 8481994,
-      "ticks": 10703113,
-      "sent_at": "2026-11-29T16:41:26-0500",
-      "versions": 16,
-      "bytes": 10365
+      "ticks": 10740821,
+      "sent_at": "2026-11-29T17:12:52-0500",
+      "versions": 17,
+      "bytes": 10778
     },
     {
       "name": "draconium-lens-autoclave.md",
@@ -1355,10 +1355,10 @@
     {
       "name": "fusion-lumium-production.md",
       "first_ticks": 10553689,
-      "ticks": 10724977,
-      "sent_at": "2026-11-29T16:59:40-0500",
-      "versions": 7,
-      "bytes": 3708
+      "ticks": 10751449,
+      "sent_at": "2026-11-29T17:21:43-0500",
+      "versions": 8,
+      "bytes": 4223
     },
     {
       "name": "fusion-power.md",
@@ -1371,18 +1371,18 @@
     {
       "name": "fusion-quartz.md",
       "first_ticks": 10555856,
-      "ticks": 10700626,
-      "sent_at": "2026-11-29T16:39:22-0500",
-      "versions": 9,
-      "bytes": 5172
+      "ticks": 10747666,
+      "sent_at": "2026-11-29T17:18:34-0500",
+      "versions": 10,
+      "bytes": 5472
     },
     {
       "name": "fusion-star-extractor.md",
       "first_ticks": 10717446,
-      "ticks": 10717446,
-      "sent_at": "2026-11-29T16:53:23-0500",
-      "versions": 1,
-      "bytes": 1315
+      "ticks": 10729225,
+      "sent_at": "2026-11-29T17:03:12-0500",
+      "versions": 2,
+      "bytes": 1652
     },
     {
       "name": "fusion-witch-bay.md",
@@ -1495,6 +1495,14 @@
       "sent_at": "2026-11-21T04:05:24-0500",
       "versions": 1,
       "bytes": 1145
+    },
+    {
+      "name": "growth-chamber-grid.md",
+      "first_ticks": 10743490,
+      "ticks": 10747666,
+      "sent_at": "2026-11-29T17:18:34-0500",
+      "versions": 2,
+      "bytes": 1401
     },
     {
       "name": "handoff-history-through-119h23m.md",
@@ -2843,10 +2851,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 10726026,
-      "sent_at": "2026-11-29T17:00:32-0500",
-      "versions": 1147,
-      "bytes": 9362
+      "ticks": 10751449,
+      "sent_at": "2026-11-29T17:21:43-0500",
+      "versions": 1151,
+      "bytes": 3854
     },
     {
       "name": "review-101h06m.md",
@@ -3039,6 +3047,14 @@
       "sent_at": "2026-11-29T15:08:40-0500",
       "versions": 1,
       "bytes": 3960
+    },
+    {
+      "name": "review-149h06m.md",
+      "first_ticks": 10737211,
+      "ticks": 10737211,
+      "sent_at": "2026-11-29T17:09:51-0500",
+      "versions": 1,
+      "bytes": 2143
     },
     {
       "name": "review-29h49m.md",
