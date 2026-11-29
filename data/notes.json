@@ -699,10 +699,10 @@
     {
       "name": "draconium-furnace-and-freezer.md",
       "first_ticks": 8481994,
-      "ticks": 10654621,
-      "sent_at": "2026-11-29T16:01:02-0500",
-      "versions": 14,
-      "bytes": 8791
+      "ticks": 10674977,
+      "sent_at": "2026-11-29T16:18:00-0500",
+      "versions": 15,
+      "bytes": 9628
     },
     {
       "name": "draconium-lens-autoclave.md",
@@ -1347,10 +1347,10 @@
     {
       "name": "fusion-lumium-production.md",
       "first_ticks": 10553689,
-      "ticks": 10564352,
-      "sent_at": "2026-11-29T14:45:48-0500",
-      "versions": 2,
-      "bytes": 1327
+      "ticks": 10674977,
+      "sent_at": "2026-11-29T16:18:00-0500",
+      "versions": 3,
+      "bytes": 1940
     },
     {
       "name": "fusion-power.md",
@@ -1363,10 +1363,10 @@
     {
       "name": "fusion-quartz.md",
       "first_ticks": 10555856,
-      "ticks": 10592773,
-      "sent_at": "2026-11-29T15:09:29-0500",
-      "versions": 3,
-      "bytes": 1919
+      "ticks": 10671177,
+      "sent_at": "2026-11-29T16:14:50-0500",
+      "versions": 5,
+      "bytes": 3400
     },
     {
       "name": "galena-mill-and-washer.md",
@@ -2819,10 +2819,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 10654826,
-      "sent_at": "2026-11-29T16:01:12-0500",
-      "versions": 1137,
-      "bytes": 5236
+      "ticks": 10678440,
+      "sent_at": "2026-11-29T16:20:53-0500",
+      "versions": 1139,
+      "bytes": 5813
     },
     {
       "name": "review-101h06m.md",
@@ -3787,10 +3787,10 @@
     {
       "name": "superconductor-and-fusion-stock.md",
       "first_ticks": 8835847,
-      "ticks": 10651640,
-      "sent_at": "2026-11-29T15:58:33-0500",
-      "versions": 7,
-      "bytes": 7754
+      "ticks": 10678440,
+      "sent_at": "2026-11-29T16:20:53-0500",
+      "versions": 9,
+      "bytes": 9436
     },
     {
       "name": "superconductor-freezer-upgrade.md",
