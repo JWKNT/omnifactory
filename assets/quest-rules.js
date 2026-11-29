@@ -45,15 +45,28 @@
   const visible = (book, done, line) => line.quests.filter(q => shown(book, done, q.id));
   const buttons = (book, done, line) => visible(book, done, line).filter(q => q.w > 0 && q.h > 0);
 
-  // Counts across the book. A quest that is in two lines counts one time.
-  function summary(book, progress) {
-    const done = (progress && progress.done) || {};
+  // The quests that the book counts: shown, with a place on a map. A quest that is in two
+  // lines counts one time.
+  function counted(book, done) {
     const ids = new Set();
     for (const line of book.lines) for (const q of buttons(book, done, line)) ids.add(q.id);
+    return ids;
+  }
+
+  function summary(book, progress) {
+    const done = (progress && progress.done) || {};
+    const ids = counted(book, done);
     let complete = 0;
     for (const id of ids) if (done[id]) complete++;
     return { total: ids.size, complete, ticks: progress && progress.ticks != null ? progress.ticks : null };
   }
 
-  scope.QuestRules = { unlocked, shown, stateOf, visible, buttons, summary };
+  // The last quests that Astra completed, newest first, as [id, ticks played].
+  function recent(book, progress, count) {
+    const done = (progress && progress.done) || {};
+    return [...counted(book, done)].filter(id => done[id]).map(id => [id, done[id][0]])
+      .sort((a, b) => b[1] - a[1] || a[0] - b[0]).slice(0, count);
+  }
+
+  scope.QuestRules = { unlocked, shown, stateOf, visible, buttons, summary, recent };
 })(globalThis);

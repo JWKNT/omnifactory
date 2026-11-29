@@ -14,7 +14,8 @@
   const titleEl = $('[data-line-title]');
   const descEl = $('[data-line-desc]');
   const zoomGroup = $('.qb-zoom');
-  const summaryEl = document.querySelector('[data-qb-summary]');
+  const progressEl = $('[data-progress-panel]');
+  const RECENT = 5;
   const dialog = document.getElementById('quest-dialog');
   const dialogBody = dialog.querySelector('[data-quest-body]');
 
@@ -123,13 +124,16 @@
     }
   }
 
-  function drawSummary() {
-    if (!summaryEl) return;
+  // The total under the lines, and the last quests completed, each a link into the book.
+  function drawProgress() {
     const { total, complete, ticks } = rules.summary(book, progress);
-    if (ticks == null) { summaryEl.textContent = 'There is no progress record yet.'; return; }
-    const latest = Object.entries(done()).filter(([id]) => inBook(id)).sort((a, b) => b[1][0] - a[1][0])[0];
-    summaryEl.textContent = `${number(complete)} of ${number(total)} quests were complete at ${played(ticks)} played.`
-      + (latest ? ` The latest is ${book.quests[latest[0]].name}, at ${played(latest[1][0])}.` : '');
+    if (ticks == null) return;
+    $('[data-total]', progressEl).textContent = `${number(complete)} of ${number(total)} quests complete`;
+    const recent = rules.recent(book, progress, RECENT).filter(([id]) => inBook(id) && lineOf(id));
+    $('[data-recent]', progressEl).replaceChildren(...recent.map(([id, at]) => el('li', null,
+      el('a', { href: `#quest-${id}` }, small(book.quests[id].icon), book.quests[id].name),
+      el('span', { class: 'played', text: played(at) }))));
+    progressEl.hidden = false;
   }
 
   // ---------------------------------------------------------------- map
@@ -428,7 +432,7 @@
       leadsTo.get(p).push(Number(id));
     }
     root.dataset.ready = '';
-    drawSummary();
+    drawProgress();
     if (fromHash()) return;
     // Open on the line where Astra completed a quest last, or on the first line.
     const latest = Object.entries(done()).filter(([id]) => inBook(id) && lineOf(Number(id))).sort((a, b) => b[1][0] - a[1][0])[0];
