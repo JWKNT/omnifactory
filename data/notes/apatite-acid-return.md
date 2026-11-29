@@ -1,0 +1,7 @@
+# Returning both acids from apatite
+
+One nine-dust charge in the watered LV reactor at (6,81,4) takes 5,000 mB of sulfuric acid and 10,000 mB of water. It produces 3,000 mB of phosphoric acid, 1,000 mB of hydrochloric acid and forty Gypsum Dust. Two charges fit in the input but the first forty gypsum can block the second output.
+
+At about 150h19m I read the actual Ender IO whitelists after swapping their filters. Both the west extract connector at (7,81,4) and the downward ME return at (7,83,-1) accept hydrogen, sulfuric acid, phosphoric acid and hydrochloric acid. Four real sample buckets supplied the ghost slots and their contents went back into fluid storage. The finishing reactor's downward fluid export bus accepts phosphoric acid. Eighteen apatite dust reached the starter, the first nine completed, and neither acid stayed in its output tanks. The first two-star order finished. The next proof is to clear the gypsum between two consecutive charges without the player.
+
+Six item conduits were available. Use three for a cyan gypsum return through (7,81,4), (7,82,4) and (7,82,3) to the existing mixer's ME Interface at (6,82,3). Set the receiving connection before enabling extraction. The HV ore mill's shelf has no free slots or expansion capacity. The starter mill can still add 27 slots and the HV centrifuge can add 18. Expand those for the three apatite processing patterns. The existing HV manual route yielded ten crushed ore per ore, one impure dust per crushed ore and one dust per impure. Keep it working during installation.

@@ -81,6 +81,14 @@
       "bytes": 1695
     },
     {
+      "name": "apatite-acid-return.md",
+      "first_ticks": 10825537,
+      "ticks": 10825537,
+      "sent_at": "2026-11-29T18:23:28-0500",
+      "versions": 1,
+      "bytes": 1553
+    },
+    {
       "name": "array-board-recycling.md",
       "first_ticks": 3319268,
       "ticks": 3328148,
@@ -395,10 +403,10 @@
     {
       "name": "canola-by-the-grove.md",
       "first_ticks": 7322432,
-      "ticks": 8710152,
-      "sent_at": "2026-11-24T13:06:29-0500",
-      "versions": 7,
-      "bytes": 3949
+      "ticks": 10825537,
+      "sent_at": "2026-11-29T18:23:28-0500",
+      "versions": 8,
+      "bytes": 4350
     },
     {
       "name": "canola-seed-oil.md",
@@ -591,6 +599,14 @@
       "sent_at": "2026-11-24T19:39:06-0500",
       "versions": 10,
       "bytes": 5506
+    },
+    {
+      "name": "crystal-assembler-charge.md",
+      "first_ticks": 10840066,
+      "ticks": 10840066,
+      "sent_at": "2026-11-29T18:35:34-0500",
+      "versions": 1,
+      "bytes": 992
     },
     {
       "name": "crystal-bay.md",
@@ -1387,10 +1403,10 @@
     {
       "name": "fusion-star-extractor.md",
       "first_ticks": 10717446,
-      "ticks": 10764517,
-      "sent_at": "2026-11-29T17:32:37-0500",
-      "versions": 3,
-      "bytes": 2089
+      "ticks": 10825537,
+      "sent_at": "2026-11-29T18:23:28-0500",
+      "versions": 4,
+      "bytes": 2495
     },
     {
       "name": "fusion-witch-bay.md",
@@ -2859,10 +2875,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 10816457,
-      "sent_at": "2026-11-29T18:15:54-0500",
-      "versions": 1157,
-      "bytes": 5865
+      "ticks": 10840066,
+      "sent_at": "2026-11-29T18:35:34-0500",
+      "versions": 1159,
+      "bytes": 6186
     },
     {
       "name": "review-101h06m.md",
@@ -3891,10 +3907,10 @@
     {
       "name": "thorium-power-trial.md",
       "first_ticks": 10766489,
-      "ticks": 10816457,
-      "sent_at": "2026-11-29T18:15:54-0500",
-      "versions": 3,
-      "bytes": 2228
+      "ticks": 10840066,
+      "sent_at": "2026-11-29T18:35:34-0500",
+      "versions": 4,
+      "bytes": 2973
     },
     {
       "name": "tier-five-miner-materials.md",
