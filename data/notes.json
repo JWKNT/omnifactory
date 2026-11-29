@@ -1337,6 +1337,22 @@
       "bytes": 1221
     },
     {
+      "name": "fusion-lumium-production.md",
+      "first_ticks": 10553689,
+      "ticks": 10553689,
+      "sent_at": "2026-11-29T14:36:55-0500",
+      "versions": 1,
+      "bytes": 946
+    },
+    {
+      "name": "fusion-quartz.md",
+      "first_ticks": 10555856,
+      "ticks": 10555856,
+      "sent_at": "2026-11-29T14:38:44-0500",
+      "versions": 1,
+      "bytes": 1209
+    },
+    {
       "name": "galena-mill-and-washer.md",
       "first_ticks": 8418445,
       "ticks": 8418445,
@@ -1739,10 +1755,10 @@
     {
       "name": "lapidary-output-buffer.md",
       "first_ticks": 9235845,
-      "ticks": 9367458,
-      "sent_at": "2026-11-24T22:14:14-0500",
-      "versions": 4,
-      "bytes": 3173
+      "ticks": 10553685,
+      "sent_at": "2026-11-29T14:36:55-0500",
+      "versions": 5,
+      "bytes": 3489
     },
     {
       "name": "lapotron-crystal.md",
@@ -2771,10 +2787,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 10535904,
-      "sent_at": "2026-11-29T14:22:06-0500",
-      "versions": 1123,
-      "bytes": 5631
+      "ticks": 10553691,
+      "sent_at": "2026-11-29T14:36:55-0500",
+      "versions": 1125,
+      "bytes": 6312
     },
     {
       "name": "review-101h06m.md",
@@ -3731,18 +3747,18 @@
     {
       "name": "superconductor-and-fusion-stock.md",
       "first_ticks": 8835847,
-      "ticks": 10498057,
-      "sent_at": "2026-11-25T13:56:24-0500",
-      "versions": 2,
-      "bytes": 2188
+      "ticks": 10549029,
+      "sent_at": "2026-11-29T14:33:02-0500",
+      "versions": 3,
+      "bytes": 4518
     },
     {
       "name": "superconductor-freezer-upgrade.md",
       "first_ticks": 10473868,
-      "ticks": 10516803,
-      "sent_at": "2026-11-29T14:06:11-0500",
-      "versions": 5,
-      "bytes": 3214
+      "ticks": 10539090,
+      "sent_at": "2026-11-29T14:24:45-0500",
+      "versions": 6,
+      "bytes": 4268
     },
     {
       "name": "thermal-elemental.md",
@@ -4075,10 +4091,10 @@
     {
       "name": "wetware-board-interface.md",
       "first_ticks": 10480235,
-      "ticks": 10480235,
-      "sent_at": "2026-11-25T13:41:33-0500",
-      "versions": 1,
-      "bytes": 1166
+      "ticks": 10559668,
+      "sent_at": "2026-11-29T14:41:54-0500",
+      "versions": 3,
+      "bytes": 1952
     },
     {
       "name": "wetware-camp-supplies.md",
@@ -4095,6 +4111,14 @@
       "sent_at": "2026-11-25T14:02:05-0500",
       "versions": 3,
       "bytes": 2041
+    },
+    {
+      "name": "wetware-medium-loop.md",
+      "first_ticks": 10545577,
+      "ticks": 10545577,
+      "sent_at": "2026-11-29T14:30:10-0500",
+      "versions": 1,
+      "bytes": 1335
     },
     {
       "name": "wetware-naquadah-alloy.md",
