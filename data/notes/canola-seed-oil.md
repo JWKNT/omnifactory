@@ -33,3 +33,5 @@ The first six-bucket canola charge delivered 6,000 mB biodiesel and 1,000 mB gly
 The silicone reactor supplied one bucket of hydrochloric acid at (13,83,4). The crop reactor used it with the first bucket of glycerol and returned 1,000 mB of epichlorohydrin to ME. This completes the crop-to-resin reagent route.
 
 At 116h06m the resin reactor had consumed 288 mB of the new epichlorohydrin in two reactions. ME returned 576 mB of epoxy resin. The refinery bath used 144 mB on its waiting Glass Fibers and retained 432 mB. The Quantumprocessor order cleared and stock rose from two to six. The crop, refinery, bath and board routes have now supplied a completed circuit order.
+
+At 150h07m the Farmer was crafted from four void crystal blocks, three dark bimetal gears, a seed and the casing. The EV electrolyzer turned four Quartzite Dust into Crushed Black Quartz, and the water-fed autoclave finished the casing crystal. Page 92 paid one OmniNickel. The Farmer still needs its place at (15,81,16), the paired power relays and the blue crop return. Verify a harvested crop coming through that return before counting the farm as automatic.

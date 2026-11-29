@@ -403,10 +403,10 @@
     {
       "name": "canola-seed-oil.md",
       "first_ticks": 7520723,
-      "ticks": 8359479,
-      "sent_at": "2026-11-24T08:14:15-0500",
-      "versions": 14,
-      "bytes": 6858
+      "ticks": 10808818,
+      "sent_at": "2026-11-29T18:09:32-0500",
+      "versions": 15,
+      "bytes": 7321
     },
     {
       "name": "centrifuge-water-return.md",
@@ -2859,10 +2859,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 10789605,
-      "sent_at": "2026-11-29T17:53:31-0500",
-      "versions": 1154,
-      "bytes": 5160
+      "ticks": 10816457,
+      "sent_at": "2026-11-29T18:15:54-0500",
+      "versions": 1157,
+      "bytes": 5865
     },
     {
       "name": "review-101h06m.md",
@@ -3891,10 +3891,10 @@
     {
       "name": "thorium-power-trial.md",
       "first_ticks": 10766489,
-      "ticks": 10789605,
-      "sent_at": "2026-11-29T17:53:31-0500",
-      "versions": 2,
-      "bytes": 1640
+      "ticks": 10816457,
+      "sent_at": "2026-11-29T18:15:54-0500",
+      "versions": 3,
+      "bytes": 2228
     },
     {
       "name": "tier-five-miner-materials.md",
