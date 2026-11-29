@@ -1219,10 +1219,10 @@
     {
       "name": "first-wetware-assembly.md",
       "first_ticks": 10367409,
-      "ticks": 10504875,
-      "sent_at": "2026-11-25T14:02:05-0500",
-      "versions": 12,
-      "bytes": 8142
+      "ticks": 10535901,
+      "sent_at": "2026-11-29T14:22:06-0500",
+      "versions": 14,
+      "bytes": 9273
     },
     {
       "name": "first-zpm-hull.md",
@@ -2771,10 +2771,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 10508873,
-      "sent_at": "2026-11-29T13:59:35-0500",
-      "versions": 1117,
-      "bytes": 5457
+      "ticks": 10535904,
+      "sent_at": "2026-11-29T14:22:06-0500",
+      "versions": 1123,
+      "bytes": 5631
     },
     {
       "name": "review-101h06m.md",
@@ -3593,6 +3593,14 @@
       "bytes": 2605
     },
     {
+      "name": "snow-for-fusion.md",
+      "first_ticks": 10530712,
+      "ticks": 10530712,
+      "sent_at": "2026-11-29T14:17:46-0500",
+      "versions": 1,
+      "bytes": 1704
+    },
+    {
       "name": "soc-engraver.md",
       "first_ticks": 8520042,
       "ticks": 8668296,
@@ -3731,10 +3739,10 @@
     {
       "name": "superconductor-freezer-upgrade.md",
       "first_ticks": 10473868,
-      "ticks": 10496122,
-      "sent_at": "2026-11-25T13:54:48-0500",
-      "versions": 2,
-      "bytes": 2664
+      "ticks": 10516803,
+      "sent_at": "2026-11-29T14:06:11-0500",
+      "versions": 5,
+      "bytes": 3214
     },
     {
       "name": "thermal-elemental.md",
@@ -4099,10 +4107,10 @@
     {
       "name": "wetware-silicone-sheets.md",
       "first_ticks": 10397008,
-      "ticks": 10466748,
-      "sent_at": "2026-11-25T13:30:19-0500",
-      "versions": 2,
-      "bytes": 2008
+      "ticks": 10514762,
+      "sent_at": "2026-11-29T14:04:29-0500",
+      "versions": 3,
+      "bytes": 2648
     },
     {
       "name": "wireless-storage.md",
