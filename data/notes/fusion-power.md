@@ -1,0 +1,7 @@
+# Power for the first Europium
+
+The MK1 controller pools energy from its installed hatches. The sixteen LuV hatches provide 160 million EU of internal capacity. One powered hatch can fill that pool while the others contribute capacity. The installed controller code transfers available hatch energy before its work tick, disables recipe overclocking and drops 10,000 heat per idle tick.
+
+For the first four plates, charge the empty machine to 160 million EU before admitting both ingredients. Startup will take 150 million and leave 10 million. The 36 consecutive operations need another 56,623,104 EU in 2,304 ticks. Budget at least 46,623,104 EU externally after startup, plus a margin. At four RF per EU that external reserve alone is 186,492,416 RF. A fully charged 250-million-RF Resonant Flux Capacitor in a LuV CEF can cover that burst, provided the outlet and hatch test at one full LuV amp. Refill the capacitor after the reactor has reached its internal target and before releasing the fluids. The first run from empty costs nearly 827 million RF including startup. This is a proposed power test; the reactor has yet to be built.
+
+Counting the 16 hatch hulls as well as the 80 quest casings, the ring needs 96 LuV Machine Casings. Allow 768 Lumium Plates, 48 single Vanadium-Gallium Cables and 4,608 mB polyethylene for these hatches and shell. An additional converter or machine on the feed line has its own bill. Keep the wetware assembly converters available for their existing jobs.
