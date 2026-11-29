@@ -699,10 +699,10 @@
     {
       "name": "draconium-furnace-and-freezer.md",
       "first_ticks": 8481994,
-      "ticks": 10674977,
-      "sent_at": "2026-11-29T16:18:00-0500",
-      "versions": 15,
-      "bytes": 9628
+      "ticks": 10703113,
+      "sent_at": "2026-11-29T16:41:26-0500",
+      "versions": 16,
+      "bytes": 10365
     },
     {
       "name": "draconium-lens-autoclave.md",
@@ -811,10 +811,10 @@
     {
       "name": "end-cake-and-draconium.md",
       "first_ticks": 7893212,
-      "ticks": 10610049,
-      "sent_at": "2026-11-29T15:23:53-0500",
-      "versions": 14,
-      "bytes": 6619
+      "ticks": 10695805,
+      "sent_at": "2026-11-29T16:35:21-0500",
+      "versions": 15,
+      "bytes": 7629
     },
     {
       "name": "end-grave-and-dragon-breath.md",
@@ -1339,18 +1339,18 @@
     {
       "name": "fusion-elemental-matter.md",
       "first_ticks": 10598765,
-      "ticks": 10640513,
-      "sent_at": "2026-11-29T15:49:16-0500",
-      "versions": 3,
-      "bytes": 2327
+      "ticks": 10700626,
+      "sent_at": "2026-11-29T16:39:22-0500",
+      "versions": 4,
+      "bytes": 2831
     },
     {
       "name": "fusion-lumium-production.md",
       "first_ticks": 10553689,
-      "ticks": 10674977,
-      "sent_at": "2026-11-29T16:18:00-0500",
-      "versions": 3,
-      "bytes": 1940
+      "ticks": 10691749,
+      "sent_at": "2026-11-29T16:31:58-0500",
+      "versions": 5,
+      "bytes": 2657
     },
     {
       "name": "fusion-power.md",
@@ -1363,10 +1363,18 @@
     {
       "name": "fusion-quartz.md",
       "first_ticks": 10555856,
-      "ticks": 10671177,
-      "sent_at": "2026-11-29T16:14:50-0500",
-      "versions": 5,
-      "bytes": 3400
+      "ticks": 10700626,
+      "sent_at": "2026-11-29T16:39:22-0500",
+      "versions": 9,
+      "bytes": 5172
+    },
+    {
+      "name": "fusion-witch-bay.md",
+      "first_ticks": 10687584,
+      "ticks": 10687584,
+      "sent_at": "2026-11-29T16:28:30-0500",
+      "versions": 1,
+      "bytes": 1959
     },
     {
       "name": "galena-mill-and-washer.md",
@@ -2819,10 +2827,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 10678440,
-      "sent_at": "2026-11-29T16:20:53-0500",
-      "versions": 1139,
-      "bytes": 5813
+      "ticks": 10700626,
+      "sent_at": "2026-11-29T16:39:22-0500",
+      "versions": 1141,
+      "bytes": 7260
     },
     {
       "name": "review-101h06m.md",
