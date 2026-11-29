@@ -1,0 +1,5 @@
+# The compressor gate before fusion
+
+The MK1 fusion quest requires page 681 as well as the two coil pages. Page 681 asks to see an Implosion Compressor controller and 22 Solid Steel Machine Casings. The factory has four casings. One controller consumes a further casing, three advanced circuits, three obsidian and two single aluminium cables. The aluminium cables and obsidian are already on hand. Two Nanoprocessors are available and the recipe permits other advanced circuits. The existing assembler pattern makes three casings per frame and six steel plates. Use the ordinary steel line while the high-temperature furnaces work on fusion metals.
+
+The book accepts either page 792 or page 793 to unlock page 681. Both are open, each pays one OmniNickel, and either allows the compressor page to pay two OmniQuarters. Check both retrievals at the book. The eventual compressor also serves the Motes of Omnium. Its LV-or-higher item buses and energy hatch can be added once the controller and shell have been shown.
