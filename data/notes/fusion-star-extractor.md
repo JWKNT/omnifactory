@@ -1,0 +1,7 @@
+# Automatic star input at the chemistry extractor
+
+Over the first 104 minutes of this review period the extractor took fifteen player-loaded stacks. Seven were small loads of Nether Stars. The extractor already returns molten star fluid to ME, and the new east export bus physically delivered 432 mB. The missing automation is the solid input.
+
+Two adjacent ME conduit bundles at (8,83,-2) and (8,83,-3) can supply glass cable at (7,83,-2) and (7,83,-3). The first socket sits directly above the existing LV extractor. Fit a downward item export bus with a Redstone Card there. The second socket gets a south-facing level emitter set to five solid Nether Stars in ME. Both devices use high-signal mode. A single unaccelerated export should leave four solid stars available for other recipes. Test that cutoff on actual stock before assuming it works. Keep using measured batches until both devices have filters and redstone control.
+
+The rolling target is eight further coating charges across fluid storage and the freezer hatch, plus the four uncommitted solid stars. Existing Cryotheum and Mana batches can still enter the extractor when its slot is empty. The dedicated coolant extractor has its own 32 V feed in place. A new star-only extractor can follow if measured contention remains after the coolant move.

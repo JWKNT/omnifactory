@@ -7,3 +7,7 @@ Feed the bath from its exposed north face. The existing glass cable at (13,83,-1
 At 124h06m the south-facing export bus on the new branch reported active with epoxy resin in its filter. Depositing the commissioning sample raised the bath from zero to 1,152 mB. The producer consumed its twelve-bucket naphtha refill. The next board campaign can send fibers through ME while the bath draws its own resin.
 
 At 126h54m three fibers were waiting in the dry bath. Its export bus and the resin import were still active. The producer had 12,000 mB nitrogen dioxide and 472 mB epichlorohydrin, but only 1,600 mB naphtha. Delivering all 12,000 mB naphtha from ME started three resin charges. The bath drew the resin and three multilayer boards reached the network. Check the reactor's three reagents when this bath runs dry.
+
+At 148h45m three glass fibers had waited on an 8 mB resin heel. Giving the resin reactor 16 buckets of naphtha let it run twice, clearing the board job and leaving five multilayer boards in storage. The adjacent light reactor at (11,81,-11) also held a bucket of finished epichlorohydrin. The resin tender now tries that output when the resin reactor needs a charge and has nitrogen dioxide. Verify delivery on the next visit.
+
+The physical refinery transfer succeeded. The adjacent output supplied one bucket, the resin reactor consumed its first 144 mB and its input displayed 864 mB including the previous 8 mB heel.

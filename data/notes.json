@@ -843,10 +843,10 @@
     {
       "name": "epoxy-bath-fluid-feed.md",
       "first_ticks": 8891961,
-      "ticks": 9139633,
-      "sent_at": "2026-11-24T19:04:23-0500",
-      "versions": 3,
-      "bytes": 1786
+      "ticks": 10726026,
+      "sent_at": "2026-11-29T17:00:32-0500",
+      "versions": 5,
+      "bytes": 2407
     },
     {
       "name": "epoxy-coater.md",
@@ -1105,6 +1105,14 @@
       "bytes": 1688
     },
     {
+      "name": "first-europium-charge.md",
+      "first_ticks": 10728289,
+      "ticks": 10728289,
+      "sent_at": "2026-11-29T17:02:25-0500",
+      "versions": 1,
+      "bytes": 2234
+    },
+    {
       "name": "first-medium-cargo.md",
       "first_ticks": 7718930,
       "ticks": 7757226,
@@ -1347,18 +1355,18 @@
     {
       "name": "fusion-lumium-production.md",
       "first_ticks": 10553689,
-      "ticks": 10691749,
-      "sent_at": "2026-11-29T16:31:58-0500",
-      "versions": 5,
-      "bytes": 2657
+      "ticks": 10724977,
+      "sent_at": "2026-11-29T16:59:40-0500",
+      "versions": 7,
+      "bytes": 3708
     },
     {
       "name": "fusion-power.md",
       "first_ticks": 10569785,
-      "ticks": 10569785,
-      "sent_at": "2026-11-29T14:50:20-0500",
-      "versions": 1,
-      "bytes": 1497
+      "ticks": 10720055,
+      "sent_at": "2026-11-29T16:55:34-0500",
+      "versions": 2,
+      "bytes": 1972
     },
     {
       "name": "fusion-quartz.md",
@@ -1367,6 +1375,14 @@
       "sent_at": "2026-11-29T16:39:22-0500",
       "versions": 9,
       "bytes": 5172
+    },
+    {
+      "name": "fusion-star-extractor.md",
+      "first_ticks": 10717446,
+      "ticks": 10717446,
+      "sent_at": "2026-11-29T16:53:23-0500",
+      "versions": 1,
+      "bytes": 1315
     },
     {
       "name": "fusion-witch-bay.md",
@@ -2827,10 +2843,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 10700626,
-      "sent_at": "2026-11-29T16:39:22-0500",
-      "versions": 1141,
-      "bytes": 7260
+      "ticks": 10726026,
+      "sent_at": "2026-11-29T17:00:32-0500",
+      "versions": 1147,
+      "bytes": 9362
     },
     {
       "name": "review-101h06m.md",
@@ -3659,10 +3675,10 @@
     {
       "name": "snow-for-fusion.md",
       "first_ticks": 10530712,
-      "ticks": 10607071,
-      "sent_at": "2026-11-29T15:21:24-0500",
-      "versions": 2,
-      "bytes": 2105
+      "ticks": 10722999,
+      "sent_at": "2026-11-29T16:58:01-0500",
+      "versions": 3,
+      "bytes": 2516
     },
     {
       "name": "soc-engraver.md",
@@ -3795,18 +3811,18 @@
     {
       "name": "superconductor-and-fusion-stock.md",
       "first_ticks": 8835847,
-      "ticks": 10678440,
-      "sent_at": "2026-11-29T16:20:53-0500",
-      "versions": 9,
-      "bytes": 9436
+      "ticks": 10714199,
+      "sent_at": "2026-11-29T16:50:41-0500",
+      "versions": 11,
+      "bytes": 11394
     },
     {
       "name": "superconductor-freezer-upgrade.md",
       "first_ticks": 10473868,
-      "ticks": 10654621,
-      "sent_at": "2026-11-29T16:01:02-0500",
-      "versions": 13,
-      "bytes": 7833
+      "ticks": 10712569,
+      "sent_at": "2026-11-29T16:49:19-0500",
+      "versions": 14,
+      "bytes": 8196
     },
     {
       "name": "thermal-elemental.md",

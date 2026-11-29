@@ -29,3 +29,5 @@ At 147h50m all eight overhead sections were in place, six single Yttrium Barium 
 At 147h52m page 608 accepted the coated wire and paid one OmniNickel. Page 243 opened. Its sixteen coils consume 256 coated wires. One bare wire and one coated wire remained after the pilot.
 
 At the next two-ingot furnace batch the controller showed 30,720 EU/t for 163 ticks. Two hot ingots subsequently reached ME, all eight four-amp sections remained in place, and the freezer inlet held 126,818 EU. The replacement feeder has now survived cooling, coating and a full-power furnace batch on the shared converter.
+
+The shared chemistry extractor melted three newly crafted stars. ME held 432 mB while the east hatch was empty. A portable tank supplied the real filter sample to the north-face export bus. After its contents were deposited through ME, the active bus showed the molten star filter, ME held zero and the hatch held 432 mB. This pays for three more wire coatings.
