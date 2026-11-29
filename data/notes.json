@@ -699,10 +699,10 @@
     {
       "name": "draconium-furnace-and-freezer.md",
       "first_ticks": 8481994,
-      "ticks": 10602380,
-      "sent_at": "2026-11-29T15:17:30-0500",
-      "versions": 11,
-      "bytes": 6478
+      "ticks": 10615319,
+      "sent_at": "2026-11-29T15:28:17-0500",
+      "versions": 12,
+      "bytes": 7208
     },
     {
       "name": "draconium-lens-autoclave.md",
@@ -811,10 +811,10 @@
     {
       "name": "end-cake-and-draconium.md",
       "first_ticks": 7893212,
-      "ticks": 8708832,
-      "sent_at": "2026-11-24T13:05:23-0500",
-      "versions": 13,
-      "bytes": 6031
+      "ticks": 10610049,
+      "sent_at": "2026-11-29T15:23:53-0500",
+      "versions": 14,
+      "bytes": 6619
     },
     {
       "name": "end-grave-and-dragon-breath.md",
@@ -2075,10 +2075,10 @@
     {
       "name": "mk1-fusion-site.md",
       "first_ticks": 10562122,
-      "ticks": 10571802,
-      "sent_at": "2026-11-29T14:52:01-0500",
-      "versions": 2,
-      "bytes": 964
+      "ticks": 10616353,
+      "sent_at": "2026-11-29T15:29:08-0500",
+      "versions": 3,
+      "bytes": 1473
     },
     {
       "name": "motor-lubricant.md",
@@ -2315,10 +2315,10 @@
     {
       "name": "operator-145h55m.md",
       "first_ticks": 10507178,
-      "ticks": 10507178,
-      "sent_at": "2026-11-25T14:07:55-0500",
-      "versions": 1,
-      "bytes": 10848
+      "ticks": 10616351,
+      "sent_at": "2026-11-29T15:29:08-0500",
+      "versions": 2,
+      "bytes": 10755
     },
     {
       "name": "operator-67h46m.md",
@@ -2819,10 +2819,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 10607067,
-      "sent_at": "2026-11-29T15:21:24-0500",
-      "versions": 1130,
-      "bytes": 9925
+      "ticks": 10631091,
+      "sent_at": "2026-11-29T15:41:25-0500",
+      "versions": 1132,
+      "bytes": 10340
     },
     {
       "name": "review-101h06m.md",
@@ -3795,10 +3795,10 @@
     {
       "name": "superconductor-freezer-upgrade.md",
       "first_ticks": 10473868,
-      "ticks": 10607069,
-      "sent_at": "2026-11-29T15:21:24-0500",
-      "versions": 7,
-      "bytes": 4782
+      "ticks": 10625614,
+      "sent_at": "2026-11-29T15:36:52-0500",
+      "versions": 8,
+      "bytes": 5411
     },
     {
       "name": "thermal-elemental.md",

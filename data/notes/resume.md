@@ -9,11 +9,11 @@ On November 29 the new session took over at tick 10,507,260, four seconds after 
 3. Read [the 147h06m strategic review](review-147h06m.md), [the first assembly](first-wetware-assembly.md) and [silicone sheet casting](wetware-silicone-sheets.md). Use the shutdown ledger for amounts. The next two-hour review is due at **149h06m played**.
 4. Read [the physical power restart](lapidary-offline-bench.md) and [shared diamond fuel](shared-lapidary-fuel.md) if either dynamo or ME is dark. Read [roof power](zpm-assembler-power.md) before switching a converter or installing the third line hatch.
 
-## Current work at 147h19m
+## Current work at 147h39m
 
-Both Wetware Assemblies are banked for page 334. Page 333 was paid and the book stands at 446 of 644. Both new east freezer hatches are installed. The casing formed with 18,432 V listed at the controller. The up-facing IV hatch still had zero EU before its overhead feeder was connected. Seven of the eight cable lengths were in stock. Test the hatch charge and the first real wire before counting page 608. The new fluid inlet and its intended ME connection are described in [the freezer upgrade](superconductor-freezer-upgrade.md).
+Both Wetware Assemblies are banked for page 334. Page 333 was paid and the book stands at 446 of 644. The upgraded east freezer has both hatches and its eight-section overhead feeder. The up-facing IV hatch charged to 129,168 EU and the formed controller reported 18,432 V. The star-coating recipe calculates at 6,000 EU/t for 100 ticks. Verify the first charge in the new inlet, the bare wire, and the finished wire before counting page 608. See [the freezer upgrade](superconductor-freezer-upgrade.md).
 
-The next Draconium charge has Pyrotheum in the EV reactor, and the sixth furnace has one bucket of Nitro-Diesel left. The HV mixer holds fourteen buckets of plain Diesel. Fuel replenishment has started. The snow drawer’s service aisle needs floor blocks at x4–6, y79, z−13. One recorded campaign process is active. The next strategic review is due at 149h06m.
+The first Nether Star melted in the LV extractor and all 144 mB reached fluid ME. A second star was crafted from nine saved nuggets. The refinery finished 14,000 mB of Nitro-Diesel in the HV mixer, with another 3,000 mB of nitric acid in the MV refinery reactor. Four Manyullyn Dust and 1,000 mB of Pyrotheum await the bottle batch. The End trip returned to the factory with full health and no fresh dust. The furnace still needs two buckets of fuel per Draconium ingot. The spare snow caster yielded 55 snowballs. Three iron CPU jobs are waiting on ore, with 73 dense ore banked. The campaign can now use one bucket of surplus refinery acid on the dense ore already in the shared reactor while it connects the separate roof reactor. One recorded player is active. The next strategic review is due at 149h06m.
 
 ## Earlier work at 146h12m
 
