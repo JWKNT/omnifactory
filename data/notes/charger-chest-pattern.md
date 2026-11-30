@@ -1,0 +1,5 @@
+# Giving the Certus charger a crafting pattern
+
+The Fluix chamber can already grow crystals for ME orders. Its preview for eight Fluix Crystals was missing four Charged Certus Quartz Crystals. At 153h24m there were eight ordinary Certus crystals in storage and nothing queued in the charger. Charge the first lot in the existing feed chest, preserving one ordinary crystal. The installed blue conduit already returns the charged product to ME.
+
+The charger's chest at (7,82,10) accepts ordinary crystals on its existing lime conduit. Put the processing interface immediately south at (7,82,11), facing north into the chest. Two cable sections at (9,82,11) and (8,82,11) can carry the growth chamber network across the overhead space. The aisle at floor height stays open. The one-to-one ingredient and output match the JEI Energetic Infuser recipe. The AE charger and its existing feed chest perform that operation here. Verify the pattern, then compare a charged crystal order with the returned count. This should also let the circuits, cables and Illuminated Panel order Fluix when other work is using the workshop.

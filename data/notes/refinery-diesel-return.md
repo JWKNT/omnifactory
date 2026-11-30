@@ -1,0 +1,5 @@
+# Returning diesel from the refinery mixer
+
+The shared fluid network can also eliminate a separate refinery trip. The ordinary diesel mixer held 18 buckets of finished diesel while the HV mixer had additive and no diesel. Its existing south cable at (11,82,-10) has a free north face for an import bus. The HV mixer's two export filters now read Diesel and Tetranitromethane. Check the ordinary mixer outlet, HV mixer and furnace hatch together after the bus is mounted.
+
+At 153h32m the south import bus was active and the 18-bucket ordinary diesel outlet had emptied. The HV mixer's additive fell from 680 to 320 mB and the furnace hatch rose from six to sixteen buckets of Nitro-Diesel. The west socket at (10,82,-11) is free beside a live cable. Feed heavy fuel there first. The north light fuel supply serves both refining and power. Add it as a second filter when the combined diesel and Nitro-Diesel buffer falls below 32 buckets. Disconnect that filter at 96 buckets so more light fuel can return to the engines.
