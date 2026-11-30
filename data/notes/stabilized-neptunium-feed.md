@@ -9,3 +9,5 @@ The HV thermal centrifuge takes 1,143 ticks per ingot to isolate a clump. The fi
 The HV mill actually returned forty crushed ore from the twenty. The second pass produced forty impure dust, and all forty went through the bulk smelter feed. Ten ingots entered the next separation order while thirty remained in stock. Eight previously ordered clumps had already reached storage.
 
 The first TBU burn of this resupply finished by 170h20m. The formed eight-cell breeder showed one Depleted TBU Fuel in its output, zero heat and an empty input. Collect it for separation before the next charge.
+
+At 171h00m the workshop held 20 tiny Np-236 and 168 tiny Np-237, the yield of two separations above the starting stock. The breeder accepted another two TBU together. Its readout showed one burning at 5,600 RF/t, one queued and zero heat. Five further separations from this stock cover page 662 and the future fuel reserve, including these two burns. The fuel tender now starts a funded pair on the same visit that claims the empty reactor.

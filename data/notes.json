@@ -779,10 +779,10 @@
     {
       "name": "draconium-furnace-and-freezer.md",
       "first_ticks": 8481994,
-      "ticks": 11863820,
-      "sent_at": "2026-11-30T08:48:46-0500",
-      "versions": 30,
-      "bytes": 15643
+      "ticks": 12335401,
+      "sent_at": "2026-11-30T15:22:03-0500",
+      "versions": 33,
+      "bytes": 16819
     },
     {
       "name": "draconium-lens-autoclave.md",
@@ -1233,6 +1233,14 @@
       "bytes": 2234
     },
     {
+      "name": "first-fusion-products.md",
+      "first_ticks": 12324122,
+      "ticks": 12324122,
+      "sent_at": "2026-11-30T15:12:39-0500",
+      "versions": 1,
+      "bytes": 1653
+    },
+    {
       "name": "first-medium-cargo.md",
       "first_ticks": 7718930,
       "ticks": 7757226,
@@ -1547,10 +1555,10 @@
     {
       "name": "fusion-lumium-production.md",
       "first_ticks": 10553689,
-      "ticks": 12297081,
-      "sent_at": "2026-11-30T14:50:07-0500",
-      "versions": 15,
-      "bytes": 7227
+      "ticks": 12333906,
+      "sent_at": "2026-11-30T15:20:48-0500",
+      "versions": 16,
+      "bytes": 7739
     },
     {
       "name": "fusion-mana-extractor.md",
@@ -2395,10 +2403,10 @@
     {
       "name": "mk1-fusion-site.md",
       "first_ticks": 10562122,
-      "ticks": 12297081,
-      "sent_at": "2026-11-30T14:50:07-0500",
-      "versions": 9,
-      "bytes": 3692
+      "ticks": 12312715,
+      "sent_at": "2026-11-30T15:03:08-0500",
+      "versions": 10,
+      "bytes": 3963
     },
     {
       "name": "motor-lubricant.md",
@@ -2643,10 +2651,10 @@
     {
       "name": "oil-rig.md",
       "first_ticks": 3099411,
-      "ticks": 12297081,
-      "sent_at": "2026-11-30T14:50:07-0500",
-      "versions": 19,
-      "bytes": 8909
+      "ticks": 12328583,
+      "sent_at": "2026-11-30T15:16:22-0500",
+      "versions": 21,
+      "bytes": 9686
     },
     {
       "name": "operator-145h55m.md",
@@ -2675,10 +2683,10 @@
     {
       "name": "outer-end-pedestal.md",
       "first_ticks": 12010668,
-      "ticks": 12281447,
-      "sent_at": "2026-11-30T14:37:05-0500",
-      "versions": 5,
-      "bytes": 2219
+      "ticks": 12330953,
+      "sent_at": "2026-11-30T15:18:20-0500",
+      "versions": 6,
+      "bytes": 2705
     },
     {
       "name": "oxygen-electrolysis-bay.md",
@@ -3179,10 +3187,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 12308005,
-      "sent_at": "2026-11-30T14:59:13-0500",
-      "versions": 1379,
-      "bytes": 7520
+      "ticks": 12335401,
+      "sent_at": "2026-11-30T15:22:03-0500",
+      "versions": 1385,
+      "bytes": 7986
     },
     {
       "name": "review-101h06m.md",
@@ -3463,6 +3471,14 @@
       "sent_at": "2026-11-30T13:09:01-0500",
       "versions": 3,
       "bytes": 3595
+    },
+    {
+      "name": "review-171h03m.md",
+      "first_ticks": 12315989,
+      "ticks": 12315989,
+      "sent_at": "2026-11-30T15:05:52-0500",
+      "versions": 1,
+      "bytes": 2978
     },
     {
       "name": "review-29h49m.md",
@@ -4195,10 +4211,10 @@
     {
       "name": "stabilized-neptunium-feed.md",
       "first_ticks": 12210760,
-      "ticks": 12264506,
-      "sent_at": "2026-11-30T14:22:56-0500",
-      "versions": 4,
-      "bytes": 1856
+      "ticks": 12312715,
+      "sent_at": "2026-11-30T15:03:08-0500",
+      "versions": 5,
+      "bytes": 2298
     },
     {
       "name": "starter-metal-dust-orders.md",

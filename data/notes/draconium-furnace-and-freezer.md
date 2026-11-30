@@ -67,3 +67,9 @@ At 164h35m the sixth furnace took eight Draconium Dust against a full fuel hatch
 The freezer and furnace draw from the same converter. The furnace needs 5,007,360 EU per dust. On the actual freezer the metal takes 1,032,000 EU and each wire coating takes 600,000 EU. That makes 7,239,360 EU per ingot through to two finished wires. Size the next batch against that whole cost and keep the existing 1.5 million EU reserve. Fourteen loose coated wires were in ME at 164h39m, leaving two for the sixteenth coil.
 
 At 164h46m all eight ingots had reached the far end of the line. The loose coated wire count went from six to 22. The sixth furnace was enabled and idle.
+
+Three Red Steel Dust funded the next Ardite batch. The LV mixer made two of them from four small Black Steel piles, two small Steel piles, one small Sterling Silver pile and one small Bismuth Bronze pile. The flexible fabricator supplied Blaze Rods from waiting pristine matter. At 171h05m storage held four Ardite Dust alongside eight cobalt dust, three Mana Dust and five Dragon's Breath. The mixer recipe takes four Ardite, four cobalt and one Mana Dust for four Manyullyn. Order one funded lot while the ore expedition continues.
+
+ME accepted the four-Ardite order at tick 12,324,894. The LV mixer returned all four Manyullyn Dust to storage. The EV roof reactor has the Manyullyn-to-Draconium pattern, with the duplicate removed from the lower reactor. Five bottles of Dragon's Breath remain for the four-dust charge.
+
+The EV roof reactor finished its entire four-dust charge. The sixth furnace heated the first two dust at 30,720 EU/t for 163 ticks per ingot. The factory then held two Hot Draconium Ingots and two unheated dust. There were 16,000 mB Cryotheum in the east freezer hatch before cooling. Count cold ingots or coated wires after the freezer returns them.

@@ -11,3 +11,5 @@ At 169h44m the pedestal delivered the player to the same outer island with twent
 The north mill processed all eight intact ore. ME and the player together held 24 Draconium Dust afterward. The mounted locator still had five uses. The sixth furnace then began a 163-tick Draconium dust heat at 30,720 EU/t.
 
 The 170h32m sortie reached a sighting at (1173,48,−29) and returned safely. The staircase log recorded a cleared block, but the return inventory had no ore or dust. The field routine now waits for the drop, pulses the Fluxomagnet, approaches the cleared space when it has a solid landing and measures the inventory gain. A cleared sighting alone does not count as a harvest.
+
+At 171h14m the pedestal delivered the player to (1118,56,41). The northwest survey found two safe landings and reached (1072,54,1) with twenty health and 77,888 jetpack RF. No ore was sighted or collected. The player returned to the factory with twenty health and the mounted locator still showed five uses. When the direct heading ends, the survey can now turn along a visible, unvisited landing before going home. It records the final backpack counts even on a trip with no targets.
