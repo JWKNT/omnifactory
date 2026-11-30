@@ -851,10 +851,10 @@
     {
       "name": "eighth-crafting-cpu.md",
       "first_ticks": 11819668,
-      "ticks": 11845120,
-      "sent_at": "2026-11-30T08:33:11-0500",
-      "versions": 2,
-      "bytes": 1573
+      "ticks": 11902269,
+      "sent_at": "2026-11-30T09:20:49-0500",
+      "versions": 3,
+      "bytes": 2005
     },
     {
       "name": "electrical-steel-reserve.md",
@@ -1451,18 +1451,18 @@
     {
       "name": "fusion-coil-electronics.md",
       "first_ticks": 11815818,
-      "ticks": 11870414,
-      "sent_at": "2026-11-30T08:54:16-0500",
-      "versions": 6,
-      "bytes": 2803
+      "ticks": 11899839,
+      "sent_at": "2026-11-30T09:18:47-0500",
+      "versions": 8,
+      "bytes": 3919
     },
     {
       "name": "fusion-coil-reflectors.md",
       "first_ticks": 11799034,
-      "ticks": 11877013,
-      "sent_at": "2026-11-30T08:59:46-0500",
-      "versions": 12,
-      "bytes": 5490
+      "ticks": 11896129,
+      "sent_at": "2026-11-30T09:15:42-0500",
+      "versions": 15,
+      "bytes": 6544
     },
     {
       "name": "fusion-compactor.md",
@@ -1471,6 +1471,14 @@
       "sent_at": "2026-11-30T02:02:54-0500",
       "versions": 13,
       "bytes": 5110
+    },
+    {
+      "name": "fusion-core-drawer.md",
+      "first_ticks": 11893557,
+      "ticks": 11896129,
+      "sent_at": "2026-11-30T09:15:42-0500",
+      "versions": 2,
+      "bytes": 1591
     },
     {
       "name": "fusion-elemental-matter.md",
@@ -3075,10 +3083,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 11877013,
-      "sent_at": "2026-11-30T08:59:46-0500",
-      "versions": 1304,
-      "bytes": 7004
+      "ticks": 11896129,
+      "sent_at": "2026-11-30T09:15:42-0500",
+      "versions": 1308,
+      "bytes": 6384
     },
     {
       "name": "review-101h06m.md",
@@ -3335,6 +3343,14 @@
       "sent_at": "2026-11-30T07:10:25-0500",
       "versions": 1,
       "bytes": 3947
+    },
+    {
+      "name": "review-165h07m.md",
+      "first_ticks": 11889153,
+      "ticks": 11889153,
+      "sent_at": "2026-11-30T09:09:53-0500",
+      "versions": 1,
+      "bytes": 3354
     },
     {
       "name": "review-29h49m.md",
@@ -3939,10 +3955,10 @@
     {
       "name": "sixth-furnace-fuel-link.md",
       "first_ticks": 11824064,
-      "ticks": 11870414,
-      "sent_at": "2026-11-30T08:54:16-0500",
-      "versions": 3,
-      "bytes": 2022
+      "ticks": 11896129,
+      "sent_at": "2026-11-30T09:15:42-0500",
+      "versions": 5,
+      "bytes": 2507
     },
     {
       "name": "sixth-furnace-hsse.md",

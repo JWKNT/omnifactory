@@ -27,3 +27,9 @@ At 164h46m all 9,216 mB of molten Tin Alloy were in ME. The LV network wiremill 
 The Implosion Compressor finished the first Reinforced Iridium Alloy and showed it in the output bus. The two MV Robot Arms and four more MV motors for the conveyors also returned. Both field generators and the full molten Tin Alloy bill are ready.
 
 The two conveyors are finished. Both arms, both Good Integrated Circuits and the cable are ready, leaving the MV hull as the last missing assembler part. The player collected the first reinforced alloy. The second base alloy remains in stock. Count material in the compressor buses, active recipes and reflector output before requesting more tungsten or tin.
+
+The west MV assembler has been crafted. Its first flight from (-9,80,10) stopped beneath the overhead ME cable at height 82. The south apron at (-9,80,12) has a clear ascent. Use it to reach the roof service tile at (-8,83,6). The shared MV reactor has two item slots. When quartz is waiting in the first slot, the second can accept the compressor-material batch without interrupting the clathrate order.
+
+At 165h07m the roof assembler drew power and accepted the 9,216 mB portable delivery. The first load consumed half the liquid, 32 Beryllium Plates, four Tungstencarbide Plates and the first reinforced alloy. The readout showed Neutron Reflector at tick 2 of 4,000, drawing 120 EU/t with sufficient power. The remaining half of the liquid is already in the machine for the second reflector.
+
+The first Neutron Reflector finished and was collected. The second base alloy and the remaining 4,608 mB in the assembler are ready. The compressor-material refill shared the MV reactor's spare item slot with a quartz order. The quartz batch also cleared.

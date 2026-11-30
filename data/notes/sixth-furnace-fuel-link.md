@@ -9,3 +9,7 @@ JEI charges eight Blaze Rods, four Obsidian, two Steel Chests, two white Wool an
 The desk made both white Wool, then both Steel Chests from sixteen pressed Steel Plates. Four Magma Blocks went into the MV reactor for the missing obsidian. The shared caster must return the obsidian from its output slot before the chest recipe can use it. The EnderStorage pair and through-delivery are still outstanding.
 
 The caster returned all four Obsidian, and the grid crafted both EnderStorage chests. Both were counted before installation. The matching color bands, item filter, and an observed delivery to the remote dynamo remain to be verified.
+
+At 165h03m the receiver stood at (45,83,-16). The player placed it from the south aisle against the existing glass cable. The first readback showed three white bands. The solid roof tile at (46,84,-18) has a view of the lid and the aisle at (47,80,-15) has a clear ascent.
+
+At 165h12m both Ender Chests were installed and both lids read white-white-blue. The receiver shares the sender's frequency. The conduit and its filter still need a measured transfer to prove diamond delivery.
