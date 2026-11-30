@@ -627,10 +627,10 @@
     {
       "name": "crystal-array-line.md",
       "first_ticks": 8649765,
-      "ticks": 11947452,
-      "sent_at": "2026-11-30T09:58:29-0500",
-      "versions": 14,
-      "bytes": 7247
+      "ticks": 11966170,
+      "sent_at": "2026-11-30T10:14:06-0500",
+      "versions": 16,
+      "bytes": 8313
     },
     {
       "name": "crystal-assembler-charge.md",
@@ -763,10 +763,10 @@
     {
       "name": "draconium-silk-pick.md",
       "first_ticks": 11054901,
-      "ticks": 11947799,
-      "sent_at": "2026-11-30T09:58:46-0500",
-      "versions": 20,
-      "bytes": 11220
+      "ticks": 11968735,
+      "sent_at": "2026-11-30T10:16:14-0500",
+      "versions": 21,
+      "bytes": 11792
     },
     {
       "name": "dragon-egg-flight.md",
@@ -1499,10 +1499,10 @@
     {
       "name": "fusion-lumium-production.md",
       "first_ticks": 10553689,
-      "ticks": 11931103,
-      "sent_at": "2026-11-30T09:44:51-0500",
-      "versions": 9,
-      "bytes": 4645
+      "ticks": 11963333,
+      "sent_at": "2026-11-30T10:11:43-0500",
+      "versions": 10,
+      "bytes": 4944
     },
     {
       "name": "fusion-mana-extractor.md",
@@ -1531,10 +1531,10 @@
     {
       "name": "fusion-quartz.md",
       "first_ticks": 10555856,
-      "ticks": 11639382,
-      "sent_at": "2026-11-30T05:41:44-0500",
-      "versions": 14,
-      "bytes": 6890
+      "ticks": 11954679,
+      "sent_at": "2026-11-30T10:04:30-0500",
+      "versions": 15,
+      "bytes": 7159
     },
     {
       "name": "fusion-sand-capacity.md",
@@ -1727,6 +1727,14 @@
       "sent_at": "2026-11-22T23:35:57-0500",
       "versions": 1,
       "bytes": 27330
+    },
+    {
+      "name": "hardened-field-jetpack.md",
+      "first_ticks": 11961437,
+      "ticks": 11961437,
+      "sent_at": "2026-11-30T10:10:08-0500",
+      "versions": 1,
+      "bytes": 1113
     },
     {
       "name": "hellish-bootstrap.md",
@@ -3083,10 +3091,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 11947452,
-      "sent_at": "2026-11-30T09:58:29-0500",
-      "versions": 1317,
-      "bytes": 7691
+      "ticks": 11968917,
+      "sent_at": "2026-11-30T10:16:23-0500",
+      "versions": 1321,
+      "bytes": 8341
     },
     {
       "name": "review-101h06m.md",
@@ -4171,10 +4179,10 @@
     {
       "name": "superconductor-and-fusion-stock.md",
       "first_ticks": 8835847,
-      "ticks": 11918935,
-      "sent_at": "2026-11-30T09:34:42-0500",
-      "versions": 37,
-      "bytes": 23479
+      "ticks": 11963333,
+      "sent_at": "2026-11-30T10:11:43-0500",
+      "versions": 38,
+      "bytes": 23732
     },
     {
       "name": "superconductor-freezer-upgrade.md",

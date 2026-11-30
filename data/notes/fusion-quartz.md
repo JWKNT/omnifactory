@@ -31,3 +31,5 @@ The next bulk run started with 64 crystals still in stock. The workshop ordered 
 At 161h34m the tip drawer and the whole-star recipe were both spending quartz. Free crystals fell to one, glass ran out, and more than 1,700 sand remained in storage. The EV electrolyzer was idle between small orders. Both steps already have verified ME patterns. Allow a single CPU to plan 32 or 64 quartz from sand through the Multi Smelter and EV electrolyzer. Check the preview for the exact sand needed after stored glass, since a separate ore-to-quartz recipe also exists. Keep the existing glass-only dispatch when a bulk glass charge has already returned.
 
 The first native 64-quartz order started from zero glass and committed 256 sand. At 161h39m the EV electrolyzer held a full stack of glass, and 18 free quartz were available while other jobs drew from storage.
+
+The empty chemistry capacitor at 165h51m had stalled the EV electrolyzer alongside the emerald saw. After their shared converter received a charged cell, the workshop placed two 64-quartz orders. At 166h01m ME held 137 loose quartz while the tip export stayed online.
