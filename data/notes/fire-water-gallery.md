@@ -31,3 +31,13 @@ The factory receiver will sit at (10,83,10). A hopper beneath it at (10,82,10) c
 At 160h31m both chest ingredients were checked off and the staging tank had filled the Forge bucket. The finished bucket sat in tank inventory slot 4. Picking it up and placing it in an empty player slot let the book detect the fluid. Page 759 paid one OmniQuarter and the full bucket stayed in the pack. The first field test will wet three adjacent bedrock squares along z139. Fit the factory receiver and verify one transferred grain before extending the wet floor.
 
 The workshop grain reserve reached zero before the field test. Take its one wooden button as the test item. Drop it beside the collector on the dry aisle and compare the ME button count after returning. This tests the item route independently of the first naturally produced grain.
+
+Both hoppers are crafted. The first receiver position at (10,83,10) put a 1k Crafting Storage directly against the lid. The chest was still white-white-white and no hopper had been installed there. Move it one block north and one higher, to (10,84,9). The lid is open there. A hopper directly underneath can feed the ME Interface at (10,82,9) downward. The first position should be empty again after moving the chest.
+
+At 160h44m the old receiver position was air. The chest at (10,84,9) read white-blue-white, the hopper at (10,83,9) was enabled and facing down, and the block beneath it was the active workshop ME Interface. The second hopper and chest are for the Overworld. The field sender and a returned test button are still outstanding.
+
+At 160h48m the gallery was running. The field Ender Chest at (-145,2,140) is white-blue-white. The west-facing hopper beside it at (-144,2,140) takes drops from the Vacuum Chest above. Fire Water was visible on all three bedrock squares from x−145 through −143 at z139. The game confirmed both chunks were claimed and loaded. A wooden button dropped beside the collector raised factory ME button stock from zero to one. One grain was already in ME after returning home.
+
+The installed Forge server includes its forced chunks in the random block tick loop. At the default three samples per 4,096-block section per tick and the installed 2.5% drop chance, three wet squares average about four grains per played hour. Individual arrivals vary. Check the workshop count during ordinary Void work. Once production away from the field is confirmed, extending from three to more squares will increase the rate.
+
+At tick 11,579,013 the workshop and pack together held one grain. At tick 11,580,448 they held two, and the next read of ME alone showed three. The player stayed in the Void throughout those readings. This verifies production and transfer after leaving the gallery.
