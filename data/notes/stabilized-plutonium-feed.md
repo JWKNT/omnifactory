@@ -1,0 +1,5 @@
+# Keeping the breeder working after neptunium
+
+Page 663 needs 64 Stabilized Plutonium and pays a quarter toward the Omnium chapter. The LV caster makes two per 144 mB. Pu-241 melts separately from Pu-239 and Pu-242, so make whole casts of each fluid. The stored stock at 172h05m included 58 tiny Pu-239, 91 tiny Pu-241 and 19 tiny Pu-242. Keep 36 tiny Pu-239 and 45 tiny Pu-242 for one future HEP-239 charge. Plutonium plates, ore and stabilized cargo from earlier missions are separate stocks.
+
+Use the LEN-236 reserve after the neptunium page pays. Its spent fuel yields 32 tiny Pu-242, eight tiny Am-242, twenty tiny Am-243 and four tiny Np-237 in this instance's HV centrifuge. LEU-233 then uses one U-233 and eight U-238. Each separation returns four tiny Pu-239, four tiny Pu-241, 32 tiny Pu-242 and 24 tiny Am-243. At 172h05m the shop had 129 tiny U-233 and 68 Uranium 238 Dust for the thermal centrifuge. These by-products fund the next two stabilized-element pages while the breeder contributes RF. Retain the reactor's measured heat controls and timer for LEU-233. Give the caster the ordinary thorium stack first. The fuel line can work alongside it.

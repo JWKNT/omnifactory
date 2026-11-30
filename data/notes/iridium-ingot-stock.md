@@ -1,0 +1,7 @@
+# Iridium from the tiny-dust reserve
+
+At 172h03m the workshop held 16 Iridium Ingots, five Iridium Dust and 630 tiny piles. The east Nichrome blast furnace was idle with an empty input bus and a full 2,565,536 EU buffer. Its interface already has a dust-to-cold-ingot pattern that includes the freezer return. Page 655 asks to hold 64 ingots, pays a quarter and feeds the Mote of Omnium page. The ingots remain available for Osmiridium and reinforced alloys after retrieval.
+
+Packing nine tiny piles makes one full dust. The 43 additional dust needed for this stack use 387 tiny piles. JEI also shows by-products from osmium and platinum processing, plate recycling and melting and recasting iridium. Use the accumulated tiny piles and keep all 24 fabricated plates. Send at most eight dust per order to the east furnace, leaving the three Lumium and Draconium furnaces available. Confirm the first heat and the freezer return before counting any new ingots.
+
+At 172h12m the east furnace had accepted five Iridium Dust. Its controller showed Hot Iridium Ingot at 1,920 EU/t for 1,332 ticks, with four more dust in the bus. The molecular shelf at (10,82,9) accepted the nine-tiny-piles recipe and an ME order committed 387 tiny piles for 43 additional dust. The tiny reserve fell to 243. Wait for the freezer return before counting the five ingots.
