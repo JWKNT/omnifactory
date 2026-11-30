@@ -25,3 +25,5 @@ The timer was fitted and set to thirteen ticks. Its first three pulses advanced 
 The player removed the timer, collected the depleted LEA-242 and claimed the OmniDollar on page 677. The empty controller had zero heat afterward.
 
 The HV ore centrifuge completed the 154-tick LEA-242 job at 384 EU/t. The workshop then held twelve tiny Cm-243, eight tiny Cm-245, three full and 41 tiny Cm-246, and eight tiny Cm-247. The full and tiny Cm-246 together are worth 68 tiny clumps.
+
+At 166h38m the workshop crafted the next LEP-239. The eight-cell reactor consumed it. The controller reached 840 of 92,000 fuel ticks, producing 9,800 RF/t at zero heat. Collect the depleted charge and centrifuge it for the curium page.

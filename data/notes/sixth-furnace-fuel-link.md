@@ -15,3 +15,7 @@ At 165h03m the receiver stood at (45,83,-16). The player placed it from the sout
 At 165h12m both Ender Chests were installed and both lids read white-white-blue. The receiver shares the sender's frequency. The conduit and its filter still need a measured transfer to prove diamond delivery.
 
 At 165h41m the new item conduit stood at (44,83,-16). The north connection to the dynamo read OUTPUT. The east connection to the receiver read INPUT, with extraction disabled while the sender filter is fitted. The fallback fuel transfer put 23 diamonds in the dynamo during this work. Its later measured output reached its 6,250 RF/t maximum. Confirm the first diamond through the chests independently of that transfer.
+
+At 166h23m the player made a basic insertion filter from one hopper and four paper, then sampled one actual diamond. The filter at (15,83,10) now matches diamonds, and the upper connection feeds the sender on yellow. The sixth dynamo held sixteen diamonds at this point. Keep the receiver disabled until a diamond is visible in its shared inventory, then enable extraction and compare the chest and dynamo counts.
+
+At 166h32m twelve diamonds had reached the shared chest. The receiver then extracted four while the sixth dynamo rose from 19 to 23 diamonds. Both halves of the route have now delivered fuel, and the receiver can stay enabled.
