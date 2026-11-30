@@ -27,3 +27,7 @@ The trial receipt now records a rise from ten to 62 quartz after the 32-crystal 
 At 160h29m the workshop held 64 Nether Quartz. The drawer can keep a single-crystal order open while dust consumers are running. The bulk order now checks the size of the existing quartz request and the electrolyzer's input. A single-crystal request can coexist with a 32-crystal glass order. The activity ledger also recorded a fresh order for 256 Glass.
 
 The next bulk run started with 64 crystals still in stock. The workshop ordered 256 Glass, then confirmed an EV order for 35 Nether Quartz against 140 stored glass. Refill below 128 crystals so the four tips, which together spend twenty per star, can run several jobs between visits.
+
+At 161h34m the tip drawer and the whole-star recipe were both spending quartz. Free crystals fell to one, glass ran out, and more than 1,700 sand remained in storage. The EV electrolyzer was idle between small orders. Both steps already have verified ME patterns. Allow a single CPU to plan 32 or 64 quartz from sand through the Multi Smelter and EV electrolyzer. Check the preview for the exact sand needed after stored glass, since a separate ore-to-quartz recipe also exists. Keep the existing glass-only dispatch when a bulk glass charge has already returned.
+
+The first native 64-quartz order started from zero glass and committed 256 sand. At 161h39m the EV electrolyzer held a full stack of glass, and 18 free quartz were available while other jobs drew from storage.

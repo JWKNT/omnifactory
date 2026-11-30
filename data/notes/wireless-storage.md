@@ -25,3 +25,5 @@ Page 119 completed and paid its nickel at 152h15m. The first 16k used four glass
 The block above the planned security station at (11,84,11) is clear. Put the access point there once the security station is online. The JEI assembler recipe for the EV Emitter saves one aluminium cable per emitter compared with the crafting grid. Prefer a funded native order. The fallback grid recipe needs two cables, four platinum rods, two circuits and one pearl. Verify the access point is online before linking and charging a handheld.
 
 After the access point, build the dense battery from eight ME Energy Cells and a Calculation Processor. Each ordinary cell needs four Certus Quartz Crystals, four Fluix Dust and one Quartz Glass. The handheld also needs two ME Terminals in total, one of them upgraded with a crafting table and Calculation Processor. Leave the installed terminals and energy cells in service. These are fresh parts for the handheld.
+
+At 161h26m the Wireless Access Point at (11,84,11) was active atop the factory security terminal. The handheld terminal and its link are the remaining parts of the wireless route.

@@ -1073,6 +1073,14 @@
       "bytes": 6321
     },
     {
+      "name": "farming-station-supply.md",
+      "first_ticks": 11636591,
+      "ticks": 11636591,
+      "sent_at": "2026-11-30T05:39:24-0500",
+      "versions": 1,
+      "bytes": 1190
+    },
+    {
       "name": "field-magnet.md",
       "first_ticks": 870261,
       "ticks": 949026,
@@ -1475,10 +1483,10 @@
     {
       "name": "fusion-quartz.md",
       "first_ticks": 10555856,
-      "ticks": 11565510,
-      "sent_at": "2026-11-30T04:40:10-0500",
-      "versions": 12,
-      "bytes": 6114
+      "ticks": 11639382,
+      "sent_at": "2026-11-30T05:41:44-0500",
+      "versions": 14,
+      "bytes": 6890
     },
     {
       "name": "fusion-star-extractor.md",
@@ -1491,10 +1499,10 @@
     {
       "name": "fusion-tip-drawer.md",
       "first_ticks": 11204309,
-      "ticks": 11563538,
-      "sent_at": "2026-11-30T04:38:31-0500",
-      "versions": 3,
-      "bytes": 1722
+      "ticks": 11639382,
+      "sent_at": "2026-11-30T05:41:44-0500",
+      "versions": 6,
+      "bytes": 3434
     },
     {
       "name": "fusion-wafer-reactor.md",
@@ -2411,10 +2419,10 @@
     {
       "name": "north-fusion-mill.md",
       "first_ticks": 11587045,
-      "ticks": 11587045,
-      "sent_at": "2026-11-30T04:58:07-0500",
-      "versions": 1,
-      "bytes": 1731
+      "ticks": 11623961,
+      "sent_at": "2026-11-30T05:28:52-0500",
+      "versions": 3,
+      "bytes": 3222
     },
     {
       "name": "north-hot-transfer.md",
@@ -3019,10 +3027,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 11610953,
-      "sent_at": "2026-11-30T05:18:02-0500",
-      "versions": 1258,
-      "bytes": 5164
+      "ticks": 11639382,
+      "sent_at": "2026-11-30T05:41:44-0500",
+      "versions": 1261,
+      "bytes": 5499
     },
     {
       "name": "review-101h06m.md",
@@ -4483,10 +4491,10 @@
     {
       "name": "wireless-storage.md",
       "first_ticks": 2255819,
-      "ticks": 10977288,
-      "sent_at": "2026-11-29T20:29:55-0500",
-      "versions": 11,
-      "bytes": 7091
+      "ticks": 11623961,
+      "sent_at": "2026-11-30T05:28:52-0500",
+      "versions": 12,
+      "bytes": 7272
     },
     {
       "name": "wiremill.md",
