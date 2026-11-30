@@ -315,10 +315,10 @@
     {
       "name": "breeder-after-neptunium.md",
       "first_ticks": 10862008,
-      "ticks": 11085572,
-      "sent_at": "2026-11-29T22:00:09-0500",
-      "versions": 7,
-      "bytes": 3770
+      "ticks": 11105545,
+      "sent_at": "2026-11-29T22:16:49-0500",
+      "versions": 10,
+      "bytes": 4848
     },
     {
       "name": "breeder-alloys.md",
@@ -1419,10 +1419,10 @@
     {
       "name": "fusion-indium-acid.md",
       "first_ticks": 10919123,
-      "ticks": 11030050,
-      "sent_at": "2026-11-29T21:13:53-0500",
-      "versions": 7,
-      "bytes": 4098
+      "ticks": 11101727,
+      "sent_at": "2026-11-29T22:13:38-0500",
+      "versions": 8,
+      "bytes": 4622
     },
     {
       "name": "fusion-lumium-production.md",
@@ -1463,6 +1463,14 @@
       "sent_at": "2026-11-29T19:01:20-0500",
       "versions": 6,
       "bytes": 2991
+    },
+    {
+      "name": "fusion-wafer-reactor.md",
+      "first_ticks": 11092102,
+      "ticks": 11092102,
+      "sent_at": "2026-11-29T22:05:36-0500",
+      "versions": 1,
+      "bytes": 1658
     },
     {
       "name": "fusion-witch-bay.md",
@@ -1739,10 +1747,10 @@
     {
       "name": "implosion-compressor-gate.md",
       "first_ticks": 10593856,
-      "ticks": 11070956,
-      "sent_at": "2026-11-29T21:47:59-0500",
-      "versions": 2,
-      "bytes": 1575
+      "ticks": 11111557,
+      "sent_at": "2026-11-29T22:21:50-0500",
+      "versions": 3,
+      "bytes": 2390
     },
     {
       "name": "indium-bay.md",
@@ -2947,10 +2955,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 11085572,
-      "sent_at": "2026-11-29T22:00:09-0500",
-      "versions": 1186,
-      "bytes": 14616
+      "ticks": 11105545,
+      "sent_at": "2026-11-29T22:16:49-0500",
+      "versions": 1188,
+      "bytes": 14845
     },
     {
       "name": "review-101h06m.md",
@@ -3955,10 +3963,10 @@
     {
       "name": "superconductor-and-fusion-stock.md",
       "first_ticks": 8835847,
-      "ticks": 11038452,
-      "sent_at": "2026-11-29T21:20:53-0500",
-      "versions": 18,
-      "bytes": 14856
+      "ticks": 11111557,
+      "sent_at": "2026-11-29T22:21:50-0500",
+      "versions": 19,
+      "bytes": 15476
     },
     {
       "name": "superconductor-freezer-upgrade.md",
