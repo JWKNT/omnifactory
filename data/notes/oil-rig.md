@@ -21,3 +21,9 @@ Four further frames brought stock to 22. At 167h28m the iron wand had placed eig
 The wand laid the last row at x9. A surface scan counted 81 cobblestone floor blocks across x9–17 and z−31 to −23. The twelve pipes will rise from (13,80,−27) through y91. The blueprint puts the HV energy hatch at (13,92,−28), the item input at (11,91,−27), the fluid inlet at (14,92,−27) and the fluid outlet at (13,92,−26). The diagram uses seven solid casings and the quest asks to see eight.
 
 The west-facing controller will be twelve blocks above the floor. A two-block-wide service pier at x9 and x10, z−27 can end at y90. Both columns were air on the surface survey. The top gives a standing height of y91 beside the item bus at (11,91,−27) and within reach of the controller. A ladder on the north face of the pier will give repeat access on foot. The pier uses 22 of the 2,048 cobblestone already in stock and leaves the drill shaft clear.
+
+Thirty frames are now ready, one beyond the quest requirement. The extruder finished eleven medium steel pipes, and the player completed both columns of the 22-block west pier through y90. The north-face ladder is next.
+
+The player collected all eleven medium pipes from the extruder. Sixteen steel plates finished, and 28 sticks made twelve ladders for the west pier.
+
+The full steel-frame bill starts at 38. There are 29 separate frames for the tower, four consumed by the twelve pipe casings, three by the nine gear box casings, and two by the controller. The workshop can deduct frames already incorporated into parts and put the remaining rods and plates through in one batch.

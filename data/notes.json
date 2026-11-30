@@ -403,10 +403,10 @@
     {
       "name": "californium-fission.md",
       "first_ticks": 12045487,
-      "ticks": 12066045,
-      "sent_at": "2026-11-30T11:37:21-0500",
-      "versions": 5,
-      "bytes": 2545
+      "ticks": 12095813,
+      "sent_at": "2026-11-30T12:02:09-0500",
+      "versions": 9,
+      "bytes": 4021
     },
     {
       "name": "camp.md",
@@ -1531,10 +1531,10 @@
     {
       "name": "fusion-nitric-acid.md",
       "first_ticks": 12071360,
-      "ticks": 12071360,
-      "sent_at": "2026-11-30T11:41:46-0500",
-      "versions": 1,
-      "bytes": 1619
+      "ticks": 12091760,
+      "sent_at": "2026-11-30T11:58:46-0500",
+      "versions": 5,
+      "bytes": 2551
     },
     {
       "name": "fusion-polymer-ore-backup.md",
@@ -1607,6 +1607,14 @@
       "sent_at": "2026-11-24T09:03:24-0500",
       "versions": 1,
       "bytes": 739
+    },
+    {
+      "name": "gallium-omnium.md",
+      "first_ticks": 12072952,
+      "ticks": 12080384,
+      "sent_at": "2026-11-30T11:49:18-0500",
+      "versions": 2,
+      "bytes": 825
     },
     {
       "name": "gallium.md",
@@ -2587,10 +2595,10 @@
     {
       "name": "oil-rig.md",
       "first_ticks": 3099411,
-      "ticks": 12067462,
-      "sent_at": "2026-11-30T11:38:32-0500",
-      "versions": 9,
-      "bytes": 5582
+      "ticks": 12092963,
+      "sent_at": "2026-11-30T11:59:47-0500",
+      "versions": 12,
+      "bytes": 6265
     },
     {
       "name": "operator-145h55m.md",
@@ -3123,10 +3131,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 12066045,
-      "sent_at": "2026-11-30T11:37:21-0500",
-      "versions": 1338,
-      "bytes": 10921
+      "ticks": 12095813,
+      "sent_at": "2026-11-30T12:02:09-0500",
+      "versions": 1343,
+      "bytes": 11391
     },
     {
       "name": "review-101h06m.md",
@@ -3835,10 +3843,10 @@
     {
       "name": "shared-lapidary-fuel.md",
       "first_ticks": 9129060,
-      "ticks": 9453199,
-      "sent_at": "2026-11-24T23:25:41-0500",
-      "versions": 10,
-      "bytes": 4213
+      "ticks": 12081245,
+      "sent_at": "2026-11-30T11:50:01-0500",
+      "versions": 11,
+      "bytes": 4715
     },
     {
       "name": "sheet-return.md",

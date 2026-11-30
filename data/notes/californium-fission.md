@@ -9,3 +9,11 @@ At 167h29m the ore mill was processing 45 crushed apatite and the workshop elect
 By 167h32m seven full Cf-252 clumps had been crafted, leaving five tiny ones. Three nickels bought 32 Thorium Ore. The apatite order had finished, so the freed HV mill took four ore for eight crushed thorium. The other 28 ore remain available.
 
 The mill made eight impure thorium dust. During milling the electric furnace also received eight ore and returned eight ingots, so 20 ore and the eight impure dust remain. The direct-smelt fallback now checks the active mill charge and existing crushed ore and dust to avoid duplicating an order. Use the eight gathered ingots for the thermal centrifuge job.
+
+The thermal centrifuge finished the eight Thorium-232 clumps. The ninth clump in stock funded one TBU fuel. The eight-cell reactor consumed it and reached 5,600 RF/t at zero heat. Reprocess the spent fuel for the next fissile charge.
+
+The TBU burn finished. The controller showed one Depleted TBU Fuel, zero heat and zero RF/t at the end. Collection from the west aisle timed out once when the factory home left the player on the conduit at (4,82,2). The obsidian aisle at (3,80,3) is open overhead. A charged jetpack can cross from the conduit to that aisle or directly to the breeder. Check the controller output before ordering any more thorium.
+
+The player reached the west aisle and recovered the depleted TBU. The HV centrifuge raised tiny Np-236 from five to thirteen and tiny Np-237 from 140 to 172. Nine and 72 tiny clumps respectively made the LEN-236 charge. The eight-cell controller consumed it and delivered 8,400 RF/t at zero heat. Its spent fuel should supply enough Pu-242 for HEP-239.
+
+LEN-236 finished and the eight-cell controller was cleared. The HV centrifuge returned 32 tiny Pu-242, bringing the total to 64. HEP-239 is now funded. The centrifuge interface has four open pattern slots. JEI lists 32 tiny Pu-242 per LEN-236, 24 tiny Am-242 per HEP-239, 40 tiny Cm-246 per LEA-242 and 32 tiny Cf-252 per LECm-247. The next shift revision can encode each paid separation as it comes due. Its order preview must show the intended spent fuel from storage.
