@@ -315,10 +315,10 @@
     {
       "name": "breeder-after-neptunium.md",
       "first_ticks": 10862008,
-      "ticks": 11011019,
-      "sent_at": "2026-11-29T20:58:02-0500",
-      "versions": 3,
-      "bytes": 2046
+      "ticks": 11030050,
+      "sent_at": "2026-11-29T21:13:53-0500",
+      "versions": 4,
+      "bytes": 2339
     },
     {
       "name": "breeder-alloys.md",
@@ -411,10 +411,10 @@
     {
       "name": "canola-by-the-grove.md",
       "first_ticks": 7322432,
-      "ticks": 10895258,
-      "sent_at": "2026-11-29T19:21:34-0500",
-      "versions": 10,
-      "bytes": 5205
+      "ticks": 11038452,
+      "sent_at": "2026-11-29T21:20:53-0500",
+      "versions": 11,
+      "bytes": 5511
     },
     {
       "name": "canola-seed-oil.md",
@@ -1395,10 +1395,10 @@
     {
       "name": "fusion-indium-acid.md",
       "first_ticks": 10919123,
-      "ticks": 10997047,
-      "sent_at": "2026-11-29T20:46:23-0500",
-      "versions": 6,
-      "bytes": 3580
+      "ticks": 11030050,
+      "sent_at": "2026-11-29T21:13:53-0500",
+      "versions": 7,
+      "bytes": 4098
     },
     {
       "name": "fusion-lumium-production.md",
@@ -2915,10 +2915,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 11011019,
-      "sent_at": "2026-11-29T20:58:02-0500",
-      "versions": 1174,
-      "bytes": 9753
+      "ticks": 11038452,
+      "sent_at": "2026-11-29T21:20:53-0500",
+      "versions": 1178,
+      "bytes": 11162
     },
     {
       "name": "review-101h06m.md",
@@ -3127,6 +3127,14 @@
       "sent_at": "2026-11-29T19:09:38-0500",
       "versions": 1,
       "bytes": 3870
+    },
+    {
+      "name": "review-153h07m.md",
+      "first_ticks": 11025599,
+      "ticks": 11025599,
+      "sent_at": "2026-11-29T21:10:11-0500",
+      "versions": 1,
+      "bytes": 4069
     },
     {
       "name": "review-29h49m.md",
@@ -3915,10 +3923,10 @@
     {
       "name": "superconductor-and-fusion-stock.md",
       "first_ticks": 8835847,
-      "ticks": 11005144,
-      "sent_at": "2026-11-29T20:53:08-0500",
-      "versions": 16,
-      "bytes": 14120
+      "ticks": 11038452,
+      "sent_at": "2026-11-29T21:20:53-0500",
+      "versions": 18,
+      "bytes": 14856
     },
     {
       "name": "superconductor-freezer-upgrade.md",
@@ -4359,6 +4367,14 @@
       "sent_at": "2026-11-22T15:39:25-0500",
       "versions": 6,
       "bytes": 1940
+    },
+    {
+      "name": "workshop-hot-draconium.md",
+      "first_ticks": 11021804,
+      "ticks": 11021804,
+      "sent_at": "2026-11-29T21:07:01-0500",
+      "versions": 1,
+      "bytes": 1300
     },
     {
       "name": "workshop-lv-refeed.md",
