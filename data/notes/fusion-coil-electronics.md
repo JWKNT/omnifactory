@@ -7,3 +7,7 @@ For each missing Energy Flow Circuit the roof assembler uses 72 mB solder, three
 The reactor delivered both Eyes of Ender. At 164h15m the MV wiremill accepted four Energetic Alloy Ingots and displayed the two-wire recipe running. Six loose coated superconductor wires were in ME alongside the fifteen finished superconducting coils.
 
 At 164h20m the workshop crafted both MV Field Generators from the eight wires, two eyes and eight Microcircuits. Both generators were counted in ME. The Energy Flow Circuit stock is still two of four.
+
+The native six-resistor order delivered a full recipe lot of 24, lifting stock from two to 26. Eight then went into a native four-Crystal-Circuit order. The workshop can also wind Electrum into fine wire on the MV component wiremill and load the polyethylene assembler directly while all CPUs are busy. JEI gives two single wires per ingot, four fine wires per single and 24 resistors per four fine wires and one Carbon Dust.
+
+The roof consumed 72 mB of solder for the order and returned all four Crystal Circuits, bringing ME to six. That covers both remaining Energy Flow Circuits.
