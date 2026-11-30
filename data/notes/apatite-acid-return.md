@@ -11,3 +11,5 @@ The reverse sulfuric supply raised the starter hatch from 1,350 to 24,350 mB wit
 With the cyan outlet enabled the ME gypsum count rose from 1,000 to 1,060 during the next two charges. Sixteen more were still in the machine at the sample. The starter mill gained nine pattern slots. Its first new card turns an ore into ten crushed apatite. The pink feed filter accepts only apatite dust, including its item metadata.
 
 Both loads finished and the grid reached 1,080 gypsum, exactly eighty above the baseline. The LV mill now has both apatite grinding patterns.
+
+At 152h06m the HV centrifuge interface at (9,84,1) accepted the Apatite Dust pattern. Both LV milling cards were already installed. The low north stair had become unreliable after the CPU tower grew; the exposed south and north faces can be opened from the roof. Compare the new CPU order with gypsum entering storage and another phosphoric acid charge at the finishing reactor.

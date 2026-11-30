@@ -83,10 +83,10 @@
     {
       "name": "apatite-acid-return.md",
       "first_ticks": 10825537,
-      "ticks": 10870985,
-      "sent_at": "2026-11-29T19:01:20-0500",
-      "versions": 4,
-      "bytes": 2272
+      "ticks": 10960214,
+      "sent_at": "2026-11-29T20:15:41-0500",
+      "versions": 5,
+      "bytes": 2652
     },
     {
       "name": "array-board-recycling.md",
@@ -1387,10 +1387,10 @@
     {
       "name": "fusion-indium-acid.md",
       "first_ticks": 10919123,
-      "ticks": 10936630,
-      "sent_at": "2026-11-29T19:56:02-0500",
-      "versions": 3,
-      "bytes": 2191
+      "ticks": 10966215,
+      "sent_at": "2026-11-29T20:20:42-0500",
+      "versions": 5,
+      "bytes": 3112
     },
     {
       "name": "fusion-lumium-production.md",
@@ -2907,10 +2907,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 10919123,
-      "sent_at": "2026-11-29T19:41:27-0500",
-      "versions": 1168,
-      "bytes": 8658
+      "ticks": 10962512,
+      "sent_at": "2026-11-29T20:17:36-0500",
+      "versions": 1171,
+      "bytes": 9279
     },
     {
       "name": "review-101h06m.md",
@@ -3899,10 +3899,10 @@
     {
       "name": "superconductor-and-fusion-stock.md",
       "first_ticks": 8835847,
-      "ticks": 10902275,
-      "sent_at": "2026-11-29T19:27:25-0500",
-      "versions": 13,
-      "bytes": 12518
+      "ticks": 10945301,
+      "sent_at": "2026-11-29T20:03:16-0500",
+      "versions": 14,
+      "bytes": 13235
     },
     {
       "name": "superconductor-freezer-upgrade.md",
@@ -4299,10 +4299,10 @@
     {
       "name": "wireless-storage.md",
       "first_ticks": 2255819,
-      "ticks": 10931143,
-      "sent_at": "2026-11-29T19:51:28-0500",
-      "versions": 7,
-      "bytes": 5807
+      "ticks": 10967197,
+      "sent_at": "2026-11-29T20:21:31-0500",
+      "versions": 10,
+      "bytes": 6674
     },
     {
       "name": "wiremill.md",
