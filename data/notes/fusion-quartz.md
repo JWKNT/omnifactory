@@ -23,3 +23,7 @@ At 148h34m a 256-glass ME order was running through the bulk smelter. Its contro
 The EV-only order recorded a baseline of ten crystals and requested 32. ME then held 42 quartz, the job had cleared, and 128 of the 256 glass remained. This verifies one full glass-to-quartz delivery. Four of the earlier crystals had gone into the four-core batch.
 
 The trial receipt now records a rise from ten to 62 quartz after the 32-crystal order. Additional batches overlapped this reading. The EV glass recipe is the only installed quartz-from-glass route. The second glass order and ongoing consumption brought the workshop to 90 quartz at the later count.
+
+At 160h29m the workshop held 64 Nether Quartz. The drawer can keep a single-crystal order open while dust consumers are running. The bulk order now checks the size of the existing quartz request and the electrolyzer's input. A single-crystal request can coexist with a 32-crystal glass order. The activity ledger also recorded a fresh order for 256 Glass.
+
+The next bulk run started with 64 crystals still in stock. The workshop ordered 256 Glass, then confirmed an EV order for 35 Nether Quartz against 140 stored glass. Refill below 128 crystals so the four tips, which together spend twenty per star, can run several jobs between visits.

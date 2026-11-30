@@ -23,3 +23,5 @@ The sulfur feeder stopped and the player banked both stacks. The reactor process
 At 160h03m the workshop had made two replacement portable tanks and the additive was reaching the HV mixer. The sixth furnace hatch refilled to 16,000 mB of Nitro-Diesel. The sixteenth fluid storage cell occupies the last bay of the third ME drive. Its installation left room for six more fluid types. The next cell needs another drive.
 
 Restoring the sulfur connector after the fuel run took 270 seconds. Fluid ME already held 279 buckets of hydrogen sulfide. On future fuel runs leave the sulfur inlet stopped until the bank falls below 64 buckets, then restore its level control. The roof fitter now tries pads with a direct sightline to the connector first.
+
+At 160h30m the up connector at (14,84,3) was physically set to Never. Fluid ME held 437 buckets of hydrogen sulfide. Stop the sulfur feed at 128 buckets even between raw fuel deliveries. For a waiting twelve-bucket fuel cut, stop it at 64. Once stopped, keep it closed until the sulfide bank drops below 64. That leaves the reactor available for fuel between deliveries.

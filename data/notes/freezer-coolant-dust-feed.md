@@ -15,3 +15,5 @@ The next 32 dust yielded 8,000 mB, all found in the chemistry interface as two 4
 At 155h01m the extra ME conduit was physically present in the overhead bundle. The interface was active on the same grid as the workshop molecular interface. Both 4,000 mB Cryotheum slots emptied. At the first delivery check the east hatch held 4,750 mB, up 1,000, and fluid ME held the other 7,000 mB. The aisle remains clear.
 
 At 155h33m the item export bus was in place at (8,82,0), facing north. ME reported it active with an empty filter, no Redstone Card and redstone mode Ignore. The next step is fitting the card and setting high signal before putting the Cryotheum Dust sample in the filter.
+
+At 160h37m the shop had six Nether Star Cores, 64 quartz and sixteen dust for each of three tip directions. The fourth direction was down to one Cryotheum Dust. There were 39 whole Blizz Rods and thousands of snowballs. The early coating order now draws on the Blizz mill as well as the other three elemental mills. A two-dust order supplied the west tip and the workshop accepted another Nether Star order. Bank solid dust for tips and Primal Mana alongside the freezer's liquid supply.

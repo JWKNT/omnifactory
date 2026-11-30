@@ -1131,10 +1131,10 @@
     {
       "name": "fire-water-gallery.md",
       "first_ticks": 9829125,
-      "ticks": 11542043,
-      "sent_at": "2026-11-30T04:20:37-0500",
-      "versions": 12,
-      "bytes": 6334
+      "ticks": 11563538,
+      "sent_at": "2026-11-30T04:38:31-0500",
+      "versions": 14,
+      "bytes": 7086
     },
     {
       "name": "first-argon-campaign.md",
@@ -1347,10 +1347,10 @@
     {
       "name": "freezer-coolant-dust-feed.md",
       "first_ticks": 11062188,
-      "ticks": 11204309,
-      "sent_at": "2026-11-29T23:39:09-0500",
-      "versions": 7,
-      "bytes": 3834
+      "ticks": 11565125,
+      "sent_at": "2026-11-30T04:39:51-0500",
+      "versions": 8,
+      "bytes": 4323
     },
     {
       "name": "freezer-mainframes.md",
@@ -1475,10 +1475,10 @@
     {
       "name": "fusion-quartz.md",
       "first_ticks": 10555856,
-      "ticks": 10747666,
-      "sent_at": "2026-11-29T17:18:34-0500",
-      "versions": 10,
-      "bytes": 5472
+      "ticks": 11565510,
+      "sent_at": "2026-11-30T04:40:10-0500",
+      "versions": 12,
+      "bytes": 6114
     },
     {
       "name": "fusion-star-extractor.md",
@@ -1491,10 +1491,10 @@
     {
       "name": "fusion-tip-drawer.md",
       "first_ticks": 11204309,
-      "ticks": 11229452,
-      "sent_at": "2026-11-30T00:00:06-0500",
-      "versions": 2,
-      "bytes": 1361
+      "ticks": 11563538,
+      "sent_at": "2026-11-30T04:38:31-0500",
+      "versions": 3,
+      "bytes": 1722
     },
     {
       "name": "fusion-wafer-reactor.md",
@@ -1507,10 +1507,10 @@
     {
       "name": "fusion-witch-bay.md",
       "first_ticks": 10687584,
-      "ticks": 11424966,
-      "sent_at": "2026-11-30T02:43:02-0500",
-      "versions": 11,
-      "bytes": 5960
+      "ticks": 11545155,
+      "sent_at": "2026-11-30T04:23:12-0500",
+      "versions": 12,
+      "bytes": 6505
     },
     {
       "name": "galena-mill-and-washer.md",
@@ -2979,10 +2979,10 @@
     {
       "name": "refinery-reactor-roles.md",
       "first_ticks": 3368698,
-      "ticks": 11533493,
-      "sent_at": "2026-11-30T04:13:29-0500",
-      "versions": 11,
-      "bytes": 5138
+      "ticks": 11557988,
+      "sent_at": "2026-11-30T04:33:54-0500",
+      "versions": 12,
+      "bytes": 5510
     },
     {
       "name": "refinery-sulfur-feeder.md",
@@ -3011,10 +3011,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 11538941,
-      "sent_at": "2026-11-30T04:18:01-0500",
-      "versions": 1246,
-      "bytes": 3720
+      "ticks": 11563538,
+      "sent_at": "2026-11-30T04:38:31-0500",
+      "versions": 1249,
+      "bytes": 4143
     },
     {
       "name": "review-101h06m.md",
@@ -3839,6 +3839,14 @@
       "sent_at": "2026-11-24T13:24:04-0500",
       "versions": 9,
       "bytes": 4299
+    },
+    {
+      "name": "sixth-furnace-dynamo.md",
+      "first_ticks": 11563538,
+      "ticks": 11563538,
+      "sent_at": "2026-11-30T04:38:31-0500",
+      "versions": 1,
+      "bytes": 921
     },
     {
       "name": "sixth-furnace-fluid-ports.md",
