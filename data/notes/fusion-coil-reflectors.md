@@ -33,3 +33,7 @@ The west MV assembler has been crafted. Its first flight from (-9,80,10) stopped
 At 165h07m the roof assembler drew power and accepted the 9,216 mB portable delivery. The first load consumed half the liquid, 32 Beryllium Plates, four Tungstencarbide Plates and the first reinforced alloy. The readout showed Neutron Reflector at tick 2 of 4,000, drawing 120 EU/t with sufficient power. The remaining half of the liquid is already in the machine for the second reflector.
 
 The first Neutron Reflector finished and was collected. The second base alloy and the remaining 4,608 mB in the assembler are ready. The compressor-material refill shared the MV reactor's spare item slot with a quartz order. The quartz batch also cleared.
+
+At 165h27m the compressor returned the second Reinforced Iridium Alloy. The roof assembler accepted it, the remaining 32 Beryllium Plates and four Tungstencarbide Plates. Its readout showed the second Neutron Reflector at 335 of 4,000 ticks with sufficient power.
+
+At 165h31m the player collected the second reflector and crafted the Fusion Coil with both reflectors, both MV field generators, four Energy Flow Circuits and one Superconducting Coil Block. The quest book paid one OmniQuarter on page 802. Page 287 is unlocked. The coil remains available for the fusion computer.
