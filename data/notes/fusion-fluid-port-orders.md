@@ -7,3 +7,5 @@ Produce the hulls in small lots alongside fusion electronics. Use the existing i
 At 166h38m ME had eight Red Alloy Cables, 52 Glass and three Iron Plates. The LV casing assembler at (5,83,6) already holds circuit 8. Its interface at (5,84,6) has six open pattern slots. JEI gives one ULV casing from eight plates in thirty ticks at 16 EU/t. Encode the casing and hull there. Only the final glass recipes need molecular assembler space. Confirm installation and a finished hatch before counting this line as commissioned.
 
 The circuit-8 assembler interface now holds the verified ULV casing pattern. The network ordered 32 Iron Plates at tick 12010176, enough material for four casings. Check for the hull pattern and finished hatches on the next pass.
+
+By 167h08m the casing and hull patterns were both verified on the circuit-8 assembler. Four casings became four ULV hulls. The molecular shelf at (10,82,9) gained both fluid hatch patterns; an order for two inlets committed hulls at tick 12034249. The stock count reached five inlets and one outlet. The input hatch line has now returned finished parts. Run an outlet order as hulls and glass arrive.
