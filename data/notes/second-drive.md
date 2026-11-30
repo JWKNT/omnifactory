@@ -35,3 +35,5 @@ At 169h13m the MV alloy smelter had finished all fifteen obsidian and steel pair
 At 169h18m the new ME Drive at (11,85,10) took its first cell. Four Electrical Steel Plates and four Fine Red Alloy Wires made the housing. The stored 16k component went into it. The drive reported 16,384 bytes in slot one and nine empty bays. All five fluid types filled within a minute even though only 657 bytes were in use. Three types subsequently became free as consumers caught up. The expansion immediately let the crop reactor return its epichlorohydrin. Three unused 1k fluid components are in stock. Build enough housings to keep ten fluid types available across the tower.
 
 A 1k fluid cell is fitted in the second bay beside the 16k. Eight bays remain available.
+
+The fourth drive now has three working cells. A second 1k cell occupies slot three, leaving seven empty bays. Across the four drives there were fifteen free fluid types after installation.

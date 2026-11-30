@@ -33,3 +33,7 @@ The first two casing crafts used eight medium steel pipes, eight plates and two 
 Another eight frames brought the loose reserve to 36 after the first six pipe casings were made. The stock chest at (12,80,4) supplied eleven ladders, and the bottom four are mounted on the pier at (10,80 through 83,−28). Climbing into the space for the fifth ladder obscured the attachment face. The installation routine now approaches that wall from the air and checks the crosshair against the exposed face. The remaining seven placements still need verification.
 
 The west ladder now reaches the top of the pier. A block-by-block check found all eleven ladders at (10,80 through 90,−28). The next rig materials are the remaining pipe casings, gear box casings and controller.
+
+The rig now has all twelve Steel Pipe Casings and 34 loose Steel Frames. The next nine Steel Gear Box Casings need three frames, twelve plates and six gears. The HV extruder already holds its gear die. The same output is available on the bench and in the assembler. Use program eight on the casing assembler, which has four free pattern slots. At 37 Steel Ingots on hand, the shop can pay twelve ingots into the plate press and 24 into the extruder at the same time.
+
+At 170h19m the HV extruder had finished all six Steel Gears from 24 ingots. Its output slot still held them. The gearbox pattern is installed in the casing assembler interface at (5,84,6). Collect the gears and bring the plates and frames together for three program-eight crafts.
