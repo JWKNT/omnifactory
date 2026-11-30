@@ -85,3 +85,7 @@ At 165h29m seven more cold Draconium Ingots had returned. The first controller a
 Page 802 paid at 165h31m. Fifteen ordinary coils and the converted coil remain. The IV press accepted the native two-plate Draconium order at tick 11,918,450. The SMD assembler holds 16,688 mB polyethylene. ME can make Fine Platinum Wire from the stocked ingot, and the 96 small piles of gallium cover the diode charge.
 
 At 166h08m the seventeenth ordinary coil was in stock alongside the reserved Fusion Coil. The winding job used sixteen of the 26 coated singles. Sixteen free LuV casings and the first new Energy Flow Circuit for the controller array were also counted.
+
+At 167h32m the eighteenth ordinary coil and fifth LuV energy hatch were in stock. The reserved Fusion Coil remains available for the computer. The IV crystal laser started the ten-chip batch for array two.
+
+At 167h34m the second Crystal Processor Array reached storage. The north Assembly Line took the fourth Energy Flow Circuit, two plates, one HPIC and the rest of the eight-input bill. Both LuV converters were facing south. Two of four arrays are now ready. Reserve two more cold Draconium Ingots for the next pair of plates.

@@ -37,3 +37,5 @@ At 167h03m the player combined nine tiny Cm-245 and eighteen tiny Cm-246 with th
 The ten-tick Redstone Timer at (48,80,-12) restarted the charge. The first three pulses moved fuel progress from 1,720 to 2,280 with zero heat at the end. A later reading showed 28,360 of 68,000 and zero heat. The eighth cell bank can deliver the pulsed fuel while the player works at the factory.
 
 At 167h12m the breeder finished LECm-245. The player removed the timer, collected the depleted charge, and loaded it into the HV ore centrifuge at tick 12038698. All four products returned. The machine produced forty tiny Bk-247, eight tiny Bk-248, four tiny Cf-249 and twelve tiny Cf-252. ME now has seven full Bk-247 plus 41 tiny, and one full Bk-248 plus 31 tiny. Combine nine tiny Bk-247 into the eighth full clump for LEB-248. This next charge advances page 678, which pays a dollar and unlocks the stabilized-element quest for Omnium.
+
+Nine tiny Bk-247 made the eighth full clump. The eight-cell reactor burned LEB-248 at 12,600 RF/t and the player recovered the spent charge. At 167h16m the Berkelium Fission page paid one OmniDollar and unlocked the stabilized berkelium page.
