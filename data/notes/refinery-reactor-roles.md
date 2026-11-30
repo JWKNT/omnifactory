@@ -11,3 +11,5 @@ At 158h04m the mixer held 36 buckets of Diesel and the sixth furnace fuel hatch 
 At 158h32m the mixer still held 36 buckets of base fuel. ME held 16 buckets of the intermediate for the next step. The oxygen-fed reactor at (8,81,1) was occupied by its permanent sulfide feed, with 36 buckets on that input. The programmable MV fuel reactor at (13,81,0) was idle. Its operator can now select the second JEI program there while the other line works. Check the program, the batch output and the furnace hatch in turn.
 
 The new program ran at 120 EU/t in the MV fuel reactor. Four buckets of its requested intermediate reached fluid ME by 158h38m. The mixer and furnace still need their finished fuel. The reactor input retained twelve buckets from the first delivery, so inspect it before the next changeover.
+
+At 158h43m the HV mixer resumed and the sixth furnace burned its first refilled batch at 30,720 EU/t. A later read showed 16 buckets of Nitro-Diesel in the furnace and another 16 in fluid ME. The two paid dust heats returned two hot ingots. Both reached the wire line.
