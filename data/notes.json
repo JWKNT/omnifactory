@@ -427,10 +427,10 @@
     {
       "name": "carbon-dioxide-electrolyzer.md",
       "first_ticks": 11120100,
-      "ticks": 11173407,
-      "sent_at": "2026-11-29T23:13:24-0500",
-      "versions": 6,
-      "bytes": 3086
+      "ticks": 11204309,
+      "sent_at": "2026-11-29T23:39:09-0500",
+      "versions": 8,
+      "bytes": 3562
     },
     {
       "name": "centrifuge-water-return.md",
@@ -1003,10 +1003,10 @@
     {
       "name": "ev-solder-reserve.md",
       "first_ticks": 5211901,
-      "ticks": 9139633,
-      "sent_at": "2026-11-24T19:04:23-0500",
-      "versions": 5,
-      "bytes": 2235
+      "ticks": 11192619,
+      "sent_at": "2026-11-29T23:29:24-0500",
+      "versions": 7,
+      "bytes": 3116
     },
     {
       "name": "ev-titanium.md",
@@ -1339,10 +1339,10 @@
     {
       "name": "freezer-coolant-dust-feed.md",
       "first_ticks": 11062188,
-      "ticks": 11161301,
-      "sent_at": "2026-11-29T23:03:18-0500",
-      "versions": 6,
-      "bytes": 3561
+      "ticks": 11204309,
+      "sent_at": "2026-11-29T23:39:09-0500",
+      "versions": 7,
+      "bytes": 3834
     },
     {
       "name": "freezer-mainframes.md",
@@ -1427,10 +1427,10 @@
     {
       "name": "fusion-indium-acid.md",
       "first_ticks": 10919123,
-      "ticks": 11160308,
-      "sent_at": "2026-11-29T23:02:29-0500",
-      "versions": 10,
-      "bytes": 5850
+      "ticks": 11204309,
+      "sent_at": "2026-11-29T23:39:09-0500",
+      "versions": 13,
+      "bytes": 7187
     },
     {
       "name": "fusion-lumium-production.md",
@@ -1473,20 +1473,28 @@
       "bytes": 2991
     },
     {
+      "name": "fusion-tip-drawer.md",
+      "first_ticks": 11204309,
+      "ticks": 11204309,
+      "sent_at": "2026-11-29T23:39:09-0500",
+      "versions": 1,
+      "bytes": 1069
+    },
+    {
       "name": "fusion-wafer-reactor.md",
       "first_ticks": 11092102,
-      "ticks": 11180478,
-      "sent_at": "2026-11-29T23:19:17-0500",
-      "versions": 4,
-      "bytes": 3063
+      "ticks": 11199414,
+      "sent_at": "2026-11-29T23:35:04-0500",
+      "versions": 6,
+      "bytes": 3789
     },
     {
       "name": "fusion-witch-bay.md",
       "first_ticks": 10687584,
-      "ticks": 11180478,
-      "sent_at": "2026-11-29T23:19:17-0500",
-      "versions": 6,
-      "bytes": 3779
+      "ticks": 11204309,
+      "sent_at": "2026-11-29T23:39:09-0500",
+      "versions": 7,
+      "bytes": 4022
     },
     {
       "name": "galena-mill-and-washer.md",
@@ -2963,10 +2971,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 11180984,
-      "sent_at": "2026-11-29T23:19:43-0500",
-      "versions": 1199,
-      "bytes": 18254
+      "ticks": 11204309,
+      "sent_at": "2026-11-29T23:39:09-0500",
+      "versions": 1202,
+      "bytes": 18098
     },
     {
       "name": "review-101h06m.md",
@@ -3979,10 +3987,10 @@
     {
       "name": "superconductor-and-fusion-stock.md",
       "first_ticks": 8835847,
-      "ticks": 11169068,
-      "sent_at": "2026-11-29T23:09:47-0500",
-      "versions": 21,
-      "bytes": 16352
+      "ticks": 11199414,
+      "sent_at": "2026-11-29T23:35:04-0500",
+      "versions": 23,
+      "bytes": 17251
     },
     {
       "name": "superconductor-freezer-upgrade.md",

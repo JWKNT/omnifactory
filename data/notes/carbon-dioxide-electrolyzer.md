@@ -15,3 +15,7 @@ At 154h58m the new LV machine had produced 32 Carbon Dust and 64 buckets of oxyg
 The first 32 Carbon Dust have now reached ME. The machine output slot is empty and the oxygen remains in the machine pending its import bus.
 
 At 155h09m the bottom fluid import bus was installed and active. The previously full 64-bucket oxygen output emptied and the electrolyzer resumed work. Page 618 requires 64 Carbon Ingots and pays a quarter toward the Mote of Omnium branch. The furnace converts one carbon dust into one ingot. Nuggets and blocks only repackage existing carbon and the caster needs molten carbon. Allow the refinery to fund the 64 dust above a sixteen-dust workshop reserve. Then show the ingots together and put them back into storage.
+
+At 155h32m the south aisle gave access to the output slot. The player collected 98 Carbon Dust, then put 64 into the Multi Smelter feed chest. The workshop subsequently held 64 Carbon Ingots and 111 more dust. The finished stack is ready to present on page 618.
+
+At 155h36m the player showed all 64 Carbon Ingots on page 618. The book marked the retrieval complete and paid one OmniQuarter. The ingots stayed with the player. This brought Astra to 461 of 644 chapter quests.

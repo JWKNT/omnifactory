@@ -11,3 +11,7 @@ At 126h44m the north Assembly Line held 496 mB against the next array's 720 mB b
 At 126h52m the MV smelter had completed all thirty ingots. Its tin-dust pattern is installed. The extractor raised the HV tank from 392 to 4,712 mB, exactly 4,320 mB from the batch. The north hatch still held 496 mB before transfer.
 
 The bucket transfer raised the north hatch from 496 to 1,496 mB. That covers two 720 mB array runs.
+
+At 155h20m all six crafting CPUs were occupied. The EV assembler contained the ingredients for three batches of eight Refined Circuits and one batch of four Nanoprocessors, but only 16 mB solder. Its HV neighbor held 6,848 mB. The first bucket can release the orders for refined circuits, pattern blanks and both kinds of ME core. For repeat supply, fit a fluid export bus on the EV assembler's north face from the cable directly above (18,80,-8). The west interface on the HV solder melter is already installed. Verify a real transfer through the new bus before counting the connection.
+
+At 155h23m one bucket from the HV assembler restarted the EV machine. All four waiting orders cleared. ME then held 22 Refined Circuits, eleven Blank Patterns, two Formation Cores and two Annihilation Cores. The assembler retained 728 mB. The proposed north export still needs installation.
