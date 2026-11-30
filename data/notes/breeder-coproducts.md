@@ -19,3 +19,5 @@ At 125h15m all eight Depleted LEU-235 Fuel for the second breeding campaign had 
 At 125h27m the spent-fuel pattern was installed on the HV centrifuge and ME accepted the 320-tiny-clump order. Eight recovered common clumps and one rare clump went into the ninth fuel item. Its spent item is the final feed for the 32 Stabilized Plutonium shipment.
 
 At 125h54m the ball mold had returned 28 Stabilized Plutonium from the first eight spent fuel items. Seven full clumps of each useful type produced fourteen stabilized items apiece. One tiny clump of each type remains, alongside the ninth spent fuel. Its eight tiny clumps of each type complete both nine-tiny recipes, giving the final four stabilized items.
+
+At 157h36m the next in-game LEU-233 item lacked one common uranium clump. Seven were in storage. The old ore purchase receipt belonged to the completed Dragon Lair flight and was suppressing a fresh purchase. The follow-up shift now budgets one separate lot of 32 ore for two quarters, checks active machines and orders first, and uses the existing mill, washer and centrifuge patterns. This is a planned purchase until the new receipt appears.

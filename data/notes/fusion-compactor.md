@@ -19,3 +19,9 @@ Page 595 eventually asks for 64 Mana Infused Ingots and pays a quarter. Keep the
 At 156h39m the titanium reactor stood idle with 16 buckets of chlorine. ME held 456 Rutile Dust, 162 Carbon Dust and eight Magnesium Dust. Four more magnesium were staged at the north blast furnace. This funds four titanium reactions before any chlorine recycling. Start the existing cold-ingot processing pattern while the last blended Mana Infused Metal Dust is still waiting for a heat. Use the first spare titanium for the casing, and keep the three plates for the wireless receiver.
 
 The sixth Mana Infused Ingot reached stock. A five-plate titanium order sent rutile and carbon into the HV reactor. All sixteen buckets of chlorine cleared it, and three buckets of tetrachloride were visible in the north hatch during the first heat. The active interface is a cable-mounted part on the east face. The pattern check now queries that part. Monitor the titanium committed to the plate order before budgeting a spare for the casing.
+
+At 157h23m all eight Mana Infused Ingots were in ME. The last mixing charge used the fourth titanium plate and one Mana Dust. One bucket of Primal Mana went to the fifth furnace. Claim the Device Casing page before spending it on the next frame.
+
+All eight ingots went into the Thermal Device Casing. Page 299 completed and paid its OmniNickel in the quest book. The Machine Frame comes next. Its eight stainless plates can be ordered from the existing mixer, furnace and plate patterns. The two copper gears for the compactor can run in a geared extruder at four copper ingots each. The workshop held 788 copper ingots when the casing was made.
+
+At 157h34m the eight Stainless Steel Plates and the Device Casing became the Thermal Machine Frame. The player claimed two OmniQuarters on page 300. The remaining machine bill includes the copper gears.

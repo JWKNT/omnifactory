@@ -49,3 +49,5 @@ At 156h25m the first two chemically made Draconium Dust reached ME. The lower re
 The sixth furnace accepted the two chemical dust. The first hot-ingot heat showed 163 ticks at 30,720 EU/t. After the furnace and freezer finished, both cold Draconium Ingots were in ME and the freezer hatch still held 7,250 mB Cryotheum.
 
 The workshop removed the lower Draconium pattern and verified the roof copy remained installed. A four-dust order then ran on the roof at 2,000 EU/t for 500 ticks per reaction. Three dust were in ME during the last reaction. The End survey now checks for active furnace and reactor orders before departing.
+
+The roof reactor stalled at one tick out of 500 on a paid Draconium reaction. The idle Assembly Line converter had charged Basic Flux Capacitors. Two were exchanged for depleted cells from the chemistry converter. The receiver measured 3,898,473 EU after the exchange and the reaction reached tick 187. Four Draconium Dust were later in storage. The receiver drained again before the final committed reaction finished. The shift can repeat the exchange when the donor has recharged.
