@@ -315,10 +315,10 @@
     {
       "name": "breeder-after-neptunium.md",
       "first_ticks": 10862008,
-      "ticks": 11041255,
-      "sent_at": "2026-11-29T21:23:14-0500",
-      "versions": 5,
-      "bytes": 2856
+      "ticks": 11085572,
+      "sent_at": "2026-11-29T22:00:09-0500",
+      "versions": 7,
+      "bytes": 3770
     },
     {
       "name": "breeder-alloys.md",
@@ -443,10 +443,10 @@
     {
       "name": "charger-chest-pattern.md",
       "first_ticks": 11048201,
-      "ticks": 11050108,
-      "sent_at": "2026-11-29T21:30:36-0500",
-      "versions": 3,
-      "bytes": 1118
+      "ticks": 11082782,
+      "sent_at": "2026-11-29T21:57:50-0500",
+      "versions": 4,
+      "bytes": 1480
     },
     {
       "name": "chemical-conduits.md",
@@ -1331,10 +1331,10 @@
     {
       "name": "freezer-coolant-dust-feed.md",
       "first_ticks": 11062188,
-      "ticks": 11062188,
-      "sent_at": "2026-11-29T21:40:40-0500",
-      "versions": 1,
-      "bytes": 944
+      "ticks": 11064531,
+      "sent_at": "2026-11-29T21:42:37-0500",
+      "versions": 2,
+      "bytes": 1367
     },
     {
       "name": "freezer-mainframes.md",
@@ -1739,10 +1739,10 @@
     {
       "name": "implosion-compressor-gate.md",
       "first_ticks": 10593856,
-      "ticks": 10593856,
-      "sent_at": "2026-11-29T15:10:24-0500",
-      "versions": 1,
-      "bytes": 1017
+      "ticks": 11070956,
+      "sent_at": "2026-11-29T21:47:59-0500",
+      "versions": 2,
+      "bytes": 1575
     },
     {
       "name": "indium-bay.md",
@@ -2947,10 +2947,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 11062188,
-      "sent_at": "2026-11-29T21:40:40-0500",
-      "versions": 1181,
-      "bytes": 12871
+      "ticks": 11085572,
+      "sent_at": "2026-11-29T22:00:09-0500",
+      "versions": 1186,
+      "bytes": 14616
     },
     {
       "name": "review-101h06m.md",
