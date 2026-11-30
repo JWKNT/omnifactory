@@ -37,3 +37,5 @@ At 161h52m the Witch had produced Redstone again, but the powder and tip lines s
 At 161h54m the two ore purchases returned 64 ore. The workshop found two nickels for the ten-penny price, so there was no need to break the annex dollar. A Shulker chamber then provided a fuel transfer and retained 48 polymer.
 
 At 166h35m the east Dragon chamber was empty, both Shulker chambers held 51 polymer, and the workshop had 106 redstone. The original purchase receipt had prevented any further top-up since 161h54m. When redstone falls below 192, allow the two-lot ore refill if no ore is staged and no redstone craft is running. Require at least twenty pennies before spending ten and allow ten minutes between purchases. The mine and Witch recipes are still available. Check the next ore purchase and smelting delivery separately.
+
+At 166h55m the repeat purchase succeeded. The factory received 64 Redstone Ore for ten pennies. There were 99 Redstone and all 64 ore in stock before smelting. The Multi Smelter can take the stack through its feed chest while every crafting CPU is busy. Look for a delivery in the load ledger before counting the expected 384 dust.

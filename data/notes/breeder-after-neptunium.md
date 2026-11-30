@@ -27,3 +27,7 @@ The player removed the timer, collected the depleted LEA-242 and claimed the Omn
 The HV ore centrifuge completed the 154-tick LEA-242 job at 384 EU/t. The workshop then held twelve tiny Cm-243, eight tiny Cm-245, three full and 41 tiny Cm-246, and eight tiny Cm-247. The full and tiny Cm-246 together are worth 68 tiny clumps.
 
 At 166h38m the workshop crafted the next LEP-239. The eight-cell reactor consumed it. The controller reached 840 of 92,000 fuel ticks, producing 9,800 RF/t at zero heat. Collect the depleted charge and centrifuge it for the curium page.
+
+By 166h42m the HV centrifuge had accepted that spent charge. ME now holds four tiny Cm-243, six full and 34 tiny Cm-246, seven full Bk-247 with one tiny, and one full Bk-248 with 23 tiny. The Curium Fission page is already claimed. Berkelium Fission needs one more full Bk-247 for the fuel.
+
+JEI has another recipe for the remaining Berkelium-247. One LECm-245 uses one full Cm-245 and eight full Cm-246. The stored sixteen tiny Cm-245 and the stock of Cm-246 already cover it. The HV centrifuge lists forty tiny Bk-247 and eight tiny Bk-248 from the spent item. Use that game recipe on the next breeder visit and verify the returned clumps before claiming page 678.

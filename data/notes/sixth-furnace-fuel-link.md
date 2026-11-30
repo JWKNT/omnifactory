@@ -19,3 +19,5 @@ At 165h41m the new item conduit stood at (44,83,-16). The north connection to th
 At 166h23m the player made a basic insertion filter from one hopper and four paper, then sampled one actual diamond. The filter at (15,83,10) now matches diamonds, and the upper connection feeds the sender on yellow. The sixth dynamo held sixteen diamonds at this point. Keep the receiver disabled until a diamond is visible in its shared inventory, then enable extraction and compare the chest and dynamo counts.
 
 At 166h32m twelve diamonds had reached the shared chest. The receiver then extracted four while the sixth dynamo rose from 19 to 23 diamonds. Both halves of the route have now delivered fuel, and the receiver can stay enabled.
+
+The player also used the route in reverse when the remote sixth generator held 64 diamonds. Moving 32 out left 32 there. The workshop generators subsequently showed 33 west and 28 east.

@@ -5,3 +5,5 @@ At 166h18m the fusion deck had its quest samples in storage: two ULV fluid input
 Produce the hulls in small lots alongside fusion electronics. Use the existing iron press and glass smelting patterns. Keep the four molecular recipes for the hull, both fluid hatches and the cable available for later builds. The cable's crafting recipe takes one Red Alloy Wire and one Rubber Sheet. JEI also offers rubber fluid in an assembler and carpet insulation in a packer. Use whichever feed is already in storage.
 
 At 166h38m ME had eight Red Alloy Cables, 52 Glass and three Iron Plates. The LV casing assembler at (5,83,6) already holds circuit 8. Its interface at (5,84,6) has six open pattern slots. JEI gives one ULV casing from eight plates in thirty ticks at 16 EU/t. Encode the casing and hull there. Only the final glass recipes need molecular assembler space. Confirm installation and a finished hatch before counting this line as commissioned.
+
+The circuit-8 assembler interface now holds the verified ULV casing pattern. The network ordered 32 Iron Plates at tick 12010176, enough material for four casings. Check for the hull pattern and finished hatches on the next pass.
