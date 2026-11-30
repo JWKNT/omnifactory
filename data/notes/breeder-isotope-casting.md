@@ -15,3 +15,5 @@ The isotope extractor is installed at (6,83,−4). It takes power from the 32 V 
 Page 666 paid after the MV caster finished all eight casts. The extractor used 52 tiny Bk-247 and 20 tiny Bk-248, preserving 15 tiny Bk-248. The first californium charge uses 68 tiny Cf-252 and four tiny Cf-251, leaving all 31 tiny Cf-249 for fuel.
 
 At 169h39m the MV caster finished the eighth californium cast. The player collected all 64 stabilized items, opened page 667 and claimed its OmniQuarter. Both stacks for the Mote are now paid. The next [neptunium charge](stabilized-neptunium-feed.md) needs four times as much raw isotope per stack.
+
+The dedicated Basic Fluid Solidifier is now installed at (5,83,−4). Its first power check showed 1,024 EU and the output facing north. The extractor immediately to its east points west into the caster. The first inspection found its mold slot empty. Verify the ball mold and an actual cast before relying on this pair for the neptunium stack.
