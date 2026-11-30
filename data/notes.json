@@ -763,10 +763,10 @@
     {
       "name": "draconium-silk-pick.md",
       "first_ticks": 11054901,
-      "ticks": 11706191,
-      "sent_at": "2026-11-30T06:37:24-0500",
-      "versions": 8,
-      "bytes": 5822
+      "ticks": 11732866,
+      "sent_at": "2026-11-30T06:59:39-0500",
+      "versions": 10,
+      "bytes": 6499
     },
     {
       "name": "dragon-egg-flight.md",
@@ -1075,10 +1075,10 @@
     {
       "name": "farming-station-supply.md",
       "first_ticks": 11636591,
-      "ticks": 11693436,
-      "sent_at": "2026-11-30T06:26:46-0500",
-      "versions": 6,
-      "bytes": 3218
+      "ticks": 11732866,
+      "sent_at": "2026-11-30T06:59:39-0500",
+      "versions": 9,
+      "bytes": 5280
     },
     {
       "name": "field-magnet.md",
@@ -2787,10 +2787,10 @@
     {
       "name": "pulsating-dust-reserve.md",
       "first_ticks": 8827103,
-      "ticks": 11690540,
-      "sent_at": "2026-11-30T06:24:21-0500",
-      "versions": 2,
-      "bytes": 1783
+      "ticks": 11712674,
+      "sent_at": "2026-11-30T06:42:48-0500",
+      "versions": 3,
+      "bytes": 2345
     },
     {
       "name": "pulsating.md",
@@ -3035,10 +3035,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 11706191,
-      "sent_at": "2026-11-30T06:37:24-0500",
-      "versions": 1270,
-      "bytes": 7299
+      "ticks": 11733472,
+      "sent_at": "2026-11-30T07:00:09-0500",
+      "versions": 1275,
+      "bytes": 7486
     },
     {
       "name": "review-101h06m.md",
@@ -4091,10 +4091,10 @@
     {
       "name": "superconductor-and-fusion-stock.md",
       "first_ticks": 8835847,
-      "ticks": 11656647,
-      "sent_at": "2026-11-30T05:56:07-0500",
-      "versions": 30,
-      "bytes": 20323
+      "ticks": 11720266,
+      "sent_at": "2026-11-30T06:49:08-0500",
+      "versions": 31,
+      "bytes": 20784
     },
     {
       "name": "superconductor-freezer-upgrade.md",
