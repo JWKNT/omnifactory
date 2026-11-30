@@ -11,3 +11,7 @@ The gear extruder draws from a separate HV converter at (17,82,-7). It had 0–2
 The foil and gear converter now contains the charged basic capacitor. Its energy read 2,516,384 EU. The assembly converter retained the newly crafted basic cell and had already put 212,992 RF into it. Twelve Silver Ingots returned from the stored impure dust. Eight advanced the Copper Furnace to Silver and the subsequent gold upgrade is complete.
 
 The lapidary dynamo now has the Diamond Furnace and Excitation Coil. Five Red Alloy Plates and two Redstone Conductance Coils made the latter. The HV extruder produced two iron gears. Its converter had returned to full charge when the second gear completed. The lathe returned two Silver Rods, completing the three for the Transmission Coil. The remaining gear upgrades use the existing Ender IO alloy line.
+
+At 158h27m both Vibrant Bimetal Gears went into the finished Numismatic Dynamo. The player carries the basic generator and ME holds the Lapidary Calibration augment. Its intended socket at (9,83,2) was still air. There were 796 stored diamonds at inspection.
+
+At 158h32m the north dynamo at (9,83,2) was generating 2,500 RF/t into the converter below. The player installed the lapidary augment and loaded eight diamonds. The first burn left seven queued. An ME export bus on the north face of the glass cable at (9,83,3) then raised the queue from six diamonds to twelve and finally to 64 while the dynamo kept generating. The converter held 2,226,526 EU during the refill. Its east face supplies the HV line.
