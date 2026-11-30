@@ -11,3 +11,7 @@ The HV mill actually returned forty crushed ore from the twenty. The second pass
 The first TBU burn of this resupply finished by 170h20m. The formed eight-cell breeder showed one Depleted TBU Fuel in its output, zero heat and an empty input. Collect it for separation before the next charge.
 
 At 171h00m the workshop held 20 tiny Np-236 and 168 tiny Np-237, the yield of two separations above the starting stock. The breeder accepted another two TBU together. Its readout showed one burning at 5,600 RF/t, one queued and zero heat. Five further separations from this stock cover page 662 and the future fuel reserve, including these two burns. The fuel tender now starts a funded pair on the same visit that claims the empty reactor.
+
+At 171h30m the new LV solidifier at (5,83,−4) showed four Stabilized Neptunium in its output, the ball mold in place and 32 mB in its input. The neighboring extractor still had 35 of its first 64 tiny Np-237 in the feed slot. Both machines worked through the End trip. Keep the nine rare and 72 common tiny clumps for the next fuel.
+
+At 171h36m the first charge returned fourteen Stabilized Neptunium to storage. The extractor accepted the next 64 tiny Np-237. The thorium reserve had fallen to three Thorium-232 clumps, with no ingots or fuel, and the breeder was cool and empty. Three nickels bought 32 Thorium Ore. Eight entered processing immediately and 24 were still in storage. The new tender counts queued clumps and liquid before ordering fuel.

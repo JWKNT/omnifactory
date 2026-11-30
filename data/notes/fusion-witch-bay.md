@@ -43,3 +43,5 @@ At 166h55m the repeat purchase succeeded. The factory received 64 Redstone Ore f
 The feed chest accepted all 64 Redstone Ore at tick 12024158. Redstone rose from 91 to 475. The two Shulker and Enderman chambers all reached 64 fuel while the Dragon chamber was empty and fully charged.
 
 The east chamber received 24 Pulsating Polymer Clay. Its installed Dragon model restarted on the existing power feed with 23 clay still in the fuel slot. The fabricator selected Ender Dragon Scale and loose stock rose from zero to three. The Enderman and both Shulkers were running independently. Keep the east chamber active when the shared fuel reserves permit it.
+
+At 171h32m both Shulkers had 64 clay. The east Witch also held 64, with 100 loose clay, 547 redstone and 860 glowstone dust. The old Dragon changeover waited for the Witch fuel slot to empty while the brown conduit kept filling it. The new changeover closes that inlet, retrieves the unused clay and lets the last Witch simulation and pristine matter finish before exchanging models. Three Dragon Scales were on hand. Verify the model swap and the first additional scale separately.

@@ -1643,10 +1643,10 @@
     {
       "name": "fusion-witch-bay.md",
       "first_ticks": 10687584,
-      "ticks": 12035194,
-      "sent_at": "2026-11-30T11:11:38-0500",
-      "versions": 20,
-      "bytes": 9713
+      "ticks": 12350784,
+      "sent_at": "2026-11-30T15:34:52-0500",
+      "versions": 21,
+      "bytes": 10197
     },
     {
       "name": "galena-mill-and-washer.md",
@@ -2403,10 +2403,10 @@
     {
       "name": "mk1-fusion-site.md",
       "first_ticks": 10562122,
-      "ticks": 12312715,
-      "sent_at": "2026-11-30T15:03:08-0500",
-      "versions": 10,
-      "bytes": 3963
+      "ticks": 12355754,
+      "sent_at": "2026-11-30T15:39:01-0500",
+      "versions": 11,
+      "bytes": 4473
     },
     {
       "name": "motor-lubricant.md",
@@ -2683,10 +2683,10 @@
     {
       "name": "outer-end-pedestal.md",
       "first_ticks": 12010668,
-      "ticks": 12330953,
-      "sent_at": "2026-11-30T15:18:20-0500",
-      "versions": 6,
-      "bytes": 2705
+      "ticks": 12350784,
+      "sent_at": "2026-11-30T15:34:52-0500",
+      "versions": 7,
+      "bytes": 3032
     },
     {
       "name": "oxygen-electrolysis-bay.md",
@@ -3187,10 +3187,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 12335401,
-      "sent_at": "2026-11-30T15:22:03-0500",
-      "versions": 1385,
-      "bytes": 7986
+      "ticks": 12355754,
+      "sent_at": "2026-11-30T15:39:01-0500",
+      "versions": 1389,
+      "bytes": 8230
     },
     {
       "name": "review-101h06m.md",
@@ -4211,10 +4211,10 @@
     {
       "name": "stabilized-neptunium-feed.md",
       "first_ticks": 12210760,
-      "ticks": 12312715,
-      "sent_at": "2026-11-30T15:03:08-0500",
-      "versions": 5,
-      "bytes": 2298
+      "ticks": 12355754,
+      "sent_at": "2026-11-30T15:39:01-0500",
+      "versions": 7,
+      "bytes": 3055
     },
     {
       "name": "starter-metal-dust-orders.md",
@@ -4307,10 +4307,10 @@
     {
       "name": "superconductor-and-fusion-stock.md",
       "first_ticks": 8835847,
-      "ticks": 12267901,
-      "sent_at": "2026-11-30T14:25:48-0500",
-      "versions": 45,
-      "bytes": 26726
+      "ticks": 12342182,
+      "sent_at": "2026-11-30T15:27:42-0500",
+      "versions": 46,
+      "bytes": 27035
     },
     {
       "name": "superconductor-freezer-upgrade.md",
