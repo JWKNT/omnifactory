@@ -15,3 +15,5 @@ At 152h31m a surface scan counted 289 cobblestone blocks at y79 across x47–63 
 The two southern chunks returned “Chunk claimed” and “Chunk loaded.” The northern two refused repeat changes. A readback of the claim and loading flags used by the FTB Utilities map showed all four positions claimed and loaded in the Void World. The completed deck spans chunks (2,−1), (3,−1), (2,0) and (3,0).
 
 At 156h05m storage held the first Energy Input Hatch (LuV), made with a spare LuV hull and a Vanadium-Gallium cable. The ring calls for sixteen of these, in addition to the thirty-one fluid ports. ME held six LuV Machine Casings and five Superconducting Coil Blocks.
+
+The first five energy hatches leave eleven to make. Each new hatch takes a LuV hull and a single Vanadium-Gallium Cable, and crafting a hull from a casing consumes two more of those cables. With the fourth furnace heating Lumium, the fifth furnace heated three vanadium ingots and one gallium ingot at 7,680 EU/t for 456 ticks. The hot-ingot conduit and freezer returned all four cold Vanadium-Gallium Ingots to storage by 170h30m. The wiremill can make eight single wires from them.

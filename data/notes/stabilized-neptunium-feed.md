@@ -7,3 +7,5 @@ The HV centrifuge returns eight tiny Np-236 and 32 tiny Np-237 from each deplete
 The HV thermal centrifuge takes 1,143 ticks per ingot to isolate a clump. The first eight ingots are already being separated. While they run, put the twenty stored ore through the HV mill twice. Each ore yields two crushed ore, each crushed ore yields one impure dust, and the Multi Smelter accepts the impure dust directly. That makes forty ingots from the first lot. Check the retained stock after the first separations before buying more ore.
 
 The HV mill actually returned forty crushed ore from the twenty. The second pass produced forty impure dust, and all forty went through the bulk smelter feed. Ten ingots entered the next separation order while thirty remained in stock. Eight previously ordered clumps had already reached storage.
+
+The first TBU burn of this resupply finished by 170h20m. The formed eight-cell breeder showed one Depleted TBU Fuel in its output, zero heat and an empty input. Collect it for separation before the next charge.

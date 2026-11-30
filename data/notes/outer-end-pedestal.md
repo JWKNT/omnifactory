@@ -9,3 +9,5 @@ Commissioned at 166h55m. Using the pedestal with the scanner in hand landed the 
 At 169h44m the pedestal delivered the player to the same outer island with twenty health. Following exposed ore and cutting a stair to the visible ledge at (1076,57,110) produced another intact batch. The factory count after the return was eight Ender Draconium Ore. The north mill recipe makes three dust per ore, enough for 24 dust heats. Keep the local scale route available while the ore is being processed.
 
 The north mill processed all eight intact ore. ME and the player together held 24 Draconium Dust afterward. The mounted locator still had five uses. The sixth furnace then began a 163-tick Draconium dust heat at 30,720 EU/t.
+
+The 170h32m sortie reached a sighting at (1173,48,−29) and returned safely. The staircase log recorded a cleared block, but the return inventory had no ore or dust. The field routine now waits for the drop, pulses the Fluxomagnet, approaches the cleared space when it has a solid landing and measures the inventory gain. A cleared sighting alone does not count as a harvest.
