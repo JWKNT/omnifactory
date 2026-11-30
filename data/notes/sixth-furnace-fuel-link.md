@@ -13,3 +13,5 @@ The caster returned all four Obsidian, and the grid crafted both EnderStorage ch
 At 165h03m the receiver stood at (45,83,-16). The player placed it from the south aisle against the existing glass cable. The first readback showed three white bands. The solid roof tile at (46,84,-18) has a view of the lid and the aisle at (47,80,-15) has a clear ascent.
 
 At 165h12m both Ender Chests were installed and both lids read white-white-blue. The receiver shares the sender's frequency. The conduit and its filter still need a measured transfer to prove diamond delivery.
+
+At 165h41m the new item conduit stood at (44,83,-16). The north connection to the dynamo read OUTPUT. The east connection to the receiver read INPUT, with extraction disabled while the sender filter is fitted. The fallback fuel transfer put 23 diamonds in the dynamo during this work. Its later measured output reached its 6,250 RF/t maximum. Confirm the first diamond through the chests independently of that transfer.
