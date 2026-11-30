@@ -1,0 +1,7 @@
+# The next breeder charges
+
+Page 673 paid a dollar when the first LEN-236 finished. The eight-cell controller made 8,400 RF/t, with −424 heat/t and zero final heat. It recorded the individual clumps and fresh fuel before the spent item was collected. That same sequence worked for LEU-233. Use one fuel for each new quest first.
+
+In this pack's HV centrifuge, the spent LEU-233 and LEN-236 each give 32 tiny Pu-242. The pair gives 64, eight short of the 72 tiny needed for eight common clumps on page 675. The LEU also gives 24 tiny Am-243. The LEN gives 20 tiny Am-243 and eight tiny Am-242. A second LEN would fund the missing Pu-242 and the rare Am-242. A second LEU would bring common Am-243 above 72 for page 677. Both pages pay a dollar and lead toward Curium. Keep Pu-241 for the fusion controller.
+
+Process both spent fuels first. The workshop has seven tiny Np-236, so one additional TBU supplies enough for the next LEN. It can use the remaining thorium stock. For each new fuel, read the controller during the first seconds of its trial. Continue only when the remaining heat fits the measured capacity. The reactor sends power into the factory throughout the burn.
