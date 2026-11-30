@@ -1075,10 +1075,10 @@
     {
       "name": "farming-station-supply.md",
       "first_ticks": 11636591,
-      "ticks": 11636591,
-      "sent_at": "2026-11-30T05:39:24-0500",
-      "versions": 1,
-      "bytes": 1190
+      "ticks": 11661653,
+      "sent_at": "2026-11-30T06:00:17-0500",
+      "versions": 3,
+      "bytes": 1897
     },
     {
       "name": "field-magnet.md",
@@ -1489,6 +1489,14 @@
       "bytes": 6890
     },
     {
+      "name": "fusion-sand-capacity.md",
+      "first_ticks": 11663945,
+      "ticks": 11663945,
+      "sent_at": "2026-11-30T06:02:12-0500",
+      "versions": 1,
+      "bytes": 1335
+    },
+    {
       "name": "fusion-star-extractor.md",
       "first_ticks": 10717446,
       "ticks": 10870985,
@@ -1515,10 +1523,10 @@
     {
       "name": "fusion-witch-bay.md",
       "first_ticks": 10687584,
-      "ticks": 11591477,
-      "sent_at": "2026-11-30T05:01:48-0500",
-      "versions": 13,
-      "bytes": 6964
+      "ticks": 11656647,
+      "sent_at": "2026-11-30T05:56:07-0500",
+      "versions": 16,
+      "bytes": 8291
     },
     {
       "name": "galena-mill-and-washer.md",
@@ -3027,10 +3035,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 11639382,
-      "sent_at": "2026-11-30T05:41:44-0500",
-      "versions": 1261,
-      "bytes": 5499
+      "ticks": 11656647,
+      "sent_at": "2026-11-30T05:56:07-0500",
+      "versions": 1264,
+      "bytes": 5973
     },
     {
       "name": "review-101h06m.md",
@@ -4083,18 +4091,18 @@
     {
       "name": "superconductor-and-fusion-stock.md",
       "first_ticks": 8835847,
-      "ticks": 11538941,
-      "sent_at": "2026-11-30T04:18:01-0500",
-      "versions": 28,
-      "bytes": 19457
+      "ticks": 11656647,
+      "sent_at": "2026-11-30T05:56:07-0500",
+      "versions": 30,
+      "bytes": 20323
     },
     {
       "name": "superconductor-freezer-upgrade.md",
       "first_ticks": 10473868,
-      "ticks": 10789605,
-      "sent_at": "2026-11-29T17:53:31-0500",
-      "versions": 16,
-      "bytes": 9465
+      "ticks": 11653264,
+      "sent_at": "2026-11-30T05:53:18-0500",
+      "versions": 18,
+      "bytes": 10553
     },
     {
       "name": "thermal-elemental.md",
