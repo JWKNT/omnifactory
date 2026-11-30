@@ -755,10 +755,10 @@
     {
       "name": "draconium-silk-pick.md",
       "first_ticks": 11054901,
-      "ticks": 11166167,
-      "sent_at": "2026-11-29T23:07:22-0500",
-      "versions": 3,
-      "bytes": 2532
+      "ticks": 11229452,
+      "sent_at": "2026-11-30T00:00:06-0500",
+      "versions": 4,
+      "bytes": 3228
     },
     {
       "name": "dragon-egg-flight.md",
@@ -1003,10 +1003,10 @@
     {
       "name": "ev-solder-reserve.md",
       "first_ticks": 5211901,
-      "ticks": 11192619,
-      "sent_at": "2026-11-29T23:29:24-0500",
-      "versions": 7,
-      "bytes": 3116
+      "ticks": 11210733,
+      "sent_at": "2026-11-29T23:44:30-0500",
+      "versions": 8,
+      "bytes": 3400
     },
     {
       "name": "ev-titanium.md",
@@ -1099,10 +1099,10 @@
     {
       "name": "fifth-furnace-elemental-alloys.md",
       "first_ticks": 10273368,
-      "ticks": 10312782,
-      "sent_at": "2026-11-25T11:22:01-0500",
-      "versions": 4,
-      "bytes": 2264
+      "ticks": 11229452,
+      "sent_at": "2026-11-30T00:00:06-0500",
+      "versions": 5,
+      "bytes": 2667
     },
     {
       "name": "fifth-furnace-first-heat.md",
@@ -1427,10 +1427,10 @@
     {
       "name": "fusion-indium-acid.md",
       "first_ticks": 10919123,
-      "ticks": 11204309,
-      "sent_at": "2026-11-29T23:39:09-0500",
-      "versions": 13,
-      "bytes": 7187
+      "ticks": 11229452,
+      "sent_at": "2026-11-30T00:00:06-0500",
+      "versions": 16,
+      "bytes": 9282
     },
     {
       "name": "fusion-lumium-production.md",
@@ -1475,18 +1475,18 @@
     {
       "name": "fusion-tip-drawer.md",
       "first_ticks": 11204309,
-      "ticks": 11204309,
-      "sent_at": "2026-11-29T23:39:09-0500",
-      "versions": 1,
-      "bytes": 1069
+      "ticks": 11229452,
+      "sent_at": "2026-11-30T00:00:06-0500",
+      "versions": 2,
+      "bytes": 1361
     },
     {
       "name": "fusion-wafer-reactor.md",
       "first_ticks": 11092102,
-      "ticks": 11199414,
-      "sent_at": "2026-11-29T23:35:04-0500",
-      "versions": 6,
-      "bytes": 3789
+      "ticks": 11223143,
+      "sent_at": "2026-11-29T23:54:51-0500",
+      "versions": 9,
+      "bytes": 5071
     },
     {
       "name": "fusion-witch-bay.md",
@@ -1763,10 +1763,10 @@
     {
       "name": "implosion-compressor-gate.md",
       "first_ticks": 10593856,
-      "ticks": 11180984,
-      "sent_at": "2026-11-29T23:19:43-0500",
-      "versions": 8,
-      "bytes": 3491
+      "ticks": 11210733,
+      "sent_at": "2026-11-29T23:44:30-0500",
+      "versions": 9,
+      "bytes": 3765
     },
     {
       "name": "indium-bay.md",
@@ -2027,10 +2027,10 @@
     {
       "name": "lumium-for-first-fusion.md",
       "first_ticks": 7515092,
-      "ticks": 7515092,
-      "sent_at": "2026-11-23T20:30:36-0500",
-      "versions": 1,
-      "bytes": 1527
+      "ticks": 11223143,
+      "sent_at": "2026-11-29T23:54:51-0500",
+      "versions": 3,
+      "bytes": 2665
     },
     {
       "name": "luv-arm-circuits.md",
@@ -2971,10 +2971,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 11204309,
-      "sent_at": "2026-11-29T23:39:09-0500",
-      "versions": 1202,
-      "bytes": 18098
+      "ticks": 11229452,
+      "sent_at": "2026-11-30T00:00:06-0500",
+      "versions": 1207,
+      "bytes": 18626
     },
     {
       "name": "review-101h06m.md",
@@ -3987,10 +3987,10 @@
     {
       "name": "superconductor-and-fusion-stock.md",
       "first_ticks": 8835847,
-      "ticks": 11199414,
-      "sent_at": "2026-11-29T23:35:04-0500",
-      "versions": 23,
-      "bytes": 17251
+      "ticks": 11215207,
+      "sent_at": "2026-11-29T23:48:14-0500",
+      "versions": 24,
+      "bytes": 17604
     },
     {
       "name": "superconductor-freezer-upgrade.md",
@@ -4243,10 +4243,10 @@
     {
       "name": "void-grove.md",
       "first_ticks": 541511,
-      "ticks": 11136871,
-      "sent_at": "2026-11-29T22:42:56-0500",
-      "versions": 5,
-      "bytes": 3352
+      "ticks": 11215207,
+      "sent_at": "2026-11-29T23:48:14-0500",
+      "versions": 7,
+      "bytes": 3895
     },
     {
       "name": "void-respawn.md",

@@ -17,3 +17,5 @@ At 154h40m eight Solid Steel Machine Casings were in place in the bottom layer. 
 At 155h16m the controller, HV hatch and 21 of 22 solid casings were installed. The last casing at (44,82,-4) needs a click on its support from the roof. Adjacent roof pads include (43,83,-5) and (43,83,-4). After the roof, fit the two LV item buses. Eight rubber logs make four chests, enough for both buses and two spares.
 
 At 155h17m the roof approach worked. Block inspection confirmed Solid Steel Machine Casing in the last socket. All 22 are in place.
+
+The LV casing pattern is now installed in the interface at (5,84,6). Its assembler retains circuit 8 and takes eight wrought iron plates per casing. The hull pattern needs fitting on the same shelf. The workshop has one casing and two tin cables toward the first item bus.

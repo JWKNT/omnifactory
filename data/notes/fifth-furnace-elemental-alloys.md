@@ -9,3 +9,5 @@ The corner casing was recovered and the fifth furnace reformed with the extra ha
 Once the eight Lumium Plates had reached the hull casing, the fifth furnace could take the two Signalum Blend for the second resonant capacitor. The Signalum recipe also spends 250 mB Primal Mana per ingot. JEI gives 12,800 base ticks for Signalum and 14,400 for Lumium. The tender now checks each recipe against the furnace's energy reserve.
 
 The fifth furnace ran both Signalum Blend at 7,680 EU/t for 584 ticks each. The output bus emptied and two Signalum Ingots appeared in storage. Each heat cost 4,485,120 EU. The existing cold-product return therefore serves both elemental alloys.
+
+At 155h56m the active fluid export at (39,80,-10) showed Primal Mana in its north-face filter. One whole bucket drawn from the sixth furnace was deposited in ME. The fifth inlet then showed 1,000 mB. The fourth retained 250 mB after consuming its three-blend lot. Both furnaces can now accept more blend. Check the first replenished fifth-furnace heat before estimating their combined production rate.

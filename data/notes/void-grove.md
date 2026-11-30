@@ -15,3 +15,7 @@ Page 787 is open and pays an OmniNickel for the Ender IO Farming Station. Its qu
 At 154h27m there were zero rubber logs in ME and the main supply chests. Three of the four trees were mature. Both a native titanium order and an Organic Black Dye order reported missing rubber logs for their carbon dependency. Harvest the existing grove with one of the seven stored stone lumberaxes, replant it, and bank the wood. The new dedicated carbon bay will cover that carbon demand. The page 787 workshop can now use the existing splicer and crystal autoclave to fund the Farming Station for the remaining timber demand.
 
 At 154h40m all four plots had been harvested and replanted. The workshop received 25 Rubber Wood from this pass.
+
+The extractor melted two Pulsating Iron Ingots for the Farming Station crystal. Its output held 288 mB. The adjacent autoclave was idle with 800 mB distilled water occupying its only fluid input. Bank that water before loading more iron. The two molten charges can then enter through the west outlet and a diamond can crystallize in the autoclave.
+
+The MV crystal autoclave returned its remaining 800 mB of distilled water to ME. At 155h46m the machine accepted one diamond and showed a Pulsating Crystal in progress for the Farming Station.
