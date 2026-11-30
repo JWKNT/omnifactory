@@ -315,10 +315,10 @@
     {
       "name": "breeder-after-neptunium.md",
       "first_ticks": 10862008,
-      "ticks": 10976003,
-      "sent_at": "2026-11-29T20:28:51-0500",
-      "versions": 2,
-      "bytes": 1466
+      "ticks": 11011019,
+      "sent_at": "2026-11-29T20:58:02-0500",
+      "versions": 3,
+      "bytes": 2046
     },
     {
       "name": "breeder-alloys.md",
@@ -731,10 +731,10 @@
     {
       "name": "draconium-lens-autoclave.md",
       "first_ticks": 8864066,
-      "ticks": 10981563,
-      "sent_at": "2026-11-29T20:33:29-0500",
-      "versions": 9,
-      "bytes": 5139
+      "ticks": 11011019,
+      "sent_at": "2026-11-29T20:58:02-0500",
+      "versions": 10,
+      "bytes": 5483
     },
     {
       "name": "dragon-egg-flight.md",
@@ -1377,6 +1377,14 @@
       "bytes": 1221
     },
     {
+      "name": "fusion-compactor.md",
+      "first_ticks": 10994128,
+      "ticks": 10994128,
+      "sent_at": "2026-11-29T20:43:57-0500",
+      "versions": 1,
+      "bytes": 1208
+    },
+    {
       "name": "fusion-elemental-matter.md",
       "first_ticks": 10598765,
       "ticks": 10700626,
@@ -1387,10 +1395,10 @@
     {
       "name": "fusion-indium-acid.md",
       "first_ticks": 10919123,
-      "ticks": 10966215,
-      "sent_at": "2026-11-29T20:20:42-0500",
-      "versions": 5,
-      "bytes": 3112
+      "ticks": 10997047,
+      "sent_at": "2026-11-29T20:46:23-0500",
+      "versions": 6,
+      "bytes": 3580
     },
     {
       "name": "fusion-lumium-production.md",
@@ -2163,10 +2171,10 @@
     {
       "name": "mk1-fusion-site.md",
       "first_ticks": 10562122,
-      "ticks": 10982433,
-      "sent_at": "2026-11-29T20:34:12-0500",
-      "versions": 5,
-      "bytes": 2114
+      "ticks": 10994128,
+      "sent_at": "2026-11-29T20:43:57-0500",
+      "versions": 6,
+      "bytes": 2438
     },
     {
       "name": "motor-lubricant.md",
@@ -2907,10 +2915,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 10971275,
-      "sent_at": "2026-11-29T20:24:55-0500",
-      "versions": 1172,
-      "bytes": 9685
+      "ticks": 11011019,
+      "sent_at": "2026-11-29T20:58:02-0500",
+      "versions": 1174,
+      "bytes": 9753
     },
     {
       "name": "review-101h06m.md",
@@ -3907,10 +3915,10 @@
     {
       "name": "superconductor-and-fusion-stock.md",
       "first_ticks": 8835847,
-      "ticks": 10976687,
-      "sent_at": "2026-11-29T20:29:25-0500",
-      "versions": 15,
-      "bytes": 13604
+      "ticks": 11005144,
+      "sent_at": "2026-11-29T20:53:08-0500",
+      "versions": 16,
+      "bytes": 14120
     },
     {
       "name": "superconductor-freezer-upgrade.md",

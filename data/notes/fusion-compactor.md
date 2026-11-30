@@ -1,0 +1,7 @@
+# One Nether Star Plate for the fusion computer
+
+The cutting saw takes a block of nine stars and returns nine plates. The Thermal Compactor can make the one plate needed now from one star. The machine also advances four book pages. Pages 297 and 299 each pay a nickel, page 300 pays two quarters, and page 746 pays another nickel.
+
+The mixing recipe is one Titanium Dust and one Mana Dust for two Mana Infused Metal Dust. Each dust takes 250 mB Primal Mana in the blast furnace at 400 EU/t for 400 ticks before overclocking. Eight bars cover the device casing. The first batch can use one of four spare titanium plates in the macerator, leaving three for a wireless receiver. Keep using the existing fourth furnace while it has spare mana and an empty input bus. The working sixth furnace has other metal to heat. The next frame wraps the casing in eight stainless steel plates. The compactor itself adds a piston, two copper gears, two bronze ingots and a reception coil. Claim each page before using its item for the next one.
+
+The workshop tender is scripts/fusion_compactor.py. Verify the actual dust and ingot on page 297, and install the finished compactor on an RF connection before making the plate.
