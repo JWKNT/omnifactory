@@ -11,3 +11,5 @@ At 164h20m the workshop crafted both MV Field Generators from the eight wires, t
 The native six-resistor order delivered a full recipe lot of 24, lifting stock from two to 26. Eight then went into a native four-Crystal-Circuit order. The workshop can also wind Electrum into fine wire on the MV component wiremill and load the polyethylene assembler directly while all CPUs are busy. JEI gives two single wires per ingot, four fine wires per single and 24 resistors per four fine wires and one Carbon Dust.
 
 The roof consumed 72 mB of solder for the order and returned all four Crystal Circuits, bringing ME to six. That covers both remaining Energy Flow Circuits.
+
+The native order for two Energy Flow Circuits loaded the roof. The first returned, bringing storage to three. The second was still at tick one of 100, with the machine reporting insufficient energy. The roof shares its IV converter with the Assembly Line. Keep its two hardened cells in place during paid roof work. The soft-hammer routine can let the internal buffer charge, then resume the paid circuit when the cell discharge rates and stored machine energy cover the remaining ticks.

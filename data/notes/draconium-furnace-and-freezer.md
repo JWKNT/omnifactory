@@ -65,3 +65,5 @@ At 159h24m the sixth furnace’s scale heat had cleared. The freezer order finis
 At 164h35m the sixth furnace took eight Draconium Dust against a full fuel hatch and 52.76 million EU. The first heat showed 163 ticks at 30,720 EU/t. By 164h37m seven heats had cleared the input bus and the eighth ingot was committed. The converter ran down during that last heat. Ten coated wires and three more hot ingots were already in storage, with a further four coated wires outstanding on the crafting CPU. Let the existing charge-and-resume control finish the paid heat.
 
 The freezer and furnace draw from the same converter. The furnace needs 5,007,360 EU per dust. On the actual freezer the metal takes 1,032,000 EU and each wire coating takes 600,000 EU. That makes 7,239,360 EU per ingot through to two finished wires. Size the next batch against that whole cost and keep the existing 1.5 million EU reserve. Fourteen loose coated wires were in ME at 164h39m, leaving two for the sixteenth coil.
+
+At 164h46m all eight ingots had reached the far end of the line. The loose coated wire count went from six to 22. The sixth furnace was enabled and idle.

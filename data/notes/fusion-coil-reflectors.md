@@ -21,3 +21,9 @@ The eight-plate tungsten job finished. The player used the first four plates in 
 At 164h30m the player crafted the second Iridium Alloy Ingot. The inventory and ME together held both base alloys. The two reinforced alloys are the next compressor products.
 
 The reflector assembler needs eight MV motors across two arms and two conveyors. Its two pistons are already available. The remaining motor windings and insulated leads together take up to 92 single copper wires. The arms and motors together need twenty aluminium rods. At 164h35m ME held 682 Copper Ingots and 82 Aluminium Ingots, but no aluminium rods or loose copper wire. Use the existing network wiremill, east MV lathe and HV press in parallel. JEI gives two wires per copper ingot and two rods per aluminium ingot. The eight aluminium plates for the machine casing use eight more ingots. Work from the outstanding bill as finished parts return.
+
+At 164h46m all 9,216 mB of molten Tin Alloy were in ME. The LV network wiremill returned 92 single copper wires, the east MV lathe returned 20 aluminium rods, and the HV press returned eight aluminium plates. The polarizer raised the magnetic steel rod stock to eight. The native two-arm order started.
+
+The Implosion Compressor finished the first Reinforced Iridium Alloy and showed it in the output bus. The two MV Robot Arms and four more MV motors for the conveyors also returned. Both field generators and the full molten Tin Alloy bill are ready.
+
+The two conveyors are finished. Both arms, both Good Integrated Circuits and the cable are ready, leaving the MV hull as the last missing assembler part. The player collected the first reinforced alloy. The second base alloy remains in stock. Count material in the compressor buses, active recipes and reflector output before requesting more tungsten or tin.

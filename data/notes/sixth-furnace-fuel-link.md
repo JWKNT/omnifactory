@@ -7,3 +7,5 @@ Add an EnderStorage sender above the existing yellow fuel conduit at (15,83,10).
 JEI charges eight Blaze Rods, four Obsidian, two Steel Chests, two white Wool and two pearls for the pair. There were 114 Blaze Rods, ten String and 145 pearls. Each Steel Chest costs eight Steel Plates. Cast the missing obsidian with the existing lava line between reflector loads. The factory already used this chest recipe for the Fire Water gallery. Verify a remote queue increase with the player away from the dynamo before counting delivery.
 
 The desk made both white Wool, then both Steel Chests from sixteen pressed Steel Plates. Four Magma Blocks went into the MV reactor for the missing obsidian. The shared caster must return the obsidian from its output slot before the chest recipe can use it. The EnderStorage pair and through-delivery are still outstanding.
+
+The caster returned all four Obsidian, and the grid crafted both EnderStorage chests. Both were counted before installation. The matching color bands, item filter, and an observed delivery to the remote dynamo remain to be verified.
