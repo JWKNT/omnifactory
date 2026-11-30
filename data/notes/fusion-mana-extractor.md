@@ -22,3 +22,9 @@ At 165h23m the four-coil furnace had no Primal Mana despite 33 Lumium Blend and 
 At 165h27m the two overhead cables were installed at (7,85,-2) and (6,85,-2). The down-facing export bus reported active. The fourth furnace had 1,750 mB, the fifth 500 mB and the sixth 2,000 mB. Three loose Mana Dust remained after the first export. The workshop now checks for funded Lumium heats early in its round.
 
 At 171h57m the factory had 54 Lumium Blend. The fourth and fifth furnaces had only 250 mB of Primal Mana apiece, the sixth had 1,500 mB, and fluid storage was empty. Pyrotheum and Aerotheum Dust were exhausted. The factory had 204 Blitz Rods for Aerotheum. For Pyrotheum it had 444 Hellish Matter but no Blaze Rods, Blaze Powder, coal or gunpowder. JEI's carbon recipe makes six gunpowder from three Carbon Dust, one Sulfur Dust and two Saltpeter Dust. One gunpowder and one Hellish Matter give two Blaze Powder. Use two of the four open molecular pattern slots to teach those recipes. The 1,106 carbon and 1,948 saltpeter on hand cover many batches. The seven full sulfur dust and 177 tiny piles cover the first runs. Check the powder return and the furnace hatches after commissioning.
+
+At 172h31m the molecular shelf at (10,82,9) accepted the Hellish Matter and gunpowder recipe. Eight crafts made sixteen Blaze Powder. ME then made sixteen Pyrotheum Dust and accepted an order for twenty Mana Dust. At the next inspection the powered LV extractor held ten Mana Dust, was four ticks into a forty-tick melt and had 250 mB Primal Mana in its output. The measured supply across the line had risen from 250 to 1,750 mB. The recipe uses ordinary matter from prior simulations while the flexible chamber makes diamonds.
+
+## Workshop check at 172h42m
+
+Two more Draconium Ingots passed through the freezer and coating line. Workshop stock reached 23 loose LuV Machine Casings, 15 fluid outlets, 26 single superconductor wires and 21 ordinary coils.
