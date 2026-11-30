@@ -7,3 +7,5 @@ At 163h13m the assembly shift gained a standing order for up to sixteen ingots a
 At 163h27m the first two batches had returned. ME held 32 of the 64 Energetic Alloy Ingots.
 
 The third batch returned at 163h32m, bringing storage to 48 ingots.
+
+At 163h49m the fourth batch had returned. The player claimed the OmniQuarter on page 598, and ME held all 64 ingots afterward. Electrical Steel was at 34 of 64.

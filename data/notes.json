@@ -763,10 +763,10 @@
     {
       "name": "draconium-silk-pick.md",
       "first_ticks": 11054901,
-      "ticks": 11778853,
-      "sent_at": "2026-11-30T07:37:58-0500",
-      "versions": 14,
-      "bytes": 8478
+      "ticks": 11786338,
+      "sent_at": "2026-11-30T07:44:12-0500",
+      "versions": 15,
+      "bytes": 9039
     },
     {
       "name": "dragon-egg-flight.md",
@@ -849,6 +849,14 @@
       "bytes": 1031
     },
     {
+      "name": "electrical-steel-reserve.md",
+      "first_ticks": 11790687,
+      "ticks": 11790687,
+      "sent_at": "2026-11-30T07:47:50-0500",
+      "versions": 1,
+      "bytes": 826
+    },
+    {
       "name": "elemental-fluid-extractor.md",
       "first_ticks": 10249065,
       "ticks": 10405587,
@@ -899,10 +907,10 @@
     {
       "name": "energetic-alloy-reserve.md",
       "first_ticks": 11752519,
-      "ticks": 11778853,
-      "sent_at": "2026-11-30T07:37:58-0500",
-      "versions": 3,
-      "bytes": 1016
+      "ticks": 11799034,
+      "sent_at": "2026-11-30T07:54:47-0500",
+      "versions": 4,
+      "bytes": 1178
     },
     {
       "name": "epoxy-bath-fluid-feed.md",
@@ -1431,6 +1439,14 @@
       "sent_at": "2026-11-19T12:20:55-0500",
       "versions": 3,
       "bytes": 1221
+    },
+    {
+      "name": "fusion-coil-reflectors.md",
+      "first_ticks": 11799034,
+      "ticks": 11801368,
+      "sent_at": "2026-11-30T07:56:44-0500",
+      "versions": 2,
+      "bytes": 1700
     },
     {
       "name": "fusion-compactor.md",
@@ -3043,10 +3059,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 11780412,
-      "sent_at": "2026-11-30T07:39:16-0500",
-      "versions": 1285,
-      "bytes": 5013
+      "ticks": 11801368,
+      "sent_at": "2026-11-30T07:56:44-0500",
+      "versions": 1289,
+      "bytes": 5446
     },
     {
       "name": "review-101h06m.md",
@@ -3891,10 +3907,10 @@
     {
       "name": "sixth-furnace-dynamo.md",
       "first_ticks": 11563538,
-      "ticks": 11769372,
-      "sent_at": "2026-11-30T07:30:04-0500",
-      "versions": 7,
-      "bytes": 5150
+      "ticks": 11791404,
+      "sent_at": "2026-11-30T07:48:26-0500",
+      "versions": 9,
+      "bytes": 6134
     },
     {
       "name": "sixth-furnace-fluid-ports.md",
@@ -4107,10 +4123,10 @@
     {
       "name": "superconductor-and-fusion-stock.md",
       "first_ticks": 8835847,
-      "ticks": 11780412,
-      "sent_at": "2026-11-30T07:39:16-0500",
-      "versions": 33,
-      "bytes": 21682
+      "ticks": 11791404,
+      "sent_at": "2026-11-30T07:48:26-0500",
+      "versions": 34,
+      "bytes": 21946
     },
     {
       "name": "superconductor-freezer-upgrade.md",
