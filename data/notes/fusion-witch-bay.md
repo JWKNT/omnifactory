@@ -11,3 +11,7 @@ At 154h42m the chamber at (14,83,6) held two million RF, and the newly placed Lo
 At 154h51m the eight-polymer pilot had produced eight Overworldian Matter and four Pristine Witch Matter. All five item conduits are in place. The pink fabricator insertion port still needed configuration. Clear sight lines to the down connector at (15,83,6) were found from (19,81,4), (15,83,7) and (14,84,9). Verify the first fabricated dust in ME.
 
 The four pristine from the pilot reached the fabricator through the pink route. All three conduit modes and channels passed inspection, including the blue return to storage. The next check is which dust the fabricator selects and how much reaches ME.
+
+At 155h04m selecting Redstone consumed all four pristine. Both output and input slots emptied and the ME count rose from 29 to 93, exactly 64 dust. The transport and fabrication loop has now made its first delivery. Give the two Shulker chambers first call on polymer before opening the Witch's brown inlet.
+
+At 155h16m ME held 233 redstone and both Shulker chambers still held at least 63 polymer. The chamber exposes its ordinary and pristine matter for extraction through its sides. An ME import bus filtered to Overworldian Matter can share the existing cable at (13,83,6) and leave the east conduit to take pristine to the fabricator. The west-side filter still needs fitting. Floor pads at (10,80,7) and (18,80,6) give alternate approaches for servicing the chamber while the bus is being made.

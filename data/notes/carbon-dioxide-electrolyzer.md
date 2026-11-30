@@ -11,3 +11,7 @@ The Basic Electrolyzer was crafted at 154h38m. The existing MV separator took a 
 At 154h45m the new electrolyzer held 1,020 EU and its active north export bus was installed. The Carbon Dioxide Bucket was in hand but the initial aisle could not reach the ghost slot. The roof has several reachable positions for the south face, including (7,84,−6). An unfiltered import below is enough to remove the sole fluid output.
 
 At 154h58m the new LV machine had produced 32 Carbon Dust and 64 buckets of oxygen. Its active north export bus was filtered to carbon dioxide and its input held another 64 buckets. The bottom fluid import bus and top item import bus were both still absent. The factory can collect a stack through the machine screen when stored carbon is low while it builds those returns.
+
+The first 32 Carbon Dust have now reached ME. The machine output slot is empty and the oxygen remains in the machine pending its import bus.
+
+At 155h09m the bottom fluid import bus was installed and active. The previously full 64-bucket oxygen output emptied and the electrolyzer resumed work. Page 618 requires 64 Carbon Ingots and pays a quarter toward the Mote of Omnium branch. The furnace converts one carbon dust into one ingot. Nuggets and blocks only repackage existing carbon and the caster needs molten carbon. Allow the refinery to fund the 64 dust above a sixteen-dust workshop reserve. Then show the ingots together and put them back into storage.

@@ -13,3 +13,7 @@ At 154h21m the second cast returned eight obsidian. The grid used three with the
 Six wand strokes extended the south edge. The surface scan counted all 42 planned cobblestone floor blocks at y79 across x40–46 and z−7 through −2. The shell can now go on the extension.
 
 At 154h40m eight Solid Steel Machine Casings were in place in the bottom layer. The ninth bottom tile, controller, upper shell and connections still need inspection as the build proceeds.
+
+At 155h16m the controller, HV hatch and 21 of 22 solid casings were installed. The last casing at (44,82,-4) needs a click on its support from the roof. Adjacent roof pads include (43,83,-5) and (43,83,-4). After the roof, fit the two LV item buses. Eight rubber logs make four chests, enough for both buses and two spares.
+
+At 155h17m the roof approach worked. Block inspection confirmed Solid Steel Machine Casing in the last socket. All 22 are in place.
