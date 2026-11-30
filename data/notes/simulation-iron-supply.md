@@ -1,0 +1,4 @@
+
+At 152h22m the workshop had 6,919 Overworldian Matter, an available Zombie model, no Rotten Flesh and two paid iron orders. The first 16-ore dense batch restarted with the last nitric acid bucket. Use the copper bay for one Zombie payout when copper is at least 256, redstone at least 32, both Shulker chambers have 32 polymer apiece and the generators are funded. One payout supplies 64 flesh. That covers eight 64-ingot lots from the established molecular pattern. Release the bay when the flesh lands and retain pearl priority during a Dragon run.
+
+At 152h37m the flexible gallery held the Zombie model, its fabricator selected Rotten Flesh, and 36 flesh had already reached ME. The native iron pattern can now run while the reactor prepares nitric acid for dense ore. The paired Dragon and Enderman run may begin above 64 pearls once there is flesh or 32 iron in reserve, both Shulker fuel buffers reach 48, and the copper bay is free.

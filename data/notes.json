@@ -315,10 +315,10 @@
     {
       "name": "breeder-after-neptunium.md",
       "first_ticks": 10862008,
-      "ticks": 10862008,
-      "sent_at": "2026-11-29T18:53:51-0500",
-      "versions": 1,
-      "bytes": 1179
+      "ticks": 10976003,
+      "sent_at": "2026-11-29T20:28:51-0500",
+      "versions": 2,
+      "bytes": 1466
     },
     {
       "name": "breeder-alloys.md",
@@ -731,10 +731,10 @@
     {
       "name": "draconium-lens-autoclave.md",
       "first_ticks": 8864066,
-      "ticks": 10356492,
-      "sent_at": "2026-11-25T11:58:26-0500",
-      "versions": 8,
-      "bytes": 4599
+      "ticks": 10981563,
+      "sent_at": "2026-11-29T20:33:29-0500",
+      "versions": 9,
+      "bytes": 5139
     },
     {
       "name": "dragon-egg-flight.md",
@@ -2163,10 +2163,10 @@
     {
       "name": "mk1-fusion-site.md",
       "first_ticks": 10562122,
-      "ticks": 10616353,
-      "sent_at": "2026-11-29T15:29:08-0500",
-      "versions": 3,
-      "bytes": 1473
+      "ticks": 10982433,
+      "sent_at": "2026-11-29T20:34:12-0500",
+      "versions": 5,
+      "bytes": 2114
     },
     {
       "name": "motor-lubricant.md",
@@ -2907,10 +2907,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 10962512,
-      "sent_at": "2026-11-29T20:17:36-0500",
-      "versions": 1171,
-      "bytes": 9279
+      "ticks": 10971275,
+      "sent_at": "2026-11-29T20:24:55-0500",
+      "versions": 1172,
+      "bytes": 9685
     },
     {
       "name": "review-101h06m.md",
@@ -3665,6 +3665,14 @@
       "bytes": 1044
     },
     {
+      "name": "simulation-iron-supply.md",
+      "first_ticks": 10970778,
+      "ticks": 10989407,
+      "sent_at": "2026-11-29T20:40:01-0500",
+      "versions": 2,
+      "bytes": 941
+    },
+    {
       "name": "simulation-iron.md",
       "first_ticks": 8588297,
       "ticks": 8906730,
@@ -3899,10 +3907,10 @@
     {
       "name": "superconductor-and-fusion-stock.md",
       "first_ticks": 8835847,
-      "ticks": 10945301,
-      "sent_at": "2026-11-29T20:03:16-0500",
-      "versions": 14,
-      "bytes": 13235
+      "ticks": 10976687,
+      "sent_at": "2026-11-29T20:29:25-0500",
+      "versions": 15,
+      "bytes": 13604
     },
     {
       "name": "superconductor-freezer-upgrade.md",
@@ -4299,10 +4307,10 @@
     {
       "name": "wireless-storage.md",
       "first_ticks": 2255819,
-      "ticks": 10967197,
-      "sent_at": "2026-11-29T20:21:31-0500",
-      "versions": 10,
-      "bytes": 6674
+      "ticks": 10977288,
+      "sent_at": "2026-11-29T20:29:55-0500",
+      "versions": 11,
+      "bytes": 7091
     },
     {
       "name": "wiremill.md",

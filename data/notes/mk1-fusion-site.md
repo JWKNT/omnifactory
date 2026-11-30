@@ -7,3 +7,7 @@ The surface scan at 146h40m found clear air along the planned walkway and ring f
 The first four wand strokes consumed 36 cobblestone and extended the nine-wide walkway south to z-4. The full pad remains under construction.
 
 The ring construction tool reads the live JEI shape and translates its 160 occupied cells relative to the controller at (55,81,14). The verified bill is 80 casings, 32 coils, 16 energy hatches, 16 fluid inlets, 15 outlets and the controller. Page 287 can pay as soon as its own bill is together. Keep building the remaining inexpensive fluid ports and verify all 31 together before placement begins. The first ULV machine hull was actually crafted at 147h21m. No ring block had been installed at that check.
+
+At 152h26m two more nine-block wand strokes brought the floor to 211 of 289 positions. The cobblestone drawer at (7,80,2) holds 2,048 blocks. The current wand has seven placements left, below the nine needed for a full stroke. Collect or craft a fresh iron wand before the next trip. The footprint crosses x48 and z0. Once all blocks are present, visit each of the four chunks and check the claim and loading responses.
+
+At 152h31m a surface scan counted 289 cobblestone blocks at y79 across x47–63 and z−1–15. All 17 rows are complete. The bare floor is ready for the fusion structure. Check the four chunk claims on the next visit.
