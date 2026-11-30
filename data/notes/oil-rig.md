@@ -27,3 +27,7 @@ Thirty frames are now ready, one beyond the quest requirement. The extruder fini
 The player collected all eleven medium pipes from the extruder. Sixteen steel plates finished, and 28 sticks made twelve ladders for the west pier.
 
 The full steel-frame bill starts at 38. There are 29 separate frames for the tower, four consumed by the twelve pipe casings, three by the nine gear box casings, and two by the controller. The workshop can deduct frames already incorporated into parts and put the remaining rods and plates through in one batch.
+
+The first two casing crafts used eight medium steel pipes, eight plates and two frames. All six Steel Pipe Casings were collected. The ladders are crafted. The walk to their installation point stopped at (32,80,−19), so the rig route now has a jetpack approach to the open floor north of the pier.
+
+Another eight frames brought the loose reserve to 36 after the first six pipe casings were made. The stock chest at (12,80,4) supplied eleven ladders, and the bottom four are mounted on the pier at (10,80 through 83,−28). Climbing into the space for the fifth ladder obscured the attachment face. The installation routine now approaches that wall from the air and checks the crosshair against the exposed face. The remaining seven placements still need verification.

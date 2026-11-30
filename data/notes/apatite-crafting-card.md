@@ -1,0 +1,5 @@
+# Requesting apatite at the acid reactor
+
+The Luminessence reactor held one Energetic Blend and one Aluminium Dust for an active Nether Star Core order, with no phosphoric acid in its tanks or ME. The acid reactor already held 64 buckets each of sulfuric acid and water. Its interface at (6,82,3) requested nine Apatite Dust and all four upgrade slots were empty. ME held 54 impure piles. The existing centrifuge pattern turns them into full dust, enough for six acid charges without buying ore.
+
+Fit one Crafting Card in that interface. Its only configured stock is nine apatite dust. It can request the stocked ore-processing recipes whenever the acid line draws a batch. The existing pink conduit delivers the dust and the cyan channel removes gypsum. One crafting table and a Basic Card make the Crafting Card. Page 97 has already paid its reward. This should keep the core drawer supplied while the player is at the breeder and the oil rig. Check the upgrade inventory and a real dust or acid delivery.
