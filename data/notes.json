@@ -747,10 +747,10 @@
     {
       "name": "draconium-furnace-and-freezer.md",
       "first_ticks": 8481994,
-      "ticks": 11354442,
-      "sent_at": "2026-11-30T01:44:15-0500",
-      "versions": 23,
-      "bytes": 13073
+      "ticks": 11376815,
+      "sent_at": "2026-11-30T02:02:54-0500",
+      "versions": 24,
+      "bytes": 13387
     },
     {
       "name": "draconium-lens-autoclave.md",
@@ -1107,10 +1107,10 @@
     {
       "name": "fifth-furnace-elemental-alloys.md",
       "first_ticks": 10273368,
-      "ticks": 11239438,
-      "sent_at": "2026-11-30T00:08:25-0500",
-      "versions": 6,
-      "bytes": 2850
+      "ticks": 11399445,
+      "sent_at": "2026-11-30T02:21:46-0500",
+      "versions": 7,
+      "bytes": 3467
     },
     {
       "name": "fifth-furnace-first-heat.md",
@@ -1419,10 +1419,10 @@
     {
       "name": "fusion-compactor.md",
       "first_ticks": 10994128,
-      "ticks": 11371078,
-      "sent_at": "2026-11-30T01:58:07-0500",
-      "versions": 12,
-      "bytes": 4880
+      "ticks": 11376815,
+      "sent_at": "2026-11-30T02:02:54-0500",
+      "versions": 13,
+      "bytes": 5110
     },
     {
       "name": "fusion-elemental-matter.md",
@@ -1435,10 +1435,10 @@
     {
       "name": "fusion-indium-acid.md",
       "first_ticks": 10919123,
-      "ticks": 11356800,
-      "sent_at": "2026-11-30T01:46:13-0500",
-      "versions": 25,
-      "bytes": 12626
+      "ticks": 11389691,
+      "sent_at": "2026-11-30T02:13:38-0500",
+      "versions": 26,
+      "bytes": 13053
     },
     {
       "name": "fusion-lumium-production.md",
@@ -2419,10 +2419,10 @@
     {
       "name": "north-hv-dynamo.md",
       "first_ticks": 11332988,
-      "ticks": 11371078,
-      "sent_at": "2026-11-30T01:58:07-0500",
-      "versions": 2,
-      "bytes": 2045
+      "ticks": 11399445,
+      "sent_at": "2026-11-30T02:21:46-0500",
+      "versions": 4,
+      "bytes": 2804
     },
     {
       "name": "north-hv-feeder.md",
@@ -2979,10 +2979,10 @@
     {
       "name": "refinery-reactor-roles.md",
       "first_ticks": 3368698,
-      "ticks": 3416242,
-      "sent_at": "2026-11-21T11:27:37-0500",
-      "versions": 2,
-      "bytes": 1328
+      "ticks": 11389691,
+      "sent_at": "2026-11-30T02:13:38-0500",
+      "versions": 3,
+      "bytes": 1856
     },
     {
       "name": "refinery-sulfur-feeder.md",
@@ -3011,10 +3011,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 11371078,
-      "sent_at": "2026-11-30T01:58:07-0500",
-      "versions": 1227,
-      "bytes": 1895
+      "ticks": 11399445,
+      "sent_at": "2026-11-30T02:21:46-0500",
+      "versions": 1230,
+      "bytes": 2334
     },
     {
       "name": "review-101h06m.md",
