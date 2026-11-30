@@ -21,3 +21,9 @@ LEN-236 finished and the eight-cell controller was cleared. The HV centrifuge re
 LEN-236 also supplied enough Am-242 for LEA-242 ahead of HEP-239. One Am-242 clump and eight Am-243 clumps made the fuel. The eight-cell controller consumed it, and its timer advanced the burn at a 13-tick interval with zero heat after the trial. Recheck the new Cm-246 total when this spent charge returns; HEP-239 remains funded.
 
 The timer finished LEA-242. The centrifuge returned its forty tiny Cm-246, raising the total from sixteen to 56. The next HEP-239 was crafted from four Pu-239 and five Pu-242 clumps and loaded. The charge produced 39,200 RF/t while powered; the timer advanced it with a 27-tick interval. Reprocessing it should add 24 tiny Cm-246, enough to pay the 72-tiny bill for LECm-247.
+
+The timer finished HEP-239. The HV centrifuge returned its 24 tiny Cm-246, bringing the total to 80. The interface identifies this spent-fuel pattern by its first product, eight tiny Am-241. Request that product with the spent HEP-239 in the crafting preview. The other isotopes return from the same cycle, including the fourth product beyond the three outputs that fit on the pattern.
+
+LECm-247 ran at 12,880 RF/t. It finished its 78,000 progress at speed 40 on continuous power. A verified centrifuge pattern lists twenty tiny Bk-247 first. The cycle also returned 32 tiny Cf-252. Storage rose from seven full and five tiny Cf-252 to seven full and 37 tiny. One conversion will fund the eighth full clump for LECf-249.
+
+LECf-249 finished on a 15-tick timer at 20,160 RF/t while powered. The player took the spent fuel and claimed one OmniDollar from Californium Fission. Further Adventures In Fission then paid a second OmniDollar. The HV centrifuge reprocessed the spent LECf-249. ME now holds 31 tiny Cf-249, sixteen tiny Cf-250, twenty tiny Cf-251 and 68 tiny Cf-252. The [isotope casting plan](breeder-isotope-casting.md) covers the two funded Omnium element stacks.

@@ -89,3 +89,5 @@ At 166h08m the seventeenth ordinary coil was in stock alongside the reserved Fus
 At 167h32m the eighteenth ordinary coil and fifth LuV energy hatch were in stock. The reserved Fusion Coil remains available for the computer. The IV crystal laser started the ten-chip batch for array two.
 
 At 167h34m the second Crystal Processor Array reached storage. The north Assembly Line took the fourth Energy Flow Circuit, two plates, one HPIC and the rest of the eight-input bill. Both LuV converters were facing south. Two of four arrays are now ready. Reserve two more cold Draconium Ingots for the next pair of plates.
+
+The east freezer returned two cold Draconium Ingots. Both entered the IV press and came back as Draconium Plates. The third array now has its two plates. The circuit workshop still needs QBit CPUs from the [wafer batch](fusion-qbit-supply.md). Until the first two plates for the following array are also stocked, the furnace can dedicate a four-scale charge to cold ingots before ordering more coated wire.
