@@ -7,3 +7,5 @@ The refinery at (14,82,3) already has six occupied faces. Its fluid conduit abov
 Commission the receiving port and emitter before stocking the interface. Verify both the first transfer and the low-stock shutoff. Until then the regular shift can still feed its measured refinery charges.
 
 The new item conduit is fitted at (14,83,3). Its four machine connections began in extraction mode with redstone set to Never. Two standing positions have a sightline to the downward connector. Set that port to insert on gray before occupying (15,84,3). The south face at (15,84,2) could not be reached to place the cable. The top face at (15,83,3) is visible from the roof. The physical feeder still needs its control hardware.
+
+The downward port now inserts on gray. Both Fluix cables and the ME Interface are installed. The upper extraction port still reads Never. The shift now tries the actual connector controls from each accessible standing position. Keep the interface empty until the emitter and upper port are commissioned.

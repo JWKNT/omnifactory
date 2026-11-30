@@ -289,6 +289,14 @@
       "bytes": 4266
     },
     {
+      "name": "blaze-sulfur-for-indium.md",
+      "first_ticks": 11292957,
+      "ticks": 11298473,
+      "sent_at": "2026-11-30T00:57:37-0500",
+      "versions": 2,
+      "bytes": 1584
+    },
+    {
       "name": "board-reactor-charge.md",
       "first_ticks": 9117460,
       "ticks": 9199381,
@@ -1411,10 +1419,10 @@
     {
       "name": "fusion-compactor.md",
       "first_ticks": 10994128,
-      "ticks": 11280023,
-      "sent_at": "2026-11-30T00:42:15-0500",
-      "versions": 7,
-      "bytes": 3210
+      "ticks": 11296123,
+      "sent_at": "2026-11-30T00:55:40-0500",
+      "versions": 8,
+      "bytes": 3656
     },
     {
       "name": "fusion-elemental-matter.md",
@@ -1427,10 +1435,10 @@
     {
       "name": "fusion-indium-acid.md",
       "first_ticks": 10919123,
-      "ticks": 11267632,
-      "sent_at": "2026-11-30T00:31:55-0500",
-      "versions": 21,
-      "bytes": 11006
+      "ticks": 11298473,
+      "sent_at": "2026-11-30T00:57:37-0500",
+      "versions": 23,
+      "bytes": 11780
     },
     {
       "name": "fusion-lumium-production.md",
@@ -1439,6 +1447,14 @@
       "sent_at": "2026-11-29T17:21:43-0500",
       "versions": 8,
       "bytes": 4223
+    },
+    {
+      "name": "fusion-mana-extractor.md",
+      "first_ticks": 11283812,
+      "ticks": 11283812,
+      "sent_at": "2026-11-30T00:45:24-0500",
+      "versions": 1,
+      "bytes": 1452
     },
     {
       "name": "fusion-polymer-ore-backup.md",
@@ -2115,10 +2131,10 @@
     {
       "name": "me-controller-idle.md",
       "first_ticks": 9948827,
-      "ticks": 9948827,
-      "sent_at": "2026-11-25T06:18:43-0500",
-      "versions": 1,
-      "bytes": 842
+      "ticks": 11296123,
+      "sent_at": "2026-11-30T00:55:40-0500",
+      "versions": 2,
+      "bytes": 1357
     },
     {
       "name": "me-energy-cell.md",
@@ -2955,10 +2971,10 @@
     {
       "name": "refinery-sulfur-feeder.md",
       "first_ticks": 11261944,
-      "ticks": 11278561,
-      "sent_at": "2026-11-30T00:41:01-0500",
-      "versions": 2,
-      "bytes": 1493
+      "ticks": 11287357,
+      "sent_at": "2026-11-30T00:48:21-0500",
+      "versions": 3,
+      "bytes": 1798
     },
     {
       "name": "renewable-pulsating-dust.md",
@@ -2979,10 +2995,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 11278561,
-      "sent_at": "2026-11-30T00:41:01-0500",
-      "versions": 1215,
-      "bytes": 20045
+      "ticks": 11298473,
+      "sent_at": "2026-11-30T00:57:37-0500",
+      "versions": 1218,
+      "bytes": 21446
     },
     {
       "name": "review-101h06m.md",
@@ -3995,10 +4011,10 @@
     {
       "name": "superconductor-and-fusion-stock.md",
       "first_ticks": 8835847,
-      "ticks": 11232933,
-      "sent_at": "2026-11-30T00:03:00-0500",
-      "versions": 25,
-      "bytes": 18212
+      "ticks": 11289384,
+      "sent_at": "2026-11-30T00:50:03-0500",
+      "versions": 26,
+      "bytes": 18556
     },
     {
       "name": "superconductor-freezer-upgrade.md",
