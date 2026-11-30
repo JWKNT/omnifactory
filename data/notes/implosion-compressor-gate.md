@@ -11,3 +11,5 @@ At 154h19m the workshop had 25 casings, all three advanced circuits and both alu
 At 154h21m the second cast returned eight obsidian. The grid used three with the staged parts to make the controller. Presenting it with 22 casings paid the two OmniQuarters on page 681. The separate multiblock build now has its parts released for placement.
 
 Six wand strokes extended the south edge. The surface scan counted all 42 planned cobblestone floor blocks at y79 across x40–46 and z−7 through −2. The shell can now go on the extension.
+
+At 154h40m eight Solid Steel Machine Casings were in place in the bottom layer. The ninth bottom tile, controller, upper shell and connections still need inspection as the build proceeds.

@@ -427,10 +427,10 @@
     {
       "name": "carbon-dioxide-electrolyzer.md",
       "first_ticks": 11120100,
-      "ticks": 11120100,
-      "sent_at": "2026-11-29T22:28:57-0500",
-      "versions": 1,
-      "bytes": 1512
+      "ticks": 11158228,
+      "sent_at": "2026-11-29T23:00:45-0500",
+      "versions": 4,
+      "bytes": 2424
     },
     {
       "name": "centrifuge-water-return.md",
@@ -755,10 +755,10 @@
     {
       "name": "draconium-silk-pick.md",
       "first_ticks": 11054901,
-      "ticks": 11054901,
-      "sent_at": "2026-11-29T21:34:36-0500",
-      "versions": 1,
-      "bytes": 1359
+      "ticks": 11144712,
+      "sent_at": "2026-11-29T22:49:29-0500",
+      "versions": 2,
+      "bytes": 2090
     },
     {
       "name": "dragon-egg-flight.md",
@@ -1339,10 +1339,10 @@
     {
       "name": "freezer-coolant-dust-feed.md",
       "first_ticks": 11062188,
-      "ticks": 11064531,
-      "sent_at": "2026-11-29T21:42:37-0500",
-      "versions": 2,
-      "bytes": 1367
+      "ticks": 11157174,
+      "sent_at": "2026-11-29T22:59:52-0500",
+      "versions": 5,
+      "bytes": 3232
     },
     {
       "name": "freezer-mainframes.md",
@@ -1427,10 +1427,10 @@
     {
       "name": "fusion-indium-acid.md",
       "first_ticks": 10919123,
-      "ticks": 11101727,
-      "sent_at": "2026-11-29T22:13:38-0500",
-      "versions": 8,
-      "bytes": 4622
+      "ticks": 11160308,
+      "sent_at": "2026-11-29T23:02:29-0500",
+      "versions": 10,
+      "bytes": 5850
     },
     {
       "name": "fusion-lumium-production.md",
@@ -1483,10 +1483,10 @@
     {
       "name": "fusion-witch-bay.md",
       "first_ticks": 10687584,
-      "ticks": 10687584,
-      "sent_at": "2026-11-29T16:28:30-0500",
-      "versions": 1,
-      "bytes": 1959
+      "ticks": 11158228,
+      "sent_at": "2026-11-29T23:00:45-0500",
+      "versions": 4,
+      "bytes": 2977
     },
     {
       "name": "galena-mill-and-washer.md",
@@ -1755,10 +1755,10 @@
     {
       "name": "implosion-compressor-gate.md",
       "first_ticks": 10593856,
-      "ticks": 11122988,
-      "sent_at": "2026-11-29T22:31:21-0500",
-      "versions": 5,
-      "bytes": 2844
+      "ticks": 11136871,
+      "sent_at": "2026-11-29T22:42:56-0500",
+      "versions": 6,
+      "bytes": 3033
     },
     {
       "name": "indium-bay.md",
@@ -2963,10 +2963,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 11131534,
-      "sent_at": "2026-11-29T22:38:30-0500",
-      "versions": 1191,
-      "bytes": 15630
+      "ticks": 11149774,
+      "sent_at": "2026-11-29T22:53:42-0500",
+      "versions": 1194,
+      "bytes": 17159
     },
     {
       "name": "review-101h06m.md",
@@ -3971,10 +3971,10 @@
     {
       "name": "superconductor-and-fusion-stock.md",
       "first_ticks": 8835847,
-      "ticks": 11111557,
-      "sent_at": "2026-11-29T22:21:50-0500",
-      "versions": 19,
-      "bytes": 15476
+      "ticks": 11157174,
+      "sent_at": "2026-11-29T22:59:52-0500",
+      "versions": 20,
+      "bytes": 16008
     },
     {
       "name": "superconductor-freezer-upgrade.md",
@@ -4227,10 +4227,10 @@
     {
       "name": "void-grove.md",
       "first_ticks": 541511,
-      "ticks": 11122988,
-      "sent_at": "2026-11-29T22:31:21-0500",
-      "versions": 4,
-      "bytes": 3238
+      "ticks": 11136871,
+      "sent_at": "2026-11-29T22:42:56-0500",
+      "versions": 5,
+      "bytes": 3352
     },
     {
       "name": "void-respawn.md",
