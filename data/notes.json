@@ -411,10 +411,10 @@
     {
       "name": "canola-by-the-grove.md",
       "first_ticks": 7322432,
-      "ticks": 10825537,
-      "sent_at": "2026-11-29T18:23:28-0500",
-      "versions": 8,
-      "bytes": 4350
+      "ticks": 10895258,
+      "sent_at": "2026-11-29T19:21:34-0500",
+      "versions": 10,
+      "bytes": 5205
     },
     {
       "name": "canola-seed-oil.md",
@@ -1535,6 +1535,14 @@
       "sent_at": "2026-11-29T17:35:05-0500",
       "versions": 3,
       "bytes": 1732
+    },
+    {
+      "name": "gypsum-sulfur-recovery.md",
+      "first_ticks": 10884879,
+      "ticks": 10890671,
+      "sent_at": "2026-11-29T19:17:44-0500",
+      "versions": 2,
+      "bytes": 1558
     },
     {
       "name": "handoff-history-through-119h23m.md",
@@ -2883,10 +2891,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 10868814,
-      "sent_at": "2026-11-29T18:59:32-0500",
-      "versions": 1162,
-      "bytes": 6827
+      "ticks": 10895258,
+      "sent_at": "2026-11-29T19:21:34-0500",
+      "versions": 1167,
+      "bytes": 8086
     },
     {
       "name": "review-101h06m.md",
@@ -3087,6 +3095,14 @@
       "sent_at": "2026-11-29T17:09:51-0500",
       "versions": 1,
       "bytes": 2143
+    },
+    {
+      "name": "review-151h07m.md",
+      "first_ticks": 10880947,
+      "ticks": 10880947,
+      "sent_at": "2026-11-29T19:09:38-0500",
+      "versions": 1,
+      "bytes": 3870
     },
     {
       "name": "review-29h49m.md",
@@ -3867,10 +3883,10 @@
     {
       "name": "superconductor-and-fusion-stock.md",
       "first_ticks": 8835847,
-      "ticks": 10714199,
-      "sent_at": "2026-11-29T16:50:41-0500",
-      "versions": 11,
-      "bytes": 11394
+      "ticks": 10879033,
+      "sent_at": "2026-11-29T19:08:02-0500",
+      "versions": 12,
+      "bytes": 11853
     },
     {
       "name": "superconductor-freezer-upgrade.md",

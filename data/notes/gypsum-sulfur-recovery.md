@@ -1,0 +1,7 @@
+# Recover sulfur from the apatite line
+
+The cyan conduit lifted workshop gypsum to 1,160 dust at 151h09m. JEI gives an electrolyzer recipe for eight Gypsum Dust that produces one Sulfur Dust, one Calcium Dust, two buckets of water and four buckets of oxygen. The entire pile contains 145 sulfur. One nine-apatite charge returns forty gypsum, enough to recover five sulfur. With another ten buckets of hydrogen those five sulfur and the twenty buckets of recovered oxygen can regenerate the five buckets of sulfuric acid used by the charge. The ten buckets of recovered water also match the apatite charge. Storage, routing and machine time will determine how much cycling the workshop achieves.
+
+Use the EV cell at (18,82,-9), whose unfiltered fluid import can receive both water and oxygen. The second EV cell is busy keeping the polymer kiln supplied. First send 64 gypsum to the available cell and check the items and fluids coming back. The next processing pattern should request sulfur by name, leaving calcium to enter storage as a coproduct. Set a 64-dust working target for the star powders, additives and acid chemistry. The current sulfur stock and the acid duty take priority over buying another ore lot.
+
+At 151h15m the first 64 gypsum had cleared the EV cell. The machine showed a 74-tick operation at 960 EU/t, with sulfur and calcium listed together. Sulfur in ME rose from zero to six despite other consumers. There were 1,176 gypsum left. The fluid yields above are from JEI. They have not been isolated from the other suppliers in storage.
