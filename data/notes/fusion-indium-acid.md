@@ -1,0 +1,5 @@
+# Indium for the fusion controller
+
+At 151h38m the HV leacher held 64 purified Galena and 64 purified Sphalerite but only 475 mB sulfuric acid. The apatite reactor held 37,350 mB. The first transfer can use a portable tank while leaving at least five buckets for apatite. Later charges should enter the leacher through a sulfuric acid export bus on the upper face of (19,82,-11). Check its filter and an actual ME delivery separately from the portable charge.
+
+Each ore pair costs four buckets of sulfuric acid and yields one bucket of concentrate. In the EV reducer that costs another four aluminium dust per tiny indium. Nine tiny dust make one full dust. One indium, one phosphorus and one gallium make three phosphide. Sixteen ordinary Power IC Wafers are already banked. Turning them into 32 HPICs costs 32 phosphide and 4,608 mB red alloy before cutting. Eleven indium dust cover the phosphide. After the one tiny dust in stock, this leaves 98 reductions before credit for any concentrate or additional recoveries. Keep checking total concentrate, dust, finished wafers and chips before committing further acid.

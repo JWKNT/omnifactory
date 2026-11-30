@@ -1,5 +1,7 @@
 # Astra session in progress from 145h56m03s
 
+At 151h38m ME held one Superconducting Coil Block, 14 coated single wires, 12 Manyullyn Dust, four Pulsating Mesh and four Epoxy Circuit Boards. The first new 4k cell went into the storage drive to open 63 type slots. Another 4k component has since been crafted. Two more are needed for the 16k quest. Both dedicated Shulker chambers had at least 47 polymer. Gypsum has paid for sulfur through native crafting CPU orders. Read [indium for the controller](fusion-indium-acid.md) for the acid budget and [uraninite backup](fusion-polymer-ore-backup.md) for polymer supply.
+
 On November 29 the new session took over at tick 10,507,260, four seconds after the saved world time. No inherited actor was running. The recorder was on in Peaceful survival. The position (10,80,7), the binder’s finished Frank'N'Zombie and empty vial, and the two bronze pipes beside the installed die all matched the shutdown ledger. The book showed 445 of 644 chapter quests. On an unexpected restart, check the process list and the machine outputs again.
 
 ## Read first, in this order

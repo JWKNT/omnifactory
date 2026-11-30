@@ -1385,12 +1385,28 @@
       "bytes": 2831
     },
     {
+      "name": "fusion-indium-acid.md",
+      "first_ticks": 10919123,
+      "ticks": 10919123,
+      "sent_at": "2026-11-29T19:41:27-0500",
+      "versions": 1,
+      "bytes": 1118
+    },
+    {
       "name": "fusion-lumium-production.md",
       "first_ticks": 10553689,
       "ticks": 10751449,
       "sent_at": "2026-11-29T17:21:43-0500",
       "versions": 8,
       "bytes": 4223
+    },
+    {
+      "name": "fusion-polymer-ore-backup.md",
+      "first_ticks": 10910517,
+      "ticks": 10910517,
+      "sent_at": "2026-11-29T19:34:17-0500",
+      "versions": 1,
+      "bytes": 1355
     },
     {
       "name": "fusion-power.md",
@@ -1539,10 +1555,10 @@
     {
       "name": "gypsum-sulfur-recovery.md",
       "first_ticks": 10884879,
-      "ticks": 10890671,
-      "sent_at": "2026-11-29T19:17:44-0500",
-      "versions": 2,
-      "bytes": 1558
+      "ticks": 10902275,
+      "sent_at": "2026-11-29T19:27:25-0500",
+      "versions": 3,
+      "bytes": 1876
     },
     {
       "name": "handoff-history-through-119h23m.md",
@@ -2891,10 +2907,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 10895258,
-      "sent_at": "2026-11-29T19:21:34-0500",
-      "versions": 1167,
-      "bytes": 8086
+      "ticks": 10919123,
+      "sent_at": "2026-11-29T19:41:27-0500",
+      "versions": 1168,
+      "bytes": 8658
     },
     {
       "name": "review-101h06m.md",
@@ -3883,10 +3899,10 @@
     {
       "name": "superconductor-and-fusion-stock.md",
       "first_ticks": 8835847,
-      "ticks": 10879033,
-      "sent_at": "2026-11-29T19:08:02-0500",
-      "versions": 12,
-      "bytes": 11853
+      "ticks": 10902275,
+      "sent_at": "2026-11-29T19:27:25-0500",
+      "versions": 13,
+      "bytes": 12518
     },
     {
       "name": "superconductor-freezer-upgrade.md",
