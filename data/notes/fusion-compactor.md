@@ -7,3 +7,7 @@ The mixing recipe is one Titanium Dust and one Mana Dust for two Mana Infused Me
 The workshop tender is scripts/fusion_compactor.py. Verify the actual dust and ingot on page 297, and install the finished compactor on an RF connection before making the plate.
 
 Page 297 paid one OmniNickel when the first Mana Infused Ingot reached the player at 154h24m. Page 299 for the Thermal Device Casing and the larger ingot bounty are now open. The compactor still needs the casing and frame.
+
+The new diamond-to-dust pattern on the starter macerator accepted an eight-dust order. The workshop crafted four Mana Dust with one diamond dust and two of each elemental dust. The first two Mana Infused Ingots already exist. The fifth furnace has a bucket of Primal Mana available for up to four additional ingots. Use its interface when Mana Infused Metal Dust is ready and check the ingot return before counting it.
+
+The mixer took one titanium and one Mana Dust and returned two Mana Infused Metal Dust. Two finished ingots are already in ME. Reserve three Mana Dust across the mixer and melter until the eight-ingot casing is funded, reducing that reserve as alloy dust arrives.

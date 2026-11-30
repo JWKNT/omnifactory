@@ -19,3 +19,7 @@ At 155h16m the controller, HV hatch and 21 of 22 solid casings were installed. T
 At 155h17m the roof approach worked. Block inspection confirmed Solid Steel Machine Casing in the last socket. All 22 are in place.
 
 The LV casing pattern is now installed in the interface at (5,84,6). Its assembler retains circuit 8 and takes eight wrought iron plates per casing. The hull pattern needs fitting on the same shelf. The workshop has one casing and two tin cables toward the first item bus.
+
+The LV input bus is in place at (43,81,-4). Check the LV output bus and the gold power connection before relying on the compressor.
+
+At 156h16m a chest and an LV hull produced the output bus. The HV source at (44,82,-10) is a four-amp, 512 V cable. The short branch calls for three single gold cables. Five bare gold wires and 612 mB Silicone Rubber were available, enough to coat all three at 36 mB apiece. Verify the placed bus, formed structure and charged hatch.

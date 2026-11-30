@@ -25,3 +25,7 @@ At 134h47m the fourth furnace paused 521 ticks into the first 1,837-tick heat. I
 The first Field Generator (IV) reached workshop stock by 135h00m. Two single Lumium wires remained. The second generator still needs two more wires. Six Crystal Circuits and one Improved Nether Star remain from the original batch after the first generator.
 
 At 135h09m storage held both Field Generators (IV) and no loose single Lumium wire. That completes this part of the Tier Six miner. The remaining ship bill includes one more laser array, one guidance system, three resonant thrusters, two fission ports and a fission controller.
+
+The MK1 computer needs a new pair of IV field generators. At 156h09m the HV chemical bath had finished its first Improved Nether Star for that pair. It consumed an ordinary star and 2,000 mB radon. Two ordinary stars remained after loading. Six Crystal Circuits were in storage. Either JEI route costs four elite circuits and one improved star per generator. The assembler also takes 288 mB molten Lumium, equivalent to the two ingots that the installed wiremill turns into four wires. Use the wiremill to leave the solder assemblers available.
+
+The first improved star was collected from the bath, and a second ordinary star entered with another 2,000 mB radon. The second reaction started at 384 EU/t for 1,920 ticks.

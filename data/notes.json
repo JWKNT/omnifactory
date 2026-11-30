@@ -739,10 +739,10 @@
     {
       "name": "draconium-furnace-and-freezer.md",
       "first_ticks": 8481994,
-      "ticks": 10740821,
-      "sent_at": "2026-11-29T17:12:52-0500",
-      "versions": 17,
-      "bytes": 10778
+      "ticks": 11253226,
+      "sent_at": "2026-11-30T00:19:55-0500",
+      "versions": 18,
+      "bytes": 11271
     },
     {
       "name": "draconium-lens-autoclave.md",
@@ -1099,10 +1099,10 @@
     {
       "name": "fifth-furnace-elemental-alloys.md",
       "first_ticks": 10273368,
-      "ticks": 11229452,
-      "sent_at": "2026-11-30T00:00:06-0500",
-      "versions": 5,
-      "bytes": 2667
+      "ticks": 11239438,
+      "sent_at": "2026-11-30T00:08:25-0500",
+      "versions": 6,
+      "bytes": 2850
     },
     {
       "name": "fifth-furnace-first-heat.md",
@@ -1411,10 +1411,10 @@
     {
       "name": "fusion-compactor.md",
       "first_ticks": 10994128,
-      "ticks": 11122988,
-      "sent_at": "2026-11-29T22:31:21-0500",
-      "versions": 2,
-      "bytes": 1432
+      "ticks": 11255172,
+      "sent_at": "2026-11-30T00:21:32-0500",
+      "versions": 4,
+      "bytes": 2117
     },
     {
       "name": "fusion-elemental-matter.md",
@@ -1427,10 +1427,10 @@
     {
       "name": "fusion-indium-acid.md",
       "first_ticks": 10919123,
-      "ticks": 11229452,
-      "sent_at": "2026-11-30T00:00:06-0500",
-      "versions": 16,
-      "bytes": 9282
+      "ticks": 11255172,
+      "sent_at": "2026-11-30T00:21:32-0500",
+      "versions": 19,
+      "bytes": 9999
     },
     {
       "name": "fusion-lumium-production.md",
@@ -1483,18 +1483,18 @@
     {
       "name": "fusion-wafer-reactor.md",
       "first_ticks": 11092102,
-      "ticks": 11223143,
-      "sent_at": "2026-11-29T23:54:51-0500",
-      "versions": 9,
-      "bytes": 5071
+      "ticks": 11239438,
+      "sent_at": "2026-11-30T00:08:25-0500",
+      "versions": 11,
+      "bytes": 5783
     },
     {
       "name": "fusion-witch-bay.md",
       "first_ticks": 10687584,
-      "ticks": 11204309,
-      "sent_at": "2026-11-29T23:39:09-0500",
-      "versions": 7,
-      "bytes": 4022
+      "ticks": 11255172,
+      "sent_at": "2026-11-30T00:21:32-0500",
+      "versions": 10,
+      "bytes": 5493
     },
     {
       "name": "galena-mill-and-washer.md",
@@ -1763,10 +1763,10 @@
     {
       "name": "implosion-compressor-gate.md",
       "first_ticks": 10593856,
-      "ticks": 11210733,
-      "sent_at": "2026-11-29T23:44:30-0500",
-      "versions": 9,
-      "bytes": 3765
+      "ticks": 11253226,
+      "sent_at": "2026-11-30T00:19:55-0500",
+      "versions": 11,
+      "bytes": 4233
     },
     {
       "name": "indium-bay.md",
@@ -2027,10 +2027,10 @@
     {
       "name": "lumium-for-first-fusion.md",
       "first_ticks": 7515092,
-      "ticks": 11223143,
-      "sent_at": "2026-11-29T23:54:51-0500",
-      "versions": 3,
-      "bytes": 2665
+      "ticks": 11255172,
+      "sent_at": "2026-11-30T00:21:32-0500",
+      "versions": 7,
+      "bytes": 4498
     },
     {
       "name": "luv-arm-circuits.md",
@@ -2219,10 +2219,10 @@
     {
       "name": "mk1-fusion-site.md",
       "first_ticks": 10562122,
-      "ticks": 10994128,
-      "sent_at": "2026-11-29T20:43:57-0500",
-      "versions": 6,
-      "bytes": 2438
+      "ticks": 11239438,
+      "sent_at": "2026-11-30T00:08:25-0500",
+      "versions": 7,
+      "bytes": 2706
     },
     {
       "name": "motor-lubricant.md",
@@ -2971,10 +2971,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 11229452,
-      "sent_at": "2026-11-30T00:00:06-0500",
-      "versions": 1207,
-      "bytes": 18626
+      "ticks": 11255172,
+      "sent_at": "2026-11-30T00:21:32-0500",
+      "versions": 1212,
+      "bytes": 18188
     },
     {
       "name": "review-101h06m.md",
@@ -3987,10 +3987,10 @@
     {
       "name": "superconductor-and-fusion-stock.md",
       "first_ticks": 8835847,
-      "ticks": 11215207,
-      "sent_at": "2026-11-29T23:48:14-0500",
-      "versions": 24,
-      "bytes": 17604
+      "ticks": 11232933,
+      "sent_at": "2026-11-30T00:03:00-0500",
+      "versions": 25,
+      "bytes": 18212
     },
     {
       "name": "superconductor-freezer-upgrade.md",
@@ -4067,10 +4067,10 @@
     {
       "name": "tier-six-iv-fields.md",
       "first_ticks": 9578464,
-      "ticks": 9731564,
-      "sent_at": "2026-11-25T03:17:40-0500",
-      "versions": 11,
-      "bytes": 5125
+      "ticks": 11253226,
+      "sent_at": "2026-11-30T00:19:55-0500",
+      "versions": 13,
+      "bytes": 5846
     },
     {
       "name": "tier-six-quantum-chests.md",

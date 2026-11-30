@@ -35,3 +35,9 @@ The Luminessence reactor already held 14 buckets of phosphoric acid, seven batch
 At 155h52m the Multi Smelter returned sixteen sulfur from the first half of the purchased lot. Loose sulfur rose from seven to 23. The other sixteen ores are available for doubling. There are also 299 Sphalerite Ore in ME alongside 149 already washed, in addition to the full stack in the leacher. The installed ore mill, centrifuge and LV electrolyzer can turn twelve surplus raw ore into sixteen sulfur and sixteen small gallium dust in a single crafting job. The electrolyzer takes ten seconds per batch and also returns zinc. Ask for small gallium and check the crafting preview commits ore or its intermediates. Keep at least 64 raw ore for the washer. The next test is sulfur consumption at the refinery and acid reaching the leacher.
 
 Seven sulfur went into the hydrogen-fed refinery reactor, and the crafting CPU advanced from two to three of its nine tiny indium. At 155h56m the leacher was back at 475 mB of acid, with both washed ores loaded. Keep the remaining sulfur ore and the fourteen-bucket hydrogen requirement for the next seven-sulfur charge in view.
+
+At 156h00m ME accepted a sixteen-small-gallium order whose preview committed sphalerite feed. The CPU then showed eight crushed sphalerite in progress. Check the LV electrolyzer and returned sulfur as the job finishes.
+
+The refinery took sixteen sulfur from the sphalerite and ore reserve, leaving twelve for other recipes. The oxidizer started and the leacher rose from 1,475 to 3,475 mB. The next reduction then finished. The crafting CPU now needs five more tiny indium, down from six. Continue the sulfur charges while the ore pairs remain stocked.
+
+At 156h18m the reducer held sixteen Aluminium Dust, down from twenty at the previous read. The CPU needs four tiny indium to complete this batch, down from five.

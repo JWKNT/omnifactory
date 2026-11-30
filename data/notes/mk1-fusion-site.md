@@ -13,3 +13,5 @@ At 152h26m two more nine-block wand strokes brought the floor to 211 of 289 posi
 At 152h31m a surface scan counted 289 cobblestone blocks at y79 across x47–63 and z−1–15. All 17 rows are complete. The bare floor is ready for the fusion structure. Check the four chunk claims on the next visit.
 
 The two southern chunks returned “Chunk claimed” and “Chunk loaded.” The northern two refused repeat changes. A readback of the claim and loading flags used by the FTB Utilities map showed all four positions claimed and loaded in the Void World. The completed deck spans chunks (2,−1), (3,−1), (2,0) and (3,0).
+
+At 156h05m storage held the first Energy Input Hatch (LuV), made with a spare LuV hull and a Vanadium-Gallium cable. The ring calls for sixteen of these, in addition to the thirty-one fluid ports. ME held six LuV Machine Casings and five Superconducting Coil Blocks.

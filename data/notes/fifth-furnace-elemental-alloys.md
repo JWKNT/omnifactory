@@ -11,3 +11,5 @@ Once the eight Lumium Plates had reached the hull casing, the fifth furnace coul
 The fifth furnace ran both Signalum Blend at 7,680 EU/t for 584 ticks each. The output bus emptied and two Signalum Ingots appeared in storage. Each heat cost 4,485,120 EU. The existing cold-product return therefore serves both elemental alloys.
 
 At 155h56m the active fluid export at (39,80,-10) showed Primal Mana in its north-face filter. One whole bucket drawn from the sixth furnace was deposited in ME. The fifth inlet then showed 1,000 mB. The fourth retained 250 mB after consuming its three-blend lot. Both furnaces can now accept more blend. Check the first replenished fifth-furnace heat before estimating their combined production rate.
+
+The interface at (41,80,-10) now has the Lumium Blend to Lumium Ingot processing pattern. Both furnaces can accept this job. The fifth furnace still needs a verified product return.
