@@ -315,10 +315,10 @@
     {
       "name": "breeder-after-neptunium.md",
       "first_ticks": 10862008,
-      "ticks": 11105545,
-      "sent_at": "2026-11-29T22:16:49-0500",
-      "versions": 10,
-      "bytes": 4848
+      "ticks": 11113230,
+      "sent_at": "2026-11-29T22:23:13-0500",
+      "versions": 11,
+      "bytes": 5095
     },
     {
       "name": "breeder-alloys.md",
@@ -423,6 +423,14 @@
       "sent_at": "2026-11-29T18:09:32-0500",
       "versions": 15,
       "bytes": 7321
+    },
+    {
+      "name": "carbon-dioxide-electrolyzer.md",
+      "first_ticks": 11120100,
+      "ticks": 11120100,
+      "sent_at": "2026-11-29T22:28:57-0500",
+      "versions": 1,
+      "bytes": 1512
     },
     {
       "name": "centrifuge-water-return.md",
@@ -1403,10 +1411,10 @@
     {
       "name": "fusion-compactor.md",
       "first_ticks": 10994128,
-      "ticks": 10994128,
-      "sent_at": "2026-11-29T20:43:57-0500",
-      "versions": 1,
-      "bytes": 1208
+      "ticks": 11122988,
+      "sent_at": "2026-11-29T22:31:21-0500",
+      "versions": 2,
+      "bytes": 1432
     },
     {
       "name": "fusion-elemental-matter.md",
@@ -1747,10 +1755,10 @@
     {
       "name": "implosion-compressor-gate.md",
       "first_ticks": 10593856,
-      "ticks": 11111557,
-      "sent_at": "2026-11-29T22:21:50-0500",
-      "versions": 3,
-      "bytes": 2390
+      "ticks": 11122988,
+      "sent_at": "2026-11-29T22:31:21-0500",
+      "versions": 5,
+      "bytes": 2844
     },
     {
       "name": "indium-bay.md",
@@ -2955,10 +2963,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 11105545,
-      "sent_at": "2026-11-29T22:16:49-0500",
-      "versions": 1188,
-      "bytes": 14845
+      "ticks": 11131534,
+      "sent_at": "2026-11-29T22:38:30-0500",
+      "versions": 1191,
+      "bytes": 15630
     },
     {
       "name": "review-101h06m.md",
@@ -4219,10 +4227,10 @@
     {
       "name": "void-grove.md",
       "first_ticks": 541511,
-      "ticks": 4229008,
-      "sent_at": "2026-11-21T22:44:55-0500",
-      "versions": 3,
-      "bytes": 2706
+      "ticks": 11122988,
+      "sent_at": "2026-11-29T22:31:21-0500",
+      "versions": 4,
+      "bytes": 3238
     },
     {
       "name": "void-respawn.md",
@@ -4363,10 +4371,10 @@
     {
       "name": "wireless-security-station.md",
       "first_ticks": 11048201,
-      "ticks": 11049701,
-      "sent_at": "2026-11-29T21:30:16-0500",
-      "versions": 2,
-      "bytes": 427
+      "ticks": 11131534,
+      "sent_at": "2026-11-29T22:38:30-0500",
+      "versions": 4,
+      "bytes": 948
     },
     {
       "name": "wireless-storage.md",

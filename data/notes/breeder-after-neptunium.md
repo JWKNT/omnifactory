@@ -23,3 +23,5 @@ The wooden button advanced the same charge from 1,480 to 30,480 fuel ticks, with
 The timer was fitted and set to thirteen ticks. Its first three pulses advanced the charge from 30,520 to 31,120 and left zero heat. While the player worked on the main floor, the entire LEA-242 finished and its depleted fuel appeared in the inactive, cold controller. The next 40 tiny Cm-246 from reprocessing bring the total to 68 of 72. There are already 79 tiny Pu-239 and 80 tiny Pu-242, enough to make the next LEP-239 and close that four-tiny gap.
 
 The player removed the timer, collected the depleted LEA-242 and claimed the OmniDollar on page 677. The empty controller had zero heat afterward.
+
+The HV ore centrifuge completed the 154-tick LEA-242 job at 384 EU/t. The workshop then held twelve tiny Cm-243, eight tiny Cm-245, three full and 41 tiny Cm-246, and eight tiny Cm-247. The full and tiny Cm-246 together are worth 68 tiny clumps.

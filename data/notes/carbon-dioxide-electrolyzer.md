@@ -1,0 +1,7 @@
+# Carbon for titanium and steel
+
+At 154h24m the workshop held 477 Rutile Dust, eight Magnesium Dust, sixteen buckets of chlorine and 983 buckets of carbon dioxide, but no Carbon Dust. The HV titanium reaction consumes two carbon per ingot. The shared MV separator did make carbon from a sixteen-bucket transfer, but also handles bauxite, and fresh carbon disappears into other lines. The enchanter needs a little of the same carbon for Organic Black Dye.
+
+One bucket of carbon dioxide gives one Carbon Dust and oxygen in the electrolyzer. JEI lists 30 EU/t for 168 ticks before machine bonuses. Methane and carbon monoxide also work, and the graphite and coal routes already have processing patterns. The large carbon dioxide reserve can support the first 96-dust buffer without another ore purchase. Use a Basic Electrolyzer on the existing 32 V four-amp feeder at (6,82,−5). The surveyed machine site at (7,82,−5) is clear, as are the north cable's south part and the lower cable's upper part. The grid recipe is funded by four gold wires, one glass, one LV hull, one tin cable and two basic circuits.
+
+Fit a carbon dioxide export north, an oxygen return below and a carbon return above on a short cable from (7,83,−6). First check that the machine actually draws EU and that a physical carbon batch clears into ME. Clear the gas filter when the carbon reserve reaches 96 and restore it below 32. Any gas already in the machine can finish. Keep the MV separator available for bauxite and other reagents.
