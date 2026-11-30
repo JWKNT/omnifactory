@@ -363,10 +363,10 @@
     {
       "name": "breeder-isotope-casting.md",
       "first_ticks": 12134610,
-      "ticks": 12210760,
-      "sent_at": "2026-11-30T13:37:59-0500",
-      "versions": 5,
-      "bytes": 3281
+      "ticks": 12215547,
+      "sent_at": "2026-11-30T13:42:05-0500",
+      "versions": 6,
+      "bytes": 3581
     },
     {
       "name": "breeder-power-outlet.md",
@@ -1547,10 +1547,10 @@
     {
       "name": "fusion-lumium-production.md",
       "first_ticks": 10553689,
-      "ticks": 11963333,
-      "sent_at": "2026-11-30T10:11:43-0500",
-      "versions": 10,
-      "bytes": 4944
+      "ticks": 12234339,
+      "sent_at": "2026-11-30T13:57:45-0500",
+      "versions": 11,
+      "bytes": 5617
     },
     {
       "name": "fusion-mana-extractor.md",
@@ -1587,10 +1587,10 @@
     {
       "name": "fusion-qbit-supply.md",
       "first_ticks": 12124504,
-      "ticks": 12213212,
-      "sent_at": "2026-11-30T13:40:08-0500",
-      "versions": 9,
-      "bytes": 3520
+      "ticks": 12231050,
+      "sent_at": "2026-11-30T13:55:00-0500",
+      "versions": 13,
+      "bytes": 5794
     },
     {
       "name": "fusion-quartz.md",
@@ -2675,10 +2675,10 @@
     {
       "name": "outer-end-pedestal.md",
       "first_ticks": 12010668,
-      "ticks": 12018357,
-      "sent_at": "2026-11-30T10:57:35-0500",
-      "versions": 2,
-      "bytes": 1202
+      "ticks": 12222426,
+      "sent_at": "2026-11-30T13:47:49-0500",
+      "versions": 4,
+      "bytes": 1841
     },
     {
       "name": "oxygen-electrolysis-bay.md",
@@ -3179,10 +3179,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 12210760,
-      "sent_at": "2026-11-30T13:37:59-0500",
-      "versions": 1361,
-      "bytes": 6388
+      "ticks": 12231050,
+      "sent_at": "2026-11-30T13:55:00-0500",
+      "versions": 1366,
+      "bytes": 6498
     },
     {
       "name": "review-101h06m.md",
@@ -4195,10 +4195,10 @@
     {
       "name": "stabilized-neptunium-feed.md",
       "first_ticks": 12210760,
-      "ticks": 12210760,
-      "sent_at": "2026-11-30T13:37:59-0500",
-      "versions": 1,
-      "bytes": 899
+      "ticks": 12229856,
+      "sent_at": "2026-11-30T13:54:00-0500",
+      "versions": 2,
+      "bytes": 1346
     },
     {
       "name": "starter-metal-dust-orders.md",
@@ -4291,10 +4291,10 @@
     {
       "name": "superconductor-and-fusion-stock.md",
       "first_ticks": 8835847,
-      "ticks": 12150589,
-      "sent_at": "2026-11-30T12:47:51-0500",
-      "versions": 42,
-      "bytes": 25213
+      "ticks": 12236337,
+      "sent_at": "2026-11-30T13:59:25-0500",
+      "versions": 44,
+      "bytes": 26124
     },
     {
       "name": "superconductor-freezer-upgrade.md",
