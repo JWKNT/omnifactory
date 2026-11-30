@@ -1,0 +1,7 @@
+# A third outlet on the lapidary fuel line
+
+At 164h09m the sixth-furnace dynamo stopped with an empty queue. Both workshop dynamos held 64 diamonds. The player's transfer restored 24 to the remote generator, leaving at least forty in the donor. The remote ME export bus already works when loose diamonds reach ME. The original yellow conduit network receives diamonds directly from the Shulker fabricators, so the two local generators can refill before that happens.
+
+Add an EnderStorage sender above the existing yellow fuel conduit at (15,83,10). The conduit is on the same item network as the round-robin fuel chest. An insertion filter will admit only diamonds. Use white-white-blue on this pair. The grain gallery uses white-blue-white. The receiver goes at (45,83,-16), one item conduit east of the generator's south face. The adjacent north bundles lack an item network connected to the workshop. The two chests avoid a roughly fifty-block new conduit run. Keep the ME export bus working as another supply.
+
+JEI charges eight Blaze Rods, four Obsidian, two Steel Chests, two white Wool and two pearls for the pair. There were 114 Blaze Rods, ten String and 145 pearls. Each Steel Chest costs eight Steel Plates. Cast the missing obsidian with the existing lava line between reflector loads. The factory already used this chest recipe for the Fire Water gallery. Verify a remote queue increase with the player away from the dynamo before counting delivery.
