@@ -11,3 +11,9 @@ Page 297 paid one OmniNickel when the first Mana Infused Ingot reached the playe
 The new diamond-to-dust pattern on the starter macerator accepted an eight-dust order. The workshop crafted four Mana Dust with one diamond dust and two of each elemental dust. The first two Mana Infused Ingots already exist. The fifth furnace has a bucket of Primal Mana available for up to four additional ingots. Use its interface when Mana Infused Metal Dust is ready and check the ingot return before counting it.
 
 The mixer took one titanium and one Mana Dust and returned two Mana Infused Metal Dust. Two finished ingots are already in ME. Reserve three Mana Dust across the mixer and melter until the eight-ingot casing is funded, reducing that reserve as alloy dust arrives.
+
+At 156h25m the fifth blast furnace had an installed processing pattern for Mana Infused Ingots and ME held four ingots. The casing needs eight.
+
+Page 595 eventually asks for 64 Mana Infused Ingots and pays a quarter. Keep the casing on its eight-ingot budget and teach the mixer the reusable alloy recipe for later. JEI lists one mixing route, one Mana Dust and one Titanium Dust for two alloy dust. The existing mixer interface has used all nine base pattern slots. It accepts pattern expansion cards and still has room for 27 additional patterns. Keep mixing funded dust while the first card is made.
+
+At 156h39m the titanium reactor stood idle with 16 buckets of chlorine. ME held 456 Rutile Dust, 162 Carbon Dust and eight Magnesium Dust. Four more magnesium were staged at the north blast furnace. This funds four titanium reactions before any chlorine recycling. Start the existing cold-ingot processing pattern while the last blended Mana Infused Metal Dust is still waiting for a heat. Use the first spare titanium for the casing, and keep the three plates for the wireless receiver.

@@ -43,3 +43,9 @@ The GregTech machine exposes its combined fluid handler on ordinary faces. With 
 After the 149-hour review, a second batch of four Ender Dragon Scales went through an ME order for two cold Draconium Ingots. The crafting CPU showed the ingot order, then cleared; both cold ingots appeared in storage. This validates the furnace and freezer as one native processing chain. The earlier hand-fed batch supplied the comparison. The wiremill and star-coating freezer take over from the cold ingots.
 
 At 156h16m ME held two bottles of Dragon’s Breath from the east fabricator and nine Manyullyn Dust. The Draconium reactor recipe uses only those two items. It takes 500 ticks at 2,000 EU/t. Use the new roof EV reactor’s spare interface slots for this recipe while the lower reducer holds its aluminium for indium. The roof reactor can keep its 288 mB of Red Alloy because the Draconium reaction consumes no fluid. Verify the moved pattern and the first dust before counting another heat.
+
+At 156h25m the first two chemically made Draconium Dust reached ME. The lower reducer finished its outstanding order after its aluminium cleared. The new Manyullyn and Dragon’s Breath pattern is installed on the roof interface at (19,84,-8). Verify retirement of the lower pattern and completion of the next order on the roof.
+
+The sixth furnace accepted the two chemical dust. The first hot-ingot heat showed 163 ticks at 30,720 EU/t. After the furnace and freezer finished, both cold Draconium Ingots were in ME and the freezer hatch still held 7,250 mB Cryotheum.
+
+The workshop removed the lower Draconium pattern and verified the roof copy remained installed. A four-dust order then ran on the roof at 2,000 EU/t for 500 ticks per reaction. Three dust were in ME during the last reaction. The End survey now checks for active furnace and reactor orders before departing.

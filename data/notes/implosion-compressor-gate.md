@@ -23,3 +23,7 @@ The LV casing pattern is now installed in the interface at (5,84,6). Its assembl
 The LV input bus is in place at (43,81,-4). Check the LV output bus and the gold power connection before relying on the compressor.
 
 At 156h16m a chest and an LV hull produced the output bus. The HV source at (44,82,-10) is a four-amp, 512 V cable. The short branch calls for three single gold cables. Five bare gold wires and 612 mB Silicone Rubber were available, enough to coat all three at 36 mB apiece. Verify the placed bus, formed structure and charged hatch.
+
+The output bus is installed at (43,81,-6). All 26 occupied blueprint positions are filled. The controller still faces east and reports unformed. Three insulated gold cables are in ME, and the HV hatch is empty. Rotate the controller west and verify formation before running the three-block feeder.
+
+At 156h30m the west-facing controller reported a formed structure. Three single gold cables now connect the existing feeder to the HV hatch. The hatch held 8,032 of 8,192 EU at 512 V. The compressor is ready for its first processing job.

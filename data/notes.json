@@ -739,10 +739,10 @@
     {
       "name": "draconium-furnace-and-freezer.md",
       "first_ticks": 8481994,
-      "ticks": 11253226,
-      "sent_at": "2026-11-30T00:19:55-0500",
-      "versions": 18,
-      "bytes": 11271
+      "ticks": 11278561,
+      "sent_at": "2026-11-30T00:41:01-0500",
+      "versions": 21,
+      "bytes": 12149
     },
     {
       "name": "draconium-lens-autoclave.md",
@@ -1411,10 +1411,10 @@
     {
       "name": "fusion-compactor.md",
       "first_ticks": 10994128,
-      "ticks": 11255172,
-      "sent_at": "2026-11-30T00:21:32-0500",
-      "versions": 4,
-      "bytes": 2117
+      "ticks": 11280023,
+      "sent_at": "2026-11-30T00:42:15-0500",
+      "versions": 7,
+      "bytes": 3210
     },
     {
       "name": "fusion-elemental-matter.md",
@@ -1427,10 +1427,10 @@
     {
       "name": "fusion-indium-acid.md",
       "first_ticks": 10919123,
-      "ticks": 11255172,
-      "sent_at": "2026-11-30T00:21:32-0500",
-      "versions": 19,
-      "bytes": 9999
+      "ticks": 11267632,
+      "sent_at": "2026-11-30T00:31:55-0500",
+      "versions": 21,
+      "bytes": 11006
     },
     {
       "name": "fusion-lumium-production.md",
@@ -1483,10 +1483,10 @@
     {
       "name": "fusion-wafer-reactor.md",
       "first_ticks": 11092102,
-      "ticks": 11239438,
-      "sent_at": "2026-11-30T00:08:25-0500",
-      "versions": 11,
-      "bytes": 5783
+      "ticks": 11278561,
+      "sent_at": "2026-11-30T00:41:01-0500",
+      "versions": 13,
+      "bytes": 6724
     },
     {
       "name": "fusion-witch-bay.md",
@@ -1763,10 +1763,10 @@
     {
       "name": "implosion-compressor-gate.md",
       "first_ticks": 10593856,
-      "ticks": 11253226,
-      "sent_at": "2026-11-30T00:19:55-0500",
-      "versions": 11,
-      "bytes": 4233
+      "ticks": 11269103,
+      "sent_at": "2026-11-30T00:33:09-0500",
+      "versions": 13,
+      "bytes": 4771
     },
     {
       "name": "indium-bay.md",
@@ -2003,10 +2003,10 @@
     {
       "name": "lubricant-and-wafer-cutting.md",
       "first_ticks": 6355926,
-      "ticks": 6626334,
-      "sent_at": "2026-11-23T08:09:56-0500",
-      "versions": 10,
-      "bytes": 4620
+      "ticks": 11270749,
+      "sent_at": "2026-11-30T00:34:31-0500",
+      "versions": 11,
+      "bytes": 5129
     },
     {
       "name": "luminessence-orders.md",
@@ -2953,6 +2953,14 @@
       "bytes": 1328
     },
     {
+      "name": "refinery-sulfur-feeder.md",
+      "first_ticks": 11261944,
+      "ticks": 11278561,
+      "sent_at": "2026-11-30T00:41:01-0500",
+      "versions": 2,
+      "bytes": 1493
+    },
+    {
       "name": "renewable-pulsating-dust.md",
       "first_ticks": 7132784,
       "ticks": 7984042,
@@ -2971,10 +2979,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 11255172,
-      "sent_at": "2026-11-30T00:21:32-0500",
-      "versions": 1212,
-      "bytes": 18188
+      "ticks": 11278561,
+      "sent_at": "2026-11-30T00:41:01-0500",
+      "versions": 1215,
+      "bytes": 20045
     },
     {
       "name": "review-101h06m.md",
@@ -4243,10 +4251,10 @@
     {
       "name": "void-grove.md",
       "first_ticks": 541511,
-      "ticks": 11215207,
-      "sent_at": "2026-11-29T23:48:14-0500",
-      "versions": 7,
-      "bytes": 3895
+      "ticks": 11275905,
+      "sent_at": "2026-11-30T00:38:49-0500",
+      "versions": 8,
+      "bytes": 4515
     },
     {
       "name": "void-respawn.md",
