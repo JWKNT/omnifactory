@@ -13,3 +13,5 @@ With the cyan outlet enabled the ME gypsum count rose from 1,000 to 1,060 during
 Both loads finished and the grid reached 1,080 gypsum, exactly eighty above the baseline. The LV mill now has both apatite grinding patterns.
 
 At 152h06m the HV centrifuge interface at (9,84,1) accepted the Apatite Dust pattern. Both LV milling cards were already installed. The low north stair had become unreliable after the CPU tower grew; the exposed south and north faces can be opened from the roof. Compare the new CPU order with gypsum entering storage and another phosphoric acid charge at the finishing reactor.
+
+At 159h07m the original pink route was working again. The extractor on the bottom of the roof conduit at (7,83,-1) had been left at Never while the leacher had priority. Free storage passed 200 buckets. Switching the connector back to Ignore raised the starter acid tank to 64 buckets. The shop ordered eight Nether Star Cores, then three complete stars. A seventh Superconducting Coil Block reached storage. Keep both consumers supplied when at least 64 buckets are free.
