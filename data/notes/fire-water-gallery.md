@@ -17,3 +17,13 @@ At 158h36m the Obsidian Furnace, both pumps, cauldron and two Dark Steel Plates 
 At 158h49m page 511 paid an OmniNickel. The ME terminal could not transfer the two configured Fluid Tanks automatically. The player filled the nine crafting slots with the JEI ingredients and collected the Vat. It now stands at (36,83,-8) with a Basic RF Capacitor. The machine had drawn 60,723 RF on the gallery feeder at inspection.
 
 The workshop installed an Ender Fluid Conduit south of the Vat at (36,83,-7), with a Fluid Tank one block farther south at (36,83,-6). The first batch is two seeds and two sugar in four buckets of water. The tank and Vat were both empty after installation. The east aisle around (38,80,-7) has a sightline to both conduit connectors. Reverse the flow after brewing to collect Hootch, then return the Hootch to the Vat for Fire Water.
+
+At 160h03m all four buckets of water had reached the Vat. The player loaded wheat seeds and sugar, and the input fell to two buckets during brewing. The staging tank was still empty at that reading.
+
+The finished charge produced exactly 1,000 mB Hootch, with no water left in the Vat. The switchable conduit can now return that bucket for the Fire Water recipe. A Vacuum Chest, 34 blaze rods, five obsidian and one white wool were present at the workshop. The pair of linked chests still needs two Steel Chests and a second wool. JEI gives eight steel plates per Steel Chest. Collect Fire Water from the Ender IO tank by putting an empty bucket into the upper-right slot and taking the filled bucket below it.
+
+The staging tank received the full bucket of Hootch. Reversing the same conduit returned all 1,000 mB to the Vat. With blaze powder and redstone, the Vat produced exactly 1,000 mB Fire Water. At inspection the finished fluid was still in its output. The two Ender Chests and collection of the bucket remain on page 759.
+
+The Vat output is now empty and the staging tank at (36,83,-6) holds the full 1,000 mB Fire Water. The workshop has a Vacuum Chest. Allow sixteen Steel Plates for the two linked chests and craft the second white wool from four string while the compressor runs.
+
+The factory receiver will sit at (10,83,10). A hopper beneath it at (10,82,10) can feed the existing ME Interface immediately east. Both positions were air. Set the middle band of each chest blue with lapis, leaving the outer bands white. Set the receiver frequency before adding the hopper. The gallery can use a second hopper beneath its Vacuum Chest, aimed sideways into its matching Ender Chest. JEI gives five iron plates and a chest per hopper. Test delivery with a grain before counting any drops from Fire Water.
