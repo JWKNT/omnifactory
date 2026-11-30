@@ -763,10 +763,10 @@
     {
       "name": "draconium-silk-pick.md",
       "first_ticks": 11054901,
-      "ticks": 11745791,
-      "sent_at": "2026-11-30T07:10:25-0500",
-      "versions": 12,
-      "bytes": 7007
+      "ticks": 11778853,
+      "sent_at": "2026-11-30T07:37:58-0500",
+      "versions": 14,
+      "bytes": 8478
     },
     {
       "name": "dragon-egg-flight.md",
@@ -899,10 +899,10 @@
     {
       "name": "energetic-alloy-reserve.md",
       "first_ticks": 11752519,
-      "ticks": 11752519,
-      "sent_at": "2026-11-30T07:16:01-0500",
-      "versions": 1,
-      "bytes": 854
+      "ticks": 11778853,
+      "sent_at": "2026-11-30T07:37:58-0500",
+      "versions": 3,
+      "bytes": 1016
     },
     {
       "name": "epoxy-bath-fluid-feed.md",
@@ -1467,10 +1467,10 @@
     {
       "name": "fusion-mana-extractor.md",
       "first_ticks": 11283812,
-      "ticks": 11538941,
-      "sent_at": "2026-11-30T04:18:01-0500",
-      "versions": 4,
-      "bytes": 2658
+      "ticks": 11762244,
+      "sent_at": "2026-11-30T07:24:08-0500",
+      "versions": 5,
+      "bytes": 3605
     },
     {
       "name": "fusion-polymer-ore-backup.md",
@@ -3043,10 +3043,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 11756298,
-      "sent_at": "2026-11-30T07:19:10-0500",
-      "versions": 1280,
-      "bytes": 4603
+      "ticks": 11780412,
+      "sent_at": "2026-11-30T07:39:16-0500",
+      "versions": 1285,
+      "bytes": 5013
     },
     {
       "name": "review-101h06m.md",
@@ -3891,10 +3891,10 @@
     {
       "name": "sixth-furnace-dynamo.md",
       "first_ticks": 11563538,
-      "ticks": 11756298,
-      "sent_at": "2026-11-30T07:19:10-0500",
-      "versions": 5,
-      "bytes": 3430
+      "ticks": 11769372,
+      "sent_at": "2026-11-30T07:30:04-0500",
+      "versions": 7,
+      "bytes": 5150
     },
     {
       "name": "sixth-furnace-fluid-ports.md",
@@ -4107,10 +4107,10 @@
     {
       "name": "superconductor-and-fusion-stock.md",
       "first_ticks": 8835847,
-      "ticks": 11720266,
-      "sent_at": "2026-11-30T06:49:08-0500",
-      "versions": 31,
-      "bytes": 20784
+      "ticks": 11780412,
+      "sent_at": "2026-11-30T07:39:16-0500",
+      "versions": 33,
+      "bytes": 21682
     },
     {
       "name": "superconductor-freezer-upgrade.md",
