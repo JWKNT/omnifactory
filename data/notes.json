@@ -347,10 +347,10 @@
     {
       "name": "breeder-coproducts.md",
       "first_ticks": 8396929,
-      "ticks": 11348128,
-      "sent_at": "2026-11-30T01:39:00-0500",
-      "versions": 10,
-      "bytes": 4626
+      "ticks": 11356800,
+      "sent_at": "2026-11-30T01:46:13-0500",
+      "versions": 11,
+      "bytes": 4763
     },
     {
       "name": "breeder-power-outlet.md",
@@ -747,10 +747,10 @@
     {
       "name": "draconium-furnace-and-freezer.md",
       "first_ticks": 8481994,
-      "ticks": 11345094,
-      "sent_at": "2026-11-30T01:36:28-0500",
-      "versions": 22,
-      "bytes": 12633
+      "ticks": 11354442,
+      "sent_at": "2026-11-30T01:44:15-0500",
+      "versions": 23,
+      "bytes": 13073
     },
     {
       "name": "draconium-lens-autoclave.md",
@@ -1419,10 +1419,10 @@
     {
       "name": "fusion-compactor.md",
       "first_ticks": 10994128,
-      "ticks": 11345094,
-      "sent_at": "2026-11-30T01:36:28-0500",
-      "versions": 11,
-      "bytes": 4507
+      "ticks": 11371078,
+      "sent_at": "2026-11-30T01:58:07-0500",
+      "versions": 12,
+      "bytes": 4880
     },
     {
       "name": "fusion-elemental-matter.md",
@@ -1435,10 +1435,10 @@
     {
       "name": "fusion-indium-acid.md",
       "first_ticks": 10919123,
-      "ticks": 11298473,
-      "sent_at": "2026-11-30T00:57:37-0500",
-      "versions": 23,
-      "bytes": 11780
+      "ticks": 11356800,
+      "sent_at": "2026-11-30T01:46:13-0500",
+      "versions": 25,
+      "bytes": 12626
     },
     {
       "name": "fusion-lumium-production.md",
@@ -1647,6 +1647,14 @@
       "sent_at": "2026-11-25T09:20:46-0500",
       "versions": 1,
       "bytes": 25313
+    },
+    {
+      "name": "handoff-history-through-157h43m.md",
+      "first_ticks": 11371078,
+      "ticks": 11371078,
+      "sent_at": "2026-11-30T01:58:07-0500",
+      "versions": 1,
+      "bytes": 26002
     },
     {
       "name": "handoff-history-through-80h48m.md",
@@ -2411,10 +2419,10 @@
     {
       "name": "north-hv-dynamo.md",
       "first_ticks": 11332988,
-      "ticks": 11332988,
-      "sent_at": "2026-11-30T01:26:23-0500",
-      "versions": 1,
-      "bytes": 1608
+      "ticks": 11371078,
+      "sent_at": "2026-11-30T01:58:07-0500",
+      "versions": 2,
+      "bytes": 2045
     },
     {
       "name": "north-hv-feeder.md",
@@ -3003,10 +3011,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 11348128,
-      "sent_at": "2026-11-30T01:39:00-0500",
-      "versions": 1224,
-      "bytes": 25173
+      "ticks": 11371078,
+      "sent_at": "2026-11-30T01:58:07-0500",
+      "versions": 1227,
+      "bytes": 1895
     },
     {
       "name": "review-101h06m.md",

@@ -25,3 +25,5 @@ At 157h23m all eight Mana Infused Ingots were in ME. The last mixing charge used
 All eight ingots went into the Thermal Device Casing. Page 299 completed and paid its OmniNickel in the quest book. The Machine Frame comes next. Its eight stainless plates can be ordered from the existing mixer, furnace and plate patterns. The two copper gears for the compactor can run in a geared extruder at four copper ingots each. The workshop held 788 copper ingots when the casing was made.
 
 At 157h34m the eight Stainless Steel Plates and the Device Casing became the Thermal Machine Frame. The player claimed two OmniQuarters on page 300. The remaining machine bill includes the copper gears.
+
+The HV extruder at (17,81,-6) had a gear die. Eight copper ingots made both gears. The second gear repeatedly lost progress while the nearby HV converter was empty. ME supplied the Reception Coil. At 157h55m the piston, frame, bronze ingots, gears and coil became the Compactor. Page 746 paid one OmniNickel. Its reserved socket is (11,82,6), against the powered conduit.
