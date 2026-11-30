@@ -61,11 +61,13 @@
     return { total: ids.size, complete, ticks: progress && progress.ticks != null ? progress.ticks : null };
   }
 
-  // The last quests that Astra completed, newest first, as [id, ticks played].
+  // The quests that Astra completed, newest first, as [id, ticks played]. With a count, the
+  // last ones only.
   function recent(book, progress, count) {
     const done = (progress && progress.done) || {};
-    return [...counted(book, done)].filter(id => done[id]).map(id => [id, done[id][0]])
-      .sort((a, b) => b[1] - a[1] || a[0] - b[0]).slice(0, count);
+    const all = [...counted(book, done)].filter(id => done[id]).map(id => [id, done[id][0]])
+      .sort((a, b) => b[1] - a[1] || a[0] - b[0]);
+    return count == null ? all : all.slice(0, count);
   }
 
   scope.QuestRules = { unlocked, shown, stateOf, visible, buttons, summary, recent };

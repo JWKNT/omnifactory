@@ -15,7 +15,7 @@
   const descEl = $('[data-line-desc]');
   const zoomGroup = $('.qb-zoom');
   const progressEl = $('[data-progress-panel]');
-  const RECENT = 5;
+  const ROWS = 5;            // completed quests in sight before the list scrolls
   const dialog = document.getElementById('quest-dialog');
   const dialogBody = dialog.querySelector('[data-quest-body]');
 
@@ -129,11 +129,21 @@
     const { total, complete, ticks } = rules.summary(book, progress);
     if (ticks == null) return;
     $('[data-total]', progressEl).textContent = `${number(complete)} of ${number(total)} quests complete`;
-    const recent = rules.recent(book, progress, RECENT).filter(([id]) => inBook(id) && lineOf(id));
-    $('[data-recent]', progressEl).replaceChildren(...recent.map(([id, at]) => el('li', null,
+    const recent = rules.recent(book, progress).filter(([id]) => inBook(id) && lineOf(id));
+    const list = $('[data-recent]', progressEl);
+    list.replaceChildren(...recent.map(([id, at]) => el('li', null,
       el('a', { href: `#quest-${id}` }, small(book.quests[id].icon), book.quests[id].name),
       el('span', { class: 'played', text: played(at) }))));
     progressEl.hidden = false;
+    fitRecent();
+    new ResizeObserver(fitRecent).observe(list);
+  }
+  // The list shows the five newest quests and scrolls to the older ones. Names wrap, so the
+  // height comes from the rows themselves.
+  function fitRecent() {
+    const list = $('[data-recent]', progressEl);
+    const rows = list.children;
+    list.style.maxHeight = rows.length > ROWS ? `${rows[ROWS].offsetTop - rows[0].offsetTop}px` : '';
   }
 
   // ---------------------------------------------------------------- map

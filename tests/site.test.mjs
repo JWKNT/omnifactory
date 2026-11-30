@@ -125,6 +125,7 @@ test('the book rules give the game\'s states and show what the game shows', () =
   assert.deepEqual(rules.summary(smallBook, { ticks: 2400, done: some }), { total: 5, complete: 1, ticks: 2400 }, 'a junction is not a quest to count');
   const more = { 1: [1200, 1], 2: [3000, 1], 3: [2000, 1], 4: [3500, 1], 5: [1800, 1] };
   assert.deepEqual(rules.recent(smallBook, { ticks: 4000, done: more }, 3), [[2, 3000], [3, 2000], [5, 1800]], 'newest first; a junction is not listed');
+  assert.deepEqual(rules.recent(smallBook, { ticks: 4000, done: more }).map(([id]) => id), [2, 3, 5, 1], 'without a count, every completed quest');
 });
 
 test('a clock time becomes time played from the nearest sample after it', () => {
