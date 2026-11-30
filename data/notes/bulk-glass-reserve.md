@@ -1,0 +1,5 @@
+# Keep 256 glass in ME for boards and quartz
+
+The sand drawer held 1,691 sand while ME showed zero glass. Seven crafting CPUs were occupied at one check, including four Nether Star tip orders. Each order can request glass, but quartz electrolysis and machine construction also need it between orders. The installed Multi Smelter accepts sand from the magenta conduit under the eastern feed chest. Its glass output already returns to ME.
+
+Put a separate ME interface at (9,85,−5) above the existing item conduit at (9,84,−5). The powered glass cable at (9,83,−6) can extend up two blocks and connect to the new interface. Fit a south-facing level emitter on its lower extension. It measures stored glass and enables the upper conduit extraction port below 256. Configure the interface to hold sixteen sand after that cutoff is in place. The original chest below the same conduit continues to accept other furnace jobs. Start with the usual conduit extraction speed and check the glass stock on both sides of the threshold.

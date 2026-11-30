@@ -27,3 +27,5 @@ The Dark Steel pattern selected Void Crystals and its preview lacked fifteen. St
 The clathrate crafting CPU owns 24 Nether Quartz in the MV reactor. The adjoining extractor has its six buckets of molten ender, but a 250 mB sulfuric acid remainder is blocking admission. Return the acid to its established ME fluid type with a portable tank. The empty LV chemical reactor at (6,81,4) can melt the fifteen magma for Dark Steel while the clathrate order finishes.
 
 The fluid terminal accepted the 250 mB acid remainder from the clathrate reactor. The adjacent extractor emptied all six buckets of molten ender, the reactor consumed its 24 quartz, and the Resonant Clathrate order cleared from the crafting monitor.
+
+The MV reactor melted all fifteen magma blocks. The player fitted the block mold to the MV solidifier and carried all fifteen buckets of lava there in one tank. The caster consumed the first bucket and showed an obsidian cycle of 512 ticks at 64 EU/t. Eight obsidian were already in its output at the next check.

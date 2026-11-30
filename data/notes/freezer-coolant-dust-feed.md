@@ -17,3 +17,7 @@ At 155h01m the extra ME conduit was physically present in the overhead bundle. T
 At 155h33m the item export bus was in place at (8,82,0), facing north. ME reported it active with an empty filter, no Redstone Card and redstone mode Ignore. The next step is fitting the card and setting high signal before putting the Cryotheum Dust sample in the filter.
 
 At 160h37m the shop had six Nether Star Cores, 64 quartz and sixteen dust for each of three tip directions. The fourth direction was down to one Cryotheum Dust. There were 39 whole Blizz Rods and thousands of snowballs. The early coating order now draws on the Blizz mill as well as the other three elemental mills. A two-dust order supplied the west tip and the workshop accepted another Nether Star order. Bank solid dust for tips and Primal Mana alongside the freezer's liquid supply.
+
+The dedicated extractor at (8,82,-1) filled its 64,000 mB output while the east freezer held 500 mB. A full fluid drive prevented the network from admitting Cryotheum. The freezer refill now draws directly from the extractor into a portable tank and uses the hatch container slot. Count the extractor output when deciding how much more powder to melt.
+
+At 168h49m the first transfer filled the LV hatch to 16,000 mB. ME accepted eight dragon scales for four cold ingots. The sixth furnace was observed heating its first pair at 30,720 EU/t.

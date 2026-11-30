@@ -11,3 +11,5 @@ The HV laser finished its 500-tick cycle at 480 EU/t. Four CPU Wafers reached st
 The Blue Topaz Lens and its Power IC pattern are back in the HV laser. Four CPU wafers remained after restoring the laser.
 
 The HV wafer reactor returned the first Nano CPU Wafer. The next charge pairs that wafer with the stored phosphide in the EV reactor. The reactor held seventeen buckets of indium concentrate at this check.
+
+The player drained sixteen buckets of indium concentrate into a portable tank and the last bucket into a separate container. The EV reactor then returned a QBit CPU Wafer. The EV cutting saw had 6,940 mB water, enough for the 90 mB water recipe. Its cycle ran at 768 EU/t for 154 ticks and five QBit CPUs reached storage. Four can go into the next array.

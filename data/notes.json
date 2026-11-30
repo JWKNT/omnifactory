@@ -401,6 +401,14 @@
       "bytes": 4165
     },
     {
+      "name": "bulk-glass-reserve.md",
+      "first_ticks": 12147874,
+      "ticks": 12147874,
+      "sent_at": "2026-11-30T12:45:35-0500",
+      "versions": 1,
+      "bytes": 1028
+    },
+    {
       "name": "cable-acid-recovery.md",
       "first_ticks": 4487800,
       "ticks": 9514249,
@@ -1403,10 +1411,10 @@
     {
       "name": "freezer-coolant-dust-feed.md",
       "first_ticks": 11062188,
-      "ticks": 11565125,
-      "sent_at": "2026-11-30T04:39:51-0500",
-      "versions": 8,
-      "bytes": 4323
+      "ticks": 12155816,
+      "sent_at": "2026-11-30T12:52:12-0500",
+      "versions": 10,
+      "bytes": 4865
     },
     {
       "name": "freezer-mainframes.md",
@@ -1471,6 +1479,14 @@
       "sent_at": "2026-11-19T12:20:55-0500",
       "versions": 3,
       "bytes": 1221
+    },
+    {
+      "name": "fusion-board-fibers.md",
+      "first_ticks": 12144928,
+      "ticks": 12166203,
+      "sent_at": "2026-11-30T13:00:52-0500",
+      "versions": 3,
+      "bytes": 2448
     },
     {
       "name": "fusion-coil-electronics.md",
@@ -1571,10 +1587,10 @@
     {
       "name": "fusion-qbit-supply.md",
       "first_ticks": 12124504,
-      "ticks": 12142087,
-      "sent_at": "2026-11-30T12:40:46-0500",
-      "versions": 5,
-      "bytes": 1741
+      "ticks": 12154577,
+      "sent_at": "2026-11-30T12:51:10-0500",
+      "versions": 6,
+      "bytes": 2097
     },
     {
       "name": "fusion-quartz.md",
@@ -3155,10 +3171,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 12142087,
-      "sent_at": "2026-11-30T12:40:46-0500",
-      "versions": 1352,
-      "bytes": 12552
+      "ticks": 12156489,
+      "sent_at": "2026-11-30T12:52:46-0500",
+      "versions": 1355,
+      "bytes": 13131
     },
     {
       "name": "review-101h06m.md",
@@ -3803,10 +3819,10 @@
     {
       "name": "second-drive.md",
       "first_ticks": 4266705,
-      "ticks": 12140171,
-      "sent_at": "2026-11-30T12:39:10-0500",
-      "versions": 13,
-      "bytes": 6252
+      "ticks": 12166203,
+      "sent_at": "2026-11-30T13:00:52-0500",
+      "versions": 14,
+      "bytes": 6566
     },
     {
       "name": "second-hour.md",
@@ -4251,10 +4267,10 @@
     {
       "name": "superconductor-and-fusion-stock.md",
       "first_ticks": 8835847,
-      "ticks": 12140171,
-      "sent_at": "2026-11-30T12:39:10-0500",
-      "versions": 41,
-      "bytes": 24672
+      "ticks": 12150589,
+      "sent_at": "2026-11-30T12:47:51-0500",
+      "versions": 42,
+      "bytes": 25213
     },
     {
       "name": "superconductor-freezer-upgrade.md",
@@ -4467,10 +4483,10 @@
     {
       "name": "vibrant-alloy-reserve.md",
       "first_ticks": 11810806,
-      "ticks": 11841212,
-      "sent_at": "2026-11-30T08:29:56-0500",
-      "versions": 2,
-      "bytes": 1016
+      "ticks": 12166203,
+      "sent_at": "2026-11-30T13:00:52-0500",
+      "versions": 3,
+      "bytes": 1291
     },
     {
       "name": "vibrant-conduits.md",
