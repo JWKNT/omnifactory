@@ -31,3 +31,5 @@ The full steel-frame bill starts at 38. There are 29 separate frames for the tow
 The first two casing crafts used eight medium steel pipes, eight plates and two frames. All six Steel Pipe Casings were collected. The ladders are crafted. The walk to their installation point stopped at (32,80,−19), so the rig route now has a jetpack approach to the open floor north of the pier.
 
 Another eight frames brought the loose reserve to 36 after the first six pipe casings were made. The stock chest at (12,80,4) supplied eleven ladders, and the bottom four are mounted on the pier at (10,80 through 83,−28). Climbing into the space for the fifth ladder obscured the attachment face. The installation routine now approaches that wall from the air and checks the crosshair against the exposed face. The remaining seven placements still need verification.
+
+The west ladder now reaches the top of the pier. A block-by-block check found all eleven ladders at (10,80 through 90,−28). The next rig materials are the remaining pipe casings, gear box casings and controller.

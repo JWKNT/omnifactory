@@ -363,10 +363,10 @@
     {
       "name": "breeder-isotope-casting.md",
       "first_ticks": 12134610,
-      "ticks": 12184432,
-      "sent_at": "2026-11-30T13:16:03-0500",
-      "versions": 3,
-      "bytes": 2400
+      "ticks": 12210760,
+      "sent_at": "2026-11-30T13:37:59-0500",
+      "versions": 5,
+      "bytes": 3281
     },
     {
       "name": "breeder-power-outlet.md",
@@ -1563,10 +1563,10 @@
     {
       "name": "fusion-nitric-acid.md",
       "first_ticks": 12071360,
-      "ticks": 12140171,
-      "sent_at": "2026-11-30T12:39:10-0500",
-      "versions": 11,
-      "bytes": 5155
+      "ticks": 12210760,
+      "sent_at": "2026-11-30T13:37:59-0500",
+      "versions": 14,
+      "bytes": 6153
     },
     {
       "name": "fusion-polymer-ore-backup.md",
@@ -1587,10 +1587,10 @@
     {
       "name": "fusion-qbit-supply.md",
       "first_ticks": 12124504,
-      "ticks": 12188031,
-      "sent_at": "2026-11-30T13:19:03-0500",
-      "versions": 8,
-      "bytes": 3068
+      "ticks": 12213212,
+      "sent_at": "2026-11-30T13:40:08-0500",
+      "versions": 9,
+      "bytes": 3520
     },
     {
       "name": "fusion-quartz.md",
@@ -2643,10 +2643,10 @@
     {
       "name": "oil-rig.md",
       "first_ticks": 3099411,
-      "ticks": 12118861,
-      "sent_at": "2026-11-30T12:21:23-0500",
-      "versions": 14,
-      "bytes": 7036
+      "ticks": 12213212,
+      "sent_at": "2026-11-30T13:40:08-0500",
+      "versions": 15,
+      "bytes": 7251
     },
     {
       "name": "operator-145h55m.md",
@@ -3179,10 +3179,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 12191561,
-      "sent_at": "2026-11-30T13:21:59-0500",
-      "versions": 1359,
-      "bytes": 6036
+      "ticks": 12210760,
+      "sent_at": "2026-11-30T13:37:59-0500",
+      "versions": 1361,
+      "bytes": 6388
     },
     {
       "name": "review-101h06m.md",
@@ -3835,10 +3835,10 @@
     {
       "name": "second-drive.md",
       "first_ticks": 4266705,
-      "ticks": 12191561,
-      "sent_at": "2026-11-30T13:21:59-0500",
-      "versions": 16,
-      "bytes": 7597
+      "ticks": 12210760,
+      "sent_at": "2026-11-30T13:37:59-0500",
+      "versions": 17,
+      "bytes": 7687
     },
     {
       "name": "second-hour.md",
@@ -4193,6 +4193,14 @@
       "bytes": 2616
     },
     {
+      "name": "stabilized-neptunium-feed.md",
+      "first_ticks": 12210760,
+      "ticks": 12210760,
+      "sent_at": "2026-11-30T13:37:59-0500",
+      "versions": 1,
+      "bytes": 899
+    },
+    {
       "name": "starter-metal-dust-orders.md",
       "first_ticks": 7245995,
       "ticks": 7245995,
@@ -4499,10 +4507,10 @@
     {
       "name": "vibrant-alloy-reserve.md",
       "first_ticks": 11810806,
-      "ticks": 12166203,
-      "sent_at": "2026-11-30T13:00:52-0500",
-      "versions": 3,
-      "bytes": 1291
+      "ticks": 12201910,
+      "sent_at": "2026-11-30T13:30:37-0500",
+      "versions": 4,
+      "bytes": 1585
     },
     {
       "name": "vibrant-conduits.md",
