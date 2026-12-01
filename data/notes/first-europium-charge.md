@@ -13,3 +13,9 @@ At 185h02m the 576 mB pilot was still in ME. The workshop also held four cold Ne
 At 185h33m the workshop held eight solid Neodymium Ingots and four dust. The follow-on batch can stay solid until the first four Europium Plates are made.
 
 After the first Wetware Supercomputer has consumed the first four plates, use the eight reserved solid ingots in two more four-ingot charges for the injector set. The first reactor trial must have produced all four plates and the caster must have its ball mold back before this starts. Each charge needs a fresh measured 576 mB neodymium, at least 1,728 mB hydrogen, the fully charged 160-million-EU computer and the same verified 46,623,104 EU deliverable from the three converter capacitors. Bank the first four injector plates before starting the last four. Reuse the product pickup, ingot mold and MV compressor from the first batch. At 185h52m the ring was still under construction, so these two later charges have not run.
+
+At 187h57m the reactor admitted the first injector charge after the 160-million-EU refill and converter check. With 272 mB neodymium left in the inlet, the controller was drawing 24,576 EU/t and 288 mB Europium had already arrived in ME. The filtered eastern hatch held 8,000 mB hydrogen throughout this observation. The workshop checks the caster between other jobs while the batch runs.
+
+At 187h59m the injector batch finished. The west reagent hatch was empty, the reactor had stopped cleanly, and the fluid terminal showed all 576 mB Europium. The workshop installed the ingot mold in the western solidifier.
+
+All four injector ingots were cast and compressed. The saturated ME network held their four Europium Plates in the press interface at (10,84,4). Making item space released all four plates back to workshop stock at 188h17m. The next charge needs four more plates for the injector set.

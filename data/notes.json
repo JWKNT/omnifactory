@@ -235,10 +235,10 @@
     {
       "name": "basic-fusion-injectors.md",
       "first_ticks": 13363767,
-      "ticks": 13482562,
-      "sent_at": "2026-12-01T07:24:19-0500",
-      "versions": 8,
-      "bytes": 6166
+      "ticks": 13756278,
+      "sent_at": "2026-12-01T11:12:25-0500",
+      "versions": 19,
+      "bytes": 10941
     },
     {
       "name": "bastnasite-magnets.md",
@@ -825,6 +825,14 @@
       "bytes": 2313
     },
     {
+      "name": "draconic-fusion-bay.md",
+      "first_ticks": 13631209,
+      "ticks": 13741709,
+      "sent_at": "2026-12-01T11:00:16-0500",
+      "versions": 6,
+      "bytes": 2864
+    },
+    {
       "name": "draconium-furnace-and-freezer.md",
       "first_ticks": 8481994,
       "ticks": 12887663,
@@ -855,6 +863,14 @@
       "sent_at": "2026-11-25T06:45:10-0500",
       "versions": 6,
       "bytes": 4181
+    },
+    {
+      "name": "dragon-hunter-cargo.md",
+      "first_ticks": 13740434,
+      "ticks": 13740434,
+      "sent_at": "2026-12-01T10:59:12-0500",
+      "versions": 1,
+      "bytes": 1289
     },
     {
       "name": "drawer-network.md",
@@ -969,12 +985,36 @@
       "bytes": 2070
     },
     {
+      "name": "empowered-gears.md",
+      "first_ticks": 13720181,
+      "ticks": 13731550,
+      "sent_at": "2026-12-01T10:51:48-0500",
+      "versions": 4,
+      "bytes": 1537
+    },
+    {
+      "name": "empowerer-batch-hoppers.md",
+      "first_ticks": 13699362,
+      "ticks": 13756278,
+      "sent_at": "2026-12-01T11:12:25-0500",
+      "versions": 5,
+      "bytes": 3389
+    },
+    {
       "name": "empowerer-bay.md",
       "first_ticks": 13486985,
-      "ticks": 13488997,
-      "sent_at": "2026-12-01T07:29:41-0500",
-      "versions": 2,
-      "bytes": 1970
+      "ticks": 13717651,
+      "sent_at": "2026-12-01T10:40:13-0500",
+      "versions": 16,
+      "bytes": 10789
+    },
+    {
+      "name": "empowerer-return.md",
+      "first_ticks": 13604303,
+      "ticks": 13604303,
+      "sent_at": "2026-12-01T09:05:46-0500",
+      "versions": 1,
+      "bytes": 1336
     },
     {
       "name": "end-cake-and-draconium.md",
@@ -1299,18 +1339,18 @@
     {
       "name": "first-europium-charge.md",
       "first_ticks": 10728289,
-      "ticks": 13383737,
-      "sent_at": "2026-12-01T06:01:58-0500",
-      "versions": 4,
-      "bytes": 3794
+      "ticks": 13557064,
+      "sent_at": "2026-12-01T08:26:24-0500",
+      "versions": 7,
+      "bytes": 4693
     },
     {
       "name": "first-fusion-products.md",
       "first_ticks": 12324122,
-      "ticks": 13476807,
-      "sent_at": "2026-12-01T07:19:31-0500",
-      "versions": 6,
-      "bytes": 4945
+      "ticks": 13673805,
+      "sent_at": "2026-12-01T10:03:41-0500",
+      "versions": 12,
+      "bytes": 9591
     },
     {
       "name": "first-medium-cargo.md",
@@ -2579,10 +2619,10 @@
     {
       "name": "mk2-fusion-bill.md",
       "first_ticks": 13395589,
-      "ticks": 13465688,
-      "sent_at": "2026-12-01T07:10:15-0500",
-      "versions": 2,
-      "bytes": 3620
+      "ticks": 13582228,
+      "sent_at": "2026-12-01T08:47:22-0500",
+      "versions": 4,
+      "bytes": 5152
     },
     {
       "name": "motor-lubricant.md",
@@ -2983,6 +3023,22 @@
       "sent_at": "2026-12-01T00:55:19-0500",
       "versions": 7,
       "bytes": 4038
+    },
+    {
+      "name": "plasma-osmium-rotor.md",
+      "first_ticks": 13623366,
+      "ticks": 13741709,
+      "sent_at": "2026-12-01T11:00:16-0500",
+      "versions": 5,
+      "bytes": 2342
+    },
+    {
+      "name": "plasma-turbine-site.md",
+      "first_ticks": 13644972,
+      "ticks": 13745729,
+      "sent_at": "2026-12-01T11:03:37-0500",
+      "versions": 5,
+      "bytes": 3931
     },
     {
       "name": "plastic-board-stock.md",
@@ -3387,10 +3443,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 13490468,
-      "sent_at": "2026-12-01T07:30:54-0500",
-      "versions": 1566,
-      "bytes": 9552
+      "ticks": 13756278,
+      "sent_at": "2026-12-01T11:12:25-0500",
+      "versions": 1596,
+      "bytes": 15864
     },
     {
       "name": "review-101h06m.md",
@@ -3743,6 +3799,14 @@
       "sent_at": "2026-12-01T07:15:52-0500",
       "versions": 1,
       "bytes": 3575
+    },
+    {
+      "name": "review-189h07m.md",
+      "first_ticks": 13617434,
+      "ticks": 13620676,
+      "sent_at": "2026-12-01T09:19:24-0500",
+      "versions": 2,
+      "bytes": 4330
     },
     {
       "name": "review-29h49m.md",
@@ -4115,10 +4179,10 @@
     {
       "name": "second-drive.md",
       "first_ticks": 4266705,
-      "ticks": 12647825,
-      "sent_at": "2026-11-30T19:48:42-0500",
-      "versions": 20,
-      "bytes": 8435
+      "ticks": 13572603,
+      "sent_at": "2026-12-01T08:39:21-0500",
+      "versions": 24,
+      "bytes": 11319
     },
     {
       "name": "second-hour.md",
@@ -4479,6 +4543,14 @@
       "sent_at": "2026-11-23T12:23:02-0500",
       "versions": 6,
       "bytes": 2823
+    },
+    {
+      "name": "soul-binder-item-return.md",
+      "first_ticks": 13653901,
+      "ticks": 13663710,
+      "sent_at": "2026-12-01T09:55:16-0500",
+      "versions": 2,
+      "bytes": 1467
     },
     {
       "name": "sphalerite-gallium-orders.md",
@@ -5091,10 +5163,10 @@
     {
       "name": "workshop-lv-refeed.md",
       "first_ticks": 6134996,
-      "ticks": 6140729,
-      "sent_at": "2026-11-23T01:25:16-0500",
-      "versions": 2,
-      "bytes": 1559
+      "ticks": 13570374,
+      "sent_at": "2026-12-01T08:37:29-0500",
+      "versions": 3,
+      "bytes": 2306
     },
     {
       "name": "workshop-satchel.md",
@@ -5135,6 +5207,14 @@
       "sent_at": "2026-11-19T20:01:29-0500",
       "versions": 4,
       "bytes": 1909
+    },
+    {
+      "name": "wyvern-core-materials.md",
+      "first_ticks": 13667673,
+      "ticks": 13708228,
+      "sent_at": "2026-12-01T10:32:22-0500",
+      "versions": 7,
+      "bytes": 5087
     },
     {
       "name": "zpm-arm-converter.md",

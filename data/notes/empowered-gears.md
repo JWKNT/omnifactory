@@ -1,0 +1,11 @@
+# Empowered gears for the Eternal Catalyst
+
+Page 354 asks for one Empowered Enori Gear. It pays no item reward and joins the other five color gears and The Ultimate Material as prerequisites for page 355, Eternal Catalyst. JEI gives one gear recipe, 576 mB Molten Empowered Enori Crystal with a Gear Mold. A fluid extractor produces 1,296 mB from one Empowered Enori Crystal Block. A single block therefore gives two gears and 144 mB left over.
+
+At 190h31m the workshop had five empowered Enori blocks. Allocate one to the gear page. Four remain for the Basic Injectors. The west-returning MV extractor at (10,82,4) was empty. The gas caster at (13,82,5) had returned the Wyvern star blocks and was empty with its Ball Mold. The workshop had a spare Gear Mold. Use these machines, collect the actual gears, show the book one, bank the residue, and refit the Ball Mold. This also tests the process the other colors will use when there are enough empowered blocks.
+
+The extractor accepted one surplus block. The fluid terminal subsequently showed all 1,296 mB of molten Enori. At that check the solidifier still held the Ball Mold.
+
+The MV caster produced both gears. Page 354 completed and the book reached 505 of 644 chapter quests. The caster had 144 mB left after the second gear. Check the fluid terminal and mold before assigning the machine elsewhere.
+
+The portable tank recovered the last 144 mB into ME storage. The caster is empty of molten Enori and its tool slot again contains the Ball Mold. Both gears are in workshop stock.

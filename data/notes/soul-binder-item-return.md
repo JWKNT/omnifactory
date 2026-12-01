@@ -1,0 +1,7 @@
+# Soul Binder output through the blue item conduit
+
+The binder at (13,82,8) sits directly under an existing Item Conduit. The downward port is set to extract, but its redstone setting is NEVER. Its network is the same one that already sends Loot Fabricator products into the blue ME return at (6,83,8), west face. Checking the binder's top item handler showed an empty Soul Vial and a finished Ender Crystal both available to an external extractor. Ender IO's installed LegacyMachineWrapper allows extraction only from output slots.
+
+Use the existing connector to put the downward extraction face on BLUE before enabling always-active extraction. Leave the neighboring north connection and its pristine matter channel as they are. Watch the two binder output slots and ME stock on a real batch. The 32 Ender Crystals for eight injectors would otherwise require at least 32 separate collections, in addition to loading the vials. Liquid XP already reaches the binder by ME.
+
+At 189h46m the player configured downward item extraction at (13,83,8) to blue, with redstone ignored. The west ME insertion at (6,83,8) also read blue. The trial started with one Ender Crystal in binder output and four Ender Crystals in ME. A new reading showed both binder output slots empty and five Ender Crystals in ME. The blue return is commissioned. Empty vials can now leave the binder by the same connection. The test counted the crystal in ME; it did not separately count the vial.
