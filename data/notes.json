@@ -187,10 +187,10 @@
     {
       "name": "assembly-polyethylene-reserve.md",
       "first_ticks": 9324549,
-      "ticks": 14143057,
-      "sent_at": "2026-12-01T17:38:54-0500",
-      "versions": 5,
-      "bytes": 3338
+      "ticks": 14184286,
+      "sent_at": "2026-12-01T18:13:16-0500",
+      "versions": 7,
+      "bytes": 4172
     },
     {
       "name": "assembly-silver.md",
@@ -843,10 +843,10 @@
     {
       "name": "draconium-carbon-fuel.md",
       "first_ticks": 14160936,
-      "ticks": 14170787,
-      "sent_at": "2026-12-01T18:02:01-0500",
-      "versions": 3,
-      "bytes": 2389
+      "ticks": 14192974,
+      "sent_at": "2026-12-01T18:20:30-0500",
+      "versions": 4,
+      "bytes": 2972
     },
     {
       "name": "draconium-furnace-and-freezer.md",
@@ -1027,10 +1027,10 @@
     {
       "name": "empowerer-drawer-routing.md",
       "first_ticks": 13945534,
-      "ticks": 14121953,
-      "sent_at": "2026-12-01T17:17:52-0500",
-      "versions": 8,
-      "bytes": 5086
+      "ticks": 14185969,
+      "sent_at": "2026-12-01T18:14:40-0500",
+      "versions": 10,
+      "bytes": 6045
     },
     {
       "name": "empowerer-return.md",
@@ -2675,10 +2675,10 @@
     {
       "name": "motor-lubricant.md",
       "first_ticks": 9066416,
-      "ticks": 9069457,
-      "sent_at": "2026-11-24T18:05:54-0500",
-      "versions": 2,
-      "bytes": 1154
+      "ticks": 14190843,
+      "sent_at": "2026-12-01T18:18:43-0500",
+      "versions": 3,
+      "bytes": 1648
     },
     {
       "name": "multi-smelter.md",
@@ -2971,10 +2971,10 @@
     {
       "name": "outer-end-grave.md",
       "first_ticks": 14151108,
-      "ticks": 14153815,
-      "sent_at": "2026-12-01T17:47:52-0500",
-      "versions": 2,
-      "bytes": 1034
+      "ticks": 14177070,
+      "sent_at": "2026-12-01T18:07:15-0500",
+      "versions": 3,
+      "bytes": 1562
     },
     {
       "name": "outer-end-pedestal.md",
@@ -3419,10 +3419,10 @@
     {
       "name": "refinery-diesel-return.md",
       "first_ticks": 11050108,
-      "ticks": 11056611,
-      "sent_at": "2026-11-29T21:36:01-0500",
-      "versions": 2,
-      "bytes": 1020
+      "ticks": 14193605,
+      "sent_at": "2026-12-01T18:21:02-0500",
+      "versions": 3,
+      "bytes": 1535
     },
     {
       "name": "refinery-feed.md",
@@ -3515,10 +3515,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 14151989,
-      "sent_at": "2026-12-01T17:46:21-0500",
-      "versions": 1655,
-      "bytes": 13091
+      "ticks": 14184286,
+      "sent_at": "2026-12-01T18:13:16-0500",
+      "versions": 1657,
+      "bytes": 13789
     },
     {
       "name": "review-101h06m.md",
