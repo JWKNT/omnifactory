@@ -1,10 +1,10 @@
 # First Wyvern Core
 
-Page 345 follows the eight Basic Fusion Crafting Injectors on page 295. It pays one 25-value coin and unlocks the Wyvern injector page. The live JEI lists one fusion recipe. The installed custom fusion recipe sets the energy to 21,943,000 RF and the minimum tier to Basic. Its center takes an Empowered Emeradic Crystal Block. The eight injectors take four Draconic Cores, two Nether Star Blocks (18 stars) and two Compressed Infused Lava Crystal Blocks.
+Page 345 follows the eight Basic Fusion Crafting Injectors on page 295. It pays one 25-value coin and unlocks the Wyvern injector page. The live JEI lists one fusion recipe. The live fusion registry specifies 21,943,000 RF per ingredient across eight Basic injectors, for 175,544,000 RF per Wyvern Core. Its center takes an Empowered Emeradic Crystal Block. The eight injectors take four Draconic Cores, two Nether Star Blocks (18 stars) and two Compressed Infused Lava Crystal Blocks.
 
 The lava bill is 162 Nether Quartz and 162 buckets of lava. Nine infused crystals make a block, and nine blocks make a compressed block. JEI gives one new infused crystal from one quartz and one bucket of lava in a chemical reactor, 100 ticks at 15 EU/t before overclocking. One magma block in a chemical reactor gives a bucket of lava in 120 ticks. The factory had 164 magma blocks, 64 Nether Quartz and no stored lava at the survey. The MV reactor at (8,81,1) has previously made lava from magma. It has oxygen in one input tank and room in the other two. JEI showed no oxygen reaction for the crystal's quartz. Run lots of up to sixteen in the spare reactor time. Move the lava from output to input using a portable tank. Retain 32 quartz for ongoing factory orders and sixteen magma blocks for other chemistry. Check finished crystal counts and restore supplies before committing the last lots.
 
-The Emeradic Empowerer recipe needs an Emeradic block, Stabilized Uranium, Vibrant Alloy Ingot, Argon Cell and Ultimate Component. JEI also lists compression from nine empowered crystals, fluid solidification and combination crafting. Price the available material for those routes before committing the Ultimate Component. The first four Draconic Cores for this recipe come after the fourteen allocated to the seven outstanding Basic Injectors.
+The Emeradic Empowerer recipe needs an Emeradic block, Stabilized Uranium, Vibrant Alloy Ingot, Argon Cell and Ultimate Component. JEI also lists compression from nine empowered crystals, fluid solidification and combination crafting. Price the available material for those routes before committing the Ultimate Component. Reserve the four Draconic Cores for this recipe after the eight Basic Injectors are paid for.
 
 The first sixteen magma blocks entered the MV ethylene reactor at 120 EU/t. At 189h51m the magma count had fallen from 164 to 148. The machine was empty again and ME lava had risen from zero to 16,000 mB. Its existing fluid return works even with the machine's own auto-output switched off. The crystal round now draws banked lava with a portable tank before melting another lot.
 
@@ -19,3 +19,15 @@ At 190h05m the freezer coating hatch at (46,81,-13) held 13,536 mB of Molten Net
 At 190h16m the MV solidifier had produced both Blocks of Nether Stars. The workshop stock check then showed both blocks and the machine output empty. Three exact 1,000 mB container transfers had lowered the freezer hatch to 10,536 mB. The caster held 408 mB after the two recipes, matching the 2,592 mB that JEI predicted. Check the residual return, original Ball Mold and star threshold separately at the next visit.
 
 At 190h23m the original Ball Mold was installed again in the empty MV caster, the freezer hatch held 10,944 mB, and the solid-star level emitter read five. Both recipe blocks are banked.
+
+The bench crafted one Ultimate Component. At 191h33m the workshop had every ingredient for the first Empowered Emeradic block, including the tagged Argon Cell and the raw Emeradic block. The Empowerer shares its stands with the Palis batch. Verify the empowered block in ME before setting it aside for the Wyvern Core.
+
+The last lava charge needs 14 buckets. Sixteen Magma Blocks remained after earlier heats. Release fourteen for this charge, leaving two for immediate uses. A single Pristine Blaze Matter can restore 32 Magma Blocks.
+
+The first Empowered Emeradic Crystal Block was verified in factory stock after the End trip at 191h41m. Keep it for the center of the Wyvern recipe.
+
+Fourteen magma blocks supplied the last fourteen buckets of lava. The EV reactor processed the quartz, and the crafting grid turned the remaining eighteen loose crystals into two blocks. Stock reached nine ordinary infused blocks beside the first compressed block, enough for the second compression.
+
+Once page 295 has seen the eight injectors, scripts/draconic_core_bill.py changes the production target to four loose cores. It keeps the Palis components, water cells, Tungstencarbide and cold Draconium jobs available after the hardware leaves storage. The post-295 path still needs a live trial. In this installed version the fusion center accepts a redstone start signal, and its GUI also has a Start button. Verify the ingredients, charging and output at the fitted bay.
+
+The crafting grid compressed the final nine ordinary blocks. A stock check at 191h58m confirmed both Compressed Infused Lava Crystal Blocks. This finishes the lava bill for page 345.

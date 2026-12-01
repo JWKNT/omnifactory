@@ -1,0 +1,7 @@
+# Lapis south of the camp cave
+
+From the player's cave position (-203,22,209), a surface survey showed Lapis Ore at (-201,26,232), (-207,23,233), (-199,25,233) and (-198,24,233). Lazurite and Sodalite were also exposed on the near side. This was the first lapis vein located on the run. The first trip returned without ore. Trying to walk straight from deep underground to the lake also failed. For a second visit, take water at the factory first and use the camp spawn for the return to the surface quarry.
+
+The next two Palis blocks need eighteen gems. Ordinary Lapis Ore smelts into six gems at the existing electric furnace. Five pennies would also buy 32 ore. The old camp stock list showed two nickels, but the first trip did not recover either. The new gallery routine aims for a reserve of up to 48 ore from exposed faces. Check the actual delivery before relying on the vein.
+
+The second trip reached the cave landing at (-203,22,209). Four ordinary stone-host Lapis Ore came home. The exposed lower faces were reachable from near (-202,20,229) and (-200,18,234). Higher faces remained above a stone lip. The electric furnace took two ore and ME rose from fourteen gems to twenty-six. That funds both remaining Palis blocks and leaves eight gems plus two ore. The flooded quarry returned no obsidian on this trip. A later mining shift can open the passage at vein height to reach more faces.

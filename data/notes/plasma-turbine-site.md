@@ -15,3 +15,7 @@ The first milling lot reached 56 clean Scheelite Dust, enough for eight tungsten
 At 190h46m the native calcium order had delivered all 56 Scheelite Dust to the EV electrolyzer at (18,82,-9). Its first cycle showed 49 dust waiting, 64,000 mB hydrogen, 467 of 1,120 ticks elapsed and 1,920 EU/t. Each cycle gives one Tungsten Dust and two Calcium Dust. Recheck returned tungsten and hot-ingot cooling before counting finished metal.
 
 The first completed scheelite order returned all eight Tungsten Dust. The EV cell still held 64,000 mB hydrogen, its output tanks were clear, and ME held another 64,816 mB hydrogen. The next order can reuse this line. The turbine frame had four Blue Steel Rods, one Blue Steel Dust, 24 Magnalium Plates and no Blue Steel Plates. One mixer batch makes eight Blue Steel Dust from four Black Steel Dust, two Steel Dust, one Rose Gold Dust and one Brass Dust. The mixer interface had eight open slots. Request that complete batch so the furnace can prepare rods and plates while the tungsten line runs.
+
+Four Blue Steel Frames are finished. All twelve Magnalium casings can now use those frames and the 24 Magnalium Plates set aside for the turbine.
+
+At 192h07m the crafting terminal ran the Magnalium casing recipe four times. A separate stock check found all twelve inner casings. Ten go into the thirty outer casings, at six Tungstensteel Plates per inner casing. Two are spare. The controller fittings also need Tungstensteel, so the finished inner shells can wait in ME while tungsten production catches up.

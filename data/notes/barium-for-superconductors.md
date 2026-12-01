@@ -19,3 +19,5 @@ The MV mill and program-24 wrapper made the first twelve insulated LuV cables. O
 The south filter on the ore washer now whitelists the exact crushed galena and sphalerite metadata. Seven crushed galena entered. The next twelve insulated YBCO cables reached storage, bringing the count to 36 of 44. Eight more cables are needed.
 
 At 91h43m storage held all 44 insulated YBCO cables for the LuV bill. The last seven came through one native order. The washer whitelist let them through to ME.
+
+A later YBCO order tried to buy Barite Ore with two OmniNickels while both ME and the player had no coins. The workshop already had four Barite Ore and 24 tiny piles of Barite Dust. Nine tiny piles make one clean dust. JEI gives two Crushed Barite Ore per stone ore; the macerator turns each crushed ore into impure dust and the centrifuge returns clean dust and tiny piles. The direct smelt yields one dust per ore. Mill the remnants before buying another lot. Six clean dust electrolyze into one Barium Dust and one Sulfur Dust.
