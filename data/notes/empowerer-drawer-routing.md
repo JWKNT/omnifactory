@@ -19,3 +19,5 @@ The next installation routine now covers the fifth drawer. The surveyed south ce
 The planned backbone contains seventeen jungle trim blocks. JEI makes four from five jungle planks and four sticks. The controller recipe with an emerald block keeps the diamond reserve for power. All seventeen trim sites and the proposed controller site were clear at the survey. The construction routine waits for all five real drawer deliveries before placing the trim. It will check each placed block. A completed backbone still needs a test order through its controller.
 
 At 195h43m the west drawer had passed a Water Cell and the east drawer an Elite Component. Both retained their labels at zero. All four outer feeds have now passed an actual job. The Empowerer returned one Empowered Enori and then one Empowered Palis for the Draconic Core. The center drawer and the controller are the remaining construction.
+
+At 196h08m the center hopper was placed facing the Empowerer and the locked center drawer was fitted above it at (42,82,4). The next Palis batch will test the center feed. Only then will the player join the five drawers to their controller.
