@@ -27,3 +27,13 @@ Two loose 4k components have returned. Three 1k components remain for the third.
 Four completed Calculation Processors reached storage. JEI lists one recipe for the 64k component: three 16k components, one Calculation Processor, one Quartz Glass and four lapis. The storage tender now keeps the first 16k loose and provisions the remaining two after page 123 pays. Page 124 detects the loose 64k component without consuming it.
 
 At 142h39m, the three 4k components went into the first 16k fluid storage component. Page 123 paid one OmniNickel, the component remained in hand, and page 124 unlocked. Two further 16k components remain for the 64k.
+
+At 193h52m all 21 installed fluid cells had used every type slot they could accept. Three physical slots remained on the top drive. A water shuttle could not empty into ME even though the terminal listed 48,300 mB water. The water-cooled MV cutter at (6,80,1) held 38,496 of 64,000 mB, enough room for the shuttle's 8,000 mB.
+
+One housing, four Logic Processors, eight loose lapis and one AE Certus Crystal are available. The first replacement 1k component needs three more crystals; it buys five new fluid types. The gemstone flights have returned 373 Quartzite Ore. JEI gives four crushed ore per block in the mill with a 14% base chance of one Certus Quartz Dust; the HV machine supports by-products. A water autoclave turns a GT Certus Dust and 100 mB water into a GT gem, then a gem and 250 mB water into an AE crystal. A dust from grinding a Certus Plate also works, but there are only three plates. Use a measured 32-ore lot first, then continue from its actual drops. This supplies both storage-component lines without another Certus Ore purchase. Keep the existing gem-to-crystal card and add the dust-to-gem card when a blank is available.
+
+The north HV mill accepted the 32 Quartzite Ore at 193h56m. Before the lot finished, five Certus Quartz Dust had already reached storage. The dust-to-gem and gem-to-AE-crystal stages still need verification on this lot.
+
+At 194h12m the 32 Quartzite Ore lot had delivered seven dust. The water autoclave converted them to seven GregTech Certus gems, then the ME order returned seven AE crystals. Four crystals, four lapis and one Logic Processor went into the 1k fluid component. Its loose housing was also in stock.
+
+At 194h15m slot eight of the fourth ME Drive held the new 1k fluid cell. The factory counted 22 fluid cells, six open fluid types across them and two empty physical slots in that drive. The quartzite route completed both autoclave steps and the final installation.

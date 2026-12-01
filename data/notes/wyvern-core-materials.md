@@ -31,3 +31,5 @@ Fourteen magma blocks supplied the last fourteen buckets of lava. The EV reactor
 Once page 295 has seen the eight injectors, scripts/draconic_core_bill.py changes the production target to four loose cores. It keeps the Palis components, water cells, Tungstencarbide and cold Draconium jobs available after the hardware leaves storage. The post-295 path still needs a live trial. In this installed version the fusion center accepts a redstone start signal, and its GUI also has a Start button. Verify the ingredients, charging and output at the fitted bay.
 
 The crafting grid compressed the final nine ordinary blocks. A stock check at 191h58m confirmed both Compressed Infused Lava Crystal Blocks. This finishes the lava bill for page 345.
+
+At 194h54m the first Wyvern Core was collected from the fusion center and page 345 paid one OmniQuarter. All eight injectors reached 21,943,000 RF. They emptied and discharged when the finished core appeared. The star and lava bills are now consumed. Keep this core for the first Wyvern injector, page 329. The next tier can reuse the Basic injector recovered on each verified exchange.

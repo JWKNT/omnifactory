@@ -235,10 +235,10 @@
     {
       "name": "basic-fusion-injectors.md",
       "first_ticks": 13363767,
-      "ticks": 13906677,
-      "sent_at": "2026-12-01T13:17:45-0500",
-      "versions": 33,
-      "bytes": 18875
+      "ticks": 13922445,
+      "sent_at": "2026-12-01T13:30:53-0500",
+      "versions": 34,
+      "bytes": 19334
     },
     {
       "name": "bastnasite-magnets.md",
@@ -539,10 +539,10 @@
     {
       "name": "chemical-fluid-storage.md",
       "first_ticks": 2367016,
-      "ticks": 10271049,
-      "sent_at": "2026-11-25T10:47:14-0500",
-      "versions": 11,
-      "bytes": 6546
+      "ticks": 13988632,
+      "sent_at": "2026-12-01T14:26:02-0500",
+      "versions": 15,
+      "bytes": 8480
     },
     {
       "name": "chemistry-converter-inlets.md",
@@ -835,10 +835,10 @@
     {
       "name": "draconic-fusion-bay.md",
       "first_ticks": 13631209,
-      "ticks": 13868593,
-      "sent_at": "2026-12-01T12:46:00-0500",
-      "versions": 12,
-      "bytes": 6927
+      "ticks": 14020789,
+      "sent_at": "2026-12-01T14:52:50-0500",
+      "versions": 15,
+      "bytes": 8413
     },
     {
       "name": "draconium-furnace-and-freezer.md",
@@ -1015,6 +1015,14 @@
       "sent_at": "2026-12-01T10:40:13-0500",
       "versions": 16,
       "bytes": 10789
+    },
+    {
+      "name": "empowerer-drawer-routing.md",
+      "first_ticks": 13945534,
+      "ticks": 14044476,
+      "sent_at": "2026-12-01T15:12:35-0500",
+      "versions": 6,
+      "bytes": 4500
     },
     {
       "name": "empowerer-return.md",
@@ -1555,10 +1563,10 @@
     {
       "name": "freezer-coolant-dust-feed.md",
       "first_ticks": 11062188,
-      "ticks": 12944543,
-      "sent_at": "2026-11-30T23:55:58-0500",
-      "versions": 12,
-      "bytes": 5787
+      "ticks": 13938553,
+      "sent_at": "2026-12-01T13:44:18-0500",
+      "versions": 13,
+      "bytes": 6478
     },
     {
       "name": "freezer-mainframes.md",
@@ -1691,10 +1699,10 @@
     {
       "name": "fusion-elemental-matter.md",
       "first_ticks": 10598765,
-      "ticks": 12851908,
-      "sent_at": "2026-11-30T22:38:46-0500",
-      "versions": 11,
-      "bytes": 6603
+      "ticks": 14044476,
+      "sent_at": "2026-12-01T15:12:35-0500",
+      "versions": 15,
+      "bytes": 9029
     },
     {
       "name": "fusion-floor-inlets.md",
@@ -2331,10 +2339,10 @@
     {
       "name": "lava-crystal-reactor.md",
       "first_ticks": 13897306,
-      "ticks": 13897306,
-      "sent_at": "2026-12-01T13:09:56-0500",
-      "versions": 1,
-      "bytes": 1842
+      "ticks": 14038245,
+      "sent_at": "2026-12-01T15:07:23-0500",
+      "versions": 2,
+      "bytes": 2508
     },
     {
       "name": "lead-mine.md",
@@ -2755,10 +2763,10 @@
     {
       "name": "nether-lava-pump.md",
       "first_ticks": 13871851,
-      "ticks": 13897306,
-      "sent_at": "2026-12-01T13:09:56-0500",
-      "versions": 3,
-      "bytes": 3051
+      "ticks": 14057996,
+      "sent_at": "2026-12-01T15:23:50-0500",
+      "versions": 10,
+      "bytes": 6728
     },
     {
       "name": "network-furnace.md",
@@ -2947,10 +2955,10 @@
     {
       "name": "outer-end-pedestal.md",
       "first_ticks": 12010668,
-      "ticks": 13836152,
-      "sent_at": "2026-12-01T12:18:58-0500",
-      "versions": 13,
-      "bytes": 5148
+      "ticks": 14029163,
+      "sent_at": "2026-12-01T14:59:49-0500",
+      "versions": 15,
+      "bytes": 6083
     },
     {
       "name": "oxygen-electrolysis-bay.md",
@@ -3475,10 +3483,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 13916969,
-      "sent_at": "2026-12-01T13:26:19-0500",
-      "versions": 1620,
-      "bytes": 13672
+      "ticks": 14057996,
+      "sent_at": "2026-12-01T15:23:50-0500",
+      "versions": 1639,
+      "bytes": 13597
     },
     {
       "name": "review-101h06m.md",
@@ -3855,6 +3863,14 @@
       "sent_at": "2026-12-01T13:17:45-0500",
       "versions": 1,
       "bytes": 3200
+    },
+    {
+      "name": "review-195h09m.md",
+      "first_ticks": 14051775,
+      "ticks": 14051775,
+      "sent_at": "2026-12-01T15:18:39-0500",
+      "versions": 1,
+      "bytes": 3345
     },
     {
       "name": "review-29h49m.md",
@@ -5275,10 +5291,10 @@
     {
       "name": "wyvern-core-materials.md",
       "first_ticks": 13667673,
-      "ticks": 13822153,
-      "sent_at": "2026-12-01T12:07:18-0500",
-      "versions": 13,
-      "bytes": 6738
+      "ticks": 14033630,
+      "sent_at": "2026-12-01T15:03:32-0500",
+      "versions": 14,
+      "bytes": 7126
     },
     {
       "name": "zpm-arm-converter.md",
