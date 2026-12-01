@@ -187,10 +187,10 @@
     {
       "name": "assembly-polyethylene-reserve.md",
       "first_ticks": 9324549,
-      "ticks": 13860196,
-      "sent_at": "2026-12-01T12:39:01-0500",
-      "versions": 4,
-      "bytes": 2750
+      "ticks": 14143057,
+      "sent_at": "2026-12-01T17:38:54-0500",
+      "versions": 5,
+      "bytes": 3338
     },
     {
       "name": "assembly-silver.md",
@@ -835,18 +835,18 @@
     {
       "name": "draconic-fusion-bay.md",
       "first_ticks": 13631209,
-      "ticks": 14020789,
-      "sent_at": "2026-12-01T14:52:50-0500",
-      "versions": 15,
-      "bytes": 8413
+      "ticks": 14134735,
+      "sent_at": "2026-12-01T17:28:31-0500",
+      "versions": 16,
+      "bytes": 8893
     },
     {
       "name": "draconium-furnace-and-freezer.md",
       "first_ticks": 8481994,
-      "ticks": 13840241,
-      "sent_at": "2026-12-01T12:22:23-0500",
-      "versions": 37,
-      "bytes": 19055
+      "ticks": 14128045,
+      "sent_at": "2026-12-01T17:22:56-0500",
+      "versions": 38,
+      "bytes": 19533
     },
     {
       "name": "draconium-lens-autoclave.md",
@@ -1699,10 +1699,10 @@
     {
       "name": "fusion-elemental-matter.md",
       "first_ticks": 10598765,
-      "ticks": 14105254,
-      "sent_at": "2026-12-01T17:03:57-0500",
-      "versions": 17,
-      "bytes": 10090
+      "ticks": 14141319,
+      "sent_at": "2026-12-01T17:37:27-0500",
+      "versions": 18,
+      "bytes": 10516
     },
     {
       "name": "fusion-floor-inlets.md",
@@ -2963,10 +2963,10 @@
     {
       "name": "outer-end-pedestal.md",
       "first_ticks": 12010668,
-      "ticks": 14029163,
-      "sent_at": "2026-12-01T14:59:49-0500",
-      "versions": 15,
-      "bytes": 6083
+      "ticks": 14131415,
+      "sent_at": "2026-12-01T17:25:45-0500",
+      "versions": 16,
+      "bytes": 6625
     },
     {
       "name": "oxygen-electrolysis-bay.md",
@@ -3491,10 +3491,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 14119757,
-      "sent_at": "2026-12-01T17:16:02-0500",
-      "versions": 1650,
-      "bytes": 14739
+      "ticks": 14139401,
+      "sent_at": "2026-12-01T17:35:51-0500",
+      "versions": 1653,
+      "bytes": 12779
     },
     {
       "name": "review-101h06m.md",
@@ -5307,10 +5307,10 @@
     {
       "name": "wyvern-core-materials.md",
       "first_ticks": 13667673,
-      "ticks": 14119757,
-      "sent_at": "2026-12-01T17:16:02-0500",
-      "versions": 17,
-      "bytes": 8439
+      "ticks": 14145054,
+      "sent_at": "2026-12-01T17:40:34-0500",
+      "versions": 19,
+      "bytes": 9244
     },
     {
       "name": "zpm-arm-converter.md",
