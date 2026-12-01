@@ -23,3 +23,9 @@ At 170h47m ME held seven LuV energy hatches. The first eight Lumium Ingots of th
 At 171h00m storage held eight LuV energy hatches and sixteen loose casings. There were also eight more Lumium Ingots and 53 loose blend. The ring still needs eight hatches, twelve coils and 64 loose casings, plus one more casing for every new hull made from this stock.
 
 At 171h36m the workshop held 19 loose LuV casings, eight LuV energy hatches, sixteen fluid inlets and five outlets. That covers the ring’s inlet count. Ten more outlets are due, plus a replacement for each port installed on the oil rig. The fourth furnace had a Lumium heat running with a separate Vanadium-Gallium charge in its bus. The fifth had an empty bus, 1,500 mB Primal Mana and 12,565,536 EU. It can run a separate Lumium heat when the active alloy order is physically accounted for in the fourth.
+
+At 176h20m the workshop crafted the eleventh LuV energy hatch with the banked hull and a wrapped Vanadium-Gallium Cable. Stock now includes 23 loose casings, 26 ordinary coils, eighteen single wires and all 31 fluid ports. Five hatches and six coils remain, along with 57 loose casings.
+
+At 176h30m another hull and cable became the twelfth energy hatch. Four remain, in addition to six ordinary coils. There are 22 loose casings after making the hull.
+
+At 176h39m the workshop had built one more loose casing. Current holdings are 23 loose LuV casings, twelve LuV energy hatches, 26 coils, eighteen single wires and one Fusion Reactor Computer Mark 1. There are sixteen fluid inlets and fifteen outlets reserved for the ring.

@@ -33,3 +33,5 @@ At 161h34m the tip drawer and the whole-star recipe were both spending quartz. F
 The first native 64-quartz order started from zero glass and committed 256 sand. At 161h39m the EV electrolyzer held a full stack of glass, and 18 free quartz were available while other jobs drew from storage.
 
 The empty chemistry capacitor at 165h51m had stalled the EV electrolyzer alongside the emerald saw. After their shared converter received a charged cell, the workshop placed two 64-quartz orders. At 166h01m ME held 137 loose quartz while the tip export stayed online.
+
+At 175h21m all eight crafting CPUs were occupied. Four jobs showed active Nether Quartz while there was no loose crystal and 283 Glass remained. The shared EV electrolyzer also had tungsten and gypsum commitments. The basic electrolyzer at (4,81,6) was empty. When at least two jobs are simultaneously waiting on quartz and the workshop holds at least 128 glass, use the basic cell for a single stack alongside the EV pattern. JEI gives sixteen quartz per 64 glass over eighty seconds at 20 EU/t. The lower cell already has its item return. Check the second machine's actual charge and the waiting orders.

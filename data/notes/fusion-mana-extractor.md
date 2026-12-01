@@ -28,3 +28,17 @@ At 172h31m the molecular shelf at (10,82,9) accepted the Hellish Matter and gunp
 ## Workshop check at 172h42m
 
 Two more Draconium Ingots passed through the freezer and coating line. Workshop stock reached 23 loose LuV Machine Casings, 15 fluid outlets, 26 single superconductor wires and 21 ordinary coils.
+
+At 175h45m the workshop submitted a four-Mana-Dust order using two of each elemental powder and one stored Diamond Dust. Both casing furnaces had repeatedly run dry while the same Pyrotheum fed Nether Star Tips. When the two hatches together hold less than one bucket, give the next complete powder batch to the extractor. The flexible chamber can supply sulfur from Blaze simulations now that the gemstone flight has replenished fuel.
+
+At 176h54m the new elemental batches had reached the furnaces. Their mana hatches held 1,500, 2,000 and 1,250 mB from fourth to sixth, with 250 mB in ME. Both casing furnaces resumed Lumium. At 24 loose casings and twelve completed hatches, the other 56 casings and four hatch hulls need about 120 more buckets before crediting stock and work in progress.
+
+Add a second export to the west face of the existing LV extractor. A fluid level emitter on the south face of (5,83,-3) will request crafting below 4,000 mB of stored Primal Mana. Connect the export cable at (5,83,-2) independently from above via (5,84,-2). Use a crafting card in craft-only mode and a redstone card on high signal. Test both emitter states before setting the dust filter. The original surplus-dust feed and fluid return can continue working throughout construction. A second extractor or higher voltage does little while the existing machine is waiting for ingredients.
+
+At 177h03m the first Fluix cable was installed at (5,83,-3) beside the existing fluid return. The emitter bill had its redstone torch, Lapis Plate and Calculation Processor. The Stainless Steel Rod was still due. The two export-side cable positions remained clear.
+
+At 177h17m all three planned cables were installed. The new fluid level emitter recognized a real Primal Mana bucket and returned the sample to storage. In low-signal mode its measured output turned off at threshold zero and on above the stored amount. Its final reporting value is 4,000 mB. The export bus still needs its cards and dust filter before it can order a refill.
+
+The east-facing export bus is now mounted and active at (5,83,-2). Its filter is empty while the two upgrades are prepared. The ME preview for two Basic Cards identified two missing Printed Calculation Circuits. Three Certus Quartz Plates and the Calculation Press were available for the inscriber.
+
+At 177h34m the west export accepted both cards. The crafting setting reads YES, the redstone setting reads HIGH_SIGNAL and its filter is Mana Dust. Before setting the filter, the fourth and fifth hatches were empty and the sixth held 1,000 mB. With the old five-dust emitter still off, the new bus had a live Mana Dust job, dust in the extractor, and an active 40-tick melt. The hatches then held 500, 250 and 1,250 mB. This verifies automatic delivery through the new bus and return to the furnaces. The two emitter signal states had already been tested in the workshop. Use scripts/observe_mana_demand.py for a timed read-only sample.

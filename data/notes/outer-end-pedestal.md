@@ -15,3 +15,5 @@ The 170h32m sortie reached a sighting at (1173,48,−29) and returned safely. Th
 At 171h14m the pedestal delivered the player to (1118,56,41). The northwest survey found two safe landings and reached (1072,54,1) with twenty health and 77,888 jetpack RF. No ore was sighted or collected. The player returned to the factory with twenty health and the mounted locator still showed five uses. When the direct heading ends, the survey can now turn along a visible, unvisited landing before going home. It records the final backpack counts even on a trip with no targets.
 
 The 171h26m sortie revisited the earlier ore staircase. It found no ore there and came home with zero ore and zero dust. The route now checks earlier stair records before choosing a destination. A sighting is retired once the block has been broken, even if its drop was lost. Unworked sightings can still be approached again.
+
+The sortie ending near 177h01m collected one intact Draconium Ore at the sighting near (1231,39,117). The player reached the staircase at y=41 and returned to the workshop with a charged jetpack. The ore is additional to the eight from the earlier successful trip.

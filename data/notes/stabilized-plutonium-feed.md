@@ -37,3 +37,9 @@ At 173h39m the player took all 64 stabilized curium to page 665, claimed its Omn
 With curium paid, current materials price the remaining plutonium and americium at three LEU-233 game fuel items. The workshop made and ran the first. Price the next batch against finished pieces and whole 144 mB casts before committing uranium. The separator yields 4 tiny Pu-239, 4 tiny Pu-241, 32 tiny Pu-242 and 24 tiny Am-243 per item.
 
 At 174h00m storage held 48 stabilized plutonium, 40 stabilized americium and the full 64 curium. The HV centrifuge processed the depleted LEU-233 and the caster returned both plutonium and americium to storage. The next reactor charge can run while the caster handles the previous one.
+
+At 174h41m the caster finished the 64th stabilized plutonium. The player held all 64, claimed the OmniQuarter on page 663, and banked the stack. There were 52 stabilized americium. The last LEU-233 charge finished and the depleted fuel was recovered for separation.
+
+The [Einsteinium route comparison](einsteinium-route.md) explains why the first 64 plutonium stay banked. The two medium-projector missions would use all 64, and the Mote of Omnium also needs a stabilized plutonium.
+
+At 174h47m the last twelve stabilized americium brought the stack to 64. Page 664 paid its OmniQuarter, and all 64 went back into storage. Pages 663 through 665 are now complete.

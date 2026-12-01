@@ -37,3 +37,7 @@ At 169h18m the new ME Drive at (11,85,10) took its first cell. Four Electrical S
 A 1k fluid cell is fitted in the second bay beside the 16k. Eight bays remain available.
 
 The fourth drive now has three working cells. A second 1k cell occupies slot three, leaving seven empty bays. Across the four drives there were fifteen free fluid types after installation.
+
+The ME Controller east of the fourth drive occupies (12,85,10). A jetpack approach to the old east pad landed on its top at Y86. Access the fourth drive from its exposed top at (11,86,10). The drive still had seven empty bays and fluid storage had room for eight new fluid types at this inspection. Verify installation before counting the next cell.
+
+At 175h38m the fourth drive gained a 1k fluid cell in slot four. It now holds one 16k and three 1k cells, with six bays free. The grid reported room for twelve more fluid types immediately after insertion.

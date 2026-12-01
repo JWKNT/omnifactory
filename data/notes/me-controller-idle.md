@@ -15,3 +15,5 @@ The player collected two finished Fluix Plates and crafted the spare Energy Acce
 At 173h48m the Growth Chamber returned the first Pure Fluix Crystal. The player made two more Fluix Seeds. The filter and sample pattern can now be checked against real stock.
 
 At 174h02m the player encoded a Fluix Seed and Pure Fluix Crystal in a processing pattern and installed it in the growth chamber interface at (9,81,10). One pure crystal and two seeds remained available. The controller needs four pure crystals. The growth routine can order as many crystals as the current seed stock covers.
+
+At 174h28m four Pure Fluix Crystals, four Dark Steel Plates and the Energy Acceptor became the ME Controller. The player claimed page 816 on screen and placed the controller against the fourth ME Drive at (12,85,10). The active grid changed from 558 nodes at 1,321.046875 AE/t idle to 559 nodes at 1,324.046875 AE/t. This installation added 3 AE/t to the measured idle draw.
