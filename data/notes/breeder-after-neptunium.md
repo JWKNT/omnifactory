@@ -39,3 +39,7 @@ The ten-tick Redstone Timer at (48,80,-12) restarted the charge. The first three
 At 167h12m the breeder finished LECm-245. The player removed the timer, collected the depleted charge, and loaded it into the HV ore centrifuge at tick 12038698. All four products returned. The machine produced forty tiny Bk-247, eight tiny Bk-248, four tiny Cf-249 and twelve tiny Cf-252. ME now has seven full Bk-247 plus 41 tiny, and one full Bk-248 plus 31 tiny. Combine nine tiny Bk-247 into the eighth full clump for LEB-248. This next charge advances page 678, which pays a dollar and unlocks the stabilized-element quest for Omnium.
 
 Nine tiny Bk-247 made the eighth full clump. The eight-cell reactor burned LEB-248 at 12,600 RF/t and the player recovered the spent charge. At 167h16m the Berkelium Fission page paid one OmniDollar and unlocked the stabilized berkelium page.
+
+At 180h00m the eight-cell breeder was empty. The workshop was one tiny Np-237 short of a LEN-236, but already held 23 tiny Pu-239 and 128 tiny Pu-242. That covers one of the previously tested LEP-239 items. Its earlier run delivered 9,800 RF/t at zero heat. The casing-power tender can now choose that in-game fuel when the thorium and neptunium batches are unavailable. The stabilized items for the solar and Omnium recipes are held separately.
+
+At 180h08m the casing-power tender had assembled and burned its first fallback LEP-239. The eight-cell reactor read 9,800 RF/t at zero heat. The player recovered the spent item and sent it through the centrifuge. The workshop then assembled another LEP-239.

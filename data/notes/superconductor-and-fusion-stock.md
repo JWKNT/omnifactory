@@ -101,3 +101,7 @@ The controller itself consumes 32 single Superconductor Wires, four Ultimate-tie
 At 170h23m the north Assembly Line finished the Fusion Reactor Computer Mark 1. All seven buses were loaded, including four Crystal Processor Arrays for the ultimate-circuit input. The controller reported 120,000 EU/t for 358 ticks. The output bus held the finished computer, then installed ME storage showed one and the bus was empty. The solder hatch fell from 3,120 to 240 mB. Page 287 still needs twelve ordinary coils, 62 LuV casings and eleven LuV energy hatches. Its fluid-port requirement is already funded. The selected physical ring layout needs seven more inlets and fourteen more outlets.
 
 The four Draconium Dust from the roof reactor went through the sixth furnace, the east freezer and wire coating. Storage rose from 18 single superconducting wires to 26. The winding order spent sixteen and returned the 21st ordinary coil, leaving ten single wires. Eleven ordinary coils remain for the ring.
+
+At 179h40m a funded winding order used sixteen of the 24 coated wires. The workshop now has 29 Superconducting Coil Blocks and eight singles, the full reserved allowance for the Wetware Supercomputer. Three ring coils still need 48 more coated wires.
+
+At 179h47m eight scales went into the sixth furnace. The controller showed two Hot Draconium Ingots as the output of the first heat, running at 30,720 EU/t for 326 ticks. The second charge had its remaining 8,000 mB Nitro-Diesel. The freezer had more than the 8,000 mB of Cryotheum needed for all four ingots.

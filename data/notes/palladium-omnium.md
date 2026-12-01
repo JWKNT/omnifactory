@@ -1,0 +1,11 @@
+# Palladium for the Mote of Omnium
+
+Page 647 asks to see 64 Palladium Ingots, pays one OmniQuarter and leads to the Mote of Omnium. At 182h03m the workshop held 27 intact Palladium Ore and four clean dust. The reactor casing furnaces still have a separate order for Lumium. Run palladium on the north Kanthal furnace when it is free, in sixteen-ingot lots.
+
+In this instance the HV mill returns two crushed ore per intact ore. Milling the crushed material yields one impure pile each. Both milling steps can also return clean palladium at a listed 14% base chance. The centrifuge returns one clean dust and three tiny piles per impure pile. Nine tiny piles make one dust. Twenty-four ore guarantee 64 dust through those three steps even without a bonus. Begin with that lot and count the bonuses before milling the three remaining ore. One blast furnace operation consumes one clean dust at a base 120 EU/t for 600 ticks. The ingot needs no freezer. The mill and centrifuge already return their output to storage and all their current pattern slots are occupied.
+
+The north HV mill accepted all 24 ore. The finished batch returned all 48 crushed ore and eight bonus dust. Twelve clean dust are available for the first heat. The north blast input has magnesium staged for titanium, with the titanium fluid hatch empty. The spare input slot can take palladium under the same conditions used for the successful sterling heat.
+
+The first twelve dust went to the north furnace alongside the staged magnesium. It produced a Palladium Ingot every 215 ticks at 480 EU/t. All twelve reached workshop stock through the existing output return. The starter HV mill processed all 48 crushed ore at 192 EU/t for 50 ticks each. It returned 48 impure piles and another thirteen clean dust. With automatic ingot return confirmed, top up the blast bus to the unpaid part of 64 whenever its queue falls below four and no other heat is running.
+
+At 182h51m page 647 paid one OmniQuarter. The HV centrifuge had taken all 48 impure piles, and the final north furnace load was 39 clean dust. The furnace paused briefly for power at 60 ingots, then finished the stack. All 64 Palladium Ingots were verified back in ME after the claim.

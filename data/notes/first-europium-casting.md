@@ -1,0 +1,7 @@
+# Casting the four-ingot Europium pilot
+
+Page 325 pays an OmniNickel for one Europium Ingot. It opens the Basic Fusion Injectors and LuV power storage quests. The ring recipe consumes 16 mB neodymium and 48 mB hydrogen for 16 mB Europium per operation. The first four ingots need 36 operations. The exact 576 mB neodymium is in ME, and the east ring hatch already has the 2,000 mB hydrogen supply. Check the formed machine and the converter under load before introducing neodymium.
+
+JEI can recover ingots from a block or nuggets, blast Europium Dust, or cast 144 mB of molten Europium in an ingot mold. The fusion output is already molten. An LV solidifier can cast it at 8 EU/t for 20 ticks per ingot. The isotope solidifier at (5,83,−4) currently has an empty fluid tank and a reusable ball mold. The PVC, polyethylene and epoxy casters all have polymer in their tanks, so leave those alone. Prepare one reusable ingot mold now. Its sole crafting recipe takes a blank shape and a hammer. A hammer, file and four Steel Plates form the blank. The workshop had four plates, a hammer and the Wrought Iron File in the field satchel.
+
+Once the liquid is recovered, use the isotope caster between isotope jobs and return its ball mold afterward. Present the first ingot on page 325 before pressing the four ingots into four plates. The compressor returns one plate per ingot. The hand-hammer recipe would consume two per plate.

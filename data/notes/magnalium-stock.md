@@ -11,3 +11,7 @@ The Luminessence reactor also uses Aluminium Dust. It had 64 buckets of phosphor
 The first bauxite purchase actually returned 32 ore for two nickels. The MV alloy interface at (10,83,5) now has the Magnalium recipe. The Magnesium Ingots are still reserved until page 624 pays.
 
 At 177h39m two paid orders had returned six and twelve Magnalium Ingots, for eighteen in storage. The clay electrolyzer also accepted an order for 24 Sodium Dust with aluminium as a co-product. Leave the eight Aluminium Dust reserve in place for light and indium.
+
+At 177h54m the materials had changed. There were 30 Magnalium, 43 Aluminium Ingots, 54 Magnesium Ingots and no free Aluminium Dust. The aluminium stack quest had already paid. JEI's all-ingot alloy recipe uses two aluminium and one magnesium for three Magnalium. A 12-cycle charge takes 24 aluminium and twelve magnesium for 36 Magnalium. That crosses the 64-ingot target, leaves nineteen aluminium ingots and preserves all eight Magnesium Dust. The MV alloy smelter was idle and its automatic item output was enabled. Use the ingots before buying more bauxite for this page.
+
+The 12-cycle all-ingot charge completed. Storage reached 66 Magnalium Ingots. The player took 64 to page 601, clicked Claim and received an OmniQuarter. The stack went back to ME.

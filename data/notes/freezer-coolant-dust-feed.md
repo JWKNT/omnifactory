@@ -21,3 +21,7 @@ At 160h37m the shop had six Nether Star Cores, 64 quartz and sixteen dust for ea
 The dedicated extractor at (8,82,-1) filled its 64,000 mB output while the east freezer held 500 mB. A full fluid drive prevented the network from admitting Cryotheum. The freezer refill now draws directly from the extractor into a portable tank and uses the hatch container slot. Count the extractor output when deciding how much more powder to melt.
 
 At 168h49m the first transfer filled the LV hatch to 16,000 mB. ME accepted eight dragon scales for four cold ingots. The sixth furnace was observed heating its first pair at 30,720 EU/t.
+
+At 179h43m the east freezer held only 500 mB and the extractor output was empty. Nine dragon scales and 16,000 mB Nitro-Diesel already covered two furnace batches. The workshop had 233 Blizz Rods, 3,130 snowballs, 1,080 redstone and one Cryotheum Dust. One rod makes four powder in the macerator or two by hand. Two powder, one snowball and one redstone make two dust. Each dust melts to 250 mB. Neither powder nor dust has a quest reward. A 20-rod order can make 80 dust, covering 16 buckets of coolant plus the 16-dust reserve for star tips. Start the order during furnace rounds even when the sixth furnace is already processing a different heat.
+
+At 179h46m the freezer hatch contained 13,000 mB, up from 500. The extractor was still working through eleven Cryotheum Dust, with fifteen more dust in stock. Blizz Rod stock had fallen from 233 to 214. This covers both pairs of ingots from the nine accumulated scales.

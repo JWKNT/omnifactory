@@ -1,0 +1,9 @@
+# Charging the equipped jetpack in the workshop
+
+A roof trip failed at 179h20m when the jetpack ran low. The usual MV converter had no Basic capacitor to lend. Two ground-level LV converters still had over nine million RF apiece. The flight routine now checks the actual slots before borrowing a Basic cell and returns it to the same converter.
+
+For routine charging, build the Ender IO Wireless Charger on the live Vibrant cable at (7,83,4). The space directly above it is clear. This instance sets the block's radius to 16, which covers the workshop terminal, chemistry roof and main simulation gallery. JEI lists seven Electrical Steel Ingots, one Basic RF Capacitor and one Ender Resonator. The first two were on hand. The existing splicer can make four resonators from one Enderman Head, two Soularium, one Vibrant Alloy and two Naquadah-doped Wafers. The workshop held 50 of those wafers. Ordinary silicon produces one resonator per charge and glowstone-doped silicon produces two. Eight finished Sentient Ender are already reserved for wetware. Larger charging antennas take a chassis, dishes and a higher capacitor tier. Start with the workshop block and check for increasing RF on the equipped jetpack.
+
+At 179h27m the splicer output held four Ender Resonators from the Naquadah wafer recipe. The player borrowed and returned a Basic capacitor at the HV converter at (9,82,2), raising the jetpack from 2,288 to 47,488 RF. At 179h30m the proposed Wireless Charger site was still air. Its installation and equipped charging test remain open.
+
+At 179h33m the Wireless Charger was installed at (7,84,4). The equipped jetpack rose from 35,766 to 37,778 RF in 20 ticks beside the block. It continued to 41,404 RF while the player worked. Three Ender Resonators remain from the splicer batch. The flight routine uses the fixed charger within workshop range and retains the capacitor fallback for remote work.
