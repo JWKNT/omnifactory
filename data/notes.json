@@ -1019,10 +1019,10 @@
     {
       "name": "empowerer-drawer-routing.md",
       "first_ticks": 13945534,
-      "ticks": 14044476,
-      "sent_at": "2026-12-01T15:12:35-0500",
-      "versions": 6,
-      "bytes": 4500
+      "ticks": 14092594,
+      "sent_at": "2026-12-01T16:53:24-0500",
+      "versions": 7,
+      "bytes": 4844
     },
     {
       "name": "empowerer-return.md",
@@ -1699,10 +1699,10 @@
     {
       "name": "fusion-elemental-matter.md",
       "first_ticks": 10598765,
-      "ticks": 14044476,
-      "sent_at": "2026-12-01T15:12:35-0500",
-      "versions": 15,
-      "bytes": 9029
+      "ticks": 14095691,
+      "sent_at": "2026-12-01T16:55:59-0500",
+      "versions": 16,
+      "bytes": 9587
     },
     {
       "name": "fusion-floor-inlets.md",
@@ -2167,6 +2167,14 @@
       "sent_at": "2026-11-24T20:54:53-0500",
       "versions": 20,
       "bytes": 9681
+    },
+    {
+      "name": "injector-production-targets.md",
+      "first_ticks": 14098636,
+      "ticks": 14098636,
+      "sent_at": "2026-12-01T16:58:26-0500",
+      "versions": 1,
+      "bytes": 1599
     },
     {
       "name": "inscriber.md",
@@ -2763,10 +2771,10 @@
     {
       "name": "nether-lava-pump.md",
       "first_ticks": 13871851,
-      "ticks": 14071877,
-      "sent_at": "2026-12-01T16:36:08-0500",
-      "versions": 13,
-      "bytes": 8771
+      "ticks": 14092594,
+      "sent_at": "2026-12-01T16:53:24-0500",
+      "versions": 14,
+      "bytes": 9006
     },
     {
       "name": "network-furnace.md",
@@ -3483,10 +3491,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 14071877,
-      "sent_at": "2026-12-01T16:36:08-0500",
-      "versions": 1642,
-      "bytes": 14131
+      "ticks": 14099637,
+      "sent_at": "2026-12-01T16:59:16-0500",
+      "versions": 1647,
+      "bytes": 14906
     },
     {
       "name": "review-101h06m.md",
@@ -4619,10 +4627,10 @@
     {
       "name": "soul-binder-processing.md",
       "first_ticks": 13863245,
-      "ticks": 13897306,
-      "sent_at": "2026-12-01T13:09:56-0500",
-      "versions": 5,
-      "bytes": 3193
+      "ticks": 14087290,
+      "sent_at": "2026-12-01T16:48:59-0500",
+      "versions": 6,
+      "bytes": 4027
     },
     {
       "name": "spare-encoded-patterns.md",
@@ -5299,10 +5307,10 @@
     {
       "name": "wyvern-core-materials.md",
       "first_ticks": 13667673,
-      "ticks": 14033630,
-      "sent_at": "2026-12-01T15:03:32-0500",
-      "versions": 14,
-      "bytes": 7126
+      "ticks": 14092594,
+      "sent_at": "2026-12-01T16:53:24-0500",
+      "versions": 15,
+      "bytes": 7482
     },
     {
       "name": "zpm-arm-converter.md",

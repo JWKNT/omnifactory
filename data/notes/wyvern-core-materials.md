@@ -33,3 +33,5 @@ Once page 295 has seen the eight injectors, scripts/draconic_core_bill.py change
 The crafting grid compressed the final nine ordinary blocks. A stock check at 191h58m confirmed both Compressed Infused Lava Crystal Blocks. This finishes the lava bill for page 345.
 
 At 194h54m the first Wyvern Core was collected from the fusion center and page 345 paid one OmniQuarter. All eight injectors reached 21,943,000 RF. They emptied and discharged when the finished core appeared. The star and lava bills are now consumed. Keep this core for the first Wyvern injector, page 329. The next tier can reuse the Basic injector recovered on each verified exchange.
+
+At 195h43m the molecular assembler delivered the first of four loose Draconic Cores for page 329. The spare Basic Injector has all four Ender Crystals, four Europium Plates, its Fusion Machine Casing and the Empowered Enori. Thirteen Tungstencarbide Ingots and eight hot Draconium remain. Storage has no cold Draconium. The freezer has 750 mB of coolant.
