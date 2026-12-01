@@ -2763,10 +2763,10 @@
     {
       "name": "nether-lava-pump.md",
       "first_ticks": 13871851,
-      "ticks": 14057996,
-      "sent_at": "2026-12-01T15:23:50-0500",
-      "versions": 10,
-      "bytes": 6728
+      "ticks": 14071877,
+      "sent_at": "2026-12-01T16:36:08-0500",
+      "versions": 13,
+      "bytes": 8771
     },
     {
       "name": "network-furnace.md",
@@ -3483,10 +3483,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 14057996,
-      "sent_at": "2026-12-01T15:23:50-0500",
-      "versions": 1639,
-      "bytes": 13597
+      "ticks": 14071877,
+      "sent_at": "2026-12-01T16:36:08-0500",
+      "versions": 1642,
+      "bytes": 14131
     },
     {
       "name": "review-101h06m.md",
@@ -4623,6 +4623,14 @@
       "sent_at": "2026-12-01T13:09:56-0500",
       "versions": 5,
       "bytes": 3193
+    },
+    {
+      "name": "spare-encoded-patterns.md",
+      "first_ticks": 14071877,
+      "ticks": 14071877,
+      "sent_at": "2026-12-01T16:36:08-0500",
+      "versions": 1,
+      "bytes": 734
     },
     {
       "name": "sphalerite-gallium-orders.md",
