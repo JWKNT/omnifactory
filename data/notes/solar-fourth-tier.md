@@ -1,0 +1,11 @@
+# Solar IV and the second photovoltaic cell
+
+Keep the first Solar III loose for the pair that upgrades to two Solar IV. The pilot on the roof continues to generate. The next pair of panels needs one Photovoltaic Cell II between them, four Microversium Ingots, one End Steel Block and one Endergy conduit. The conduit is already in storage. ME knows both metal ingots. The End Steel Block takes nine ingots. Save the existing Sunnarium and Lumium conduit for the following upgrade.
+
+Cell II has one recipe yielding six. Each batch uses three Cell I, three Battery Alloy Plates and three Photovoltaic Plates. The workshop has exactly three Battery Alloy Ingots and an idle MV compressor. Compress them one for one. The hammer would cost six ingots. The three photovoltaic plates take six Photovoltaic Composite and three Electrical Steel Plates in an alloy smelter. Two grid crafts supply the composite from two each of coal, lapis and silicon dust. All three materials for the Cell II grid have no direct quest reward. Reserve the electrical steel for the first Solar III and finish the next pair of Solar III before consuming its Cell I. Keep the silver committed to the remaining reactor casings.
+
+At 184h the crafting network had four blank patterns and eight free slots on the molecular interface at (11,83,9). Mirrors and Solar I through III still lacked patterns. Install them while the furnaces run. The 63 casings leave seventeen to fabricate. Once the book has counted all eighty, the placed casings cease to be part of the silver reserve. The panel line can then use that silver for the second pair.
+
+At 184h06m the pattern for mirrors was installed in the interface at (11,83,9) and showed as craftable in ME. The first electrical steel gear was collected from the extruder. Three ingots remained toward the four needed for the second gear. The first two Solar II, two electrical steel plates, one conductive iron block and one Vibrant conduit are available for the first Solar III.
+
+At 184h18m the second Electrical Steel Gear came out of the HV extruder. The terminal combined both gears with the two Solar II, one Cell I, two electrical steel plates, one Conductive Iron Block and one Vibrant conduit. The finished Solar III was verified in workshop stock. Keep this panel for Solar IV. The original rooftop pilot remains in place.

@@ -1,0 +1,11 @@
+# EV chemistry converter power
+
+The EV converter at (19,82,−8) powers the cobaltite electrolyzer, the pearl line and the wafer saw. It faces north into the fourfold aluminium cable. At 184h12m another cobaltite batch was losing progress with only 1,285 EU in the converter. All four basic cells at the Assembly Line donor were full. The recurring two-cell exchange has worked, but it takes player time and the chemistry load can exhaust the delivery between visits.
+
+The existing RF feed enters from the roof. The conduit bundle immediately east of the converter at (20,82,−8) already carries other services. It has no RF layer. The Vibrant conduit directly above that bundle at (20,83,−8) is on the same network as the fourth furnace. Add one Vibrant layer to the east bundle and verify its west connection to the converter. Two conduits remain from the four-output batch after fitting the fourth furnace roof. Keep one for Solar III. This change adds a second input using existing blocks and keeps the aisle open. Observe an electrolysis batch under load before changing the capacitor exchange policy.
+
+At 184h34m the player installed the Vibrant conduit in the east bundle. A network traversal joined it to the roof feed. The conduit reported a west external connection and the roof conduit a down connection. Both touch the converter. The machine still held only 1,165 EU during the first observation. Two loaded electrolyzers were paused, one with fifteen pearl dust and one with fifteen clean cobaltite.
+
+The cobaltite operation reports 77 ticks at 960 EU/t, or 73,920 EU. The previous governor required at least 1,785,856 EU even for this short reaction because it was written for tungstate. Use 139,456 EU to release a cobaltite batch when the furnaces are ready, or 278,912 EU for independent operation. That allows the entire reaction and keeps 65,536 EU of converter headroom. Keep the existing tungstate and scheelite thresholds and the charged-cell exchange. Verify the next arsenic output under the new setting.
+
+At 184h44m the chemistry converter had reached 5,695,954 EU. The shared EV electrolyzer was enabled, its held-reaction ticket was clear, and storage had risen from 28 to 34 Arsenic Dust. This confirms renewed cobaltite production with both RF inputs present and the revised governor active.

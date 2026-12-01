@@ -1,0 +1,9 @@
+# Keeping the diamond saw in lubricant
+
+At 184h41m the EV saw held 10 mB lubricant, with nine flawless diamonds and fifteen exquisite in stock. It takes 22 mB per cut. The activity log recorded ten withdrawals of 10 mB from this saw in one hour. The cutter's working lubricant export returns the liquid from ME. Banking the residue and then trying to add distilled water sent the same 10 mB back to the cutter before it could take the water.
+
+The workshop mixer had two empty input tanks and an empty outlet. ME held 44 buckets of oil, 7,480 mB of distilled water and no lubricant. The mixer can combine 750 mB of oil, creosote or seed oil with redstone, talc or soapstone for 750 mB lubricant. No seed oil or creosote was in storage. Three measured oil buckets plus four additives make exactly 3,000 mB. The two input tanks are then clear for the rocket propellant and drilling fluid. Keep a sixteen-redstone reserve. The saw can make 136 cuts from that batch. Keep eight exquisite diamonds for lattice. If the mixer is occupied and there is already a bucket of replacement coolant, hold the saw's residue in a portable tank until the replacement is physically in the cutter. Its export can then resume after the backup coolant runs out.
+
+The player delivered exactly three buckets of oil to the empty mixer and loaded four redstone. The mixer began at 16 EU/t for 64 ticks per operation. Its finished 3,000 mB was collected and banked. The EV saw then held 3,010 mB, including the original remainder. Both mixer input tanks were clear of oil after the fourth operation.
+
+The next measured cut used nine Flawless Diamonds. The machine showed four ordinary diamonds per operation at 1,200 EU/t and eleven ticks. After the batch its item slots were empty and it held 2,812 mB lubricant, exactly 198 mB below the pre-cut reading.
