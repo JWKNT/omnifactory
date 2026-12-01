@@ -1,0 +1,5 @@
+# Recovering the outer End field kit
+
+At 196h31m the worn Conductive Iron Jetpack approached a surveyed ore landing. The flight timed out near (1252,67,134) and released thrust above a lower ledge. The fall killed Astra at (1253,43,134). The grave retained the expedition kit. The player respawned at the factory bed and used /back. It landed directly on the visible grave. Sneaking restored the Resonant Satchel, Scanner, worn Conductive Iron Jetpack with 68,960 RF, spare Leadstone Jetpack, Silk Touch pick, traveling staff and carried supplies. No ore came back. The factory home command was on cooldown, so /spawn and the camp cake supplied the return.
+
+End flight timeouts now keep braking with the jetpack while descending over a visible surface. If the downward view sees void, the player steers back toward the launch column. Verify a grounded landing and the actual ore before crediting another trip. The mill still returns three dust from an intact ore. Keep the renewable Dragon and chemical routes supplied between trips.

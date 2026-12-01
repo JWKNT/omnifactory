@@ -841,6 +841,14 @@
       "bytes": 8893
     },
     {
+      "name": "draconium-carbon-fuel.md",
+      "first_ticks": 14160936,
+      "ticks": 14170787,
+      "sent_at": "2026-12-01T18:02:01-0500",
+      "versions": 3,
+      "bytes": 2389
+    },
+    {
       "name": "draconium-furnace-and-freezer.md",
       "first_ticks": 8481994,
       "ticks": 14128045,
@@ -2171,10 +2179,10 @@
     {
       "name": "injector-production-targets.md",
       "first_ticks": 14098636,
-      "ticks": 14124987,
-      "sent_at": "2026-12-01T17:20:24-0500",
-      "versions": 3,
-      "bytes": 2308
+      "ticks": 14170787,
+      "sent_at": "2026-12-01T18:02:01-0500",
+      "versions": 4,
+      "bytes": 2870
     },
     {
       "name": "inscriber.md",
@@ -2961,6 +2969,14 @@
       "bytes": 4490
     },
     {
+      "name": "outer-end-grave.md",
+      "first_ticks": 14151108,
+      "ticks": 14153815,
+      "sent_at": "2026-12-01T17:47:52-0500",
+      "versions": 2,
+      "bytes": 1034
+    },
+    {
       "name": "outer-end-pedestal.md",
       "first_ticks": 12010668,
       "ticks": 14131415,
@@ -3489,12 +3505,20 @@
       "bytes": 1009
     },
     {
+      "name": "resonator-red-coal.md",
+      "first_ticks": 14166696,
+      "ticks": 14166696,
+      "sent_at": "2026-12-01T17:58:36-0500",
+      "versions": 1,
+      "bytes": 931
+    },
+    {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 14139401,
-      "sent_at": "2026-12-01T17:35:51-0500",
-      "versions": 1653,
-      "bytes": 12779
+      "ticks": 14151989,
+      "sent_at": "2026-12-01T17:46:21-0500",
+      "versions": 1655,
+      "bytes": 13091
     },
     {
       "name": "review-101h06m.md",
@@ -5307,10 +5331,10 @@
     {
       "name": "wyvern-core-materials.md",
       "first_ticks": 13667673,
-      "ticks": 14145054,
-      "sent_at": "2026-12-01T17:40:34-0500",
-      "versions": 19,
-      "bytes": 9244
+      "ticks": 14151989,
+      "sent_at": "2026-12-01T17:46:21-0500",
+      "versions": 20,
+      "bytes": 9737
     },
     {
       "name": "zpm-arm-converter.md",
