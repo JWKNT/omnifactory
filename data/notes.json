@@ -979,10 +979,10 @@
     {
       "name": "eight-blast-controllers.md",
       "first_ticks": 10284980,
-      "ticks": 12061446,
-      "sent_at": "2026-11-30T11:33:31-0500",
-      "versions": 2,
-      "bytes": 1480
+      "ticks": 15812689,
+      "sent_at": "2026-12-02T16:53:24-0500",
+      "versions": 3,
+      "bytes": 1953
     },
     {
       "name": "eighth-crafting-cpu.md",
@@ -2563,10 +2563,10 @@
     {
       "name": "lunar-mining-station.md",
       "first_ticks": 15642650,
-      "ticks": 15796166,
-      "sent_at": "2026-12-02T16:39:38-0500",
-      "versions": 11,
-      "bytes": 6110
+      "ticks": 15807613,
+      "sent_at": "2026-12-02T16:49:11-0500",
+      "versions": 12,
+      "bytes": 6774
     },
     {
       "name": "lunar-rocket-hardware.md",
@@ -3675,10 +3675,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 15796166,
-      "sent_at": "2026-12-02T16:39:38-0500",
-      "versions": 1843,
-      "bytes": 24971
+      "ticks": 15812689,
+      "sent_at": "2026-12-02T16:53:24-0500",
+      "versions": 1845,
+      "bytes": 25274
     },
     {
       "name": "review-101h06m.md",
@@ -5139,10 +5139,10 @@
     {
       "name": "tier-seven-plating-and-projector.md",
       "first_ticks": 15304884,
-      "ticks": 15606227,
-      "sent_at": "2026-12-02T13:58:13-0500",
-      "versions": 13,
-      "bytes": 7384
+      "ticks": 15820210,
+      "sent_at": "2026-12-02T16:59:40-0500",
+      "versions": 14,
+      "bytes": 8313
     },
     {
       "name": "tier-six-enderium.md",

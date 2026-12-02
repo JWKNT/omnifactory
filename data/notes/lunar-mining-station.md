@@ -1,6 +1,6 @@
 # Lunar Mining Station
 
-Finishing the space suit opened the Moon Turf retrieval on page 232. Existing lunar material satisfied it, and Moon Dust satisfied page 214. The rocket has yet to fly. Page 412 is open and pays two OmniQuarters. The pack's controller matcher checks for dimension 100. The physical Moon trip is still needed to run the station.
+Finishing the space suit opened the Moon Turf retrieval on page 232. Existing lunar material satisfied it, and Moon Dust satisfied page 214. This retrieval opened before the first rocket flight. Page 412 is open and pays two OmniQuarters. The pack's controller matcher checks for dimension 100. The workshop pedestal now reaches the lunar worksite.
 
 The retrieval needs one Lunar Mining Station controller, 56 LuV Machine Casings, 17 Aluminium Casings, 12 Energetic Silver Blocks, nine Stellar Alloy Blocks, four Dark Ineffable Glass, one Beacon, an EV Fluid Output Hatch and a ULV Input Bus. The controller's ordinary recipe uses four additional LuV casings, four Extreme circuits and an Extra Utilities Screen. JEI also shows a conversion from the old Modular Machine Controller, which has no acquisition recipe. Counting the buildable controller, budget 60 LuV casings or 480 Lumium Plates. Price the hatches separately.
 
@@ -27,3 +27,5 @@ At 219h10m the workshop held twelve of seventeen Aluminium Casings, the first co
 The Regolith Lowlands camp has a candidate station footprint from x −114 to −106 and z 422 to 430. Across these 81 surface columns the highest turf is y82. Nine filler blocks would make a level footing with the station starting at y83. The cake and bound arrival point are outside the build area.
 
 The leveling work is complete. Nine cobblestone fill the low spots across the surveyed 9 by 9 footprint. Start the structure at y83. The pilot reached this worksite by the new factory pedestal and returned by factory home.
+
+At 219h32m the workshop had three Energetic Silver Blocks, one Stellar Alloy Block and the controller Screen. The ZPM assembler made eight Quantumprocessors at 36,000 EU/t from one ASoC, one multilayer board, two fine platinum wires and 72 mB soldering alloy. Four cover the controller. The remaining four can serve other EV recipes. The project still needs the full 60 LuV casings. Compacting tiny tin piles produced 32 Tin Dust. Four dense iron from earlier miner cargo and 4,000 mB of nitric acid supplied 64 Iron Ore for its mixing partner. The casing routine now finishes available impure and crushed iron before ordering more raw ore.

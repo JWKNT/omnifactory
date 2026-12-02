@@ -27,3 +27,7 @@ The first nine Black Steel Dust for the large projector are mixed. A Block of En
 The Multi Smelter input chest accepted 52 lunar bauxite ore, enough for four electrolyte charges.
 
 The first of the 27 Quantum Compressors is in workshop stock at 216h44m. The bauxite line supplied aluminium, nine cut Enderpearl Plates reached storage, and the nine-dust Black Steel order returned ingots. A five-Omnicent purchase supplied 32 Coal Ore to the Multi Smelter. The remaining 26 compressors will need recurring black steel, pearl plates and Luminessence.
+
+The first compressor piston entered the north Assembly Line for 600 ticks at 61,440 EU/t. One bucket from the EV wafer saw raised the lubricant hatch from 250 to 1,250 mB. The saw had 59,944 mB before the transfer. The direct converter carries one Hardened, two Reinforced and one Resonant capacitor. The cells passed a two-packet, 600-tick discharge calculation. The assembly routine now recognizes the Resonant cell.
+
+Page 580 paid 100 Omnicents and the workshop has 207. Buy one 32-ore platinum lot for 50 to finish the second motor. Its four windings take 256 Fine Platinum Wire. Only 50 wire and three tiny dust were left. The ore has a direct smelting route and the two milling stages double the return. Use the mills for the reserve, taking a direct heat if both are occupied. Nickel washing remains the by-product supply. The earlier 300-cent purchase threshold dates from the ZPM assembler, which is already installed.
