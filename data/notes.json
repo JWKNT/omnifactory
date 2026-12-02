@@ -859,10 +859,10 @@
     {
       "name": "draconium-furnace-and-freezer.md",
       "first_ticks": 8481994,
-      "ticks": 14343779,
-      "sent_at": "2026-12-01T20:26:10-0500",
-      "versions": 39,
-      "bytes": 20128
+      "ticks": 14393865,
+      "sent_at": "2026-12-01T21:07:55-0500",
+      "versions": 41,
+      "bytes": 20876
     },
     {
       "name": "draconium-lens-autoclave.md",
@@ -1035,10 +1035,10 @@
     {
       "name": "empowerer-drawer-routing.md",
       "first_ticks": 13945534,
-      "ticks": 14335955,
-      "sent_at": "2026-12-01T20:19:39-0500",
-      "versions": 15,
-      "bytes": 7553
+      "ticks": 14401960,
+      "sent_at": "2026-12-01T21:14:39-0500",
+      "versions": 16,
+      "bytes": 7972
     },
     {
       "name": "empowerer-return.md",
@@ -1763,10 +1763,10 @@
     {
       "name": "fusion-nitric-acid.md",
       "first_ticks": 12071360,
-      "ticks": 14383706,
-      "sent_at": "2026-12-01T20:59:27-0500",
-      "versions": 19,
-      "bytes": 8604
+      "ticks": 14405553,
+      "sent_at": "2026-12-01T21:17:39-0500",
+      "versions": 24,
+      "bytes": 10257
     },
     {
       "name": "fusion-output-return.md",
@@ -3547,10 +3547,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 14383706,
-      "sent_at": "2026-12-01T20:59:27-0500",
-      "versions": 1693,
-      "bytes": 15406
+      "ticks": 14401960,
+      "sent_at": "2026-12-01T21:14:39-0500",
+      "versions": 1698,
+      "bytes": 15905
     },
     {
       "name": "review-101h06m.md",
