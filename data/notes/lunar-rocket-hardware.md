@@ -17,3 +17,9 @@ The guidance computer is complete. Four Vibrant Alloy Ingots and four Quartz Gla
 The third of six rocket fuel tanks is complete. The other three require nine basic portable tanks and eighteen stainless plates. A 27-dust stainless batch went into the north blast furnace alongside the native plate supply.
 
 Four rocket tanks are finished. A charged LV cell temporarily fed the HV converter until the new turbine receiver came online. The north furnace cleared its 27-dust stainless charge. The MV smelter makes the servo crystals from one Ender Shard and one Restonia. Verify shards actually entered the machine: the first transfer only loaded eight before the other fourteen Restonia were left in the slot.
+
+Page 202 paid one OmniQuarter for its complete retrieval set. The final two tanks used six more basic portable tanks and twelve stainless plates. Page 211 pays a nickel for the Planet ID Chip. It needs six fine stainless wires, two Vibrant Alloy Plates and one Good circuit. A single stainless ingot gives eight fine wires in the wiremill. The installed planet definitions map Earth to dimension 0 and Luna to 100. Plan the launch from the Overworld.
+
+The Planet ID Chip is complete. One stainless ingot gave eight fine wires. The chip used six wires, two Vibrant Alloy Plates and a Microcircuit, and page 211 paid an OmniNickel. The chip still needs its lunar destination set in the rocket. Across both ground facilities and six HV pumps, budget nine medium stainless pipes. The normal-pipe die extrudes one per three stainless ingots.
+
+The MV extruder finished all nine medium stainless pipes from 27 stainless ingots. The six pumps use six of them, leaving one for the fuel station, one for the oxygen charger and one for the pressure tank. The pump assembler produced its first steel rotor. The suit workstation’s MV hull and robot-arm orders were accepted.

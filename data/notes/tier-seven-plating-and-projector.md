@@ -19,3 +19,5 @@ The platinum wiremill returned 248 Fine Platinum Wire from 31 ingots, bringing t
 The repaired LV supply cleared nine HSS-E Dust. The fifth furnace and freezer supplied more bars, and one bar in the ring die yielded four rings. The motor reserve reached 32 rounds, four rings and three quadruple Vanadium-Gallium Cables. The workshop was reserving short rods for a piston before its motor existed, which prevented the long motor rods from being made. The material scheduler now stages the motor first.
 
 The first compressor motor is in stock. The north line had four magnetic long rods, four HSS-E long rods, four rings, 32 rounds and the full fine-platinum-wire bill. Recovering an empty bucket from methane service let the solder hatch reach 1,088 mB. The piston and second motor still need their own material lots.
+
+The mixer finished two more nine-dust HSS-E batches. The fifth furnace started the three-ingot order at 7,680 EU/t for 399 ticks per hot ingot. The piston already has its motor, all six plates, four short rods and twenty of 32 rounds. It still needs both small gears, one full gear, four rings, twelve rounds and three more quad leads. Vanadium is on order.
