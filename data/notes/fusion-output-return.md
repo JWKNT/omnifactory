@@ -11,3 +11,5 @@ Eight cable segments now reach (44,83,8). Seven more will reach the top of the c
 Twelve of the fifteen cables are now installed, reaching (44,83,12). The Empowerer drawer trim will cross above this cable at (44,84,3).
 
 During the third Wyvern Core charge the player placed the last three cables. All fifteen positions now contain Fluix glass cable, including (42,83,13) directly over the core. The downward bus socket was empty on inspection. One MV piston, two Annihilation Cores and one Aluminium Plate were in stock. A native order for eleven plates started from ingots to cover the bus and the next interface.
+
+At 199h30m the player mounted the Import Bus above the core at (42,83,13), facing down. It reported PartImportBus, active, with its filter slots empty. The third Wyvern Core had already been collected. Watch the third injector craft for the first automatic return from this bus.

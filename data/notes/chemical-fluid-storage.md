@@ -47,3 +47,9 @@ The fifth drive now has its ME Chest. Two Dark Steel Blocks, a Small Storage Cra
 The MV sensor was crafted. At 198h35m the MV emitter had its Electrum Rods, quartz and microcircuits, plus one of its two insulated copper leads. The workshop can double the 125 remaining copper ore and process the 22 crushed ore, draw wire in the wiremill and insulate it with the six available rubber sheets.
 
 At 198h53m the fifth drive at (11,85,9) reported ten empty bays. Its MV emitter used the two insulated copper cables, four Electrum Rods, quartz and two Microcircuits. The drive used four Aluminium Plates and two Refined Circuits. The existing fluid cells had three free types. The next fluid housing already has its six available plates but still needs more fine wire.
+
+At 199h30m JEI showed the 1k fluid component accepts regular, charged or pure Certus in each of its four crystal positions. The workshop had one pure crystal and two Certus Quartz Dust. The player made four seeds from the two dust and two sand, and loaded them into the growth chamber at (9,81,9). This doubles the crystal yield compared with autoclaving the dust to regular crystals. A housing, Logic Processor and enough lapis are ready.
+
+The growth chamber emptied and stock rose from one Pure Certus Quartz Crystal to five. The desk now has four eligible pure crystals, twenty lapis and four Logic Processors for the first component, as well as its separate housing. Verify insertion in the drive at (11,85,9).
+
+At 199h35m the fifth drive at (11,85,9) showed a 1k fluid storage cell in slot one. The assembler used four Pure Certus Quartz Crystals with lapis and a Logic Processor, and the existing housing accepted the component. The cell reported 1,024 bytes and room for five fluid types at insertion. Nine bays remain available.
