@@ -555,10 +555,10 @@
     {
       "name": "chemical-fluid-storage.md",
       "first_ticks": 2367016,
-      "ticks": 15268087,
-      "sent_at": "2026-12-02T09:16:26-0500",
-      "versions": 35,
-      "bytes": 15421
+      "ticks": 15304884,
+      "sent_at": "2026-12-02T09:47:06-0500",
+      "versions": 36,
+      "bytes": 15664
     },
     {
       "name": "chemistry-converter-inlets.md",
@@ -1391,6 +1391,14 @@
       "sent_at": "2026-11-23T19:17:36-0500",
       "versions": 1,
       "bytes": 1688
+    },
+    {
+      "name": "first-draconic-injector.md",
+      "first_ticks": 15304884,
+      "ticks": 15304884,
+      "sent_at": "2026-12-02T09:47:06-0500",
+      "versions": 1,
+      "bytes": 1555
     },
     {
       "name": "first-europium-casting.md",
@@ -3187,10 +3195,10 @@
     {
       "name": "plasma-turbine-site.md",
       "first_ticks": 13644972,
-      "ticks": 15251202,
-      "sent_at": "2026-12-02T09:02:21-0500",
-      "versions": 25,
-      "bytes": 15713
+      "ticks": 15310437,
+      "sent_at": "2026-12-02T09:51:43-0500",
+      "versions": 26,
+      "bytes": 16347
     },
     {
       "name": "plastic-board-stock.md",
@@ -3603,10 +3611,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 15268087,
-      "sent_at": "2026-12-02T09:16:26-0500",
-      "versions": 1784,
-      "bytes": 22044
+      "ticks": 15304884,
+      "sent_at": "2026-12-02T09:47:06-0500",
+      "versions": 1785,
+      "bytes": 21989
     },
     {
       "name": "review-101h06m.md",
@@ -5031,6 +5039,14 @@
       "sent_at": "2026-11-23T01:02:11-0500",
       "versions": 5,
       "bytes": 2588
+    },
+    {
+      "name": "tier-seven-plating-and-projector.md",
+      "first_ticks": 15304884,
+      "ticks": 15304884,
+      "sent_at": "2026-12-02T09:47:06-0500",
+      "versions": 1,
+      "bytes": 1719
     },
     {
       "name": "tier-six-enderium.md",
