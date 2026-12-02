@@ -1,0 +1,7 @@
+# Water at the lunar station
+
+Page 751 offers an OmniQuarter for an Aqueous Accumulator. The book says this pack’s accumulator supplies water as quickly as it is extracted, without adjacent source blocks. A compact water source on Luna can support future processing there. Carry the device through the Dislocator once the base location is established.
+
+The installed recipe calls for one bucket, two glass, two iron gears, one Redstone Servo and one Thermal Device Casing. The workshop had the bucket, 257 glass and two gears when checked. The ferry already established a working servo pattern. Eight Mana Infused Ingots make the casing. The four titanium dust and four Mana Dust for an eight-ingot batch can go through the existing mixer and elemental blast furnaces. One ingot is already available. Fund the casing while the rocket reactor is using its own tanks. The fuel order and station alloys can continue in parallel.
+
+Keep the next eight Mana Infused Ingots for the Gearworking Die after the accumulator. That die uses four loose ingots, four plates and a Diamond Gear. Four diamonds pressed into plates and two lathed into four rods make its first gear with a reusable screwdriver. With the die installed, the Compactor can instead press subsequent gears from four diamonds each. The existing Basic Compactor already produced the Nether Star Plate for the fusion computer and can press the four mana plates before specialization.

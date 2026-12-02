@@ -1435,10 +1435,10 @@
     {
       "name": "first-lunar-landing.md",
       "first_ticks": 15683242,
-      "ticks": 15719531,
-      "sent_at": "2026-12-02T15:35:46-0500",
-      "versions": 3,
-      "bytes": 3016
+      "ticks": 15760735,
+      "sent_at": "2026-12-02T16:10:07-0500",
+      "versions": 4,
+      "bytes": 3341
     },
     {
       "name": "first-medium-cargo.md",
@@ -2547,26 +2547,26 @@
     {
       "name": "lunar-launch-pad.md",
       "first_ticks": 15354065,
-      "ticks": 15716341,
-      "sent_at": "2026-12-02T15:33:07-0500",
-      "versions": 18,
-      "bytes": 10241
+      "ticks": 15763542,
+      "sent_at": "2026-12-02T16:12:27-0500",
+      "versions": 20,
+      "bytes": 11351
     },
     {
       "name": "lunar-mining-station.md",
       "first_ticks": 15642650,
-      "ticks": 15744491,
-      "sent_at": "2026-12-02T15:56:34-0500",
-      "versions": 6,
-      "bytes": 4512
+      "ticks": 15767145,
+      "sent_at": "2026-12-02T16:15:27-0500",
+      "versions": 8,
+      "bytes": 5162
     },
     {
       "name": "lunar-rocket-hardware.md",
       "first_ticks": 15476869,
-      "ticks": 15747593,
-      "sent_at": "2026-12-02T15:59:10-0500",
-      "versions": 19,
-      "bytes": 10593
+      "ticks": 15755114,
+      "sent_at": "2026-12-02T16:05:26-0500",
+      "versions": 20,
+      "bytes": 10928
     },
     {
       "name": "lunar-suit-textiles.md",
@@ -2575,6 +2575,14 @@
       "sent_at": "2026-12-02T14:35:42-0500",
       "versions": 6,
       "bytes": 2869
+    },
+    {
+      "name": "lunar-water-source.md",
+      "first_ticks": 15771939,
+      "ticks": 15771939,
+      "sent_at": "2026-12-02T16:19:27-0500",
+      "versions": 1,
+      "bytes": 1442
     },
     {
       "name": "luv-arm-circuits.md",
@@ -3659,10 +3667,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 15747593,
-      "sent_at": "2026-12-02T15:59:10-0500",
-      "versions": 1836,
-      "bytes": 25335
+      "ticks": 15767145,
+      "sent_at": "2026-12-02T16:15:27-0500",
+      "versions": 1840,
+      "bytes": 25329
     },
     {
       "name": "review-101h06m.md",
@@ -4135,6 +4143,14 @@
       "sent_at": "2026-12-02T14:10:19-0500",
       "versions": 1,
       "bytes": 2455
+    },
+    {
+      "name": "review-218h49m.md",
+      "first_ticks": 15755114,
+      "ticks": 15755114,
+      "sent_at": "2026-12-02T16:05:26-0500",
+      "versions": 1,
+      "bytes": 2501
     },
     {
       "name": "review-29h49m.md",
