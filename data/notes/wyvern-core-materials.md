@@ -81,3 +81,9 @@ By 208h34m the sixth furnace had heated all four chemical Draconium Dust and the
 At 209h24m the seventh Wyvern Core began charging. The MV caster made both Nether Star Blocks from the coating hatch surplus. The fusion core took the Empowered Emeradic Crystal Block and all eight pads took their ingredients, including the four small cores. The core was still charging at 209h27m. Its product belongs to the seventh, loose Wyvern Injector. That upgrade still needs a Draconium Block, two further small cores and four ordinary stars.
 
 The seventh core charged from 209h24m and was recovered by 209h54m. The eight pedestals and center were clear and one Wyvern Core was in stock. Keep it for the seventh, loose Wyvern Injector.
+
+By 210h10m both small cores for the seventh injector were made. The Multi Smelter took five Sapphire Ore and the Empowerer supplied the Palis. After crafting those cores, seven more cold ingots were needed for the nine-ingot Draconium Block. The sixth furnace took all seven dust with a full converter and 16,000 mB of Nitro-Diesel. Its output imports straight to ME. Six Hot Draconium Ingots had already arrived while the Thermal model supplied Blizz for the freezer.
+
+At 210h13m the freezer had delivered all seven ingots and the terminal packed the nine-ingot block. The fusion core is charging the seventh Wyvern Injector with the Basic Injector in its center. Its eight pedestals held one Wyvern Core, two Draconic Cores, four Nether Stars and one Draconium Block. The first observed active stage was 10. Retrieve the result loose for page 330.
+
+By 210h16m the seventh Injector had returned. The center, eight pads and output slot were empty and one loose Wyvern Injector was in stock. Page 330 needs it as the catalyst. The next two Wyvern Cores each take four small cores, two Nether Star Blocks, two compressed infused lava blocks and one empowered Emeradic block. Thirty-one Dragon Eggs were in stock, so reserve two for the pads.
