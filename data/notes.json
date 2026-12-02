@@ -3059,18 +3059,18 @@
     {
       "name": "packaged-miner-crafting.md",
       "first_ticks": 7682868,
-      "ticks": 8464164,
-      "sent_at": "2026-11-24T09:41:30-0500",
-      "versions": 3,
-      "bytes": 2825
+      "ticks": 14833577,
+      "sent_at": "2026-12-02T03:14:20-0500",
+      "versions": 4,
+      "bytes": 3594
     },
     {
       "name": "palis-water-tank.md",
       "first_ticks": 14268496,
-      "ticks": 14817672,
-      "sent_at": "2026-12-02T03:01:05-0500",
-      "versions": 6,
-      "bytes": 3632
+      "ticks": 14825062,
+      "sent_at": "2026-12-02T03:07:14-0500",
+      "versions": 7,
+      "bytes": 3996
     },
     {
       "name": "palladium-omnium.md",
@@ -3579,10 +3579,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 14817672,
-      "sent_at": "2026-12-02T03:01:05-0500",
-      "versions": 1747,
-      "bytes": 18634
+      "ticks": 14825062,
+      "sent_at": "2026-12-02T03:07:14-0500",
+      "versions": 1748,
+      "bytes": 18719
     },
     {
       "name": "review-101h06m.md",
