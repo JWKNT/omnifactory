@@ -2571,10 +2571,10 @@
     {
       "name": "lunar-mining-station.md",
       "first_ticks": 15642650,
-      "ticks": 15858251,
-      "sent_at": "2026-12-02T17:31:22-0500",
-      "versions": 13,
-      "bytes": 7146
+      "ticks": 15895932,
+      "sent_at": "2026-12-02T18:02:47-0500",
+      "versions": 15,
+      "bytes": 8036
     },
     {
       "name": "lunar-rocket-hardware.md",
@@ -3225,6 +3225,14 @@
       "bytes": 6321
     },
     {
+      "name": "pasture-wheat.md",
+      "first_ticks": 15889418,
+      "ticks": 15893352,
+      "sent_at": "2026-12-02T18:00:37-0500",
+      "versions": 2,
+      "bytes": 1367
+    },
+    {
       "name": "pattern-supplies.md",
       "first_ticks": 1221682,
       "ticks": 1278249,
@@ -3683,10 +3691,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 15862251,
-      "sent_at": "2026-12-02T17:34:42-0500",
-      "versions": 1849,
-      "bytes": 4841
+      "ticks": 15895932,
+      "sent_at": "2026-12-02T18:02:47-0500",
+      "versions": 1852,
+      "bytes": 5325
     },
     {
       "name": "review-101h06m.md",
@@ -5147,10 +5155,10 @@
     {
       "name": "tier-seven-plating-and-projector.md",
       "first_ticks": 15304884,
-      "ticks": 15858251,
-      "sent_at": "2026-12-02T17:31:22-0500",
-      "versions": 16,
-      "bytes": 9448
+      "ticks": 15876527,
+      "sent_at": "2026-12-02T17:46:36-0500",
+      "versions": 17,
+      "bytes": 9896
     },
     {
       "name": "tier-six-enderium.md",
