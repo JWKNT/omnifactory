@@ -2531,10 +2531,18 @@
     {
       "name": "lunar-launch-pad.md",
       "first_ticks": 15354065,
-      "ticks": 15458474,
-      "sent_at": "2026-12-02T11:55:05-0500",
-      "versions": 5,
-      "bytes": 3948
+      "ticks": 15476869,
+      "sent_at": "2026-12-02T12:10:25-0500",
+      "versions": 7,
+      "bytes": 5089
+    },
+    {
+      "name": "lunar-rocket-hardware.md",
+      "first_ticks": 15476869,
+      "ticks": 15489871,
+      "sent_at": "2026-12-02T12:21:15-0500",
+      "versions": 3,
+      "bytes": 2213
     },
     {
       "name": "luv-arm-circuits.md",
@@ -3619,10 +3627,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 15452157,
-      "sent_at": "2026-12-02T11:49:49-0500",
-      "versions": 1799,
-      "bytes": 23835
+      "ticks": 15489871,
+      "sent_at": "2026-12-02T12:21:15-0500",
+      "versions": 1802,
+      "bytes": 24205
     },
     {
       "name": "review-101h06m.md",
@@ -4079,6 +4087,14 @@
       "sent_at": "2026-12-02T10:14:28-0500",
       "versions": 1,
       "bytes": 3245
+    },
+    {
+      "name": "review-215h00m.md",
+      "first_ticks": 15481592,
+      "ticks": 15481592,
+      "sent_at": "2026-12-02T12:14:21-0500",
+      "versions": 1,
+      "bytes": 2754
     },
     {
       "name": "review-29h49m.md",
@@ -4651,10 +4667,10 @@
     {
       "name": "simulation-iron-supply.md",
       "first_ticks": 10970778,
-      "ticks": 10989407,
-      "sent_at": "2026-11-29T20:40:01-0500",
-      "versions": 2,
-      "bytes": 941
+      "ticks": 15489871,
+      "sent_at": "2026-12-02T12:21:15-0500",
+      "versions": 3,
+      "bytes": 1395
     },
     {
       "name": "simulation-iron.md",
@@ -5059,10 +5075,10 @@
     {
       "name": "tier-seven-plating-and-projector.md",
       "first_ticks": 15304884,
-      "ticks": 15430780,
-      "sent_at": "2026-12-02T11:32:00-0500",
-      "versions": 6,
-      "bytes": 5169
+      "ticks": 15489871,
+      "sent_at": "2026-12-02T12:21:15-0500",
+      "versions": 7,
+      "bytes": 5323
     },
     {
       "name": "tier-six-enderium.md",
@@ -5203,10 +5219,10 @@
     {
       "name": "turbine-power-tunnels.md",
       "first_ticks": 15403047,
-      "ticks": 15440263,
-      "sent_at": "2026-12-02T11:39:54-0500",
-      "versions": 5,
-      "bytes": 4354
+      "ticks": 15489871,
+      "sent_at": "2026-12-02T12:21:15-0500",
+      "versions": 8,
+      "bytes": 6227
     },
     {
       "name": "vacuum-freezer.md",
