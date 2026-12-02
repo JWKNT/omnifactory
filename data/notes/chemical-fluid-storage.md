@@ -65,3 +65,5 @@ At 202h20m the fifth drive had four installed fluid cells. The fourth was empty 
 At 202h28m the mixer had finished four Manyullyn Dust. Its top ME interface held the finished stack and the crafting CPU still showed all four outstanding. All item cells showed zero available item types with 2,407 unused bytes across them. The first four drives were full, but the fifth drive had six empty bays. The item-cell workshop now checks all five drives and uses the fifth drive’s accessible top face. A new item cell there can admit the waiting stack and future fusion products while the four installed fluid cells serve chemistry.
 
 Moving the loose bismuth piles into the existing metals chest freed enough bytes to admit 14 item types while the new cell was being made. All four Manyullyn Dust reached ME and their crafting CPU finished. A storage housing is ready. Continue the cell order through installation even after the temporary room opens.
+
+The workshop installed a 1k item cell in slot five of the fifth drive at 202h53m. The drive showed 1,024 bytes and 63 available item types in that cell, four fluid cells and five empty bays.

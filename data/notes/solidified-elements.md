@@ -29,3 +29,7 @@ At 201h56m the caster completed all 64 Solidified Xenon. The player collected th
 At 202h20m fluid ME held 66,000 mB Mercury. The LV caster was powered, its Ball Mold was installed and both it and the adjacent extractor were idle. Transfer four 16,000 mB loads to cast the stack for page 658. Check the page after all 64 reach the player.
 
 The four full Mercury tanks reached the LV caster. At 202h31m it had produced 14 Solidified Mercury and was still casting on program-free ball molding at 16 EU/t. The remaining mercury for the stack is already in the machine.
+
+The next ball-mold bounty is page 659, another non-consuming stack that pays one OmniQuarter and leads to Mote of Omnium. At 202h52m ME contained 18,550 mB radon and 464 Radium Salt. JEI offers one bucket plus one Rock Salt per Radium Salt at 2,000 EU/t for 200 ticks, or 125 mB radon from 16 mB each of molten gold and mercury in the fusion ring. The installed EV electrolyzer already has the salt pattern and a fluid return. Use eight salts per order between tungsten and lithium jobs. The caster can start on sixteen buckets as soon as 20,000 mB is available. Keep 4,000 mB for circuits and 128 Radium Salt for other work.
+
+Page 658 paid its OmniQuarter at 202h53m. The player collected all 64 Solidified Mercury from the LV caster and ME confirmed the full stack after deposit.

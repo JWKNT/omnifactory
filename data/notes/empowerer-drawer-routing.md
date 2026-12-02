@@ -47,3 +47,5 @@ The full ME Interface is installed at (43,82,2). Its target list contains only u
 At 201h03m the first job loaded raw Palis, Sapphire, a Mana Infused Ingot, a filled Water Cell and an Elite Component on their respective stands. All five stands emptied and ME rose from one to two Empowered Palis blocks. The next native order committed two more sets.
 
 The next two-block AE2 order finished. Storage rose from two to four Empowered Palis Crystal Blocks. This covers all four small cores for the fourth Wyvern Core.
+
+For the fifth Wyvern Core, all five Emeradic ingredients are funded. Each drawer has four compartments, and only one is labeled for Palis. Give a second compartment in each drawer its matching Emeradic item, using one real recipe and loading the center last. Keep the Palis labels. The five new labels are raw Emeradic, Stabilized Uranium, Vibrant Alloy Ingot, the tagged Argon Cell and Ultimate Component. After all five retain the correct labels, the existing ME Interface can encode a second processing pattern. Serialize the two recipes because they share their hoppers and stands.
