@@ -9,3 +9,5 @@ The empty site at (6,82,−8) touches a zero-loss four-amp 32 V cable to the wes
 At 202h33m the installed reactor held 1,020 of 1,024 EU on the LV feeder. A copper cable obstructed the floor approach for selector insertion. The reactor top at (6,83,−8) is a surveyed standing position with a clear ray down to its top face.
 
 At 202h49m the first four recipes had finished. The selector was in slot zero, the output contained 4,000 mB acetic acid, and 8,000 mB oxygen remained. For a permanent oxygen feed, the Fluix cable at (6,83,−10) can reach the north reactor face through two surveyed air blocks, (6,83,−9) and (6,82,−9). Fit the acid import first. Oxygen has over 51 million mB available. Keep hydrogen on measured transfers for the 32,000 mB reserve.
+
+At 204h09m the east return cable had a live PartFluidImportBus facing west toward the reactor. Landing on the reactor roof exposed the cable face. The reactor output tanks were empty and ME held 8,000 mB acetic acid after the two four-bucket batches. The north oxygen export is the remaining fluid connection.
