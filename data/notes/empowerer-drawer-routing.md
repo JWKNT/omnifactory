@@ -31,3 +31,7 @@ The fusion return cable now occupies (44,83,3), which the original east trim arm
 After rerouting the east arm, the worker placed four additional trim blocks on the spine. The seven contiguous segments now reach from (42,83,-1) to (42,83,5).
 
 At 198h48m thirteen of the nineteen trim blocks were in place. The worker has extended the central spine and its west arm. Six trim segments remain before the controller can feed the five drawers.
+
+The complete nineteen-segment route was in place at 198h51m, including the elevated east arm. The controller and the interface immediately below it are still open build sites. Six iron ingots and two finished plates covered the controller’s five plates. The workshop ordered the missing three. One framed drawer, an emerald block and more than two Refined Circuits were available.
+
+At 199h06m the emerald recipe produced the Drawer Controller, now installed at (43,83,2). The interface site at (43,82,2) was empty on inspection. A native ME job still needs to demonstrate that the controller routes all five ingredients and the output returns to storage. Four Elite Components and the other ingredients for two Palis are already in stock.

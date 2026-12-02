@@ -11,3 +11,5 @@ At 101h04m the terminal showed four Red Coal and the native black steel plan sti
 At 101h05m the replacement card was installed. Inspection of its actual pattern showed the Red Coal frequency present. The nine-dust recipe stays in the LV mixer, with room alongside it for Energetic Blend, Ardite, black bronze and glowstone.
 
 At 198h48m the next nine-dust charge had its three Steel Dust, two Black Bronze Dust and two locally tagged Red Coal. Five loose coal were available. The workshop now sends the two needed coal through the Atomic Reconstructor directly when it has less than a full block. The nine-coal block route remains available for larger reserves. Verify the loose-crystal pickup on the next charge.
+
+The two-coal beam supplied the missing crystals. At 198h52m the native nine-dust Black Steel order finished, ME held all nine dust and three loose coal remained.

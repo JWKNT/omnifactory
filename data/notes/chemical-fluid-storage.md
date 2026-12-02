@@ -45,3 +45,5 @@ At 197h21m the new 1k fluid cell occupied the final bay of the fourth drive. The
 The fifth drive now has its ME Chest. Two Dark Steel Blocks, a Small Storage Crate, the panel, quartz glass and all three pure crystals went into the chest. The growth chamber returned two Pure Nether Quartz and two Pure Certus before that craft. The drive still needs its MV emitter, sensor and aluminium plates.
 
 The MV sensor was crafted. At 198h35m the MV emitter had its Electrum Rods, quartz and microcircuits, plus one of its two insulated copper leads. The workshop can double the 125 remaining copper ore and process the 22 crushed ore, draw wire in the wiremill and insulate it with the six available rubber sheets.
+
+At 198h53m the fifth drive at (11,85,9) reported ten empty bays. Its MV emitter used the two insulated copper cables, four Electrum Rods, quartz and two Microcircuits. The drive used four Aluminium Plates and two Refined Circuits. The existing fluid cells had three free types. The next fluid housing already has its six available plates but still needs more fine wire.
