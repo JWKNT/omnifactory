@@ -1955,10 +1955,10 @@
     {
       "name": "gemstone-cargo.md",
       "first_ticks": 7795888,
-      "ticks": 15450908,
-      "sent_at": "2026-12-02T11:48:47-0500",
-      "versions": 17,
-      "bytes": 11325
+      "ticks": 15534079,
+      "sent_at": "2026-12-02T12:58:05-0500",
+      "versions": 18,
+      "bytes": 11827
     },
     {
       "name": "genesis-glider.md",
@@ -2539,10 +2539,10 @@
     {
       "name": "lunar-rocket-hardware.md",
       "first_ticks": 15476869,
-      "ticks": 15495598,
-      "sent_at": "2026-12-02T12:26:01-0500",
-      "versions": 4,
-      "bytes": 2826
+      "ticks": 15534079,
+      "sent_at": "2026-12-02T12:58:05-0500",
+      "versions": 6,
+      "bytes": 3901
     },
     {
       "name": "luv-arm-circuits.md",
@@ -3627,10 +3627,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 15497599,
-      "sent_at": "2026-12-02T12:27:41-0500",
-      "versions": 1804,
-      "bytes": 24357
+      "ticks": 15534079,
+      "sent_at": "2026-12-02T12:58:05-0500",
+      "versions": 1806,
+      "bytes": 25021
     },
     {
       "name": "review-101h06m.md",
@@ -5075,10 +5075,10 @@
     {
       "name": "tier-seven-plating-and-projector.md",
       "first_ticks": 15304884,
-      "ticks": 15489871,
-      "sent_at": "2026-12-02T12:21:15-0500",
-      "versions": 7,
-      "bytes": 5323
+      "ticks": 15534079,
+      "sent_at": "2026-12-02T12:58:05-0500",
+      "versions": 8,
+      "bytes": 5744
     },
     {
       "name": "tier-six-enderium.md",
@@ -5219,10 +5219,10 @@
     {
       "name": "turbine-power-tunnels.md",
       "first_ticks": 15403047,
-      "ticks": 15500847,
-      "sent_at": "2026-12-02T12:30:24-0500",
-      "versions": 10,
-      "bytes": 7265
+      "ticks": 15517572,
+      "sent_at": "2026-12-02T12:44:20-0500",
+      "versions": 11,
+      "bytes": 7666
     },
     {
       "name": "vacuum-freezer.md",
@@ -5507,10 +5507,10 @@
     {
       "name": "workshop-lv-refeed.md",
       "first_ticks": 6134996,
-      "ticks": 15510955,
-      "sent_at": "2026-12-02T12:38:49-0500",
-      "versions": 4,
-      "bytes": 3100
+      "ticks": 15517572,
+      "sent_at": "2026-12-02T12:44:20-0500",
+      "versions": 5,
+      "bytes": 3716
     },
     {
       "name": "workshop-satchel.md",
