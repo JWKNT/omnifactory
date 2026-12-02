@@ -1099,10 +1099,10 @@
     {
       "name": "energetic-infuser.md",
       "first_ticks": 15179896,
-      "ticks": 15179896,
-      "sent_at": "2026-12-02T08:02:56-0500",
-      "versions": 1,
-      "bytes": 557
+      "ticks": 15202408,
+      "sent_at": "2026-12-02T08:21:42-0500",
+      "versions": 3,
+      "bytes": 1600
     },
     {
       "name": "epoxy-bath-fluid-feed.md",
@@ -1787,10 +1787,10 @@
     {
       "name": "fusion-nitric-acid.md",
       "first_ticks": 12071360,
-      "ticks": 15179896,
-      "sent_at": "2026-12-02T08:02:56-0500",
-      "versions": 37,
-      "bytes": 15401
+      "ticks": 15182264,
+      "sent_at": "2026-12-02T08:04:55-0500",
+      "versions": 38,
+      "bytes": 15700
     },
     {
       "name": "fusion-output-return.md",
@@ -3179,10 +3179,10 @@
     {
       "name": "plasma-turbine-site.md",
       "first_ticks": 13644972,
-      "ticks": 15179896,
-      "sent_at": "2026-12-02T08:02:56-0500",
-      "versions": 22,
-      "bytes": 13789
+      "ticks": 15193478,
+      "sent_at": "2026-12-02T08:14:15-0500",
+      "versions": 24,
+      "bytes": 14486
     },
     {
       "name": "plastic-board-stock.md",
@@ -3595,10 +3595,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 15179896,
-      "sent_at": "2026-12-02T08:02:56-0500",
-      "versions": 1775,
-      "bytes": 21136
+      "ticks": 15202408,
+      "sent_at": "2026-12-02T08:21:42-0500",
+      "versions": 1778,
+      "bytes": 21436
     },
     {
       "name": "review-101h06m.md",
@@ -4041,6 +4041,14 @@
       "bytes": 2718
     },
     {
+      "name": "review-211h00m.md",
+      "first_ticks": 15193478,
+      "ticks": 15193478,
+      "sent_at": "2026-12-02T08:14:15-0500",
+      "versions": 1,
+      "bytes": 2486
+    },
+    {
       "name": "review-29h49m.md",
       "first_ticks": 2147749,
       "ticks": 2147749,
@@ -4407,6 +4415,14 @@
       "sent_at": "2026-11-20T22:24:07-0500",
       "versions": 7,
       "bytes": 4372
+    },
+    {
+      "name": "second-alloy-mixer.md",
+      "first_ticks": 15202408,
+      "ticks": 15202408,
+      "sent_at": "2026-12-02T08:21:42-0500",
+      "versions": 1,
+      "bytes": 1149
     },
     {
       "name": "second-drive.md",

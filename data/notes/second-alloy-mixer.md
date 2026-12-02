@@ -1,0 +1,5 @@
+# Second alloy mixer
+
+The dedicated MV mixer will occupy (7,82,-9), on the south side of the four-amp, 128 V copper cable at (7,82,-10). Both the machine site and (7,83,-9) directly above it were open. A top ME Interface there will meet the existing glass cable at (7,83,-10). The ground at (7,80,-9) and its head space are clear. The northern face of the feeder stays available for the planned extruder. Verify voltage and stored EU after placement, set output upward and allow inputs from the output side before installing native mixer patterns.
+
+Use four glass, one Bronze Rotor, one MV Motor, one MV Machine Hull and two circuitGood parts for GregTech machine 371. Four compatible Microcircuits were in stock. ME accepted jobs for the motor, hull and four Bronze Plates. The rotor itself has three routes. Casting needs 576 mB molten bronze and the rotor mold. The assembler needs four plates, one bronze ring and 32 mB solder. The manual version also needs a screw. With the plates ordered, extrude one bronze ingot into a ring and use the assembler. Transfer one proven dry alloy recipe to this machine first and verify its output reaches ME.

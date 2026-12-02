@@ -69,3 +69,5 @@ The shift since 201h04m used thirteen separate 1,000 mB sulfuric acid container 
 The player used one coater bucket to configure the existing export bus. The filter read sulfuric acid and the leacher rose from 6,000 to 7,000 mB when the filter sample returned to ME. At 203h29m its inlet held 14,000 mB. The powered export is available for both indium and fuel chemistry.
 
 At 210h49m the dense-iron reactor held 52,000 mB nitric acid while the HV fuel mixer had diesel and needed additive. The fuel workshop drew 16,000 mB into one portable tank through the roof reactor GUI from (8,86,0). The tender now checks that reserve before making more nitric acid. Its withdrawal threshold of 32,000 mB leaves at least sixteen buckets for iron.
+
+The MV reactor received all 16,000 mB nitric acid and used 4,000 mB with the ethenone charge. The HV mixer received fresh tetranitromethane and the sixth furnace fuel hatch rose from 1,500 to 9,500 mB. The iron reactor still held 37,000 mB after the transfer and continued to receive its own feed.
