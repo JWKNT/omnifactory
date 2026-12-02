@@ -5,3 +5,5 @@ The core at (42,82,13) has two slots. The installed Draconic Evolution code expo
 The active Empowerer cable at (44,82,1) can support the new branch. Fifteen spaces were clear along x44 at y83 from z1 through z13, then west twice to (42,83,13). The cable stays above the two injector banks and leaves the center aisle open. Fit the import bus on the downward face of the final cable. Check first that it is active, then that a real fusion output enters ME and the center empties. Installation and that first delivery are still pending.
 
 The first four Fluix Glass Cable segments are installed at (44,83,1) through (44,83,4). The second Wyvern Core continued charging on all eight pads during installation. Eleven segments and the import bus remain.
+
+Eight cable segments now reach (44,83,8). Seven more will reach the top of the core. The player collected the second Wyvern Core at the bay while this branch was under construction.

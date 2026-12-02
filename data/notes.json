@@ -1763,10 +1763,10 @@
     {
       "name": "fusion-output-return.md",
       "first_ticks": 14231592,
-      "ticks": 14241470,
-      "sent_at": "2026-12-01T19:00:55-0500",
-      "versions": 2,
-      "bytes": 1224
+      "ticks": 14255659,
+      "sent_at": "2026-12-01T19:12:44-0500",
+      "versions": 3,
+      "bytes": 1407
     },
     {
       "name": "fusion-polymer-ore-backup.md",
@@ -1863,6 +1863,14 @@
       "sent_at": "2026-11-24T09:03:24-0500",
       "versions": 1,
       "bytes": 739
+    },
+    {
+      "name": "gallery-ender-pearl-return.md",
+      "first_ticks": 14245795,
+      "ticks": 14249451,
+      "sent_at": "2026-12-01T19:07:34-0500",
+      "versions": 2,
+      "bytes": 1616
     },
     {
       "name": "gallium-omnium.md",
@@ -2187,10 +2195,10 @@
     {
       "name": "injector-production-targets.md",
       "first_ticks": 14098636,
-      "ticks": 14235069,
-      "sent_at": "2026-12-01T18:55:35-0500",
-      "versions": 6,
-      "bytes": 3884
+      "ticks": 14262508,
+      "sent_at": "2026-12-01T19:18:27-0500",
+      "versions": 8,
+      "bytes": 4709
     },
     {
       "name": "inscriber.md",
@@ -3515,18 +3523,18 @@
     {
       "name": "resonator-red-coal.md",
       "first_ticks": 14166696,
-      "ticks": 14219686,
-      "sent_at": "2026-12-01T18:42:46-0500",
-      "versions": 3,
-      "bytes": 1745
+      "ticks": 14261541,
+      "sent_at": "2026-12-01T19:17:38-0500",
+      "versions": 4,
+      "bytes": 2042
     },
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 14236884,
-      "sent_at": "2026-12-01T18:57:05-0500",
-      "versions": 1662,
-      "bytes": 13175
+      "ticks": 14262738,
+      "sent_at": "2026-12-01T19:18:38-0500",
+      "versions": 1668,
+      "bytes": 13648
     },
     {
       "name": "review-101h06m.md",
@@ -5347,10 +5355,10 @@
     {
       "name": "wyvern-core-materials.md",
       "first_ticks": 13667673,
-      "ticks": 14236884,
-      "sent_at": "2026-12-01T18:57:05-0500",
-      "versions": 25,
-      "bytes": 12150
+      "ticks": 14248388,
+      "sent_at": "2026-12-01T19:06:41-0500",
+      "versions": 26,
+      "bytes": 12598
     },
     {
       "name": "zpm-arm-converter.md",
