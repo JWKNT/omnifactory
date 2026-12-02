@@ -33,3 +33,9 @@ The second bucket raised onboard fuel to 2,000/6,000. The single tile icon in th
 The fuel line reached 2,000 mB each of chloramine and dimethylamine. The native fluid import can empty the reactor while the player walks to it. Recheck the amount on arrival. Water can also go directly to the cutter, washer or autoclave with enough space. The new flight helpers collect exact bucket counts and recheck the rocket gauge after each use.
 
 The first rocket is now parked on Luna. The factory is building a second airframe for the [Dislocator binding trip](first-lunar-landing.md). Use a launch column offset from the first ship, since the lunar landing retained the Overworld launch coordinates. An adjoining three-by-three pad extension can share the tower and builder. Check the builder’s actual scan volume after laying pads. The first flight drew 4,000 mB from a portable tank in one use and left the remainder in the tank.
+
+The Fueling Station at (−161,67,194) holds 5,000/5,000 mB. It accepted the return tank in input slot zero and put the same tank, with 3,000 mB remaining, in output slot one. Both amounts were checked in the field. Leave the tank there until the ferry has drawn fuel. The nine-block extension site west of the pad contains grass and air at pad height. The original Rocket Assembling Machine is in place. The replacement seat used twelve string and three Stainless Steel Plates.
+
+## Second launch position
+
+The western extension adds nine pads at x −168 through −166, y 66, z 193 through 195. Four clay blocks supplied sixteen of the twenty-one clay dust. The workshop mixer and MV fluid solidifier produced the nine light concrete blocks in one batch. The Rocket Assembling Machine scans the extension from its original position. Build the ferry centered on (−167,66,194) to give the first rocket space on Luna. The first rocket is still parked.
