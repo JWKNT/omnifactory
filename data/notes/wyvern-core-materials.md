@@ -79,3 +79,5 @@ The roof chemical reactor at (19,84,−9) delivered four Draconium Dust for the 
 By 208h34m the sixth furnace had heated all four chemical Draconium Dust and the east freezer had returned all four ingots. Cold stock rose from three to seven. The Dragon model also produced five new scales, bringing the scale stock to six. Four scales fund a separate two-ingot heat. The sixth furnace started the dust lot with 16,000 mB Nitro-Diesel and the freezer held 16,000 mB Cryotheum.
 
 At 209h24m the seventh Wyvern Core began charging. The MV caster made both Nether Star Blocks from the coating hatch surplus. The fusion core took the Empowered Emeradic Crystal Block and all eight pads took their ingredients, including the four small cores. The core was still charging at 209h27m. Its product belongs to the seventh, loose Wyvern Injector. That upgrade still needs a Draconium Block, two further small cores and four ordinary stars.
+
+The seventh core charged from 209h24m and was recovered by 209h54m. The eight pedestals and center were clear and one Wyvern Core was in stock. Keep it for the seventh, loose Wyvern Injector.
