@@ -1,0 +1,7 @@
+# Returning finished fusion crafts to ME
+
+The core at (42,82,13) has two slots. The installed Draconic Evolution code exposes both slots on every face, accepts insertion only into slot zero and allows extraction only from slot one. The live top face exposes a Forge SidedInvWrapper with two slots. An ME Import Bus above the core can therefore collect the finished item while leaving the catalyst in place. This saves a return trip for each core and injector. The quest book still needs the first item of each new tier brought into the player's inventory.
+
+The active Empowerer cable at (44,82,1) can support the new branch. Fifteen spaces were clear along x44 at y83 from z1 through z13, then west twice to (42,83,13). The cable stays above the two injector banks and leaves the center aisle open. Fit the import bus on the downward face of the final cable. Check first that it is active, then that a real fusion output enters ME and the center empties. Installation and that first delivery are still pending.
+
+The first four Fluix Glass Cable segments are installed at (44,83,1) through (44,83,4). The second Wyvern Core continued charging on all eight pads during installation. Eleven segments and the import bus remain.
