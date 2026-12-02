@@ -41,3 +41,9 @@ At 200h01m the ME preview for the missing interface asked for seventeen Copper I
 Repeated one- and three-interface previews exposed a circular dependency. The copper smelt tried to expand its pattern shelf, and that expansion needed the interface whose copper was missing. The furnace has a physical input chest. It took all 24 impure dust in a single load and returned 24 Copper Ingots. The Formation Core recipe accepts Pure Certus, ordinary Certus or charged Certus. The last Pure Certus, one Fluix Dust and one Logic Processor produced two Formation Cores.
 
 At 200h47m three MV motors had been crafted. One went into the piston and two into the finished MV Robot Arm. ME also held one MV hull, both interface cores and two aluminium plates. The full interface recipe takes five plates. The desk can order the remaining three, submit the one-arm native ME job, or use the second JEI bench recipe for the full block. Check the interface below the drawer controller after delivery.
+
+The full ME Interface is installed at (43,82,2). Its target list contains only up, toward the Drawer Controller. Its pattern is Empowered Palis Crystal Block from a raw Palis block and the four display-stand ingredients. The first five-ingredient order still needs a measured return.
+
+At 201h03m the first job loaded raw Palis, Sapphire, a Mana Infused Ingot, a filled Water Cell and an Elite Component on their respective stands. All five stands emptied and ME rose from one to two Empowered Palis blocks. The next native order committed two more sets.
+
+The next two-block AE2 order finished. Storage rose from two to four Empowered Palis Crystal Blocks. This covers all four small cores for the fourth Wyvern Core.

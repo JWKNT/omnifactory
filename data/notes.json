@@ -1035,10 +1035,10 @@
     {
       "name": "empowerer-drawer-routing.md",
       "first_ticks": 13945534,
-      "ticks": 14458756,
-      "sent_at": "2026-12-01T22:01:59-0500",
-      "versions": 18,
-      "bytes": 8875
+      "ticks": 14481196,
+      "sent_at": "2026-12-01T22:20:41-0500",
+      "versions": 21,
+      "bytes": 9593
     },
     {
       "name": "empowerer-return.md",
@@ -1859,10 +1859,10 @@
     {
       "name": "fusion-witch-bay.md",
       "first_ticks": 10687584,
-      "ticks": 14370963,
-      "sent_at": "2026-12-01T20:48:49-0500",
-      "versions": 27,
-      "bytes": 13103
+      "ticks": 14481196,
+      "sent_at": "2026-12-01T22:20:41-0500",
+      "versions": 28,
+      "bytes": 13576
     },
     {
       "name": "galena-mill-and-washer.md",
@@ -2355,10 +2355,10 @@
     {
       "name": "lapis-for-palis.md",
       "first_ticks": 14452020,
-      "ticks": 14452020,
-      "sent_at": "2026-12-01T21:56:22-0500",
-      "versions": 1,
-      "bytes": 1447
+      "ticks": 14472274,
+      "sent_at": "2026-12-01T22:13:15-0500",
+      "versions": 2,
+      "bytes": 1710
     },
     {
       "name": "lapotron-crystal.md",
@@ -3555,10 +3555,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 14458756,
-      "sent_at": "2026-12-01T22:01:59-0500",
-      "versions": 1710,
-      "bytes": 13824
+      "ticks": 14481196,
+      "sent_at": "2026-12-01T22:20:41-0500",
+      "versions": 1713,
+      "bytes": 14122
     },
     {
       "name": "review-101h06m.md",
@@ -3959,6 +3959,14 @@
       "sent_at": "2026-12-01T20:15:52-0500",
       "versions": 1,
       "bytes": 3637
+    },
+    {
+      "name": "review-201h03m.md",
+      "first_ticks": 14477155,
+      "ticks": 14477155,
+      "sent_at": "2026-12-01T22:17:19-0500",
+      "versions": 1,
+      "bytes": 3235
     },
     {
       "name": "review-29h49m.md",
@@ -4691,10 +4699,10 @@
     {
       "name": "solidified-elements.md",
       "first_ticks": 1250240,
-      "ticks": 6930047,
-      "sent_at": "2026-11-23T12:23:02-0500",
-      "versions": 6,
-      "bytes": 2823
+      "ticks": 14472274,
+      "sent_at": "2026-12-01T22:13:15-0500",
+      "versions": 7,
+      "bytes": 3248
     },
     {
       "name": "soul-binder-item-return.md",
@@ -5387,10 +5395,10 @@
     {
       "name": "wyvern-core-materials.md",
       "first_ticks": 13667673,
-      "ticks": 14248388,
-      "sent_at": "2026-12-01T19:06:41-0500",
-      "versions": 26,
-      "bytes": 12598
+      "ticks": 14472274,
+      "sent_at": "2026-12-01T22:13:15-0500",
+      "versions": 27,
+      "bytes": 12868
     },
     {
       "name": "zpm-arm-converter.md",

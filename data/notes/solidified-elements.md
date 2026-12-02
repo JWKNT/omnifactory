@@ -13,3 +13,5 @@ At 95h50m the MV caster had received its last sixteen buckets for hydrogen. Argo
 At 95h57m page 613 had paid and all 64 solidified hydrogen were in ME.
 
 At 96h12m the caster delivered all 64 argon and page 630 paid a quarter. The next unlocked bounty with the largest reserve is neon at 55 buckets. A stack needs 64. Keep neon in fluid storage while the freezer is occupied cooling machine metals. The four finished gas stacks are in ME for future Omnium.
+
+At 201h00m the LV isotope caster at (5,83,-4) had finished five Solidified Krypton. Its old isotope quests are claimed. The installed ball mold accepts 1,000 mB Krypton at 16 EU/t for 500 ticks. Four portable loads paid for all 64 pieces. The MV caster remains available for Nether Star Blocks. Page 645 pays one OmniQuarter and the 64 pieces are kept for Omnium. Xenon has a separate funded 70,000 mB reserve for page 652.
