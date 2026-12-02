@@ -33,3 +33,7 @@ The receiving Ender Tank sits at (-6,84,6) with its pressure dial on. Fly onto t
 At 195h26m the dedicated reactor had returned seventeen Infused Lava Crystals to ME. The first order consumed one quartz, then the next sixteen-crystal order finished and storage rose to seventeen. Its full interface faces up, the reactor returns down into it and the sending tank needs no extraction pipe. Two compressed blocks are the working reserve (162 crystals). Collect the recipe card through the north aisle at (-6,80,5) if expanding the line.
 
 At 195h43m storage contained the first compressed Infused Lava Crystal Block, equivalent to 81 crystals. The reactor accepts ME orders for the individual crystals. The packing batches have also run through the workshop crafting grid.
+
+At 201h25m one compressed block was ready. The next needed 20 more crystals after crediting the five ordinary blocks and sixteen loose crystals. The field-fed reactor had 64 buckets of lava. The molecular shelf at (11,83,9) had both packing recipes. The workshop submitted one order for the compressed block, and the preview charged exactly 20 quartz. The CPU began processing the raw crystals and packing intermediate blocks in the same job.
+
+At 201h27m ME held both compressed blocks. The order ran from quartz through both packing steps and returned its final block to storage.

@@ -539,10 +539,10 @@
     {
       "name": "chemical-fluid-storage.md",
       "first_ticks": 2367016,
-      "ticks": 14439528,
-      "sent_at": "2026-12-01T21:45:58-0500",
-      "versions": 26,
-      "bytes": 12084
+      "ticks": 14498965,
+      "sent_at": "2026-12-01T22:35:30-0500",
+      "versions": 27,
+      "bytes": 12546
     },
     {
       "name": "chemistry-converter-inlets.md",
@@ -1763,10 +1763,10 @@
     {
       "name": "fusion-nitric-acid.md",
       "first_ticks": 12071360,
-      "ticks": 14443412,
-      "sent_at": "2026-12-01T21:49:12-0500",
-      "versions": 27,
-      "bytes": 11132
+      "ticks": 14486059,
+      "sent_at": "2026-12-01T22:24:44-0500",
+      "versions": 28,
+      "bytes": 11593
     },
     {
       "name": "fusion-output-return.md",
@@ -2209,6 +2209,14 @@
       "bytes": 8307
     },
     {
+      "name": "injector-tungsten-flight.md",
+      "first_ticks": 14491241,
+      "ticks": 14502831,
+      "sent_at": "2026-12-01T22:38:43-0500",
+      "versions": 2,
+      "bytes": 1643
+    },
+    {
       "name": "inscriber.md",
       "first_ticks": 329873,
       "ticks": 971551,
@@ -2451,10 +2459,10 @@
     {
       "name": "luminessence-orders.md",
       "first_ticks": 7414566,
-      "ticks": 14327029,
-      "sent_at": "2026-12-01T20:12:13-0500",
-      "versions": 3,
-      "bytes": 2246
+      "ticks": 14507600,
+      "sent_at": "2026-12-01T22:42:41-0500",
+      "versions": 4,
+      "bytes": 2806
     },
     {
       "name": "lumium-and-mana.md",
@@ -2811,10 +2819,10 @@
     {
       "name": "nether-lava-pump.md",
       "first_ticks": 13871851,
-      "ticks": 14092594,
-      "sent_at": "2026-12-01T16:53:24-0500",
-      "versions": 14,
-      "bytes": 9006
+      "ticks": 14504907,
+      "sent_at": "2026-12-01T22:40:27-0500",
+      "versions": 16,
+      "bytes": 9588
     },
     {
       "name": "network-furnace.md",
@@ -3555,10 +3563,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 14481196,
-      "sent_at": "2026-12-01T22:20:41-0500",
-      "versions": 1713,
-      "bytes": 14122
+      "ticks": 14507600,
+      "sent_at": "2026-12-01T22:42:41-0500",
+      "versions": 1718,
+      "bytes": 14935
     },
     {
       "name": "review-101h06m.md",
@@ -4699,10 +4707,10 @@
     {
       "name": "solidified-elements.md",
       "first_ticks": 1250240,
-      "ticks": 14472274,
-      "sent_at": "2026-12-01T22:13:15-0500",
-      "versions": 7,
-      "bytes": 3248
+      "ticks": 14505198,
+      "sent_at": "2026-12-01T22:40:41-0500",
+      "versions": 11,
+      "bytes": 4531
     },
     {
       "name": "soul-binder-item-return.md",

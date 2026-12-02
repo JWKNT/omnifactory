@@ -57,3 +57,5 @@ At 199h35m the fifth drive at (11,85,9) showed a 1k fluid storage cell in slot o
 At 200h25m the fifth drive showed 1k fluid cells in slots one and two. The second cell was made after six Certus Dust and six sand yielded twelve seeds and the growth chamber returned twelve Pure Certus Quartz Crystals. Four went into this component. The second cell already held three fluid types when checked, leaving two types and eight open drive bays.
 
 At 200h32m the fifth drive accepted its third 1k fluid cell. Direct inspection showed five fluid types in the first cell, three in the second and five available types in the new cell. Seven drive bays remain.
+
+At 201h19m the fluid terminal had filled the visible page. Returning the portable tank failed when the target liquid was on another page. In this AE2 version a right click on any fluid slot empties the carried tank. The player returned 12,000 mB Nitric Acid, then recovered and banked the Luminessence reactor’s 424 mB of Tetrafluoroethylene. Its export bus then supplied the stored Phosphoric Acid. The waiting Nether Star Core job gained four Luminessence.

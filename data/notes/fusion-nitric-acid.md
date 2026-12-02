@@ -51,3 +51,5 @@ At 200h11m the shared reactor finished the additive. The mixer received all 1,00
 At 200h32m the Canola reactor had replenished ME Bio Diesel from 20,000 to 32,000 mB in two 6,000 mB steps. The first consumed the staged Methanol with Canola Oil and a Tiny Pile of catalyst. The reserve now funds a full 16,000 mB portable feed when the mixer has additive. ME also held 2,000 mB Ethenone and 32,000 mB Nitric Acid.
 
 The next full 16,000 mB Bio Diesel transfer ran with fresh additive and raised the furnace hatch from 2,500 to 14,500 mB. The crop reactor then returned another 6,000 mB to ME.
+
+At 201h10m one Refined Circuit became a program-zero selector for the acid recovery still. The player withdrew 7,000 mB of stored diluted sulfuric acid. Together with the bucket already in the still, this paid for two 3,000 mB charges. The second charge was running with 2,000 mB left in the input. The fuel mixer also received a new additive batch and the furnace hatch reached 16,000 mB. AE2 then accepted eight dragon scales for four cold Draconium Ingots.
