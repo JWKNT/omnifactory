@@ -21,3 +21,9 @@ The repaired LV supply cleared nine HSS-E Dust. The fifth furnace and freezer su
 The first compressor motor is in stock. The north line had four magnetic long rods, four HSS-E long rods, four rings, 32 rounds and the full fine-platinum-wire bill. Recovering an empty bucket from methane service let the solder hatch reach 1,088 mB. The piston and second motor still need their own material lots.
 
 The mixer finished two more nine-dust HSS-E batches. The fifth furnace started the three-ingot order at 7,680 EU/t for 399 ticks per hot ingot. The piston already has its motor, all six plates, four short rods and twenty of 32 rounds. It still needs both small gears, one full gear, four rings, twelve rounds and three more quad leads. Vanadium is on order.
+
+The first nine Black Steel Dust for the large projector are mixed. A Block of Enderpearl went into the MV saw for nine plates. The compressor assembly patterns are installed. ME tried to use four Exquisite Rubies for twelve aluminium plates. Lunar bauxite offers a cheaper source. Thirteen ore smelt into 39 bauxite dust, and electrolysis gives sixteen aluminium dust plus rutile and gases. The projector supply routine now requests plates against available metal and ingots against actual dust.
+
+The Multi Smelter input chest accepted 52 lunar bauxite ore, enough for four electrolyte charges.
+
+The first of the 27 Quantum Compressors is in workshop stock at 216h44m. The bauxite line supplied aluminium, nine cut Enderpearl Plates reached storage, and the nine-dust Black Steel order returned ingots. A five-Omnicent purchase supplied 32 Coal Ore to the Multi Smelter. The remaining 26 compressors will need recurring black steel, pearl plates and Luminessence.

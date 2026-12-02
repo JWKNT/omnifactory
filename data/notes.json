@@ -2539,10 +2539,18 @@
     {
       "name": "lunar-rocket-hardware.md",
       "first_ticks": 15476869,
-      "ticks": 15576631,
-      "sent_at": "2026-12-02T13:33:33-0500",
-      "versions": 11,
-      "bytes": 5693
+      "ticks": 15606227,
+      "sent_at": "2026-12-02T13:58:13-0500",
+      "versions": 15,
+      "bytes": 7604
+    },
+    {
+      "name": "lunar-suit-textiles.md",
+      "first_ticks": 15599382,
+      "ticks": 15606227,
+      "sent_at": "2026-12-02T13:58:13-0500",
+      "versions": 2,
+      "bytes": 1638
     },
     {
       "name": "luv-arm-circuits.md",
@@ -3627,10 +3635,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 15579915,
-      "sent_at": "2026-12-02T13:36:17-0500",
-      "versions": 1812,
-      "bytes": 22841
+      "ticks": 15606227,
+      "sent_at": "2026-12-02T13:58:13-0500",
+      "versions": 1816,
+      "bytes": 23310
     },
     {
       "name": "review-101h06m.md",
@@ -5075,10 +5083,10 @@
     {
       "name": "tier-seven-plating-and-projector.md",
       "first_ticks": 15304884,
-      "ticks": 15579915,
-      "sent_at": "2026-12-02T13:36:17-0500",
-      "versions": 10,
-      "bytes": 6419
+      "ticks": 15606227,
+      "sent_at": "2026-12-02T13:58:13-0500",
+      "versions": 13,
+      "bytes": 7384
     },
     {
       "name": "tier-six-enderium.md",
