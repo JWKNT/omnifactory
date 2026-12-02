@@ -539,10 +539,10 @@
     {
       "name": "chemical-fluid-storage.md",
       "first_ticks": 2367016,
-      "ticks": 14370963,
-      "sent_at": "2026-12-01T20:48:49-0500",
-      "versions": 24,
-      "bytes": 11516
+      "ticks": 14430435,
+      "sent_at": "2026-12-01T21:38:23-0500",
+      "versions": 25,
+      "bytes": 11874
     },
     {
       "name": "chemistry-converter-inlets.md",
@@ -571,10 +571,10 @@
     {
       "name": "city-drill-cores.md",
       "first_ticks": 14377604,
-      "ticks": 14377604,
-      "sent_at": "2026-12-01T20:54:22-0500",
-      "versions": 1,
-      "bytes": 802
+      "ticks": 14427816,
+      "sent_at": "2026-12-01T21:36:12-0500",
+      "versions": 2,
+      "bytes": 1186
     },
     {
       "name": "city-library.md",
@@ -859,10 +859,10 @@
     {
       "name": "draconium-furnace-and-freezer.md",
       "first_ticks": 8481994,
-      "ticks": 14393865,
-      "sent_at": "2026-12-01T21:07:55-0500",
-      "versions": 41,
-      "bytes": 20876
+      "ticks": 14422772,
+      "sent_at": "2026-12-01T21:32:00-0500",
+      "versions": 43,
+      "bytes": 21308
     },
     {
       "name": "draconium-lens-autoclave.md",
@@ -1035,10 +1035,10 @@
     {
       "name": "empowerer-drawer-routing.md",
       "first_ticks": 13945534,
-      "ticks": 14401960,
-      "sent_at": "2026-12-01T21:14:39-0500",
-      "versions": 16,
-      "bytes": 7972
+      "ticks": 14414703,
+      "sent_at": "2026-12-01T21:25:16-0500",
+      "versions": 17,
+      "bytes": 8453
     },
     {
       "name": "empowerer-return.md",
@@ -1763,10 +1763,10 @@
     {
       "name": "fusion-nitric-acid.md",
       "first_ticks": 12071360,
-      "ticks": 14405553,
-      "sent_at": "2026-12-01T21:17:39-0500",
-      "versions": 24,
-      "bytes": 10257
+      "ticks": 14414703,
+      "sent_at": "2026-12-01T21:25:16-0500",
+      "versions": 25,
+      "bytes": 10621
     },
     {
       "name": "fusion-output-return.md",
@@ -3547,10 +3547,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 14401960,
-      "sent_at": "2026-12-01T21:14:39-0500",
-      "versions": 1698,
-      "bytes": 15905
+      "ticks": 14430435,
+      "sent_at": "2026-12-01T21:38:23-0500",
+      "versions": 1701,
+      "bytes": 15947
     },
     {
       "name": "review-101h06m.md",
