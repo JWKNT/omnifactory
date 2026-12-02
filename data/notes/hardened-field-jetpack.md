@@ -11,3 +11,5 @@ At 197h46m the Hardened Flux Capacitor, twelve Invar Plates and six Red Alloy Pl
 At 199h12m the Leadstone pack, Hardened Capacitor and twelve Invar Plates were ready. The build still needs two Magmatic Dynamos. Storage held three Copper Ingots, no Iron Ingots, 125 copper ore blocks (metadata 1) and 64 Iron Ore. The flight routine can now call the existing copper and iron processing lines when ME declines the ingot orders for the two Copper Furnaces. Both lines also supply workshop machine parts.
 
 At 201h37m both Iron Furnaces and twenty Copper Ingots were ready. The workshop can craft both Copper Furnaces together before placing alloy orders for the four Dark Bimetal Gears. Both Excitation Coils, both Transmission Coils and all four Dark Steel Plates were in stock.
+
+The grid combined sixteen Copper Ingots and both Iron Furnaces. Both Copper Furnaces are now built for the Magmatic Dynamos.

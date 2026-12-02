@@ -61,3 +61,5 @@ At 197h53m the fusion stage finished, the center emptied, and the actual Wyvern 
 The fourth Wyvern Core has both Nether Star Blocks. The coating hatch started at 6,768 mB. With no superconducting wire ordered, a 3,000 mB transfer made both blocks and left 408 mB in the caster. The buffer and casting residue together retain 4,176 mB for future use.
 
 At 201h46m the fourth Wyvern Core began charging. Its fourth small core used four of the five cold ingots, four carbide and one Empowered Palis. The eight pads gained RF and the center passed stage 180. The next two small cores have their Palis, and the furnace and freezer continue to make their Draconium.
+
+At 201h57m all eight injectors reached 21,943,000 RF apiece. The core passed stage 1998 and then reset; all pads were empty, all injector charges were zero, and the ME terminal showed the finished Wyvern Core. One of the two additional Draconic Cores for the injector was already finished while the fusion ran.
