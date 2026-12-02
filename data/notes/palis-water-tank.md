@@ -1,0 +1,9 @@
+# Water Cells from the clay bay’s Endervoir
+
+The second Wyvern Injector used the available Water Cell for its first Empowered Palis. Every later small Draconic Core needs another Empowered Palis. The Empty Cell takes two iron plates through the extruder. At 198h10m the workshop had 34 Iron Dust, 122 Crushed Iron Ore and 112 intact ore, alongside zero loose iron ingots. A furnace can smelt the existing dust one for one, so the cell line now requests up to 32 ingots from ready dust first. This also feeds the iron bars for the tank.
+
+The fluid terminal can fill cells by hand. JEI lists the Ender IO Fluid Tank and Pressurized Fluid Tank for the machine recipe, one Empty Cell and 1,000 mB water for one tagged Water Cell. The ordinary tank requires four iron ingots, four bars and one glass. It holds sixteen buckets. The clay reactor already has a renewable Endervoir at (5,82,-11) with automatic output enabled. Its south neighbor at (5,82,-10) was empty, with an ME cable directly overhead. A tank there can fill from the reservoir and return full cells through a downward import bus. The west-facing interface belongs at (6,82,-10) under the adjoining cable.
+
+Keep a portable tank free for the steam shuttle. The workshop script is scripts/palis_water_tank.py. Its first ME order is a single cell. Check that the tank takes water, the bus is active, and the filled cell reaches storage before using larger orders. The tank and that delivery are still pending.
+
+The iron job returned enough ingots to load twelve in the MV press and three in the rod lathe. The press returned twelve Iron Plates and the lathe returned six rods for the tank bars. The Aqueous Accumulator on page 751 also makes infinite water, but its Device Frame takes eight Mana Infused Ingots. The existing Endervoir already pushes water toward the tank site. Save those ingots for Palis.

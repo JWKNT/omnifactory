@@ -7,3 +7,5 @@ The active Empowerer cable at (44,82,1) can support the new branch. Fifteen spac
 The first four Fluix Glass Cable segments are installed at (44,83,1) through (44,83,4). The second Wyvern Core continued charging on all eight pads during installation. Eleven segments and the import bus remain.
 
 Eight cable segments now reach (44,83,8). Seven more will reach the top of the core. The player collected the second Wyvern Core at the bay while this branch was under construction.
+
+Twelve of the fifteen cables are now installed, reaching (44,83,12). The Empowerer drawer trim will cross above this cable at (44,84,3).
