@@ -1,0 +1,7 @@
+# Lunar Mining Station
+
+Finishing the space suit opened the Moon Turf retrieval on page 232. Existing lunar material satisfied it, and Moon Dust satisfied page 214. The rocket has yet to fly. Page 412 is open and pays two OmniQuarters. The pack's controller matcher checks for dimension 100. The physical Moon trip is still needed to run the station.
+
+The retrieval needs one Lunar Mining Station controller, 56 LuV Machine Casings, 17 Aluminium Casings, 12 Energetic Silver Blocks, nine Stellar Alloy Blocks, four Dark Ineffable Glass, one Beacon, an EV Fluid Output Hatch and a ULV Input Bus. The controller's ordinary recipe uses four additional LuV casings, four Extreme circuits and an Extra Utilities Screen. JEI also shows a conversion from the old Modular Machine Controller, which has no acquisition recipe. Counting the buildable controller, budget 60 LuV casings or 480 Lumium Plates. Price the hatches separately.
+
+The 17 aluminium casings use 136 aluminium plates and 17 Black Quartz. The 12 Energetic Silver Blocks cost 108 ingots, one silver and one Energetic Blend per blast. The nine Stellar Alloy Blocks cost 81 End Steel Ingots and 648 Grains of Infinity in the alloy smelter. Reuse the existing [Lumium casing line](fusion-lumium-production.md), lunar bauxite electrolysis and Black Quartz milling. The station will need power, chunk loading, rover inputs and a fluid return on the Moon. Start the materials in the void while the suit and rocket are being commissioned.

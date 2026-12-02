@@ -11,3 +11,7 @@ The flexible simulator accepted the trained Spider and sixteen clay. The Loot Fa
 All four unprepared suit shells are crafted. Eight batches of thermal cloth made exactly 24 pieces. The Multi Smelter accepted 32 lead dust for the radiation lining. The Thermal compactor can press those ingots.
 
 The first five Radiation Layers and the first finished Space Boots came off the line. The two reactor ingredients for silicone were available after the gypsum charge. The Thermal compactor received 30 Lead Ingots in one load. ME accepted six Black Steel Ingots for pressure-layer plates.
+
+All four suit pieces are finished. A batch of eight Nanoprocessors supplied the helmet, and the HV assembler made the helmet, chestpiece and leggings after the boots. Page 204 paid one OmniNickel. Existing Moon Turf and Moon Dust then satisfied pages 232 and 214. The physical flight and oxygen commissioning are still pending. The Suit Workstation is at (8,80,15) and the Gas Charge Pad at (9,80,15) in the void workshop.
+
+The Suit Workstation fitted the Low Pressure Tank in the chestpiece. A bucket from the ME oxygen supply charged the Gas Charge Pad. Wearing the chestpiece on the pad filled it to 1,000/1,000 oxygen. The workshop jetpack went back on after this test. Retrieve the other three suit pieces before boarding.
