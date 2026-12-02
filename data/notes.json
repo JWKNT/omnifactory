@@ -563,10 +563,10 @@
     {
       "name": "chlorine.md",
       "first_ticks": 1068404,
-      "ticks": 1078505,
-      "sent_at": "2026-11-20T02:57:45-0500",
-      "versions": 2,
-      "bytes": 1125
+      "ticks": 14857987,
+      "sent_at": "2026-12-02T03:34:41-0500",
+      "versions": 3,
+      "bytes": 1486
     },
     {
       "name": "circuit-supply-at-114h.md",
@@ -1723,10 +1723,10 @@
     {
       "name": "fusion-elemental-matter.md",
       "first_ticks": 10598765,
-      "ticks": 14803013,
-      "sent_at": "2026-12-02T02:48:52-0500",
-      "versions": 23,
-      "bytes": 13125
+      "ticks": 14863402,
+      "sent_at": "2026-12-02T03:39:11-0500",
+      "versions": 25,
+      "bytes": 14107
     },
     {
       "name": "fusion-floor-inlets.md",
@@ -2219,10 +2219,10 @@
     {
       "name": "injector-production-targets.md",
       "first_ticks": 14098636,
-      "ticks": 14817672,
-      "sent_at": "2026-12-02T03:01:05-0500",
-      "versions": 19,
-      "bytes": 9698
+      "ticks": 14857987,
+      "sent_at": "2026-12-02T03:34:41-0500",
+      "versions": 20,
+      "bytes": 10111
     },
     {
       "name": "injector-tungsten-flight.md",
@@ -3163,10 +3163,10 @@
     {
       "name": "plasma-turbine-site.md",
       "first_ticks": 13644972,
-      "ticks": 13836152,
-      "sent_at": "2026-12-01T12:18:58-0500",
-      "versions": 7,
-      "bytes": 4441
+      "ticks": 14861894,
+      "sent_at": "2026-12-02T03:37:56-0500",
+      "versions": 8,
+      "bytes": 5060
     },
     {
       "name": "plastic-board-stock.md",
@@ -3579,10 +3579,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 14825062,
-      "sent_at": "2026-12-02T03:07:14-0500",
-      "versions": 1748,
-      "bytes": 18719
+      "ticks": 14864025,
+      "sent_at": "2026-12-02T03:39:43-0500",
+      "versions": 1751,
+      "bytes": 18321
     },
     {
       "name": "review-101h06m.md",
