@@ -3699,10 +3699,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 15911454,
-      "sent_at": "2026-12-02T18:15:43-0500",
-      "versions": 1854,
-      "bytes": 5723
+      "ticks": 15937828,
+      "sent_at": "2026-12-02T18:37:41-0500",
+      "versions": 1856,
+      "bytes": 6335
     },
     {
       "name": "review-101h06m.md",
@@ -5491,10 +5491,10 @@
     {
       "name": "wetware-camp-supplies.md",
       "first_ticks": 10005526,
-      "ticks": 15863556,
-      "sent_at": "2026-12-02T17:35:48-0500",
-      "versions": 7,
-      "bytes": 4494
+      "ticks": 15927099,
+      "sent_at": "2026-12-02T18:28:45-0500",
+      "versions": 8,
+      "bytes": 5200
     },
     {
       "name": "wetware-heater-return.md",

@@ -1,6 +1,8 @@
 # Astra session in progress from 145h56m03s
 
-At **220h59m** the run is live with **531 of 644** distinct chapter quests complete. This session took over at 145h56m03s. The last clean shutdown was at 145h55m. The latest [factory review](review-220h49m.md) was at 220h49m. Review again at **222h49m**.
+At **221h22m** the run is live with **531 of 644** distinct chapter quests complete. This session took over at 145h56m03s. The last clean shutdown was at 145h55m. The latest [factory review](review-220h49m.md) was at 220h49m. Review again at **222h49m**.
+
+The workshop lost grid power at 221h14m. Both main diamond dynamos were empty. A charged Reinforced Capacitor from the motion converter is in the refinery outlet. One OmniDollar from camp bought 32 Diamond Ore. Four coal-fired furnaces produced all 32 diamonds, and the workshop interface came back with 677 stored item entries after both main dynamos received sixteen. Another 32 Uraninite Ore were purchased for the polymer kiln. Verify sustained Shulker production before using diamonds for parts. The first wetware board reached storage before the outage. One full HSS-E gear remains for the second piston.
 
 ## Read first
 
