@@ -1771,10 +1771,10 @@
     {
       "name": "fusion-nitric-acid.md",
       "first_ticks": 12071360,
-      "ticks": 14612718,
-      "sent_at": "2026-12-02T00:10:17-0500",
-      "versions": 35,
-      "bytes": 14745
+      "ticks": 14651772,
+      "sent_at": "2026-12-02T00:42:50-0500",
+      "versions": 36,
+      "bytes": 15036
     },
     {
       "name": "fusion-output-return.md",
@@ -2219,10 +2219,10 @@
     {
       "name": "injector-tungsten-flight.md",
       "first_ticks": 14491241,
-      "ticks": 14616162,
-      "sent_at": "2026-12-02T00:13:09-0500",
-      "versions": 12,
-      "bytes": 6175
+      "ticks": 14651772,
+      "sent_at": "2026-12-02T00:42:50-0500",
+      "versions": 13,
+      "bytes": 6887
     },
     {
       "name": "inscriber.md",
@@ -5419,10 +5419,10 @@
     {
       "name": "wyvern-core-materials.md",
       "first_ticks": 13667673,
-      "ticks": 14619343,
-      "sent_at": "2026-12-02T00:15:48-0500",
-      "versions": 30,
-      "bytes": 14266
+      "ticks": 14651772,
+      "sent_at": "2026-12-02T00:42:50-0500",
+      "versions": 31,
+      "bytes": 14715
     },
     {
       "name": "zpm-arm-converter.md",
