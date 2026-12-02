@@ -1723,10 +1723,10 @@
     {
       "name": "fusion-elemental-matter.md",
       "first_ticks": 10598765,
-      "ticks": 14870526,
-      "sent_at": "2026-12-02T03:45:08-0500",
-      "versions": 26,
-      "bytes": 14865
+      "ticks": 14934348,
+      "sent_at": "2026-12-02T04:38:19-0500",
+      "versions": 27,
+      "bytes": 15641
     },
     {
       "name": "fusion-floor-inlets.md",
@@ -1923,10 +1923,10 @@
     {
       "name": "gemstone-cargo.md",
       "first_ticks": 7795888,
-      "ticks": 13824728,
-      "sent_at": "2026-12-01T12:09:27-0500",
-      "versions": 9,
-      "bytes": 6225
+      "ticks": 14934348,
+      "sent_at": "2026-12-02T04:38:19-0500",
+      "versions": 10,
+      "bytes": 7043
     },
     {
       "name": "genesis-glider.md",
@@ -3059,10 +3059,10 @@
     {
       "name": "packaged-miner-crafting.md",
       "first_ticks": 7682868,
-      "ticks": 14898260,
-      "sent_at": "2026-12-02T04:08:14-0500",
-      "versions": 6,
-      "bytes": 4086
+      "ticks": 14937487,
+      "sent_at": "2026-12-02T04:40:56-0500",
+      "versions": 8,
+      "bytes": 5005
     },
     {
       "name": "palis-water-tank.md",
@@ -3579,10 +3579,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 14864025,
-      "sent_at": "2026-12-02T03:39:43-0500",
-      "versions": 1751,
-      "bytes": 18321
+      "ticks": 14920111,
+      "sent_at": "2026-12-02T04:26:27-0500",
+      "versions": 1752,
+      "bytes": 19158
     },
     {
       "name": "review-101h06m.md",
