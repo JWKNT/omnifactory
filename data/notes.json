@@ -1595,10 +1595,10 @@
     {
       "name": "fluid-storage-at-218h.md",
       "first_ticks": 15712410,
-      "ticks": 15716341,
-      "sent_at": "2026-12-02T15:33:07-0500",
-      "versions": 2,
-      "bytes": 1585
+      "ticks": 15846087,
+      "sent_at": "2026-12-02T17:21:14-0500",
+      "versions": 3,
+      "bytes": 2226
     },
     {
       "name": "fluix.md",
@@ -2051,10 +2051,10 @@
     {
       "name": "gypsum-sulfur-recovery.md",
       "first_ticks": 10884879,
-      "ticks": 12666660,
-      "sent_at": "2026-11-30T20:04:24-0500",
-      "versions": 6,
-      "bytes": 3180
+      "ticks": 15841079,
+      "sent_at": "2026-12-02T17:17:04-0500",
+      "versions": 8,
+      "bytes": 4577
     },
     {
       "name": "handoff-history-through-119h23m.md",
@@ -3675,10 +3675,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 15812689,
-      "sent_at": "2026-12-02T16:53:24-0500",
-      "versions": 1845,
-      "bytes": 25274
+      "ticks": 15841079,
+      "sent_at": "2026-12-02T17:17:04-0500",
+      "versions": 1847,
+      "bytes": 26071
     },
     {
       "name": "review-101h06m.md",
@@ -5139,10 +5139,10 @@
     {
       "name": "tier-seven-plating-and-projector.md",
       "first_ticks": 15304884,
-      "ticks": 15820210,
-      "sent_at": "2026-12-02T16:59:40-0500",
-      "versions": 14,
-      "bytes": 8313
+      "ticks": 15825946,
+      "sent_at": "2026-12-02T17:04:27-0500",
+      "versions": 15,
+      "bytes": 8636
     },
     {
       "name": "tier-six-enderium.md",
