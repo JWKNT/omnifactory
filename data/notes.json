@@ -539,10 +539,10 @@
     {
       "name": "chemical-fluid-storage.md",
       "first_ticks": 2367016,
-      "ticks": 14430435,
-      "sent_at": "2026-12-01T21:38:23-0500",
-      "versions": 25,
-      "bytes": 11874
+      "ticks": 14439528,
+      "sent_at": "2026-12-01T21:45:58-0500",
+      "versions": 26,
+      "bytes": 12084
     },
     {
       "name": "chemistry-converter-inlets.md",
@@ -859,10 +859,10 @@
     {
       "name": "draconium-furnace-and-freezer.md",
       "first_ticks": 8481994,
-      "ticks": 14422772,
-      "sent_at": "2026-12-01T21:32:00-0500",
-      "versions": 43,
-      "bytes": 21308
+      "ticks": 14449325,
+      "sent_at": "2026-12-01T21:54:08-0500",
+      "versions": 46,
+      "bytes": 22075
     },
     {
       "name": "draconium-lens-autoclave.md",
@@ -1035,10 +1035,10 @@
     {
       "name": "empowerer-drawer-routing.md",
       "first_ticks": 13945534,
-      "ticks": 14414703,
-      "sent_at": "2026-12-01T21:25:16-0500",
-      "versions": 17,
-      "bytes": 8453
+      "ticks": 14458756,
+      "sent_at": "2026-12-01T22:01:59-0500",
+      "versions": 18,
+      "bytes": 8875
     },
     {
       "name": "empowerer-return.md",
@@ -1579,10 +1579,10 @@
     {
       "name": "freezer-coolant-dust-feed.md",
       "first_ticks": 11062188,
-      "ticks": 14364887,
-      "sent_at": "2026-12-01T20:43:46-0500",
-      "versions": 18,
-      "bytes": 8413
+      "ticks": 14454478,
+      "sent_at": "2026-12-01T21:58:25-0500",
+      "versions": 20,
+      "bytes": 9002
     },
     {
       "name": "freezer-mainframes.md",
@@ -1763,18 +1763,18 @@
     {
       "name": "fusion-nitric-acid.md",
       "first_ticks": 12071360,
-      "ticks": 14414703,
-      "sent_at": "2026-12-01T21:25:16-0500",
-      "versions": 25,
-      "bytes": 10621
+      "ticks": 14443412,
+      "sent_at": "2026-12-01T21:49:12-0500",
+      "versions": 27,
+      "bytes": 11132
     },
     {
       "name": "fusion-output-return.md",
       "first_ticks": 14231592,
-      "ticks": 14364887,
-      "sent_at": "2026-12-01T20:43:46-0500",
-      "versions": 6,
-      "bytes": 2221
+      "ticks": 14456245,
+      "sent_at": "2026-12-01T21:59:54-0500",
+      "versions": 7,
+      "bytes": 2522
     },
     {
       "name": "fusion-polymer-ore-backup.md",
@@ -2203,10 +2203,10 @@
     {
       "name": "injector-production-targets.md",
       "first_ticks": 14098636,
-      "ticks": 14377604,
-      "sent_at": "2026-12-01T20:54:22-0500",
-      "versions": 15,
-      "bytes": 7951
+      "ticks": 14457593,
+      "sent_at": "2026-12-01T22:01:01-0500",
+      "versions": 16,
+      "bytes": 8307
     },
     {
       "name": "inscriber.md",
@@ -2351,6 +2351,14 @@
       "sent_at": "2026-11-29T14:36:55-0500",
       "versions": 5,
       "bytes": 3489
+    },
+    {
+      "name": "lapis-for-palis.md",
+      "first_ticks": 14452020,
+      "ticks": 14452020,
+      "sent_at": "2026-12-01T21:56:22-0500",
+      "versions": 1,
+      "bytes": 1447
     },
     {
       "name": "lapotron-crystal.md",
@@ -3003,10 +3011,10 @@
     {
       "name": "outer-end-pedestal.md",
       "first_ticks": 12010668,
-      "ticks": 14327029,
-      "sent_at": "2026-12-01T20:12:13-0500",
-      "versions": 18,
-      "bytes": 7801
+      "ticks": 14454478,
+      "sent_at": "2026-12-01T21:58:25-0500",
+      "versions": 19,
+      "bytes": 8350
     },
     {
       "name": "oxygen-electrolysis-bay.md",
@@ -3547,10 +3555,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 14430435,
-      "sent_at": "2026-12-01T21:38:23-0500",
-      "versions": 1701,
-      "bytes": 15947
+      "ticks": 14458756,
+      "sent_at": "2026-12-01T22:01:59-0500",
+      "versions": 1710,
+      "bytes": 13824
     },
     {
       "name": "review-101h06m.md",

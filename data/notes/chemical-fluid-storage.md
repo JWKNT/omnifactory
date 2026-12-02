@@ -55,3 +55,5 @@ The growth chamber emptied and stock rose from one Pure Certus Quartz Crystal to
 At 199h35m the fifth drive at (11,85,9) showed a 1k fluid storage cell in slot one. The assembler used four Pure Certus Quartz Crystals with lapis and a Logic Processor, and the existing housing accepted the component. The cell reported 1,024 bytes and room for five fluid types at insertion. Nine bays remain available.
 
 At 200h25m the fifth drive showed 1k fluid cells in slots one and two. The second cell was made after six Certus Dust and six sand yielded twelve seeds and the growth chamber returned twelve Pure Certus Quartz Crystals. Four went into this component. The second cell already held three fluid types when checked, leaving two types and eight open drive bays.
+
+At 200h32m the fifth drive accepted its third 1k fluid cell. Direct inspection showed five fluid types in the first cell, three in the second and five available types in the new cell. Seven drive bays remain.

@@ -13,3 +13,5 @@ Twelve of the fifteen cables are now installed, reaching (44,83,12). The Empower
 During the third Wyvern Core charge the player placed the last three cables. All fifteen positions now contain Fluix glass cable, including (42,83,13) directly over the core. The downward bus socket was empty on inspection. One MV piston, two Annihilation Cores and one Aluminium Plate were in stock. A native order for eleven plates started from ingots to cover the bus and the next interface.
 
 At 199h30m the player mounted the Import Bus above the core at (42,83,13), facing down. It reported PartImportBus, active, with its filter slots empty. The third Wyvern Core had already been collected. Watch the third injector craft for the first automatic return from this bus.
+
+At tick 14,455,581 the third Wyvern Injector was visible in the fusion output slot, with zero in ME and zero in the player inventory. By tick 14,455,615 the output slot was empty and ME held one injector. The inventory still held zero. This verifies automatic return through the downward Import Bus.

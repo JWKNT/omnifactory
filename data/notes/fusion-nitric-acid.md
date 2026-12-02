@@ -47,3 +47,7 @@ At 199h57m ME held 2,000 mB Ethenone, 30,000 mB Nitric Acid and another 1,000 mB
 At 200h03m ME held 45,000 mB Bio Diesel, 37,680 mB Canola Oil and 13,000 mB Methanol. The crop reactor already held a further 10,000 mB Canola Oil. For the fuel workshop the 16,000 mB Ender IO tank can carry sixteen mixer feeds at once when at least 32,000 mB Bio Diesel and enough mixer additive are available. The other 16,000 mB stay in storage. The Canola reactor can replenish low Bio Diesel with its ordinary crop recipe once the resin feedstock has reached a full bucket. The fuel transfer and replenishment still need a measured delivery.
 
 At 200h11m the shared reactor finished the additive. The mixer received all 1,000 mB and took a single portable tank containing 16,000 mB Bio Diesel. ME retained 29,000 mB Bio Diesel. The furnace fuel hatch rose from 1,750 to 13,750 mB in total, verifying all 12,000 mB of output. The board coater took the 13,000 mB of water that had occupied the portable tank.
+
+At 200h32m the Canola reactor had replenished ME Bio Diesel from 20,000 to 32,000 mB in two 6,000 mB steps. The first consumed the staged Methanol with Canola Oil and a Tiny Pile of catalyst. The reserve now funds a full 16,000 mB portable feed when the mixer has additive. ME also held 2,000 mB Ethenone and 32,000 mB Nitric Acid.
+
+The next full 16,000 mB Bio Diesel transfer ran with fresh additive and raised the furnace hatch from 2,500 to 14,500 mB. The crop reactor then returned another 6,000 mB to ME.

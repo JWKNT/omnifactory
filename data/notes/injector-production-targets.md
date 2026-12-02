@@ -33,3 +33,5 @@ At 199h15m the third Wyvern Core was charging. The second Palis delivery raised 
 At 199h25m the fusion core had finished and the player collected the third Wyvern Core. Three cold ingots were available toward the seventeen for its injector upgrade. Two raw Palis blocks and one Mana Infused Ingot were ready. All four Nether Stars for this upgrade remain in stock.
 
 The first small core for the third injector is finished. The next four scales funded a native order for two cold Draconium Ingots. Both arrived. There are eight scales left from the original twelve. The Dragon chamber resumed and the workshop collected more bottled breath for the chemical route. Four Mana Infused Metal Dust are ready for the next Palis ingredients.
+
+At 200h47m the third Wyvern Injector was installed at (39,81,13), facing east, with its backing conduit connected. The displaced Basic Injector was recovered. During the charge, four Dragon Scales supplied two more cold ingots for the fourth core. The bay now has three powered Wyvern pads and five Basic pads. The fourth installation goes at (45,81,13).

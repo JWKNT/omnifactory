@@ -91,3 +91,9 @@ At 199h52m a native four-dust order supplied all four reagent pairs to the roof 
 The three-dust heat finished by 199h54m. All three hot ingots reached storage and the hatch dropped from 7,750 to 1,750 mB. One dust remains. The fuel-efficient chemical route is worth keeping ahead of the scale line when the hatch is low.
 
 At 200h18m the freezer had returned the fourth dust ingot and both ingots from a four-scale heat. The third injector has both small cores, four of its nine cold block ingots, its Wyvern Core and four stars. Use `python3 scripts/fusion_campaign_status.py --wyvern` for the fuel hatch, mixer additive and output, stored refinery fluids and live Draconium orders. The next mixer delivery raised the fuel hatch from 3,750 to 6,750 mB.
+
+At 200h32m a native ME order returned four Manyullyn Dust. Fourteen scales were available, but the hatch held only 2,500 mB of fuel. The workshop now funds chemical dust while scales are waiting for fuel. Three bottles of Dragon’s Breath are available for the roof reactor.
+
+The roof EV reactor completed the three-dust order. All three Draconium Dust appeared in stock together. Furnace fuel reached 14,500 mB and the freezer had 8,500 mB Cryotheum. This covers the remaining three ingots from dust.
+
+At 200h40m the three chemical dust had passed through the sixth furnace and east freezer. Stock showed nine cold ingots before the native ME order and one Draconium Block afterward. The furnace spent 6,000 mB of fuel and the freezer spent 6,000 mB of Cryotheum.
