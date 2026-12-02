@@ -2219,10 +2219,10 @@
     {
       "name": "injector-tungsten-flight.md",
       "first_ticks": 14491241,
-      "ticks": 14651772,
-      "sent_at": "2026-12-02T00:42:50-0500",
-      "versions": 13,
-      "bytes": 6887
+      "ticks": 14673421,
+      "sent_at": "2026-12-02T01:00:52-0500",
+      "versions": 15,
+      "bytes": 8058
     },
     {
       "name": "inscriber.md",
@@ -3571,10 +3571,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 14614222,
-      "sent_at": "2026-12-02T00:11:32-0500",
-      "versions": 1736,
-      "bytes": 15415
+      "ticks": 14658544,
+      "sent_at": "2026-12-02T00:48:29-0500",
+      "versions": 1737,
+      "bytes": 16192
     },
     {
       "name": "review-101h06m.md",
