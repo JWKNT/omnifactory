@@ -1955,10 +1955,10 @@
     {
       "name": "gemstone-cargo.md",
       "first_ticks": 7795888,
-      "ticks": 15388344,
-      "sent_at": "2026-12-02T10:56:39-0500",
-      "versions": 15,
-      "bytes": 10026
+      "ticks": 15406768,
+      "sent_at": "2026-12-02T11:12:00-0500",
+      "versions": 16,
+      "bytes": 10582
     },
     {
       "name": "genesis-glider.md",
@@ -2531,10 +2531,10 @@
     {
       "name": "lunar-launch-pad.md",
       "first_ticks": 15354065,
-      "ticks": 15360501,
-      "sent_at": "2026-12-02T10:33:26-0500",
-      "versions": 2,
-      "bytes": 2098
+      "ticks": 15399877,
+      "sent_at": "2026-12-02T11:06:15-0500",
+      "versions": 3,
+      "bytes": 2693
     },
     {
       "name": "luv-arm-circuits.md",
@@ -3419,10 +3419,10 @@
     {
       "name": "quantum-flux-from-realm-data.md",
       "first_ticks": 8057610,
-      "ticks": 8722181,
-      "sent_at": "2026-11-24T13:16:31-0500",
-      "versions": 8,
-      "bytes": 4214
+      "ticks": 15399877,
+      "sent_at": "2026-12-02T11:06:15-0500",
+      "versions": 9,
+      "bytes": 4692
     },
     {
       "name": "quantum-flux.md",
@@ -3619,10 +3619,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 15388344,
-      "sent_at": "2026-12-02T10:56:39-0500",
-      "versions": 1793,
-      "bytes": 23266
+      "ticks": 15416022,
+      "sent_at": "2026-12-02T11:19:42-0500",
+      "versions": 1796,
+      "bytes": 23529
     },
     {
       "name": "review-101h06m.md",
@@ -5199,6 +5199,14 @@
       "sent_at": "2026-11-22T09:14:35-0500",
       "versions": 11,
       "bytes": 8506
+    },
+    {
+      "name": "turbine-power-tunnels.md",
+      "first_ticks": 15403047,
+      "ticks": 15416022,
+      "sent_at": "2026-12-02T11:19:42-0500",
+      "versions": 3,
+      "bytes": 2838
     },
     {
       "name": "vacuum-freezer.md",
