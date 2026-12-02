@@ -3595,10 +3595,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 15202408,
-      "sent_at": "2026-12-02T08:21:42-0500",
-      "versions": 1778,
-      "bytes": 21436
+      "ticks": 15225000,
+      "sent_at": "2026-12-02T08:40:31-0500",
+      "versions": 1780,
+      "bytes": 21523
     },
     {
       "name": "review-101h06m.md",
@@ -4419,10 +4419,10 @@
     {
       "name": "second-alloy-mixer.md",
       "first_ticks": 15202408,
-      "ticks": 15202408,
-      "sent_at": "2026-12-02T08:21:42-0500",
-      "versions": 1,
-      "bytes": 1149
+      "ticks": 15225000,
+      "sent_at": "2026-12-02T08:40:31-0500",
+      "versions": 3,
+      "bytes": 2389
     },
     {
       "name": "second-drive.md",
@@ -5483,10 +5483,10 @@
     {
       "name": "wyvern-core-materials.md",
       "first_ticks": 13667673,
-      "ticks": 15159927,
-      "sent_at": "2026-12-02T07:46:18-0500",
-      "versions": 42,
-      "bytes": 19834
+      "ticks": 15225000,
+      "sent_at": "2026-12-02T08:40:31-0500",
+      "versions": 43,
+      "bytes": 20260
     },
     {
       "name": "zpm-arm-converter.md",
