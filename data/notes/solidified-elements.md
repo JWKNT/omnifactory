@@ -25,3 +25,5 @@ The first redstone charge returned 3,000 mB Mercury to ME through the EV electro
 At 201h27m the portable tank delivered the first 16,000 mB Xenon. The caster immediately committed one bucket to its first piece. The terminal can find the gas on a later page by searching for its display name, Xenon Gas.
 
 At 201h56m the caster completed all 64 Solidified Xenon. The player collected them, opened the Xenon page and claimed the OmniQuarter. ME holds all 64 and the run has two loose quarters. Mercury electrolysis has delivered 36,000 mB for the next stack.
+
+At 202h20m fluid ME held 66,000 mB Mercury. The LV caster was powered, its Ball Mold was installed and both it and the adjacent extractor were idle. Transfer four 16,000 mB loads to cast the stack for page 658. Check the page after all 64 reach the player.

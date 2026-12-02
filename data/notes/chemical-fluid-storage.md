@@ -59,3 +59,9 @@ At 200h25m the fifth drive showed 1k fluid cells in slots one and two. The secon
 At 200h32m the fifth drive accepted its third 1k fluid cell. Direct inspection showed five fluid types in the first cell, three in the second and five available types in the new cell. Seven drive bays remain.
 
 At 201h19m the fluid terminal had filled the visible page. Returning the portable tank failed when the target liquid was on another page. In this AE2 version a right click on any fluid slot empties the carried tank. The player returned 12,000 mB Nitric Acid, then recovered and banked the Luminessence reactor’s 424 mB of Tetrafluoroethylene. Its export bus then supplied the stored Phosphoric Acid. The waiting Nether Star Core job gained four Luminessence.
+
+At 202h20m the fifth drive had four installed fluid cells. The fourth was empty with five fluid types available. Six drive bays remain open. This gives the rig and refinery room to return the drilling fluid and crude already in production.
+
+At 202h28m the mixer had finished four Manyullyn Dust. Its top ME interface held the finished stack and the crafting CPU still showed all four outstanding. All item cells showed zero available item types with 2,407 unused bytes across them. The first four drives were full, but the fifth drive had six empty bays. The item-cell workshop now checks all five drives and uses the fifth drive’s accessible top face. A new item cell there can admit the waiting stack and future fusion products while the four installed fluid cells serve chemistry.
+
+Moving the loose bismuth piles into the existing metals chest freed enough bytes to admit 14 item types while the new cell was being made. All four Manyullyn Dust reached ME and their crafting CPU finished. A storage housing is ready. Continue the cell order through installation even after the temporary room opens.
