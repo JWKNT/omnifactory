@@ -1433,6 +1433,14 @@
       "bytes": 4173
     },
     {
+      "name": "first-lunar-landing.md",
+      "first_ticks": 15683242,
+      "ticks": 15692321,
+      "sent_at": "2026-12-02T15:13:06-0500",
+      "versions": 2,
+      "bytes": 2565
+    },
+    {
       "name": "first-medium-cargo.md",
       "first_ticks": 7718930,
       "ticks": 7757226,
@@ -2531,10 +2539,10 @@
     {
       "name": "lunar-launch-pad.md",
       "first_ticks": 15354065,
-      "ticks": 15665028,
-      "sent_at": "2026-12-02T14:50:21-0500",
-      "versions": 15,
-      "bytes": 8796
+      "ticks": 15696101,
+      "sent_at": "2026-12-02T15:16:15-0500",
+      "versions": 16,
+      "bytes": 9287
     },
     {
       "name": "lunar-mining-station.md",
@@ -3643,10 +3651,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 15677660,
-      "sent_at": "2026-12-02T15:00:54-0500",
-      "versions": 1828,
-      "bytes": 24331
+      "ticks": 15696101,
+      "sent_at": "2026-12-02T15:16:15-0500",
+      "versions": 1831,
+      "bytes": 24535
     },
     {
       "name": "review-101h06m.md",
