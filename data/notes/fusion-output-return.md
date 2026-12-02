@@ -9,3 +9,5 @@ The first four Fluix Glass Cable segments are installed at (44,83,1) through (44
 Eight cable segments now reach (44,83,8). Seven more will reach the top of the core. The player collected the second Wyvern Core at the bay while this branch was under construction.
 
 Twelve of the fifteen cables are now installed, reaching (44,83,12). The Empowerer drawer trim will cross above this cable at (44,84,3).
+
+During the third Wyvern Core charge the player placed the last three cables. All fifteen positions now contain Fluix glass cable, including (42,83,13) directly over the core. The downward bus socket was empty on inspection. One MV piston, two Annihilation Cores and one Aluminium Plate were in stock. A native order for eleven plates started from ingots to cover the bus and the next interface.
