@@ -27,3 +27,5 @@ At 201h27m the portable tank delivered the first 16,000 mB Xenon. The caster imm
 At 201h56m the caster completed all 64 Solidified Xenon. The player collected them, opened the Xenon page and claimed the OmniQuarter. ME holds all 64 and the run has two loose quarters. Mercury electrolysis has delivered 36,000 mB for the next stack.
 
 At 202h20m fluid ME held 66,000 mB Mercury. The LV caster was powered, its Ball Mold was installed and both it and the adjacent extractor were idle. Transfer four 16,000 mB loads to cast the stack for page 658. Check the page after all 64 reach the player.
+
+The four full Mercury tanks reached the LV caster. At 202h31m it had produced 14 Solidified Mercury and was still casting on program-free ball molding at 16 EU/t. The remaining mercury for the stack is already in the machine.

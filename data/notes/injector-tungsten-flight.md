@@ -17,3 +17,7 @@ At 201h53m the two aluminium gears were collected and the workshop built the Adv
 The LV centrifuge processed four recovered Tungstensteel Dust in two charges. Storage received two Tungsten Dust and two Steel Dust. Nine Tungstensteel Plates remain. Separately, the MV extractor accepted the first two Pulsating Iron Ingots for the miner’s crystals.
 
 At 202h06m the ship had both lasers, guidance, chest, engine core, Advanced Diesel Generator, all three lower thrusters, all twelve Electrical Steel Plates and six alloy plates for the thruster upgrades. The MV autoclave grew two Pulsating Crystals from the first two ingots. One more crystal is needed. The flight hatch is empty and both liquid precursors still need production. The fuel reactor is shared with the Draconium furnace additive, and the workshop mixer with drilling fluid. Finish the drilling-fluid refill before loading flight liquids into that mixer.
+
+At 202h31m all three Electrical Steel Thrusters were in stock. The last Pulsating Iron Ingot melted into 144 mB in the MV autoclave, one diamond grew the final crystal and the molecular assembler returned the third thruster. The ship itself and its 12,000 mB projector fuel charge are separate requirements.
+
+The advanced crafting table finished the Tier Two Miner. At 202h34m the workshop inventory showed one ship and four Quantum Flux. The ore expedition needs two of that flux. The projector hatch, the mixer outlet and rocket fuel storage were empty. ME held 7,000 mB ammonia and 1,000 mB nitrogen dioxide for the next fuel batch.
