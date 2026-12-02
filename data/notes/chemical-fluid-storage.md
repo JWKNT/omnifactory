@@ -77,3 +77,5 @@ At 212h03m the sixth ME Drive at (11,85,8) showed ten empty bays. Both Dark Stee
 The sixth drive received its first 1k fluid cell during the second Wyvern Core charge. Slot one showed 1,024 bytes, five available fluid types and nine empty drive bays. The growth chamber took ten Certus seeds for this and subsequent cells.
 
 At 213h12m the sixth drive showed its second 1k fluid cell, with two types used and three still available. Eight bays remain empty. The old set of 34 fluid cells had shown zero available types. The new storage allowed the portable tank to deposit all 5,000 mB ammonia for gemstone rocket fuel. Two more Certus Quartz Seeds went to the chamber.
+
+The sixth drive received its third 1k fluid cell at 213h32m. Seven bays remain empty. The terminal accepted the next 3,000 mB ammonia, and 2,000 mB of stored chloramine went into the flight reactor for the dimethylhydrazine step.
