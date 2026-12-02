@@ -7,3 +7,7 @@ The fluid terminal can fill cells by hand. JEI lists the Ender IO Fluid Tank and
 Keep a portable tank free for the steam shuttle. The workshop script is scripts/palis_water_tank.py. Its first ME order is a single cell. Check that the tank takes water, the bus is active, and the filled cell reaches storage before using larger orders. The tank and that delivery are still pending.
 
 The iron job returned enough ingots to load twelve in the MV press and three in the rod lathe. The press returned twelve Iron Plates and the lathe returned six rods for the tank bars. The Aqueous Accumulator on page 751 also makes infinite water, but its Device Frame takes eight Mana Infused Ingots. The existing Endervoir already pushes water toward the tank site. Save those ingots for Palis.
+
+At 198h29m the six Empty Cells were collected from the MV extruder. The second Fluid Tank was crafted and installed at (5,82,-10). The tank filled to 16,000 mB from the Endervoir. The water station can now use the tank screen during construction. The dedicated ME interface, return bus and single-cell processing test are still pending.
+
+The first workshop batch used five Empty Cells in the tank’s container-filling slot. Four Water Cells reached the player and the fifth was visible in the tank’s full-container output. The adjacent Endervoir restored all 16,000 mB while the ME water stock stayed at 14,100 mB. Three sets of Palis ingredients then qualified for the Empowerer. This proves the physical filling recipe. The native ME order still needs its interface and bus.

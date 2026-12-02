@@ -539,10 +539,10 @@
     {
       "name": "chemical-fluid-storage.md",
       "first_ticks": 2367016,
-      "ticks": 14210352,
-      "sent_at": "2026-12-01T18:34:59-0500",
-      "versions": 18,
-      "bytes": 9480
+      "ticks": 14306658,
+      "sent_at": "2026-12-01T19:55:14-0500",
+      "versions": 20,
+      "bytes": 10107
     },
     {
       "name": "chemistry-converter-inlets.md",
@@ -835,10 +835,10 @@
     {
       "name": "draconic-fusion-bay.md",
       "first_ticks": 13631209,
-      "ticks": 14134735,
-      "sent_at": "2026-12-01T17:28:31-0500",
-      "versions": 16,
-      "bytes": 8893
+      "ticks": 14306658,
+      "sent_at": "2026-12-01T19:55:14-0500",
+      "versions": 17,
+      "bytes": 9228
     },
     {
       "name": "draconium-carbon-fuel.md",
@@ -1027,10 +1027,10 @@
     {
       "name": "empowerer-drawer-routing.md",
       "first_ticks": 13945534,
-      "ticks": 14280052,
-      "sent_at": "2026-12-01T19:33:04-0500",
-      "versions": 12,
-      "bytes": 6613
+      "ticks": 14314842,
+      "sent_at": "2026-12-01T20:02:03-0500",
+      "versions": 13,
+      "bytes": 6811
     },
     {
       "name": "empowerer-return.md",
@@ -2195,10 +2195,10 @@
     {
       "name": "injector-production-targets.md",
       "first_ticks": 14098636,
-      "ticks": 14262508,
-      "sent_at": "2026-12-01T19:18:27-0500",
-      "versions": 8,
-      "bytes": 4709
+      "ticks": 14311349,
+      "sent_at": "2026-12-01T19:59:09-0500",
+      "versions": 11,
+      "bytes": 6248
     },
     {
       "name": "inscriber.md",
@@ -2611,10 +2611,10 @@
     {
       "name": "metallurgy-mixer.md",
       "first_ticks": 6993561,
-      "ticks": 7278826,
-      "sent_at": "2026-11-23T17:13:41-0500",
-      "versions": 5,
-      "bytes": 2725
+      "ticks": 14314842,
+      "sent_at": "2026-12-01T20:02:03-0500",
+      "versions": 6,
+      "bytes": 3114
     },
     {
       "name": "methanol-from-titanium.md",
@@ -3027,10 +3027,10 @@
     {
       "name": "palis-water-tank.md",
       "first_ticks": 14268496,
-      "ticks": 14280052,
-      "sent_at": "2026-12-01T19:33:04-0500",
-      "versions": 2,
-      "bytes": 1867
+      "ticks": 14294216,
+      "sent_at": "2026-12-01T19:44:52-0500",
+      "versions": 4,
+      "bytes": 2648
     },
     {
       "name": "palladium-omnium.md",
@@ -3539,10 +3539,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 14280052,
-      "sent_at": "2026-12-01T19:33:04-0500",
-      "versions": 1671,
-      "bytes": 14086
+      "ticks": 14314842,
+      "sent_at": "2026-12-01T20:02:03-0500",
+      "versions": 1678,
+      "bytes": 13803
     },
     {
       "name": "review-101h06m.md",
