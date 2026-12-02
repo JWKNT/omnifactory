@@ -1699,10 +1699,10 @@
     {
       "name": "fusion-core-drawer.md",
       "first_ticks": 11893557,
-      "ticks": 11985742,
-      "sent_at": "2026-11-30T10:30:24-0500",
-      "versions": 5,
-      "bytes": 2712
+      "ticks": 14890099,
+      "sent_at": "2026-12-02T04:01:26-0500",
+      "versions": 7,
+      "bytes": 3764
     },
     {
       "name": "fusion-diamond-flights.md",
@@ -1723,10 +1723,10 @@
     {
       "name": "fusion-elemental-matter.md",
       "first_ticks": 10598765,
-      "ticks": 14863402,
-      "sent_at": "2026-12-02T03:39:11-0500",
-      "versions": 25,
-      "bytes": 14107
+      "ticks": 14870526,
+      "sent_at": "2026-12-02T03:45:08-0500",
+      "versions": 26,
+      "bytes": 14865
     },
     {
       "name": "fusion-floor-inlets.md",
@@ -3059,10 +3059,10 @@
     {
       "name": "packaged-miner-crafting.md",
       "first_ticks": 7682868,
-      "ticks": 14833577,
-      "sent_at": "2026-12-02T03:14:20-0500",
-      "versions": 4,
-      "bytes": 3594
+      "ticks": 14890099,
+      "sent_at": "2026-12-02T04:01:26-0500",
+      "versions": 5,
+      "bytes": 4102
     },
     {
       "name": "palis-water-tank.md",
@@ -3163,10 +3163,10 @@
     {
       "name": "plasma-turbine-site.md",
       "first_ticks": 13644972,
-      "ticks": 14861894,
-      "sent_at": "2026-12-02T03:37:56-0500",
-      "versions": 8,
-      "bytes": 5060
+      "ticks": 14870526,
+      "sent_at": "2026-12-02T03:45:08-0500",
+      "versions": 9,
+      "bytes": 5300
     },
     {
       "name": "plastic-board-stock.md",
