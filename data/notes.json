@@ -1265,6 +1265,14 @@
       "bytes": 3100
     },
     {
+      "name": "factory-heat-grave.md",
+      "first_ticks": 15053351,
+      "ticks": 15056875,
+      "sent_at": "2026-12-02T06:20:25-0500",
+      "versions": 2,
+      "bytes": 1322
+    },
+    {
       "name": "factory-strategy.md",
       "first_ticks": 2002882,
       "ticks": 2081882,
@@ -3579,10 +3587,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 15018152,
-      "sent_at": "2026-12-02T05:48:09-0500",
-      "versions": 1760,
-      "bytes": 19829
+      "ticks": 15056875,
+      "sent_at": "2026-12-02T06:20:25-0500",
+      "versions": 1761,
+      "bytes": 19966
     },
     {
       "name": "review-101h06m.md",
@@ -4015,6 +4023,14 @@
       "sent_at": "2026-12-02T04:10:27-0500",
       "versions": 1,
       "bytes": 2781
+    },
+    {
+      "name": "review-209h04m.md",
+      "first_ticks": 15053351,
+      "ticks": 15053351,
+      "sent_at": "2026-12-02T06:17:29-0500",
+      "versions": 1,
+      "bytes": 2718
     },
     {
       "name": "review-29h49m.md",
