@@ -1435,10 +1435,10 @@
     {
       "name": "first-lunar-landing.md",
       "first_ticks": 15683242,
-      "ticks": 15760735,
-      "sent_at": "2026-12-02T16:10:07-0500",
-      "versions": 4,
-      "bytes": 3341
+      "ticks": 15796166,
+      "sent_at": "2026-12-02T16:39:38-0500",
+      "versions": 5,
+      "bytes": 3734
     },
     {
       "name": "first-medium-cargo.md",
@@ -2545,20 +2545,28 @@
       "bytes": 6549
     },
     {
+      "name": "lunar-dislocator-pedestal.md",
+      "first_ticks": 15781032,
+      "ticks": 15796166,
+      "sent_at": "2026-12-02T16:39:38-0500",
+      "versions": 3,
+      "bytes": 1713
+    },
+    {
       "name": "lunar-launch-pad.md",
       "first_ticks": 15354065,
-      "ticks": 15763542,
-      "sent_at": "2026-12-02T16:12:27-0500",
-      "versions": 20,
-      "bytes": 11351
+      "ticks": 15796166,
+      "sent_at": "2026-12-02T16:39:38-0500",
+      "versions": 21,
+      "bytes": 11652
     },
     {
       "name": "lunar-mining-station.md",
       "first_ticks": 15642650,
-      "ticks": 15767145,
-      "sent_at": "2026-12-02T16:15:27-0500",
-      "versions": 8,
-      "bytes": 5162
+      "ticks": 15796166,
+      "sent_at": "2026-12-02T16:39:38-0500",
+      "versions": 11,
+      "bytes": 6110
     },
     {
       "name": "lunar-rocket-hardware.md",
@@ -3667,10 +3675,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 15767145,
-      "sent_at": "2026-12-02T16:15:27-0500",
-      "versions": 1840,
-      "bytes": 25329
+      "ticks": 15796166,
+      "sent_at": "2026-12-02T16:39:38-0500",
+      "versions": 1843,
+      "bytes": 24971
     },
     {
       "name": "review-101h06m.md",

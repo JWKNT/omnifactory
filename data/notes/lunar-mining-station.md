@@ -21,3 +21,9 @@ Start the station alloys one block at a time. The EV engine smelter has eight fr
 Both station alloy patterns are installed. Eight silver ore were taken to the bulk smelter. The Energetic Silver card is at (34,80,−10), and the Stellar Alloy card is at (20,84,−8). Check the first actual ingot deliveries before counting either toward the station.
 
 The first Energetic Silver order returned all three ingots from the fourth furnace. Eight silver remain reserved for Lumium. Future ore lots should go through two mill passes before smelting for the higher yield. The first nine End Steel preview reported eight missing Void Crystals. Coal through the Atomic Reconstructor supplies them for that order and for the projector line.
+
+At 219h10m the workshop held twelve of seventeen Aluminium Casings, the first complete Energetic Silver Block and three Stellar Alloy Ingots. The 32-ore silver lot now takes both mill passes. Its first 36 impure dust went to the Multi Smelter. Reconstructing eight coal supplied the missing Void Crystals for End Steel. Banking those crystals after the beam visit allowed the EV smelter to start the Stellar Alloy order.
+
+The Regolith Lowlands camp has a candidate station footprint from x −114 to −106 and z 422 to 430. Across these 81 surface columns the highest turf is y82. Nine filler blocks would make a level footing with the station starting at y83. The cake and bound arrival point are outside the build area.
+
+The leveling work is complete. Nine cobblestone fill the low spots across the surveyed 9 by 9 footprint. Start the structure at y83. The pilot reached this worksite by the new factory pedestal and returned by factory home.
