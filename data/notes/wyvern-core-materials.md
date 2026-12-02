@@ -59,3 +59,5 @@ At 197h44m all four small cores were finished. The player took them to the fusio
 At 197h53m the fusion stage finished, the center emptied, and the actual Wyvern Core was in workshop stock. The two new small cores need eight carbide, two Empowered Palis and eight cold Draconium. With the nine-ingot packing block, the upgrade needs seventeen cold ingots in total. Thirteen are ready. The field expedition still has eight dust left for the remaining four ingots and later lots. One Mana Infused Ingot is ready for the two Palis.
 
 The fourth Wyvern Core has both Nether Star Blocks. The coating hatch started at 6,768 mB. With no superconducting wire ordered, a 3,000 mB transfer made both blocks and left 408 mB in the caster. The buffer and casting residue together retain 4,176 mB for future use.
+
+At 201h46m the fourth Wyvern Core began charging. Its fourth small core used four of the five cold ingots, four carbide and one Empowered Palis. The eight pads gained RF and the center passed stage 180. The next two small cores have their Palis, and the furnace and freezer continue to make their Draconium.
