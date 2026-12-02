@@ -1097,6 +1097,14 @@
       "bytes": 1178
     },
     {
+      "name": "energetic-infuser.md",
+      "first_ticks": 15179896,
+      "ticks": 15179896,
+      "sent_at": "2026-12-02T08:02:56-0500",
+      "versions": 1,
+      "bytes": 557
+    },
+    {
       "name": "epoxy-bath-fluid-feed.md",
       "first_ticks": 8891961,
       "ticks": 12027851,
@@ -1779,10 +1787,10 @@
     {
       "name": "fusion-nitric-acid.md",
       "first_ticks": 12071360,
-      "ticks": 14651772,
-      "sent_at": "2026-12-02T00:42:50-0500",
-      "versions": 36,
-      "bytes": 15036
+      "ticks": 15179896,
+      "sent_at": "2026-12-02T08:02:56-0500",
+      "versions": 37,
+      "bytes": 15401
     },
     {
       "name": "fusion-output-return.md",
@@ -2939,10 +2947,10 @@
     {
       "name": "north-hv-feeder.md",
       "first_ticks": 3481674,
-      "ticks": 15109165,
-      "sent_at": "2026-12-02T07:04:00-0500",
-      "versions": 4,
-      "bytes": 3542
+      "ticks": 15159927,
+      "sent_at": "2026-12-02T07:46:18-0500",
+      "versions": 5,
+      "bytes": 3758
     },
     {
       "name": "north-press-second-input.md",
@@ -3171,10 +3179,10 @@
     {
       "name": "plasma-turbine-site.md",
       "first_ticks": 13644972,
-      "ticks": 15153315,
-      "sent_at": "2026-12-02T07:40:47-0500",
-      "versions": 20,
-      "bytes": 12841
+      "ticks": 15179896,
+      "sent_at": "2026-12-02T08:02:56-0500",
+      "versions": 22,
+      "bytes": 13789
     },
     {
       "name": "plastic-board-stock.md",
@@ -3587,10 +3595,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 15153315,
-      "sent_at": "2026-12-02T07:40:47-0500",
-      "versions": 1773,
-      "bytes": 20685
+      "ticks": 15179896,
+      "sent_at": "2026-12-02T08:02:56-0500",
+      "versions": 1775,
+      "bytes": 21136
     },
     {
       "name": "review-101h06m.md",
@@ -5459,10 +5467,10 @@
     {
       "name": "wyvern-core-materials.md",
       "first_ticks": 13667673,
-      "ticks": 15139825,
-      "sent_at": "2026-12-02T07:29:33-0500",
-      "versions": 41,
-      "bytes": 19299
+      "ticks": 15159927,
+      "sent_at": "2026-12-02T07:46:18-0500",
+      "versions": 42,
+      "bytes": 19834
     },
     {
       "name": "zpm-arm-converter.md",
