@@ -1,0 +1,7 @@
+# Fluxed Electrum for warp propulsion
+
+Four Warp Engines consume eight Flux Thrusters. Their eight empty Glowstone Elevation Units use 32 Fluxed Electrum Ingots, 32 Lumium Ingots and eight Fused Quartz. The assembler fills each with 4,320 mB molten glowstone. The thrusters also take 24 Fluxed Armor Plating. Six crafting operations make those plates from 24 Fluxed Electrum Plates and six Flux Crystals. One diamond plus 720 mB molten redstone makes one crystal in an autoclave.
+
+Claim the 64-ingot Fluxed Electrum bounty on page 582 before spending the 56 ingots for the first ship. It pays one OmniQuarter and returns the stack. Each mix of six Electrum Dust, one Lumium Blend, one Signalum Blend and one Mana Dust gives nine Fluxed Electrum Blend, in the grid or mixer. Eight mixes cover the bounty with eight ingots left after taking the stack out. The blast furnace needs only 1,000 K and 120 EU/t for 300 ticks per ingot. Use an idle lower-temperature furnace to keep the hot coil furnace available.
+
+The Soul Binder can use a bat or ghast vial for the four Flight Control Units. The pack also crafts a bat vial from an empty vial and four Bat’s Wings. Each empty flight control consumes four Dark Soularium Ingots. Another four per Dark Soularium Thruster brings the first ship’s total to 32. Page 503 pays one OmniQuarter and unlocks the Exotic Materials Catalyst for showing 64 ingots. Accumulate the stack while the other ship assemblies are underway if tritium permits.
