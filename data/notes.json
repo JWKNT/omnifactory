@@ -923,10 +923,10 @@
     {
       "name": "drilling-fluid-mixer.md",
       "first_ticks": 16176942,
-      "ticks": 16199747,
-      "sent_at": "2026-12-02T22:15:57-0500",
-      "versions": 3,
-      "bytes": 2788
+      "ticks": 16230461,
+      "sent_at": "2026-12-02T22:41:33-0500",
+      "versions": 4,
+      "bytes": 3627
     },
     {
       "name": "dry-electronics.md",
@@ -3099,10 +3099,10 @@
     {
       "name": "obsidian.md",
       "first_ticks": 298913,
-      "ticks": 10079501,
-      "sent_at": "2026-11-25T08:07:37-0500",
-      "versions": 7,
-      "bytes": 4375
+      "ticks": 16219091,
+      "sent_at": "2026-12-02T22:32:04-0500",
+      "versions": 8,
+      "bytes": 5516
     },
     {
       "name": "oil-drum.md",
@@ -3715,10 +3715,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 16199747,
-      "sent_at": "2026-12-02T22:15:57-0500",
-      "versions": 1876,
-      "bytes": 7448
+      "ticks": 16230461,
+      "sent_at": "2026-12-02T22:41:33-0500",
+      "versions": 1878,
+      "bytes": 7669
     },
     {
       "name": "review-101h06m.md",
@@ -5211,10 +5211,10 @@
     {
       "name": "tier-seven-plating-and-projector.md",
       "first_ticks": 15304884,
-      "ticks": 16199747,
-      "sent_at": "2026-12-02T22:15:57-0500",
-      "versions": 26,
-      "bytes": 15185
+      "ticks": 16212091,
+      "sent_at": "2026-12-02T22:26:14-0500",
+      "versions": 27,
+      "bytes": 16131
     },
     {
       "name": "tier-six-enderium.md",
