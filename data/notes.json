@@ -1251,10 +1251,10 @@
     {
       "name": "experience-obelisk.md",
       "first_ticks": 16300086,
-      "ticks": 16300086,
-      "sent_at": "2026-12-02T23:39:34-0500",
-      "versions": 1,
-      "bytes": 928
+      "ticks": 16396662,
+      "sent_at": "2026-12-03T01:00:03-0500",
+      "versions": 2,
+      "bytes": 1318
     },
     {
       "name": "extended-crafting-after-osmium.md",
@@ -1643,10 +1643,10 @@
     {
       "name": "fourth-shulker-chamber.md",
       "first_ticks": 10307565,
-      "ticks": 16328750,
-      "sent_at": "2026-12-03T00:03:27-0500",
-      "versions": 8,
-      "bytes": 3865
+      "ticks": 16380828,
+      "sent_at": "2026-12-03T00:46:51-0500",
+      "versions": 9,
+      "bytes": 4094
     },
     {
       "name": "freezer-capacity-at-crystal.md",
@@ -2523,10 +2523,10 @@
     {
       "name": "lepidolite-and-boron.md",
       "first_ticks": 16256349,
-      "ticks": 16256349,
-      "sent_at": "2026-12-02T23:03:07-0500",
-      "versions": 1,
-      "bytes": 1190
+      "ticks": 16396662,
+      "sent_at": "2026-12-03T01:00:03-0500",
+      "versions": 3,
+      "bytes": 1687
     },
     {
       "name": "light-fuel-to-naphtha.md",
@@ -3467,10 +3467,10 @@
     {
       "name": "projector-auto-chisel.md",
       "first_ticks": 16315110,
-      "ticks": 16339907,
-      "sent_at": "2026-12-03T00:12:45-0500",
-      "versions": 2,
-      "bytes": 969
+      "ticks": 16389195,
+      "sent_at": "2026-12-03T00:53:49-0500",
+      "versions": 3,
+      "bytes": 1184
     },
     {
       "name": "projector-cargo-return.md",
@@ -3771,10 +3771,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 16367684,
-      "sent_at": "2026-12-03T00:35:54-0500",
-      "versions": 1893,
-      "bytes": 8920
+      "ticks": 16396662,
+      "sent_at": "2026-12-03T01:00:03-0500",
+      "versions": 1896,
+      "bytes": 9100
     },
     {
       "name": "review-101h06m.md",
@@ -5283,10 +5283,10 @@
     {
       "name": "tier-seven-plating-and-projector.md",
       "first_ticks": 15304884,
-      "ticks": 16294349,
-      "sent_at": "2026-12-02T23:34:47-0500",
-      "versions": 29,
-      "bytes": 17103
+      "ticks": 16389195,
+      "sent_at": "2026-12-03T00:53:49-0500",
+      "versions": 30,
+      "bytes": 17291
     },
     {
       "name": "tier-six-enderium.md",
