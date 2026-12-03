@@ -3867,10 +3867,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 17341760,
-      "sent_at": "2026-12-03T14:07:38-0500",
-      "versions": 1985,
-      "bytes": 13098
+      "ticks": 17363575,
+      "sent_at": "2026-12-03T14:25:48-0500",
+      "versions": 1986,
+      "bytes": 13466
     },
     {
       "name": "review-101h06m.md",
@@ -4905,6 +4905,14 @@
       "bytes": 2171
     },
     {
+      "name": "ship-calf-nursery.md",
+      "first_ticks": 17372393,
+      "ticks": 17372393,
+      "sent_at": "2026-12-03T14:33:09-0500",
+      "versions": 1,
+      "bytes": 1712
+    },
+    {
       "name": "ship-certus-supply.md",
       "first_ticks": 17351203,
       "ticks": 17351203,
@@ -4975,6 +4983,14 @@
       "sent_at": "2026-11-21T23:56:58-0500",
       "versions": 2,
       "bytes": 2260
+    },
+    {
+      "name": "ship-wetware-capacity.md",
+      "first_ticks": 17363575,
+      "ticks": 17363575,
+      "sent_at": "2026-12-03T14:25:48-0500",
+      "versions": 1,
+      "bytes": 1571
     },
     {
       "name": "shulker-fuel-restart.md",
