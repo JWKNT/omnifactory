@@ -699,10 +699,10 @@
     {
       "name": "copper-simulation.md",
       "first_ticks": 3803072,
-      "ticks": 16408684,
-      "sent_at": "2026-12-03T01:10:04-0500",
-      "versions": 12,
-      "bytes": 7546
+      "ticks": 16541582,
+      "sent_at": "2026-12-03T03:00:49-0500",
+      "versions": 13,
+      "bytes": 8601
     },
     {
       "name": "cryogenic-air.md",
@@ -1643,10 +1643,10 @@
     {
       "name": "fourth-shulker-chamber.md",
       "first_ticks": 10307565,
-      "ticks": 16516248,
-      "sent_at": "2026-12-03T02:39:42-0500",
-      "versions": 10,
-      "bytes": 4900
+      "ticks": 16541582,
+      "sent_at": "2026-12-03T03:00:49-0500",
+      "versions": 11,
+      "bytes": 5270
     },
     {
       "name": "freezer-capacity-at-crystal.md",
@@ -2483,18 +2483,18 @@
     {
       "name": "large-projector-diamond-budget.md",
       "first_ticks": 7648267,
-      "ticks": 10469669,
-      "sent_at": "2026-11-25T13:32:45-0500",
-      "versions": 11,
-      "bytes": 6734
+      "ticks": 16528826,
+      "sent_at": "2026-12-03T02:50:11-0500",
+      "versions": 12,
+      "bytes": 7276
     },
     {
       "name": "large-projector-siting.md",
       "first_ticks": 16362304,
-      "ticks": 16464552,
-      "sent_at": "2026-12-03T01:56:37-0500",
-      "versions": 4,
-      "bytes": 3173
+      "ticks": 16541582,
+      "sent_at": "2026-12-03T03:00:49-0500",
+      "versions": 5,
+      "bytes": 3737
     },
     {
       "name": "lathe-order.md",
@@ -2643,10 +2643,10 @@
     {
       "name": "lunar-turf-for-projector.md",
       "first_ticks": 16322536,
-      "ticks": 16432784,
-      "sent_at": "2026-12-03T01:30:09-0500",
-      "versions": 6,
-      "bytes": 3152
+      "ticks": 16528826,
+      "sent_at": "2026-12-03T02:50:11-0500",
+      "versions": 7,
+      "bytes": 3586
     },
     {
       "name": "lunar-water-source.md",
@@ -3779,10 +3779,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 16516248,
-      "sent_at": "2026-12-03T02:39:42-0500",
-      "versions": 1909,
-      "bytes": 9890
+      "ticks": 16541582,
+      "sent_at": "2026-12-03T03:00:49-0500",
+      "versions": 1911,
+      "bytes": 10197
     },
     {
       "name": "review-101h06m.md",
