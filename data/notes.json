@@ -699,10 +699,10 @@
     {
       "name": "copper-simulation.md",
       "first_ticks": 3803072,
-      "ticks": 16640759,
-      "sent_at": "2026-12-03T04:23:28-0500",
-      "versions": 17,
-      "bytes": 10191
+      "ticks": 16831817,
+      "sent_at": "2026-12-03T07:02:41-0500",
+      "versions": 18,
+      "bytes": 10455
     },
     {
       "name": "cryogenic-air.md",
@@ -2619,10 +2619,10 @@
     {
       "name": "lunar-mining-station.md",
       "first_ticks": 15642650,
-      "ticks": 16775118,
-      "sent_at": "2026-12-03T06:15:26-0500",
-      "versions": 24,
-      "bytes": 12634
+      "ticks": 16831817,
+      "sent_at": "2026-12-03T07:02:41-0500",
+      "versions": 25,
+      "bytes": 12982
     },
     {
       "name": "lunar-rocket-hardware.md",
@@ -2635,10 +2635,10 @@
     {
       "name": "lunar-shell-gadget.md",
       "first_ticks": 16801396,
-      "ticks": 16804917,
-      "sent_at": "2026-12-03T06:40:15-0500",
-      "versions": 2,
-      "bytes": 1622
+      "ticks": 16842224,
+      "sent_at": "2026-12-03T07:11:21-0500",
+      "versions": 3,
+      "bytes": 2041
     },
     {
       "name": "lunar-suit-textiles.md",
@@ -2647,6 +2647,14 @@
       "sent_at": "2026-12-02T14:35:42-0500",
       "versions": 6,
       "bytes": 2869
+    },
+    {
+      "name": "lunar-transceiver-pair.md",
+      "first_ticks": 16853125,
+      "ticks": 16853125,
+      "sent_at": "2026-12-03T07:20:26-0500",
+      "versions": 1,
+      "bytes": 1504
     },
     {
       "name": "lunar-turf-for-projector.md",
@@ -3023,6 +3031,14 @@
       "sent_at": "2026-12-02T04:56:36-0500",
       "versions": 17,
       "bytes": 10181
+    },
+    {
+      "name": "nether-obsidian-supply.md",
+      "first_ticks": 16853125,
+      "ticks": 16853125,
+      "sent_at": "2026-12-03T07:20:26-0500",
+      "versions": 1,
+      "bytes": 1018
     },
     {
       "name": "network-furnace.md",
@@ -3795,10 +3811,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 16811987,
-      "sent_at": "2026-12-03T06:46:09-0500",
-      "versions": 1932,
-      "bytes": 11641
+      "ticks": 16842224,
+      "sent_at": "2026-12-03T07:11:21-0500",
+      "versions": 1934,
+      "bytes": 11804
     },
     {
       "name": "review-101h06m.md",
