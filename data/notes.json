@@ -1627,10 +1627,10 @@
     {
       "name": "fourth-shulker-chamber.md",
       "first_ticks": 10307565,
-      "ticks": 10319446,
-      "sent_at": "2026-11-25T11:27:34-0500",
-      "versions": 2,
-      "bytes": 1465
+      "ticks": 16014708,
+      "sent_at": "2026-12-02T19:41:45-0500",
+      "versions": 4,
+      "bytes": 1828
     },
     {
       "name": "freezer-capacity-at-crystal.md",
@@ -3627,10 +3627,10 @@
     {
       "name": "refinery-gas-turbine.md",
       "first_ticks": 9103929,
-      "ticks": 11995055,
-      "sent_at": "2026-11-30T10:38:10-0500",
-      "versions": 11,
-      "bytes": 6335
+      "ticks": 16014708,
+      "sent_at": "2026-12-02T19:41:45-0500",
+      "versions": 14,
+      "bytes": 7287
     },
     {
       "name": "refinery-grid.md",
@@ -3699,10 +3699,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 15982238,
-      "sent_at": "2026-12-02T19:14:42-0500",
-      "versions": 1861,
-      "bytes": 6344
+      "ticks": 16010187,
+      "sent_at": "2026-12-02T19:37:59-0500",
+      "versions": 1862,
+      "bytes": 6628
     },
     {
       "name": "review-101h06m.md",
@@ -5315,10 +5315,10 @@
     {
       "name": "turbine-power-tunnels.md",
       "first_ticks": 15403047,
-      "ticks": 15963662,
-      "sent_at": "2026-12-02T18:59:13-0500",
-      "versions": 15,
-      "bytes": 10240
+      "ticks": 16010187,
+      "sent_at": "2026-12-02T19:37:59-0500",
+      "versions": 17,
+      "bytes": 11079
     },
     {
       "name": "vacuum-freezer.md",
