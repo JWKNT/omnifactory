@@ -2673,6 +2673,14 @@
       "bytes": 1983
     },
     {
+      "name": "lunar-tritium-line.md",
+      "first_ticks": 17003361,
+      "ticks": 17018722,
+      "sent_at": "2026-12-03T09:38:26-0500",
+      "versions": 2,
+      "bytes": 1477
+    },
+    {
       "name": "lunar-turf-for-projector.md",
       "first_ticks": 16322536,
       "ticks": 16528826,
@@ -3051,10 +3059,10 @@
     {
       "name": "nether-obsidian-supply.md",
       "first_ticks": 16853125,
-      "ticks": 16986793,
-      "sent_at": "2026-12-03T09:11:49-0500",
-      "versions": 2,
-      "bytes": 1272
+      "ticks": 17014739,
+      "sent_at": "2026-12-03T09:35:07-0500",
+      "versions": 4,
+      "bytes": 1823
     },
     {
       "name": "network-furnace.md",
@@ -3835,10 +3843,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 16994362,
-      "sent_at": "2026-12-03T09:18:08-0500",
-      "versions": 1954,
-      "bytes": 8672
+      "ticks": 17018722,
+      "sent_at": "2026-12-03T09:38:26-0500",
+      "versions": 1957,
+      "bytes": 8764
     },
     {
       "name": "review-101h06m.md",
@@ -5771,10 +5779,10 @@
     {
       "name": "wireless-storage.md",
       "first_ticks": 2255819,
-      "ticks": 11623961,
-      "sent_at": "2026-11-30T05:28:52-0500",
-      "versions": 12,
-      "bytes": 7272
+      "ticks": 17014739,
+      "sent_at": "2026-12-03T09:35:07-0500",
+      "versions": 13,
+      "bytes": 7867
     },
     {
       "name": "wiremill.md",
@@ -5859,10 +5867,10 @@
     {
       "name": "workshop-suit-oxygen.md",
       "first_ticks": 16929835,
-      "ticks": 16954547,
-      "sent_at": "2026-12-03T08:44:57-0500",
-      "versions": 2,
-      "bytes": 1577
+      "ticks": 16999722,
+      "sent_at": "2026-12-03T09:22:36-0500",
+      "versions": 3,
+      "bytes": 1972
     },
     {
       "name": "workshop-travel-staff.md",
