@@ -2705,6 +2705,14 @@
       "bytes": 1721
     },
     {
+      "name": "me-controller-backup.md",
+      "first_ticks": 16066484,
+      "ticks": 16079573,
+      "sent_at": "2026-12-02T20:35:49-0500",
+      "versions": 3,
+      "bytes": 3697
+    },
+    {
       "name": "me-controller-idle.md",
       "first_ticks": 9948827,
       "ticks": 12562374,
@@ -3699,10 +3707,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 16030131,
-      "sent_at": "2026-12-02T19:54:36-0500",
-      "versions": 1864,
-      "bytes": 6778
+      "ticks": 16079573,
+      "sent_at": "2026-12-02T20:35:49-0500",
+      "versions": 1867,
+      "bytes": 6868
     },
     {
       "name": "review-101h06m.md",
