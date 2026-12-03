@@ -3507,10 +3507,10 @@
     {
       "name": "projector-ore-resupply.md",
       "first_ticks": 16738456,
-      "ticks": 16806602,
-      "sent_at": "2026-12-03T06:41:40-0500",
-      "versions": 3,
-      "bytes": 2337
+      "ticks": 16811987,
+      "sent_at": "2026-12-03T06:46:09-0500",
+      "versions": 4,
+      "bytes": 2370
     },
     {
       "name": "projector-power.md",
@@ -3795,10 +3795,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 16806602,
-      "sent_at": "2026-12-03T06:41:40-0500",
-      "versions": 1931,
-      "bytes": 11648
+      "ticks": 16811987,
+      "sent_at": "2026-12-03T06:46:09-0500",
+      "versions": 1932,
+      "bytes": 11641
     },
     {
       "name": "review-101h06m.md",
