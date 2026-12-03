@@ -3875,10 +3875,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 17545572,
-      "sent_at": "2026-12-03T16:57:28-0500",
-      "versions": 2008,
-      "bytes": 16665
+      "ticks": 17567375,
+      "sent_at": "2026-12-03T17:15:38-0500",
+      "versions": 2011,
+      "bytes": 17029
     },
     {
       "name": "review-101h06m.md",
@@ -4923,10 +4923,10 @@
     {
       "name": "ship-calf-nursery.md",
       "first_ticks": 17372393,
-      "ticks": 17538274,
-      "sent_at": "2026-12-03T16:51:23-0500",
-      "versions": 4,
-      "bytes": 3011
+      "ticks": 17567375,
+      "sent_at": "2026-12-03T17:15:38-0500",
+      "versions": 5,
+      "bytes": 3569
     },
     {
       "name": "ship-certus-supply.md",
@@ -4955,10 +4955,10 @@
     {
       "name": "ship-furnace-coils.md",
       "first_ticks": 16721831,
-      "ticks": 17479042,
-      "sent_at": "2026-12-03T16:02:02-0500",
-      "versions": 8,
-      "bytes": 4885
+      "ticks": 17567375,
+      "sent_at": "2026-12-03T17:15:38-0500",
+      "versions": 11,
+      "bytes": 6532
     },
     {
       "name": "ship-furnace-power.md",
@@ -5011,10 +5011,10 @@
     {
       "name": "ship-wetware-capacity.md",
       "first_ticks": 17363575,
-      "ticks": 17545572,
-      "sent_at": "2026-12-03T16:57:28-0500",
-      "versions": 12,
-      "bytes": 6583
+      "ticks": 17567375,
+      "sent_at": "2026-12-03T17:15:38-0500",
+      "versions": 14,
+      "bytes": 7567
     },
     {
       "name": "ship-wetware-power.md",
@@ -5699,10 +5699,10 @@
     {
       "name": "turbine-crafting-demand.md",
       "first_ticks": 17341760,
-      "ticks": 17515507,
-      "sent_at": "2026-12-03T16:32:25-0500",
-      "versions": 3,
-      "bytes": 3421
+      "ticks": 17574272,
+      "sent_at": "2026-12-03T17:21:23-0500",
+      "versions": 5,
+      "bytes": 4830
     },
     {
       "name": "turbine-power-tunnels.md",
