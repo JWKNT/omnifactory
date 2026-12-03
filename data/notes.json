@@ -2633,6 +2633,14 @@
       "bytes": 10928
     },
     {
+      "name": "lunar-shell-gadget.md",
+      "first_ticks": 16801396,
+      "ticks": 16804917,
+      "sent_at": "2026-12-03T06:40:15-0500",
+      "versions": 2,
+      "bytes": 1622
+    },
+    {
       "name": "lunar-suit-textiles.md",
       "first_ticks": 15599382,
       "ticks": 15647451,
@@ -3499,10 +3507,10 @@
     {
       "name": "projector-ore-resupply.md",
       "first_ticks": 16738456,
-      "ticks": 16768243,
-      "sent_at": "2026-12-03T06:09:42-0500",
-      "versions": 2,
-      "bytes": 1765
+      "ticks": 16806602,
+      "sent_at": "2026-12-03T06:41:40-0500",
+      "versions": 3,
+      "bytes": 2337
     },
     {
       "name": "projector-power.md",
@@ -3787,10 +3795,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 16768243,
-      "sent_at": "2026-12-03T06:09:42-0500",
-      "versions": 1929,
-      "bytes": 11367
+      "ticks": 16806602,
+      "sent_at": "2026-12-03T06:41:40-0500",
+      "versions": 1931,
+      "bytes": 11648
     },
     {
       "name": "review-101h06m.md",
@@ -5483,10 +5491,10 @@
     {
       "name": "ultimate-ship-table.md",
       "first_ticks": 16650741,
-      "ticks": 16757160,
-      "sent_at": "2026-12-03T06:00:28-0500",
-      "versions": 6,
-      "bytes": 5116
+      "ticks": 16786938,
+      "sent_at": "2026-12-03T06:25:17-0500",
+      "versions": 7,
+      "bytes": 5410
     },
     {
       "name": "vacuum-freezer.md",
