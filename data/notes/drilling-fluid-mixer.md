@@ -1,0 +1,7 @@
+# A dedicated mixer for the oil rig
+
+At 224h38m the rig was formed and enabled, but its inlet and ME both had zero drilling fluid. ME had no crude or lubricant. The shared LV mixer contained 13,520 mB of distilled water. The spare MV alloy mixer held oxygen. The EV saw still held a substantial lubricant reserve. The rig supplies crude for refinery gas as well as downstream chemistry, so leaving its next charge behind the rocket and alloy jobs is expensive.
+
+JEI gives one production recipe. One Stone Dust, 4,980 mB water and 20 mB lubricant yield 5,000 mB drilling fluid at 16 EU/t for 64 ticks. The other listings empty containers. A basic 32 V mixer can therefore serve the rig. It takes four glass, a Tin Rotor, an LV motor, an LV hull and two Basic circuits. The MV version takes an MV hull and motor, a different rotor and two Good circuits. Doubling mixer speed would do little while either input is absent.
+
+Use (6,83,-5), above the verified lossless 32 V cable and immediately west of an active ME cable. The west face of that cable has no existing part. Put the fluid import bus there before placing the mixer so its product reaches the rig's existing filtered export. The north landing remains accessible. Use the upper face for fluid input from a branch of the same cable. A small lubricant charge goes a long way. Prove receipt at the rig before relying on the new cell. Its first physical charge can run while the permanent water and stone supply is being fitted.
