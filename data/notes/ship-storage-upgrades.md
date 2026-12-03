@@ -1,0 +1,5 @@
+# Storage while the ship is under construction
+
+The workshop can already order 1k, 4k and 16k components for both items and fluids. Pages 120 and 124 each pay one OmniNickel for the corresponding 64k component. The top-tier patterns are still missing. A 64k item component takes three 16k item components, four Logic Processors, one Engineering Processor and one Nano Processor Assembly. The fluid version takes three 16k fluid components, four lapis, one Calculation Processor and one Quartz Glass. These are the only crafting routes in this instance's JEI. The item version's lower tiers also consume circuits.
+
+At 242h22m thirteen more stacks of Bismuth Dust returned to ME and the item drives had 2,353 free bytes. Keep the newly made ME Interface for the Molecular Assembler first. Nine extra patterns help both the workshop and the eventual storage build. Start a 64k item component after the common processor presses can sustain the order and the 16k components are funded. Check the quest page with the component in hand before fitting a housing. Leave the 64k fluid upgrade until an actual liquid volume limit or funded 16k stock warrants it.

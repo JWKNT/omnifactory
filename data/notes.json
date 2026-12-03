@@ -3875,10 +3875,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 17448176,
-      "sent_at": "2026-12-03T15:36:18-0500",
-      "versions": 1990,
-      "bytes": 14660
+      "ticks": 17479042,
+      "sent_at": "2026-12-03T16:02:02-0500",
+      "versions": 1994,
+      "bytes": 15241
     },
     {
       "name": "review-101h06m.md",
@@ -4449,6 +4449,14 @@
       "bytes": 3544
     },
     {
+      "name": "review-242h33m.md",
+      "first_ticks": 17463760,
+      "ticks": 17463760,
+      "sent_at": "2026-12-03T15:49:18-0500",
+      "versions": 1,
+      "bytes": 3683
+    },
+    {
       "name": "review-29h49m.md",
       "first_ticks": 2147749,
       "ticks": 2147749,
@@ -4915,10 +4923,10 @@
     {
       "name": "ship-calf-nursery.md",
       "first_ticks": 17372393,
-      "ticks": 17372393,
-      "sent_at": "2026-12-03T14:33:09-0500",
-      "versions": 1,
-      "bytes": 1712
+      "ticks": 17479042,
+      "sent_at": "2026-12-03T16:02:02-0500",
+      "versions": 2,
+      "bytes": 2242
     },
     {
       "name": "ship-certus-supply.md",
@@ -4947,10 +4955,10 @@
     {
       "name": "ship-furnace-coils.md",
       "first_ticks": 16721831,
-      "ticks": 17240456,
-      "sent_at": "2026-12-03T12:43:12-0500",
-      "versions": 7,
-      "bytes": 4401
+      "ticks": 17479042,
+      "sent_at": "2026-12-03T16:02:02-0500",
+      "versions": 8,
+      "bytes": 4885
     },
     {
       "name": "ship-furnace-power.md",
@@ -4963,10 +4971,10 @@
     {
       "name": "ship-growth-medium.md",
       "first_ticks": 17250984,
-      "ticks": 17308309,
-      "sent_at": "2026-12-03T13:39:45-0500",
-      "versions": 4,
-      "bytes": 2351
+      "ticks": 17466793,
+      "sent_at": "2026-12-03T15:51:49-0500",
+      "versions": 5,
+      "bytes": 3015
     },
     {
       "name": "ship-neuro-processing.md",
@@ -4985,6 +4993,14 @@
       "bytes": 1847
     },
     {
+      "name": "ship-storage-upgrades.md",
+      "first_ticks": 17455579,
+      "ticks": 17455579,
+      "sent_at": "2026-12-03T15:42:29-0500",
+      "versions": 1,
+      "bytes": 1152
+    },
+    {
       "name": "ship-thruster-supply.md",
       "first_ticks": 4309380,
       "ticks": 4315466,
@@ -4995,18 +5011,18 @@
     {
       "name": "ship-wetware-capacity.md",
       "first_ticks": 17363575,
-      "ticks": 17417682,
-      "sent_at": "2026-12-03T15:10:54-0500",
-      "versions": 2,
-      "bytes": 1952
+      "ticks": 17473699,
+      "sent_at": "2026-12-03T15:57:35-0500",
+      "versions": 5,
+      "bytes": 3360
     },
     {
       "name": "ship-wetware-power.md",
       "first_ticks": 17396082,
-      "ticks": 17396082,
-      "sent_at": "2026-12-03T14:52:54-0500",
-      "versions": 1,
-      "bytes": 1523
+      "ticks": 17467741,
+      "sent_at": "2026-12-03T15:52:37-0500",
+      "versions": 2,
+      "bytes": 2057
     },
     {
       "name": "shulker-fuel-restart.md",
