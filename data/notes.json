@@ -2491,10 +2491,10 @@
     {
       "name": "large-projector-gadget.md",
       "first_ticks": 16866162,
-      "ticks": 16866162,
-      "sent_at": "2026-12-03T07:31:18-0500",
-      "versions": 1,
-      "bytes": 1254
+      "ticks": 16922139,
+      "sent_at": "2026-12-03T08:17:57-0500",
+      "versions": 2,
+      "bytes": 1614
     },
     {
       "name": "large-projector-siting.md",
@@ -2627,10 +2627,10 @@
     {
       "name": "lunar-mining-station.md",
       "first_ticks": 15642650,
-      "ticks": 16889330,
-      "sent_at": "2026-12-03T07:50:36-0500",
-      "versions": 27,
-      "bytes": 13783
+      "ticks": 16915378,
+      "sent_at": "2026-12-03T08:12:19-0500",
+      "versions": 28,
+      "bytes": 14178
     },
     {
       "name": "lunar-rocket-hardware.md",
@@ -2659,10 +2659,10 @@
     {
       "name": "lunar-transceiver-pair.md",
       "first_ticks": 16853125,
-      "ticks": 16853125,
-      "sent_at": "2026-12-03T07:20:26-0500",
-      "versions": 1,
-      "bytes": 1504
+      "ticks": 16907551,
+      "sent_at": "2026-12-03T08:05:47-0500",
+      "versions": 2,
+      "bytes": 1983
     },
     {
       "name": "lunar-turf-for-projector.md",
@@ -3539,10 +3539,10 @@
     {
       "name": "projector-ore-resupply.md",
       "first_ticks": 16738456,
-      "ticks": 16859637,
-      "sent_at": "2026-12-03T07:25:51-0500",
-      "versions": 5,
-      "bytes": 3137
+      "ticks": 16903759,
+      "sent_at": "2026-12-03T08:02:38-0500",
+      "versions": 6,
+      "bytes": 3619
     },
     {
       "name": "projector-power.md",
@@ -3827,10 +3827,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 16892242,
-      "sent_at": "2026-12-03T07:53:02-0500",
-      "versions": 1939,
-      "bytes": 7141
+      "ticks": 16922139,
+      "sent_at": "2026-12-03T08:17:57-0500",
+      "versions": 1942,
+      "bytes": 7389
     },
     {
       "name": "review-101h06m.md",
@@ -5199,6 +5199,14 @@
       "sent_at": "2026-12-02T20:49:26-0500",
       "versions": 1,
       "bytes": 1168
+    },
+    {
+      "name": "starter-centrifuge-ore-return.md",
+      "first_ticks": 16911163,
+      "ticks": 16911163,
+      "sent_at": "2026-12-03T08:08:48-0500",
+      "versions": 1,
+      "bytes": 877
     },
     {
       "name": "starter-metal-dust-orders.md",
