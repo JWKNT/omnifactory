@@ -2675,10 +2675,10 @@
     {
       "name": "lunar-tritium-line.md",
       "first_ticks": 17003361,
-      "ticks": 17062361,
-      "sent_at": "2026-12-03T10:14:48-0500",
-      "versions": 5,
-      "bytes": 2644
+      "ticks": 17097390,
+      "sent_at": "2026-12-03T10:43:59-0500",
+      "versions": 6,
+      "bytes": 2987
     },
     {
       "name": "lunar-turf-for-projector.md",
@@ -3051,10 +3051,10 @@
     {
       "name": "nether-lava-pump.md",
       "first_ticks": 13871851,
-      "ticks": 17094329,
-      "sent_at": "2026-12-03T10:41:26-0500",
-      "versions": 18,
-      "bytes": 10850
+      "ticks": 17106531,
+      "sent_at": "2026-12-03T10:51:36-0500",
+      "versions": 19,
+      "bytes": 11369
     },
     {
       "name": "nether-obsidian-supply.md",
@@ -3219,10 +3219,10 @@
     {
       "name": "operator-145h55m.md",
       "first_ticks": 10507178,
-      "ticks": 17051847,
-      "sent_at": "2026-12-03T10:06:02-0500",
-      "versions": 3,
-      "bytes": 11401
+      "ticks": 17099256,
+      "sent_at": "2026-12-03T10:45:32-0500",
+      "versions": 4,
+      "bytes": 11861
     },
     {
       "name": "operator-67h46m.md",
@@ -3843,10 +3843,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 17087604,
-      "sent_at": "2026-12-03T10:35:50-0500",
-      "versions": 1965,
-      "bytes": 9866
+      "ticks": 17116262,
+      "sent_at": "2026-12-03T10:59:43-0500",
+      "versions": 1968,
+      "bytes": 11070
     },
     {
       "name": "review-101h06m.md",
@@ -4867,10 +4867,18 @@
     {
       "name": "ship-furnace-coils.md",
       "first_ticks": 16721831,
-      "ticks": 17073728,
-      "sent_at": "2026-12-03T10:24:16-0500",
-      "versions": 3,
-      "bytes": 2703
+      "ticks": 17116262,
+      "sent_at": "2026-12-03T10:59:43-0500",
+      "versions": 5,
+      "bytes": 3332
+    },
+    {
+      "name": "ship-furnace-power.md",
+      "first_ticks": 17110719,
+      "ticks": 17110719,
+      "sent_at": "2026-12-03T10:55:06-0500",
+      "versions": 1,
+      "bytes": 1804
     },
     {
       "name": "ship-thruster-supply.md",
@@ -5787,10 +5795,10 @@
     {
       "name": "wireless-storage.md",
       "first_ticks": 2255819,
-      "ticks": 17094329,
-      "sent_at": "2026-12-03T10:41:26-0500",
-      "versions": 19,
-      "bytes": 10520
+      "ticks": 17099256,
+      "sent_at": "2026-12-03T10:45:32-0500",
+      "versions": 20,
+      "bytes": 10844
     },
     {
       "name": "wiremill.md",

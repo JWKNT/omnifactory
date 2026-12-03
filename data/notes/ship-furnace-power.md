@@ -1,0 +1,9 @@
+# Power for the ship furnace
+
+The 64 Naquadah Alloy heats for a full coil set cost about 983 million EU, before crediting existing wires or metal. The ship's 32 Dark Soularium Ingots then cost another 1.229 billion EU. An 8,192 RF/t feed alone would take about 8 hours 20 minutes for the Dark Soularium, even without competing loads. Charged capacitors can complete a heat but do not cover this whole bill.
+
+The existing plasma turbine reached 41,169 EU/t at 6,900 RPM. Its FE tunnels already reach the sixth furnace converter. The previous four-bucket trial lost the ME network when the diamond dynamos ran out. Keep those dynamos fed and verify a rise in the furnace capacitor bank while the furnace is working. Confirm delivered power before scaling the plasma charge.
+
+The lunar station now offers 58,000 mB Helium 3 per 12,000-tick operation at 125 EU/t with a ten percent chance of consuming its rover. One paid operation replaces hours of HV centrifuging. Sixteen Helium 3 Rovers take two Solar Panel III, an EV sensor, an EV hull, a titanium plate, one EV robot arm and two EV conveyors. At 237h37m the factory had one of the two panels, three sensors and the plate. The workshop now prepares the outstanding parts alongside projector work. Keep the 32,040 mB tritium in storage. An empty spare drum is available for a separate helium-3 run.
+
+Before departure, plan the changeover at both drum sockets. The Moon can still have deuterium in its output hatch or a rover in its input bus. Take the remaining deuterium back in a different container, load a Helium 3 Rover, and verify the controller's recipe before leaving. On the return, check that ME accepts helium-3 through the factory drum import bus. The furnace trial can start with four buckets of helium-3 and four buckets of molten carbon.

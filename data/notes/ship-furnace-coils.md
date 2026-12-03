@@ -11,3 +11,7 @@ The ship workshop now winds coils in parallel with gathering the rover kit. It c
 At 236h58m the first two isotope lots had yielded eight buckets of tritium. The coil inventory held one double wire, one hot Naquadah Alloy Ingot, three Osmiridium and 116 Naquadah Dust. The cold metal, hot alloy, Osmiridium and basic Naquadah ingot all have crafting patterns. The sixth furnace was idle with enough charged cells for one heat. The coil tender can now request up to eight heats together when its reagents, argon and stored charge cover them. Its target remains sixteen coils before any furnace teardown.
 
 At 237h07m the sixth furnace held a full 16,000 mB of argon. The freezer recovered the first cold Naquadah Alloy Ingot, and the native Naquadah order delivered eight ingots. Three Osmiridium Ingots are available. Use the open launch column and walk in from the east side when servicing the low south-facing hatch.
+
+At 237h32m the east furnace was again making four hot Osmiridium per heat. Its MV hatch received 16 buckets of helium. The freezer returned 14 Osmiridium to ME while the sixth furnace made more Naquadah Alloy. The workshop held nine cold Naquadah Alloy Ingots. The native wiremill pattern can now take up to 32 ingots per job before the player bundles the single wires into pairs.
+
+The first coil is complete. JEI filled eight wire slots but left the center empty. The workbench accepted the existing iron wrench when placed in the center by hand. The bench helper now does that when recipe transfer leaves the coil unfinished.
