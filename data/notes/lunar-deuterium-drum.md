@@ -7,3 +7,7 @@ The installed GregTech output hatch sends fluid to the neighbor on its front fac
 The factory receiving position is (25,87,−21), on the vacant east face of an active Fluix cable. A fluid import bus can drain the drum there. The cable's west side stays available for the planned transceiver. Check that ME drains the placed drum before counting the delivery. The drum transfer and rover runs are still pending.
 
 The 256-bucket drum is installed beside the lunar hatch. The first rover recipe started at 235h55m. The earliest three-load pickup is around 236h25m. Reserve one ME Fluid Import Bus for the factory receiving socket. Read the drum before breaking it, then recheck the amount after placing it on the receiving roof.
+
+At 236h29m the drum held exactly 144,000 mB. The pilot recovered it with the pick and magnet and returned through camp with the gas intact. The thin cable on the factory roof proved awkward to place against. The receiving stand now calls for two cobblestone supports over the existing deck block at (25,84,−21). Check the fluid reading on the placed drum, then check the return bus and ME storage.
+
+The placed drum read 144,000 mB. The east face of the cable at (24,87,−21) now carries an active ME Fluid Import Bus. With the drum empty, ME held 128,200 mB and the west projector hatch held 16,000. The hatch had 200 mB before the delivery. All 144,000 mB are accounted for. The empty drum stays installed.
