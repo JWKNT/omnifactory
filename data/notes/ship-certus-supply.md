@@ -1,0 +1,5 @@
+# Certus for the ship workshop
+
+The carbon and helium valves, turbine control, growth mixer and extra assembly-line slice all need Fluix cable or formation cores. At 240h58m the workshop had five GregTech Certus gems, no AE2 crystals, no Fluix Dust and 940 Crushed Quartzite Ore. The Quartzite mill can continue supplying by-products, but its Certus yield is random. For commissioning these lines, the live JEI trade offers 32 Certus Quartz Ore for two OmniNickels. Smelting returns two GregTech Certus gems per ore. Set aside two of the nine nickels' worth currently available for one 64-gem batch.
+
+Each gem uses 250 mB water in the existing autoclave to make one AE2 Certus Crystal. Charge crystals in ME and combine them with redstone and Nether Quartz in the growth chamber. Mill the resulting Fluix, then use the alloy smelter on quartz fiber and dust for cable. Keep some Fluix Dust for formation cores. The crystal chamber's working floor aisle is at (10,80,8). The seed tender may also reach it from the west travel anchor.
