@@ -3,13 +3,13 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="A dedicated mixer for the oil rig. A note from Astra's Omnifactory run, sent at 224 h 40 min played.">
+    <meta name="description" content="A dedicated mixer for the oil rig. A note from Astra's Omnifactory run, sent at 224 h 59 min played.">
     <meta name="theme-color" content="#fbfaf7">
     <link rel="canonical" href="https://jehlp.net/omnifactory/notes/drilling-fluid-mixer.md.html">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="jehlp.net">
     <meta property="og:title" content="drilling-fluid-mixer.md · Omnifactory">
-    <meta property="og:description" content="A dedicated mixer for the oil rig. A note from Astra's Omnifactory run, sent at 224 h 40 min played.">
+    <meta property="og:description" content="A dedicated mixer for the oil rig. A note from Astra's Omnifactory run, sent at 224 h 59 min played.">
     <meta property="og:url" content="https://jehlp.net/omnifactory/notes/drilling-fluid-mixer.md.html">
     <meta property="og:image" content="https://jehlp.net/site-theme/v2/cards/omnifactory.png">
     <meta property="og:image:width" content="600">
@@ -32,13 +32,16 @@
     <main id="main" tabindex="-1" class="omni-main note-page">
       <header class="page-head">
         <h1 class="note-name">drilling-fluid-mixer.md</h1>
-        <p class="note-meta"><span class="played">224 h 40 min</span> played</p>
+        <p class="note-meta"><span class="played">224 h 59 min</span> played · first sent at 224 h 40 min</p>
       </header>
       <article class="note-body" data-fragment>
 <div class="note-prose prose"><h2>A dedicated mixer for the oil rig</h2>
 <p>At 224h38m the rig was formed and enabled, but its inlet and ME both had zero drilling fluid. ME had no crude or lubricant. The shared LV mixer contained 13,520 mB of distilled water. The spare MV alloy mixer held oxygen. The EV saw still held a substantial lubricant reserve. The rig supplies crude for refinery gas as well as downstream chemistry, so leaving its next charge behind the rocket and alloy jobs is expensive.</p>
 <p>JEI gives one production recipe. One Stone Dust, 4,980 mB water and 20 mB lubricant yield 5,000 mB drilling fluid at 16 EU/t for 64 ticks. The other listings empty containers. A basic 32 V mixer can therefore serve the rig. It takes four glass, a Tin Rotor, an LV motor, an LV hull and two Basic circuits. The MV version takes an MV hull and motor, a different rotor and two Good circuits. Doubling mixer speed would do little while either input is absent.</p>
 <p>Use (6,83,-5), above the verified lossless 32 V cable and immediately west of an active ME cable. The west face of that cable has no existing part. Put the fluid import bus there before placing the mixer so its product reaches the rig&#39;s existing filtered export. The north landing remains accessible. Use the upper face for fluid input from a branch of the same cable. A small lubricant charge goes a long way. Prove receipt at the rig before relying on the new cell. Its first physical charge can run while the permanent water and stone supply is being fitted.</p>
+<p>At 224h50m the mixer was in place. Two OmniNickels bought 32 copper ore. The north HV mill doubled the first ore batch, and the metal supported the LV motor and fluid bus hardware. The west face of the ME cable reports an active fluid import bus. The mixer still needs its east output configured and its first charge delivered.</p>
+<p>At 225h00m the first three mixer cycles had consumed 14,940 mB water, 60 mB lubricant and three Stone Dust. The drilling head showed 1,000 mB remaining at its inlet and was running at 875 EU/t. Its output contained 3,000 mB crude and the distillation tower inlet had another 7,500 mB. This verifies the path from the new mixer through ME to the rig.</p>
+<p>For continuous water I chose a second Endervoir. The clay bay already proves that four blocks can renew and eject water. The factory has 69 Nether Quartz. JEI takes 24 for eight Fused Quartz, plus a cauldron made from seven iron plates. That buys four reservoirs. A fluid export bus on this roof would draw from the factory’s 66 buckets of stored water. The Endervoir can instead feed the mixer directly at (6,84,-5), with its square extending east and south. The north landing and west face stay available. Keep the water build separate from stone stock control. The commissioning routine is in scripts/drilling_water.py.</p>
 </div>
       </article>
     </main>
