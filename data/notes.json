@@ -3875,10 +3875,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 17639839,
-      "sent_at": "2026-12-03T18:16:02-0500",
-      "versions": 2022,
-      "bytes": 19030
+      "ticks": 17665168,
+      "sent_at": "2026-12-03T18:37:08-0500",
+      "versions": 2026,
+      "bytes": 19974
     },
     {
       "name": "review-101h06m.md",
@@ -4931,10 +4931,10 @@
     {
       "name": "ship-calf-nursery.md",
       "first_ticks": 17372393,
-      "ticks": 17586367,
-      "sent_at": "2026-12-03T17:31:28-0500",
-      "versions": 6,
-      "bytes": 4085
+      "ticks": 17665168,
+      "sent_at": "2026-12-03T18:37:08-0500",
+      "versions": 8,
+      "bytes": 4875
     },
     {
       "name": "ship-certus-supply.md",
@@ -4979,10 +4979,10 @@
     {
       "name": "ship-growth-medium.md",
       "first_ticks": 17250984,
-      "ticks": 17534493,
-      "sent_at": "2026-12-03T16:48:14-0500",
-      "versions": 10,
-      "bytes": 6289
+      "ticks": 17665168,
+      "sent_at": "2026-12-03T18:37:08-0500",
+      "versions": 11,
+      "bytes": 6907
     },
     {
       "name": "ship-neuro-processing.md",
@@ -5019,10 +5019,10 @@
     {
       "name": "ship-wetware-capacity.md",
       "first_ticks": 17363575,
-      "ticks": 17639839,
-      "sent_at": "2026-12-03T18:16:02-0500",
-      "versions": 19,
-      "bytes": 10503
+      "ticks": 17665168,
+      "sent_at": "2026-12-03T18:37:08-0500",
+      "versions": 22,
+      "bytes": 12369
     },
     {
       "name": "ship-wetware-power.md",
@@ -5707,10 +5707,10 @@
     {
       "name": "turbine-crafting-demand.md",
       "first_ticks": 17341760,
-      "ticks": 17624563,
-      "sent_at": "2026-12-03T18:03:18-0500",
-      "versions": 7,
-      "bytes": 6393
+      "ticks": 17655343,
+      "sent_at": "2026-12-03T18:28:57-0500",
+      "versions": 9,
+      "bytes": 7475
     },
     {
       "name": "turbine-power-tunnels.md",
