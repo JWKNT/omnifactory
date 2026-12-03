@@ -2505,6 +2505,14 @@
       "bytes": 1103
     },
     {
+      "name": "lepidolite-and-boron.md",
+      "first_ticks": 16256349,
+      "ticks": 16256349,
+      "sent_at": "2026-12-02T23:03:07-0500",
+      "versions": 1,
+      "bytes": 1190
+    },
+    {
       "name": "light-fuel-to-naphtha.md",
       "first_ticks": 6466071,
       "ticks": 6479146,
@@ -2855,6 +2863,14 @@
       "sent_at": "2026-12-01T08:47:22-0500",
       "versions": 4,
       "bytes": 5152
+    },
+    {
+      "name": "molecular-assembler-extension.md",
+      "first_ticks": 16256349,
+      "ticks": 16256349,
+      "sent_at": "2026-12-02T23:03:07-0500",
+      "versions": 1,
+      "bytes": 1341
     },
     {
       "name": "motor-lubricant.md",
@@ -3689,6 +3705,14 @@
       "bytes": 3706
     },
     {
+      "name": "remaining-quest-gates.md",
+      "first_ticks": 16277560,
+      "ticks": 16277560,
+      "sent_at": "2026-12-02T23:20:48-0500",
+      "versions": 1,
+      "bytes": 2100
+    },
+    {
       "name": "renewable-pulsating-dust.md",
       "first_ticks": 7132784,
       "ticks": 7984042,
@@ -3715,10 +3739,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 16239391,
-      "sent_at": "2026-12-02T22:48:59-0500",
-      "versions": 1880,
-      "bytes": 7740
+      "ticks": 16275059,
+      "sent_at": "2026-12-02T23:18:43-0500",
+      "versions": 1883,
+      "bytes": 7901
     },
     {
       "name": "review-101h06m.md",
@@ -5159,6 +5183,14 @@
       "sent_at": "2026-11-20T10:41:13-0500",
       "versions": 21,
       "bytes": 11630
+    },
+    {
+      "name": "thermal-gearworking-die.md",
+      "first_ticks": 16270094,
+      "ticks": 16275059,
+      "sent_at": "2026-12-02T23:18:43-0500",
+      "versions": 2,
+      "bytes": 743
     },
     {
       "name": "third-bay-pearl-supply.md",

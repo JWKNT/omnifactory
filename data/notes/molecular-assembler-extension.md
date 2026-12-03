@@ -1,0 +1,7 @@
+# A second Molecular Assembler for the south aisle
+
+At 225h44m all four pattern interfaces around the first Molecular Assembler had zero free pattern slots and zero expansion slots. All six neighboring blocks were occupied. The existing south interface at (11,82,10) faces open space above the aisle. Put a second Molecular Assembler at (11,82,11), then an interface at (11,82,12). This adds another crafting machine and preserves the floor route. The shelf is counted only after the interface joins ME.
+
+The immediate missing recipe is Electrum Dust from one Silver Dust and one Gold Dust, yielding two. A native preview for the third Quantum Compressor was missing just two Electrum Dust. At the survey there were 356 Gold Ingots and 24 Silver Dust. Mill the gold and mix a few lots at the terminal while the new shelf is being built. Another 25 compressors are due. The first assembler’s drawers already supply both intermediate components and the compressor recipe.
+
+The second Molecular Assembler needs an Ender IO Crafter, two Quartz Glass, four Aluminium Plates and both interface cores. The factory has the two Infinity Bimetal Gears and two Resonating Redstone Crystals needed by the Crafter. Its chassis, conduits and compressed table are being supplied separately. Provisioning lives in scripts/workshop_molecular_extension.py.
