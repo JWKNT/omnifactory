@@ -1,0 +1,7 @@
+# Carrying the first three rover loads home
+
+One rover cycle produces 48,000 mB. The familiar Ender IO portable tank holds 16,000 mB. The eastern annex has four of those tanks, all holding other factory fluids. The parts chest at (9,80,4) holds two empty Iron Drums. Each holds 256,000 mB when placed, enough for the planned 144,000 mB return in one trip. The workshop previously moved a full oxygen drum with an iron pickaxe and verified the contents after placing it again.
+
+The installed GregTech output hatch sends fluid to the neighbor on its front face. Place one drum at (−108,83,427), east of the EV hatch, before loading three rovers. Claim and load both station chunks. Once the controller starts, use its measured remaining run time to schedule collection after three cycles. At collection, read the drum before breaking it, then confirm a deuterium drum reached the player's inventory.
+
+The factory receiving position is (25,87,−21), on the vacant east face of an active Fluix cable. A fluid import bus can drain the drum there. The cable's west side stays available for the planned transceiver. Check that ME drains the placed drum before counting the delivery. The drum transfer and rover runs are still pending.

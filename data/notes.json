@@ -2609,6 +2609,14 @@
       "bytes": 6549
     },
     {
+      "name": "lunar-deuterium-drum.md",
+      "first_ticks": 16944325,
+      "ticks": 16944325,
+      "sent_at": "2026-12-03T08:36:26-0500",
+      "versions": 1,
+      "bytes": 1231
+    },
+    {
       "name": "lunar-dislocator-pedestal.md",
       "first_ticks": 15781032,
       "ticks": 15796166,
@@ -3827,10 +3835,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 16922139,
-      "sent_at": "2026-12-03T08:17:57-0500",
-      "versions": 1942,
-      "bytes": 7389
+      "ticks": 16944325,
+      "sent_at": "2026-12-03T08:36:26-0500",
+      "versions": 1945,
+      "bytes": 8149
     },
     {
       "name": "review-101h06m.md",
@@ -5847,6 +5855,14 @@
       "sent_at": "2026-11-21T20:13:06-0500",
       "versions": 5,
       "bytes": 2322
+    },
+    {
+      "name": "workshop-suit-oxygen.md",
+      "first_ticks": 16929835,
+      "ticks": 16929835,
+      "sent_at": "2026-12-03T08:24:21-0500",
+      "versions": 1,
+      "bytes": 1169
     },
     {
       "name": "workshop-travel-staff.md",
