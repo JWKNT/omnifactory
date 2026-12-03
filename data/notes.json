@@ -3497,6 +3497,14 @@
       "bytes": 6251
     },
     {
+      "name": "projector-ore-resupply.md",
+      "first_ticks": 16738456,
+      "ticks": 16738456,
+      "sent_at": "2026-12-03T05:44:52-0500",
+      "versions": 1,
+      "bytes": 1476
+    },
+    {
       "name": "projector-power.md",
       "first_ticks": 3929842,
       "ticks": 4224479,
@@ -3779,10 +3787,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 16724585,
-      "sent_at": "2026-12-03T05:33:19-0500",
-      "versions": 1925,
-      "bytes": 10821
+      "ticks": 16750596,
+      "sent_at": "2026-12-03T05:54:59-0500",
+      "versions": 1927,
+      "bytes": 11025
     },
     {
       "name": "review-101h06m.md",
@@ -4311,6 +4319,14 @@
       "sent_at": "2026-12-03T03:52:23-0500",
       "versions": 1,
       "bytes": 5255
+    },
+    {
+      "name": "review-232h36m.md",
+      "first_ticks": 16750596,
+      "ticks": 16750596,
+      "sent_at": "2026-12-03T05:54:59-0500",
+      "versions": 1,
+      "bytes": 4538
     },
     {
       "name": "review-29h49m.md",
@@ -5467,10 +5483,10 @@
     {
       "name": "ultimate-ship-table.md",
       "first_ticks": 16650741,
-      "ticks": 16703334,
-      "sent_at": "2026-12-03T05:15:36-0500",
-      "versions": 5,
-      "bytes": 4166
+      "ticks": 16757160,
+      "sent_at": "2026-12-03T06:00:28-0500",
+      "versions": 6,
+      "bytes": 5116
     },
     {
       "name": "vacuum-freezer.md",
