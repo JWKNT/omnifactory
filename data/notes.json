@@ -203,10 +203,10 @@
     {
       "name": "assembly-polyethylene-reserve.md",
       "first_ticks": 9324549,
-      "ticks": 14184286,
-      "sent_at": "2026-12-01T18:13:16-0500",
-      "versions": 7,
-      "bytes": 4172
+      "ticks": 16374203,
+      "sent_at": "2026-12-03T00:41:20-0500",
+      "versions": 8,
+      "bytes": 4837
     },
     {
       "name": "assembly-silver.md",
@@ -699,10 +699,10 @@
     {
       "name": "copper-simulation.md",
       "first_ticks": 3803072,
-      "ticks": 6419771,
-      "sent_at": "2026-11-23T05:17:48-0500",
-      "versions": 10,
-      "bytes": 6496
+      "ticks": 16367684,
+      "sent_at": "2026-12-03T00:35:54-0500",
+      "versions": 11,
+      "bytes": 7162
     },
     {
       "name": "cryogenic-air.md",
@@ -2481,6 +2481,14 @@
       "bytes": 6734
     },
     {
+      "name": "large-projector-siting.md",
+      "first_ticks": 16362304,
+      "ticks": 16362304,
+      "sent_at": "2026-12-03T00:31:25-0500",
+      "versions": 1,
+      "bytes": 1436
+    },
+    {
       "name": "lathe-order.md",
       "first_ticks": 152129,
       "ticks": 4297635,
@@ -2627,10 +2635,10 @@
     {
       "name": "lunar-turf-for-projector.md",
       "first_ticks": 16322536,
-      "ticks": 16351306,
-      "sent_at": "2026-12-03T00:22:15-0500",
-      "versions": 4,
-      "bytes": 2021
+      "ticks": 16354490,
+      "sent_at": "2026-12-03T00:24:54-0500",
+      "versions": 5,
+      "bytes": 2603
     },
     {
       "name": "lunar-water-source.md",
@@ -3763,10 +3771,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 16351306,
-      "sent_at": "2026-12-03T00:22:15-0500",
-      "versions": 1892,
-      "bytes": 8821
+      "ticks": 16367684,
+      "sent_at": "2026-12-03T00:35:54-0500",
+      "versions": 1893,
+      "bytes": 8920
     },
     {
       "name": "review-101h06m.md",
