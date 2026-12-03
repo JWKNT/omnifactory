@@ -2427,10 +2427,10 @@
     {
       "name": "lapidary-offline-bench.md",
       "first_ticks": 9540167,
-      "ticks": 10466748,
-      "sent_at": "2026-11-25T13:30:19-0500",
-      "versions": 20,
-      "bytes": 11871
+      "ticks": 15945537,
+      "sent_at": "2026-12-02T18:44:07-0500",
+      "versions": 21,
+      "bytes": 13388
     },
     {
       "name": "lapidary-output-buffer.md",
@@ -3699,10 +3699,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 15937828,
-      "sent_at": "2026-12-02T18:37:41-0500",
-      "versions": 1856,
-      "bytes": 6335
+      "ticks": 15958441,
+      "sent_at": "2026-12-02T18:54:52-0500",
+      "versions": 1859,
+      "bytes": 6330
     },
     {
       "name": "review-101h06m.md",
@@ -5171,10 +5171,10 @@
     {
       "name": "tier-seven-plating-and-projector.md",
       "first_ticks": 15304884,
-      "ticks": 15876527,
-      "sent_at": "2026-12-02T17:46:36-0500",
-      "versions": 17,
-      "bytes": 9896
+      "ticks": 15958441,
+      "sent_at": "2026-12-02T18:54:52-0500",
+      "versions": 18,
+      "bytes": 10455
     },
     {
       "name": "tier-six-enderium.md",
@@ -5315,10 +5315,10 @@
     {
       "name": "turbine-power-tunnels.md",
       "first_ticks": 15403047,
-      "ticks": 15569573,
-      "sent_at": "2026-12-02T13:27:40-0500",
-      "versions": 14,
-      "bytes": 9158
+      "ticks": 15963662,
+      "sent_at": "2026-12-02T18:59:13-0500",
+      "versions": 15,
+      "bytes": 10240
     },
     {
       "name": "vacuum-freezer.md",
@@ -5491,10 +5491,10 @@
     {
       "name": "wetware-camp-supplies.md",
       "first_ticks": 10005526,
-      "ticks": 15927099,
-      "sent_at": "2026-12-02T18:28:45-0500",
-      "versions": 8,
-      "bytes": 5200
+      "ticks": 15946747,
+      "sent_at": "2026-12-02T18:45:07-0500",
+      "versions": 9,
+      "bytes": 5792
     },
     {
       "name": "wetware-heater-return.md",
