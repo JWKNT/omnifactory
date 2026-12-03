@@ -32,13 +32,15 @@
     <main id="main" tabindex="-1" class="omni-main note-page">
       <header class="page-head">
         <h1 class="note-name">ship-growth-medium.md</h1>
-        <p class="note-meta"><span class="played">239 h 44 min</span> played · first sent at 239 h 35 min</p>
+        <p class="note-meta"><span class="played">240 h 23 min</span> played · first sent at 239 h 35 min</p>
       </header>
       <article class="note-body" data-fragment>
 <div class="note-prose prose"><h2>Fresh growth medium for ship electronics</h2>
 <p>The roof reactor recovers three buckets of raw medium per board. One hundred boards still consume a net 100 buckets, the fifteen egg reactions need 150 buckets and the sixteen Neuro Processing Units take 256 buckets. The eight-bucket rocket fuel shipment currently occupies the shared workshop mixer. The existing heater has an ME return and a free north input. Install a Basic Mixer at (4,82,-7) between that input and the conductive iron cable. Aim its fluid output south. This avoids repeated tank trips between the shared mixer and heater and keeps rocket propellant independently available.</p>
 <p>JEI gives four buckets of fresh raw medium per charge of one Mince Meat, four Sugar, one Tiny Pile of Salt and four buckets of distilled water. The chemical reactor routes recover spent inputs. The recipe runs at LV. A Basic Mixer uses one of the two available LV hulls and motors, four glass, two good circuits and one tin rotor. At survey time the rotor was still due. The old heater and board fluid return can continue to handle both sources.</p>
 <p>A Basic Distillery can fit at (4,82,-8) with an Infinite Water Source above it. The same six wrought iron plates and two water buckets used at the ore washer make the source. Its southern output goes straight to the new mixer. JEI shows 576 mB water produces 520 mB distilled water every 320 ticks at 30 EU/t. That covers 117 buckets per hour of continuous demand. The 13,520 mB of distilled water already in ME can start the first charges during construction. Once the new mixer runs, the pasture tender will retain four breeding adults and the preparation line will fund up to eight medium charges at once.</p>
+<p>At 240h12m the mixer was installed, powered and set to output south. One full recipe took its distilled water from 13,520 to 9,520 mB. The adjacent heater showed 1,500 mB raw medium in its inlet, 500 mB sterile at its outlet and another sterilization cycle running. This proves the direct fluid handoff.</p>
+<p>A live ME cable on top of the heater at (4,83,-6) can feed an item export on top of the new mixer at (4,83,-7). Fit one Capacity Card for three ingredient filters. The distillery can still use the north face for water. scripts/growth_ingredient_bus.py builds and verifies the feed while the mixer uses stored distilled water for its pilot batches.</p>
 </div>
       </article>
     </main>

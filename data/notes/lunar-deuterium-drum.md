@@ -13,3 +13,5 @@ At 236h29m the drum held exactly 144,000 mB. The pilot recovered it with the pic
 The placed drum read 144,000 mB. The east face of the cable at (24,87,−21) now carries an active ME Fluid Import Bus. With the drum empty, ME held 128,200 mB and the west projector hatch held 16,000. The hatch had 200 mB before the delivery. All 144,000 mB are accounted for. The empty drum stays installed.
 
 The helium rover changeover will return the remaining deuterium in a second drum. The crew records the volume at the lunar outlet before lifting it. At the workshop the previous empty receiver can be removed from above and the filled drum mounted on the same ME import. The second delivery gets its own receipt after the bus reports active and the drum reads empty. This delivery is still pending.
+
+During the helium changeover at 240h, another 112,000 mB returned in the iron drum. The drum was installed above the former factory receiver and drained to zero. ME then showed 69,000 mB deuterium and 32,640 mB tritium with the centrifuge line online.

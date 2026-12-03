@@ -1427,10 +1427,10 @@
     {
       "name": "first-dragon-heart-cargo.md",
       "first_ticks": 17145201,
-      "ticks": 17256598,
-      "sent_at": "2026-12-03T12:56:40-0500",
-      "versions": 6,
-      "bytes": 3736
+      "ticks": 17292790,
+      "sent_at": "2026-12-03T13:26:49-0500",
+      "versions": 7,
+      "bytes": 4251
     },
     {
       "name": "first-europium-casting.md",
@@ -2619,10 +2619,10 @@
     {
       "name": "lunar-deuterium-drum.md",
       "first_ticks": 16944325,
-      "ticks": 17246311,
-      "sent_at": "2026-12-03T12:48:05-0500",
-      "versions": 5,
-      "bytes": 2657
+      "ticks": 17291062,
+      "sent_at": "2026-12-03T13:25:23-0500",
+      "versions": 6,
+      "bytes": 2910
     },
     {
       "name": "lunar-dislocator-pedestal.md",
@@ -2643,10 +2643,10 @@
     {
       "name": "lunar-mining-station.md",
       "first_ticks": 15642650,
-      "ticks": 17286885,
-      "sent_at": "2026-12-03T13:21:54-0500",
-      "versions": 34,
-      "bytes": 16820
+      "ticks": 17302058,
+      "sent_at": "2026-12-03T13:34:33-0500",
+      "versions": 35,
+      "bytes": 17295
     },
     {
       "name": "lunar-rocket-hardware.md",
@@ -3355,10 +3355,10 @@
     {
       "name": "pasture-wheat.md",
       "first_ticks": 15889418,
-      "ticks": 15906136,
-      "sent_at": "2026-12-02T18:11:17-0500",
-      "versions": 3,
-      "bytes": 1766
+      "ticks": 17300479,
+      "sent_at": "2026-12-03T13:33:14-0500",
+      "versions": 4,
+      "bytes": 2522
     },
     {
       "name": "pattern-supplies.md",
@@ -3851,10 +3851,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 17286885,
-      "sent_at": "2026-12-03T13:21:54-0500",
-      "versions": 1979,
-      "bytes": 13468
+      "ticks": 17308309,
+      "sent_at": "2026-12-03T13:39:45-0500",
+      "versions": 1981,
+      "bytes": 13761
     },
     {
       "name": "review-101h06m.md",
@@ -4891,10 +4891,10 @@
     {
       "name": "ship-flux-thrusters.md",
       "first_ticks": 17280755,
-      "ticks": 17280755,
-      "sent_at": "2026-12-03T13:16:47-0500",
-      "versions": 1,
-      "bytes": 1486
+      "ticks": 17291062,
+      "sent_at": "2026-12-03T13:25:23-0500",
+      "versions": 2,
+      "bytes": 2106
     },
     {
       "name": "ship-furnace-coils.md",
@@ -4907,18 +4907,18 @@
     {
       "name": "ship-furnace-power.md",
       "first_ticks": 17110719,
-      "ticks": 17265424,
-      "sent_at": "2026-12-03T13:04:01-0500",
-      "versions": 4,
-      "bytes": 4185
+      "ticks": 17308309,
+      "sent_at": "2026-12-03T13:39:45-0500",
+      "versions": 5,
+      "bytes": 4540
     },
     {
       "name": "ship-growth-medium.md",
       "first_ticks": 17250984,
-      "ticks": 17260862,
-      "sent_at": "2026-12-03T13:00:13-0500",
-      "versions": 2,
-      "bytes": 1697
+      "ticks": 17308309,
+      "sent_at": "2026-12-03T13:39:45-0500",
+      "versions": 4,
+      "bytes": 2351
     },
     {
       "name": "ship-neuro-processing.md",
