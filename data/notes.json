@@ -1427,10 +1427,10 @@
     {
       "name": "first-dragon-heart-cargo.md",
       "first_ticks": 17145201,
-      "ticks": 17183724,
-      "sent_at": "2026-12-03T11:55:56-0500",
-      "versions": 3,
-      "bytes": 2484
+      "ticks": 17201119,
+      "sent_at": "2026-12-03T12:10:26-0500",
+      "versions": 4,
+      "bytes": 2772
     },
     {
       "name": "first-europium-casting.md",
@@ -2499,10 +2499,10 @@
     {
       "name": "large-projector-gadget.md",
       "first_ticks": 16866162,
-      "ticks": 17156229,
-      "sent_at": "2026-12-03T11:33:01-0500",
-      "versions": 3,
-      "bytes": 2032
+      "ticks": 17201119,
+      "sent_at": "2026-12-03T12:10:26-0500",
+      "versions": 4,
+      "bytes": 2508
     },
     {
       "name": "large-projector-siting.md",
@@ -3851,10 +3851,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 17183724,
-      "sent_at": "2026-12-03T11:55:56-0500",
-      "versions": 1973,
-      "bytes": 12362
+      "ticks": 17201119,
+      "sent_at": "2026-12-03T12:10:26-0500",
+      "versions": 1974,
+      "bytes": 12414
     },
     {
       "name": "review-101h06m.md",
@@ -4883,10 +4883,10 @@
     {
       "name": "ship-field-generators.md",
       "first_ticks": 17183724,
-      "ticks": 17183724,
-      "sent_at": "2026-12-03T11:55:56-0500",
-      "versions": 1,
-      "bytes": 2954
+      "ticks": 17212217,
+      "sent_at": "2026-12-03T12:19:41-0500",
+      "versions": 3,
+      "bytes": 4287
     },
     {
       "name": "ship-furnace-coils.md",

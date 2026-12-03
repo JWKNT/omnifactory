@@ -9,3 +9,5 @@ Eight Extraterrestrial Matter and one Impossible Realm Data craft one Dragon Lai
 The first service flight found 96,000 mB of deuterium in the lunar outlet and 9,992,192 RF remaining in its capacitor. The pilot returned a full 16,000 mB portable tank directly to the empty MV autoclave. The HV mill accepted 32 Dilithium Ore and part of its dust has already reached workshop stock. Eighteen Impossible Realm Data and 144 Extraterrestrial Matter produced 18 Dragon Lair Data in the crafting grid.
 
 The second service flight found 128 buckets of deuterium in the lunar output and 3,992,064 RF in the station capacitor. Another full portable tank reached the factory autoclave. The first 32 ore had taken the workshop to 68 crystals, and the mill accepted the last 30 ore for the remaining 60. Bring a charged hardened cell on the helium visit.
+
+All 128 Dilithium Crystals were in workshop stock at 238h52m. The final autoclave charge took 60 dust. A further 12 ore entered the mill while the paid dust was still in the autoclave. The tender now subtracts both queued dust and the active recipe before placing another milling order.
