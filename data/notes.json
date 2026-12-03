@@ -2707,10 +2707,10 @@
     {
       "name": "me-controller-backup.md",
       "first_ticks": 16066484,
-      "ticks": 16104793,
-      "sent_at": "2026-12-02T20:56:50-0500",
-      "versions": 4,
-      "bytes": 4359
+      "ticks": 16135428,
+      "sent_at": "2026-12-02T21:22:21-0500",
+      "versions": 7,
+      "bytes": 6482
     },
     {
       "name": "me-controller-idle.md",
@@ -3707,10 +3707,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 16104793,
-      "sent_at": "2026-12-02T20:56:50-0500",
-      "versions": 1869,
-      "bytes": 7242
+      "ticks": 16135428,
+      "sent_at": "2026-12-02T21:22:21-0500",
+      "versions": 1872,
+      "bytes": 7457
     },
     {
       "name": "review-101h06m.md",
@@ -4923,10 +4923,10 @@
     {
       "name": "solar-fourth-tier.md",
       "first_ticks": 13249321,
-      "ticks": 13270717,
-      "sent_at": "2026-12-01T04:27:47-0500",
-      "versions": 3,
-      "bytes": 2345
+      "ticks": 16121951,
+      "sent_at": "2026-12-02T21:11:07-0500",
+      "versions": 4,
+      "bytes": 2824
     },
     {
       "name": "solar-power-path.md",
@@ -5195,10 +5195,10 @@
     {
       "name": "tier-seven-plating-and-projector.md",
       "first_ticks": 15304884,
-      "ticks": 16104793,
-      "sent_at": "2026-12-02T20:56:50-0500",
-      "versions": 24,
-      "bytes": 14046
+      "ticks": 16113216,
+      "sent_at": "2026-12-02T21:03:51-0500",
+      "versions": 25,
+      "bytes": 14694
     },
     {
       "name": "tier-six-enderium.md",
