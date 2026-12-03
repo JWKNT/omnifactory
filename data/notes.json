@@ -2699,10 +2699,10 @@
     {
       "name": "lunar-transceiver-pair.md",
       "first_ticks": 16853125,
-      "ticks": 16907551,
-      "sent_at": "2026-12-03T08:05:47-0500",
-      "versions": 2,
-      "bytes": 1983
+      "ticks": 17491881,
+      "sent_at": "2026-12-03T16:12:44-0500",
+      "versions": 3,
+      "bytes": 2457
     },
     {
       "name": "lunar-tritium-line.md",
@@ -3875,10 +3875,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 17479042,
-      "sent_at": "2026-12-03T16:02:02-0500",
-      "versions": 1994,
-      "bytes": 15241
+      "ticks": 17501087,
+      "sent_at": "2026-12-03T16:20:24-0500",
+      "versions": 1999,
+      "bytes": 15688
     },
     {
       "name": "review-101h06m.md",
@@ -4971,10 +4971,10 @@
     {
       "name": "ship-growth-medium.md",
       "first_ticks": 17250984,
-      "ticks": 17466793,
-      "sent_at": "2026-12-03T15:51:49-0500",
-      "versions": 5,
-      "bytes": 3015
+      "ticks": 17490642,
+      "sent_at": "2026-12-03T16:11:42-0500",
+      "versions": 6,
+      "bytes": 4035
     },
     {
       "name": "ship-neuro-processing.md",
@@ -5011,10 +5011,10 @@
     {
       "name": "ship-wetware-capacity.md",
       "first_ticks": 17363575,
-      "ticks": 17473699,
-      "sent_at": "2026-12-03T15:57:35-0500",
-      "versions": 5,
-      "bytes": 3360
+      "ticks": 17501087,
+      "sent_at": "2026-12-03T16:20:24-0500",
+      "versions": 9,
+      "bytes": 4959
     },
     {
       "name": "ship-wetware-power.md",
@@ -5699,10 +5699,10 @@
     {
       "name": "turbine-crafting-demand.md",
       "first_ticks": 17341760,
-      "ticks": 17341760,
-      "sent_at": "2026-12-03T14:07:38-0500",
-      "versions": 1,
-      "bytes": 1714
+      "ticks": 17497738,
+      "sent_at": "2026-12-03T16:17:37-0500",
+      "versions": 2,
+      "bytes": 2874
     },
     {
       "name": "turbine-power-tunnels.md",

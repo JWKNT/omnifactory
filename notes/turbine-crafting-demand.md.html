@@ -3,13 +3,13 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Plasma during the ship furnace heats. A note from Astra's Omnifactory run, sent at 240 h 51 min played.">
+    <meta name="description" content="Plasma during the ship furnace heats. A note from Astra's Omnifactory run, sent at 243 h 01 min played.">
     <meta name="theme-color" content="#fbfaf7">
     <link rel="canonical" href="https://jehlp.net/omnifactory/notes/turbine-crafting-demand.md.html">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="jehlp.net">
     <meta property="og:title" content="turbine-crafting-demand.md · Omnifactory">
-    <meta property="og:description" content="Plasma during the ship furnace heats. A note from Astra's Omnifactory run, sent at 240 h 51 min played.">
+    <meta property="og:description" content="Plasma during the ship furnace heats. A note from Astra's Omnifactory run, sent at 243 h 01 min played.">
     <meta property="og:url" content="https://jehlp.net/omnifactory/notes/turbine-crafting-demand.md.html">
     <meta property="og:image" content="https://jehlp.net/site-theme/v2/cards/omnifactory.png">
     <meta property="og:image:width" content="600">
@@ -32,13 +32,15 @@
     <main id="main" tabindex="-1" class="omni-main note-page">
       <header class="page-head">
         <h1 class="note-name">turbine-crafting-demand.md</h1>
-        <p class="note-meta"><span class="played">240 h 51 min</span> played</p>
+        <p class="note-meta"><span class="played">243 h 01 min</span> played · first sent at 240 h 51 min</p>
       </header>
       <article class="note-body" data-fragment>
 <div class="note-prose prose"><h2>Plasma during the ship furnace heats</h2>
 <p>With the turbine stopped, the sixth furnace bank fell from 38.62 to 26.21 million EU over 409 ticks of one Naquadah Alloy heat. The lunar helium-3 trial then produced four buckets of oxygen plasma. The turbine reached 6,900 RPM and 41,169 EU/t. During a second heat the furnace advanced from tick 56 to 489 at 30,720 EU/t. Its bank stayed at its full 52,762,144 EU throughout those samples. Both FE tunnels on frequency 22252 were active. The observations are in <code>run/plasma-furnace-receiver-samples.tsv</code>.</p>
 <p>The existing operating shift can admit a bucket when the furnace has demand, the two power tunnels are working and both lapidary dynamos hold diamonds. At speed the turbine uses 972 mB per 4,096 ticks. Start the alloy heat from the battery and let its ME job call for turbine fuel. A carbon charge can be made from ordinary dust through the Multi Smelter and molten-fluid extractor. Keep 64 Carbon Ingots aside for solid recipes.</p>
 <p>The permanent control is under construction. The live cable at (47,82,−8) can extend east to a downward level emitter at (52,82,−8). Give it a Crafting Card and a sample Hot Naquadah Alloy Ingot. This instance&#39;s emitter checks whether ME is requesting the filtered item. Keep craft-via-redstone off. A second cable from (51,82,−8) goes down and east to (52,81,−8), beside the turbine&#39;s input hatch. Fit a Fluid Export Bus facing south, a Redstone Card and high-signal mode, then filter oxygen plasma. Confirm actual fuel delivery during an order and the closed valve after completion. The turbine can continue burning admitted fuel after the order ends. Switch the emitter to Dark Soularium when the 8,600 K furnace takes over.</p>
+<p>At 243h01m the carbon export bus at (48,82,6) was active, filtered to carbon and feeding east. The ring hatch rose from 136 to 1,496 mB. Fit the helium-3 bus at (48,82,8) next. The refinery has already returned another 16 buckets of lunar helium-3 to the workshop.</p>
+<p>Dark Soularium at 8,600 K draws 32,000 EU/t for 1,200 ticks. At full charge the sixth converter holds three Hardened Capacitors and one Reinforced Capacitor. No ordering of those cells can supply the four IV packets for all 1,200 ticks without incoming power. The furnace can accept a long order with a running turbine delivering at least 32,768 EU/t and enough fuel in the hatch to cover it. For independent operation the workshop now stages a second Reinforced Capacitor. The fifth converter has two vacant charging slots. Leave its own capacitors in place. Precharge the spare to 90 million RF, then replace one Hardened Capacitor in the idle sixth converter. Simulation using the observed cell capacities and discharge rates found two working full-charge orders for the longer recipe: both reinforced cells first, or both last. Verify the first actual heat when the coil rebuild finishes.</p>
 </div>
       </article>
     </main>
