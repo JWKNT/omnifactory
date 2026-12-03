@@ -3875,10 +3875,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 17501087,
-      "sent_at": "2026-12-03T16:20:24-0500",
-      "versions": 1999,
-      "bytes": 15688
+      "ticks": 17525248,
+      "sent_at": "2026-12-03T16:40:32-0500",
+      "versions": 2004,
+      "bytes": 16033
     },
     {
       "name": "review-101h06m.md",
@@ -4923,10 +4923,10 @@
     {
       "name": "ship-calf-nursery.md",
       "first_ticks": 17372393,
-      "ticks": 17479042,
-      "sent_at": "2026-12-03T16:02:02-0500",
-      "versions": 2,
-      "bytes": 2242
+      "ticks": 17525248,
+      "sent_at": "2026-12-03T16:40:32-0500",
+      "versions": 3,
+      "bytes": 2545
     },
     {
       "name": "ship-certus-supply.md",
@@ -4971,10 +4971,10 @@
     {
       "name": "ship-growth-medium.md",
       "first_ticks": 17250984,
-      "ticks": 17490642,
-      "sent_at": "2026-12-03T16:11:42-0500",
-      "versions": 6,
-      "bytes": 4035
+      "ticks": 17525248,
+      "sent_at": "2026-12-03T16:40:32-0500",
+      "versions": 9,
+      "bytes": 5270
     },
     {
       "name": "ship-neuro-processing.md",
@@ -5019,10 +5019,10 @@
     {
       "name": "ship-wetware-power.md",
       "first_ticks": 17396082,
-      "ticks": 17467741,
-      "sent_at": "2026-12-03T15:52:37-0500",
-      "versions": 2,
-      "bytes": 2057
+      "ticks": 17521597,
+      "sent_at": "2026-12-03T16:37:29-0500",
+      "versions": 3,
+      "bytes": 2551
     },
     {
       "name": "shulker-fuel-restart.md",
@@ -5699,10 +5699,10 @@
     {
       "name": "turbine-crafting-demand.md",
       "first_ticks": 17341760,
-      "ticks": 17497738,
-      "sent_at": "2026-12-03T16:17:37-0500",
-      "versions": 2,
-      "bytes": 2874
+      "ticks": 17515507,
+      "sent_at": "2026-12-03T16:32:25-0500",
+      "versions": 3,
+      "bytes": 3421
     },
     {
       "name": "turbine-power-tunnels.md",
