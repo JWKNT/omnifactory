@@ -3875,10 +3875,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 17389595,
-      "sent_at": "2026-12-03T14:47:29-0500",
-      "versions": 1987,
-      "bytes": 13769
+      "ticks": 17417682,
+      "sent_at": "2026-12-03T15:10:54-0500",
+      "versions": 1988,
+      "bytes": 14267
     },
     {
       "name": "review-101h06m.md",
@@ -4995,10 +4995,10 @@
     {
       "name": "ship-wetware-capacity.md",
       "first_ticks": 17363575,
-      "ticks": 17363575,
-      "sent_at": "2026-12-03T14:25:48-0500",
-      "versions": 1,
-      "bytes": 1571
+      "ticks": 17417682,
+      "sent_at": "2026-12-03T15:10:54-0500",
+      "versions": 2,
+      "bytes": 1952
     },
     {
       "name": "ship-wetware-power.md",
@@ -5587,10 +5587,10 @@
     {
       "name": "tiny-pile-storage.md",
       "first_ticks": 6444467,
-      "ticks": 6444467,
-      "sent_at": "2026-11-23T05:38:23-0500",
-      "versions": 1,
-      "bytes": 630
+      "ticks": 17431536,
+      "sent_at": "2026-12-03T15:22:26-0500",
+      "versions": 2,
+      "bytes": 1447
     },
     {
       "name": "titanium-batch-size.md",

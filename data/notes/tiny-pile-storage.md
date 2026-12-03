@@ -1,3 +1,7 @@
 # Make full dust on the molecular assembler
 
 At 89h30m the network held 3,393 tiny bismuth piles, 2,568 lithium and 2,184 tin. JEI lists nine tiny piles to one full dust in either the crafting grid or a GregTech packer on circuit one. The molecular assembler can run the grid recipe without a new machine or repeated trips. Tin already feeds ingots and solder. Lithium dust is already a stored type. Start with those two patterns, leaving two of the four empty shelf slots for the circuit line. Keep 144 tiny piles of each and enough idle CPUs for pressing orders. Expand item storage first so that new products can return to ME.
+
+At 242h06m the wireless crafting terminal had converted 2,304 tiny bismuth piles into 256 full dust. Three stacks went straight from the cursor into storage. The fourth appeared on the floor beside the workshop wiremill after the screen closed. The next supply visit collected all 64. Both the floor check and the combined ME and backpack count confirmed recovery. Across the same interval, free cell capacity rose from 1,270 to about 1,500 bytes while other machines continued delivering items.
+
+`scripts/ship_dust_storage.py` fills the exact nine-pile JEI recipe, right-clicks the terminal output for one stack and checks the cursor before storing it. It now allows extra ticks for cursor updates. Keep at least 144 tiny piles of each material. This works even when crafting CPUs are occupied with machine orders.
