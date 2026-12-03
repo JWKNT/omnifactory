@@ -3875,10 +3875,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 17525248,
-      "sent_at": "2026-12-03T16:40:32-0500",
-      "versions": 2004,
-      "bytes": 16033
+      "ticks": 17545572,
+      "sent_at": "2026-12-03T16:57:28-0500",
+      "versions": 2008,
+      "bytes": 16665
     },
     {
       "name": "review-101h06m.md",
@@ -4923,10 +4923,10 @@
     {
       "name": "ship-calf-nursery.md",
       "first_ticks": 17372393,
-      "ticks": 17525248,
-      "sent_at": "2026-12-03T16:40:32-0500",
-      "versions": 3,
-      "bytes": 2545
+      "ticks": 17538274,
+      "sent_at": "2026-12-03T16:51:23-0500",
+      "versions": 4,
+      "bytes": 3011
     },
     {
       "name": "ship-certus-supply.md",
@@ -4971,10 +4971,10 @@
     {
       "name": "ship-growth-medium.md",
       "first_ticks": 17250984,
-      "ticks": 17525248,
-      "sent_at": "2026-12-03T16:40:32-0500",
-      "versions": 9,
-      "bytes": 5270
+      "ticks": 17534493,
+      "sent_at": "2026-12-03T16:48:14-0500",
+      "versions": 10,
+      "bytes": 6289
     },
     {
       "name": "ship-neuro-processing.md",
@@ -4987,10 +4987,10 @@
     {
       "name": "ship-pattern-capacity.md",
       "first_ticks": 17312684,
-      "ticks": 17434729,
-      "sent_at": "2026-12-03T15:25:06-0500",
-      "versions": 2,
-      "bytes": 1847
+      "ticks": 17545572,
+      "sent_at": "2026-12-03T16:57:28-0500",
+      "versions": 3,
+      "bytes": 2179
     },
     {
       "name": "ship-storage-upgrades.md",
@@ -5011,18 +5011,18 @@
     {
       "name": "ship-wetware-capacity.md",
       "first_ticks": 17363575,
-      "ticks": 17501087,
-      "sent_at": "2026-12-03T16:20:24-0500",
-      "versions": 9,
-      "bytes": 4959
+      "ticks": 17545572,
+      "sent_at": "2026-12-03T16:57:28-0500",
+      "versions": 12,
+      "bytes": 6583
     },
     {
       "name": "ship-wetware-power.md",
       "first_ticks": 17396082,
-      "ticks": 17521597,
-      "sent_at": "2026-12-03T16:37:29-0500",
-      "versions": 3,
-      "bytes": 2551
+      "ticks": 17536971,
+      "sent_at": "2026-12-03T16:50:18-0500",
+      "versions": 4,
+      "bytes": 3013
     },
     {
       "name": "shulker-fuel-restart.md",
@@ -5931,10 +5931,10 @@
     {
       "name": "wetware-sugar.md",
       "first_ticks": 17326380,
-      "ticks": 17326380,
-      "sent_at": "2026-12-03T13:54:49-0500",
-      "versions": 1,
-      "bytes": 1259
+      "ticks": 17545572,
+      "sent_at": "2026-12-03T16:57:28-0500",
+      "versions": 2,
+      "bytes": 1475
     },
     {
       "name": "wireless-security-station.md",
