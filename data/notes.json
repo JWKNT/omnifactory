@@ -1387,10 +1387,10 @@
     {
       "name": "fire-water-gallery.md",
       "first_ticks": 9829125,
-      "ticks": 16663842,
-      "sent_at": "2026-12-03T04:42:42-0500",
-      "versions": 22,
-      "bytes": 11597
+      "ticks": 16703334,
+      "sent_at": "2026-12-03T05:15:36-0500",
+      "versions": 23,
+      "bytes": 12011
     },
     {
       "name": "first-argon-campaign.md",
@@ -2619,10 +2619,10 @@
     {
       "name": "lunar-mining-station.md",
       "first_ticks": 15642650,
-      "ticks": 16573359,
-      "sent_at": "2026-12-03T03:27:18-0500",
-      "versions": 21,
-      "bytes": 10177
+      "ticks": 16698384,
+      "sent_at": "2026-12-03T05:11:29-0500",
+      "versions": 22,
+      "bytes": 11456
     },
     {
       "name": "lunar-rocket-hardware.md",
@@ -3779,10 +3779,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 16677221,
-      "sent_at": "2026-12-03T04:53:51-0500",
-      "versions": 1921,
-      "bytes": 10360
+      "ticks": 16703334,
+      "sent_at": "2026-12-03T05:15:36-0500",
+      "versions": 1922,
+      "bytes": 10656
     },
     {
       "name": "review-101h06m.md",
@@ -5459,10 +5459,10 @@
     {
       "name": "ultimate-ship-table.md",
       "first_ticks": 16650741,
-      "ticks": 16677221,
-      "sent_at": "2026-12-03T04:53:51-0500",
-      "versions": 3,
-      "bytes": 2602
+      "ticks": 16703334,
+      "sent_at": "2026-12-03T05:15:36-0500",
+      "versions": 5,
+      "bytes": 4166
     },
     {
       "name": "vacuum-freezer.md",
