@@ -923,10 +923,10 @@
     {
       "name": "drilling-fluid-mixer.md",
       "first_ticks": 16176942,
-      "ticks": 16242854,
-      "sent_at": "2026-12-02T22:51:52-0500",
-      "versions": 5,
-      "bytes": 4046
+      "ticks": 16298727,
+      "sent_at": "2026-12-02T23:38:26-0500",
+      "versions": 6,
+      "bytes": 4402
     },
     {
       "name": "dry-electronics.md",
@@ -1249,6 +1249,14 @@
       "bytes": 1247
     },
     {
+      "name": "experience-obelisk.md",
+      "first_ticks": 16300086,
+      "ticks": 16300086,
+      "sent_at": "2026-12-02T23:39:34-0500",
+      "versions": 1,
+      "bytes": 928
+    },
+    {
       "name": "extended-crafting-after-osmium.md",
       "first_ticks": 7201963,
       "ticks": 9727727,
@@ -1379,10 +1387,10 @@
     {
       "name": "fire-water-gallery.md",
       "first_ticks": 9829125,
-      "ticks": 11610953,
-      "sent_at": "2026-11-30T05:18:02-0500",
-      "versions": 20,
-      "bytes": 9960
+      "ticks": 16283010,
+      "sent_at": "2026-12-02T23:25:20-0500",
+      "versions": 21,
+      "bytes": 10475
     },
     {
       "name": "first-argon-campaign.md",
@@ -1635,10 +1643,10 @@
     {
       "name": "fourth-shulker-chamber.md",
       "first_ticks": 10307565,
-      "ticks": 16046724,
-      "sent_at": "2026-12-02T20:08:26-0500",
-      "versions": 5,
-      "bytes": 2346
+      "ticks": 16298727,
+      "sent_at": "2026-12-02T23:38:26-0500",
+      "versions": 7,
+      "bytes": 3365
     },
     {
       "name": "freezer-capacity-at-crystal.md",
@@ -3707,10 +3715,10 @@
     {
       "name": "remaining-quest-gates.md",
       "first_ticks": 16277560,
-      "ticks": 16277560,
-      "sent_at": "2026-12-02T23:20:48-0500",
-      "versions": 1,
-      "bytes": 2100
+      "ticks": 16294349,
+      "sent_at": "2026-12-02T23:34:47-0500",
+      "versions": 2,
+      "bytes": 2487
     },
     {
       "name": "renewable-pulsating-dust.md",
@@ -3739,10 +3747,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 16275059,
-      "sent_at": "2026-12-02T23:18:43-0500",
-      "versions": 1883,
-      "bytes": 7901
+      "ticks": 16298727,
+      "sent_at": "2026-12-02T23:38:26-0500",
+      "versions": 1886,
+      "bytes": 8127
     },
     {
       "name": "review-101h06m.md",
@@ -5243,10 +5251,10 @@
     {
       "name": "tier-seven-plating-and-projector.md",
       "first_ticks": 15304884,
-      "ticks": 16235808,
-      "sent_at": "2026-12-02T22:46:00-0500",
-      "versions": 28,
-      "bytes": 16465
+      "ticks": 16294349,
+      "sent_at": "2026-12-02T23:34:47-0500",
+      "versions": 29,
+      "bytes": 17103
     },
     {
       "name": "tier-six-enderium.md",
