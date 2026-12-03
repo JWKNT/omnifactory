@@ -3875,10 +3875,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 17417682,
-      "sent_at": "2026-12-03T15:10:54-0500",
-      "versions": 1988,
-      "bytes": 14267
+      "ticks": 17448176,
+      "sent_at": "2026-12-03T15:36:18-0500",
+      "versions": 1990,
+      "bytes": 14660
     },
     {
       "name": "review-101h06m.md",
@@ -4979,10 +4979,10 @@
     {
       "name": "ship-pattern-capacity.md",
       "first_ticks": 17312684,
-      "ticks": 17312684,
-      "sent_at": "2026-12-03T13:43:24-0500",
-      "versions": 1,
-      "bytes": 1254
+      "ticks": 17434729,
+      "sent_at": "2026-12-03T15:25:06-0500",
+      "versions": 2,
+      "bytes": 1847
     },
     {
       "name": "ship-thruster-supply.md",
@@ -5587,10 +5587,10 @@
     {
       "name": "tiny-pile-storage.md",
       "first_ticks": 6444467,
-      "ticks": 17431536,
-      "sent_at": "2026-12-03T15:22:26-0500",
-      "versions": 2,
-      "bytes": 1447
+      "ticks": 17450939,
+      "sent_at": "2026-12-03T15:38:37-0500",
+      "versions": 3,
+      "bytes": 1830
     },
     {
       "name": "titanium-batch-size.md",
