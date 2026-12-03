@@ -699,10 +699,10 @@
     {
       "name": "copper-simulation.md",
       "first_ticks": 3803072,
-      "ticks": 16367684,
-      "sent_at": "2026-12-03T00:35:54-0500",
-      "versions": 11,
-      "bytes": 7162
+      "ticks": 16408684,
+      "sent_at": "2026-12-03T01:10:04-0500",
+      "versions": 12,
+      "bytes": 7546
     },
     {
       "name": "cryogenic-air.md",
@@ -2483,10 +2483,10 @@
     {
       "name": "large-projector-siting.md",
       "first_ticks": 16362304,
-      "ticks": 16362304,
-      "sent_at": "2026-12-03T00:31:25-0500",
-      "versions": 1,
-      "bytes": 1436
+      "ticks": 16421315,
+      "sent_at": "2026-12-03T01:20:35-0500",
+      "versions": 3,
+      "bytes": 1989
     },
     {
       "name": "lathe-order.md",
@@ -2523,10 +2523,10 @@
     {
       "name": "lepidolite-and-boron.md",
       "first_ticks": 16256349,
-      "ticks": 16396662,
-      "sent_at": "2026-12-03T01:00:03-0500",
-      "versions": 3,
-      "bytes": 1687
+      "ticks": 16421315,
+      "sent_at": "2026-12-03T01:20:35-0500",
+      "versions": 5,
+      "bytes": 2512
     },
     {
       "name": "light-fuel-to-naphtha.md",
@@ -2611,10 +2611,10 @@
     {
       "name": "lunar-mining-station.md",
       "first_ticks": 15642650,
-      "ticks": 15899752,
-      "sent_at": "2026-12-02T18:05:57-0500",
-      "versions": 16,
-      "bytes": 8033
+      "ticks": 16421315,
+      "sent_at": "2026-12-03T01:20:35-0500",
+      "versions": 17,
+      "bytes": 8266
     },
     {
       "name": "lunar-rocket-hardware.md",
@@ -3467,10 +3467,10 @@
     {
       "name": "projector-auto-chisel.md",
       "first_ticks": 16315110,
-      "ticks": 16389195,
-      "sent_at": "2026-12-03T00:53:49-0500",
-      "versions": 3,
-      "bytes": 1184
+      "ticks": 16408684,
+      "sent_at": "2026-12-03T01:10:04-0500",
+      "versions": 5,
+      "bytes": 2194
     },
     {
       "name": "projector-cargo-return.md",
@@ -3771,10 +3771,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 16396662,
-      "sent_at": "2026-12-03T01:00:03-0500",
-      "versions": 1896,
-      "bytes": 9100
+      "ticks": 16421315,
+      "sent_at": "2026-12-03T01:20:35-0500",
+      "versions": 1901,
+      "bytes": 9231
     },
     {
       "name": "review-101h06m.md",

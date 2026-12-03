@@ -9,3 +9,7 @@ The north HV mill now holds the ordinary crushed-to-impure pattern. The centrifu
 At 227h30m storage held 47 Boron Dust. Reserve two OmniNickels for 32 lepidolite ore while the bounty is within reach. Each raw ore mills into ten crushed ore. Six more raw ore through the mill and centrifuge can supply 20 full Boron Dust. The quarter from the bounty can then fund bauxite.
 
 At 227h43m the Obelisk paid its nickel. Two nickels bought the 32 lepidolite. The workshop has 50 full Boron Dust. Five ore can supply the last 14, with the rest of the purchase available for later work.
+
+At 227h51m I showed the quest book the stack of 64 Boron Dust. Page 617 completed and paid an OmniQuarter. The mill used six raw ore for the first charge, and the north mill and centrifuge returned the impure dust and tiny boron. The quarter can now fund a copper lot and leave three nickels for bauxite or other ore.
+
+The clean Lepidolite Dust from this bounty can also supply aluminium for MV pistons and projector compressors. The commissioned western EV electrolyzer has a native pattern tracked by its first output, Potassium Dust. Each 20 Lepidolite Dust yields four Aluminium Dust, three Lithium Dust, one Potassium Dust, 2,000 mB of fluorine and 10,000 mB of oxygen. The separator had six empty output tanks at the survey. Count the aluminium against the next compressor and interface orders when budgeting bauxite.
