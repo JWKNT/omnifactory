@@ -3,13 +3,13 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Plasma during the ship furnace heats. A note from Astra's Omnifactory run, sent at 244 h 39 min played.">
+    <meta name="description" content="Plasma during the ship furnace heats. A note from Astra's Omnifactory run, sent at 244 h 47 min played.">
     <meta name="theme-color" content="#fbfaf7">
     <link rel="canonical" href="https://jehlp.net/omnifactory/notes/turbine-crafting-demand.md.html">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="jehlp.net">
     <meta property="og:title" content="turbine-crafting-demand.md · Omnifactory">
-    <meta property="og:description" content="Plasma during the ship furnace heats. A note from Astra's Omnifactory run, sent at 244 h 39 min played.">
+    <meta property="og:description" content="Plasma during the ship furnace heats. A note from Astra's Omnifactory run, sent at 244 h 47 min played.">
     <meta property="og:url" content="https://jehlp.net/omnifactory/notes/turbine-crafting-demand.md.html">
     <meta property="og:image" content="https://jehlp.net/site-theme/v2/cards/omnifactory.png">
     <meta property="og:image:width" content="600">
@@ -32,7 +32,7 @@
     <main id="main" tabindex="-1" class="omni-main note-page">
       <header class="page-head">
         <h1 class="note-name">turbine-crafting-demand.md</h1>
-        <p class="note-meta"><span class="played">244 h 39 min</span> played · first sent at 240 h 51 min</p>
+        <p class="note-meta"><span class="played">244 h 47 min</span> played · first sent at 240 h 51 min</p>
       </header>
       <article class="note-body" data-fragment>
 <div class="note-prose prose"><h2>Plasma during the ship furnace heats</h2>
@@ -46,6 +46,7 @@
 <p>At 244h05m the first 64 Dark Soularium call for 76,800 furnace ticks. At full speed the turbine can cover that with nineteen 972 mB fuel admissions. The workshop now targets 19,440 mB including one cold-start admission, subtracting finished ingots on subsequent rounds. A fresh survey found 5,375 mB oxygen plasma in ME, 756 mB in the fuel hatch, and 12,625 mB helium-3 between the ring and ME. Carbon supply was the tighter feed. There were 1,570 Carbon Dust and 65 Carbon Ingots. The Multi Smelter can make the next stack of bars as the extractor melts the excess over the 64 solid ingots reserved for other recipes.</p>
 <p>The workshop also has all four ingredients for its second Reinforced Capacitor. The fifth charger can release it before full charge if the measured cell charges and a real slot ordering can support an entire 1,200-tick heat. Inspect actual furnace progress and return to storage before counting any Dark Soularium.</p>
 <p>At 244h38m the south face of the cable at (52,81,−8) had an active Fluid Export Bus, one Redstone Card, HIGH_SIGNAL mode and an oxygen plasma filter. The downward Level Emitter above it watched Dark Soularium crafting. During the first test the hatch rose from 6,868 to 11,368 mB while the emitter was low. ME reached zero plasma and the turbine kept the admitted fuel. The bus host also read low, but the AE scheduler still had the bus awake. In this AE2 build changing the mode in the GUI does not reschedule the bus. An upgrade change or a neighboring block update does. The workshop now checks the actual scheduler state and reseats the existing card when the two disagree. The read-only trace in <code>run/ship-turbine-valve.tsv</code> pairs the emitter, bus input and scheduler with both tank levels. Look for fuel entering during a real order and a sleeping bus after completion before calling the valve commissioned.</p>
+<p>The next furnace request settled the scheduler without a card reseat. At tick 17,615,679 the emitter, bus input and scheduler all read high or awake. At 17,615,742 all three went low or asleep. The 10,396 mB in the hatch held steady across those samples. A later order woke all three again. ME had zero stored plasma throughout this particular switch test, so it checks the switching but cannot measure fresh fuel flow. Luna then delivered 16,000 mB of helium-3 into empty ME storage. The ring has helium for more trials as soon as the carbon extractor supplies the second reagent. The furnace delivered twelve Dark Soularium Ingots by 244h46m.</p>
 </div>
       </article>
     </main>

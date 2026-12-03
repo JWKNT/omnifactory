@@ -771,10 +771,10 @@
     {
       "name": "crystal-matrix-ship-plates.md",
       "first_ticks": 17331354,
-      "ticks": 17331354,
-      "sent_at": "2026-12-03T13:58:57-0500",
-      "versions": 1,
-      "bytes": 1843
+      "ticks": 17639210,
+      "sent_at": "2026-12-03T18:15:30-0500",
+      "versions": 2,
+      "bytes": 2361
     },
     {
       "name": "crystal-mission-consumables.md",
@@ -3875,10 +3875,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 17614836,
-      "sent_at": "2026-12-03T17:55:11-0500",
-      "versions": 2017,
-      "bytes": 17953
+      "ticks": 17639839,
+      "sent_at": "2026-12-03T18:16:02-0500",
+      "versions": 2022,
+      "bytes": 19030
     },
     {
       "name": "review-101h06m.md",
@@ -5019,10 +5019,10 @@
     {
       "name": "ship-wetware-capacity.md",
       "first_ticks": 17363575,
-      "ticks": 17581374,
-      "sent_at": "2026-12-03T17:27:18-0500",
-      "versions": 15,
-      "bytes": 7970
+      "ticks": 17639839,
+      "sent_at": "2026-12-03T18:16:02-0500",
+      "versions": 19,
+      "bytes": 10503
     },
     {
       "name": "ship-wetware-power.md",
@@ -5707,10 +5707,10 @@
     {
       "name": "turbine-crafting-demand.md",
       "first_ticks": 17341760,
-      "ticks": 17614836,
-      "sent_at": "2026-12-03T17:55:11-0500",
-      "versions": 6,
-      "bytes": 5747
+      "ticks": 17624563,
+      "sent_at": "2026-12-03T18:03:18-0500",
+      "versions": 7,
+      "bytes": 6393
     },
     {
       "name": "turbine-power-tunnels.md",
