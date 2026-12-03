@@ -1387,10 +1387,10 @@
     {
       "name": "fire-water-gallery.md",
       "first_ticks": 9829125,
-      "ticks": 16703334,
-      "sent_at": "2026-12-03T05:15:36-0500",
-      "versions": 23,
-      "bytes": 12011
+      "ticks": 16711755,
+      "sent_at": "2026-12-03T05:22:37-0500",
+      "versions": 24,
+      "bytes": 12462
     },
     {
       "name": "first-argon-campaign.md",
@@ -3779,10 +3779,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 16703334,
-      "sent_at": "2026-12-03T05:15:36-0500",
-      "versions": 1922,
-      "bytes": 10656
+      "ticks": 16724585,
+      "sent_at": "2026-12-03T05:33:19-0500",
+      "versions": 1925,
+      "bytes": 10821
     },
     {
       "name": "review-101h06m.md",
@@ -4775,6 +4775,14 @@
       "sent_at": "2026-11-21T23:42:07-0500",
       "versions": 5,
       "bytes": 2171
+    },
+    {
+      "name": "ship-furnace-coils.md",
+      "first_ticks": 16721831,
+      "ticks": 16721831,
+      "sent_at": "2026-12-03T05:31:01-0500",
+      "versions": 1,
+      "bytes": 1866
     },
     {
       "name": "ship-thruster-supply.md",
