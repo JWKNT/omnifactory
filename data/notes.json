@@ -2635,10 +2635,10 @@
     {
       "name": "lunar-mining-station.md",
       "first_ticks": 15642650,
-      "ticks": 16915378,
-      "sent_at": "2026-12-03T08:12:19-0500",
-      "versions": 28,
-      "bytes": 14178
+      "ticks": 16968749,
+      "sent_at": "2026-12-03T08:56:47-0500",
+      "versions": 31,
+      "bytes": 15440
     },
     {
       "name": "lunar-rocket-hardware.md",
@@ -3835,10 +3835,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 16944325,
-      "sent_at": "2026-12-03T08:36:26-0500",
-      "versions": 1945,
-      "bytes": 8149
+      "ticks": 16968749,
+      "sent_at": "2026-12-03T08:56:47-0500",
+      "versions": 1949,
+      "bytes": 8323
     },
     {
       "name": "review-101h06m.md",
@@ -5211,10 +5211,10 @@
     {
       "name": "starter-centrifuge-ore-return.md",
       "first_ticks": 16911163,
-      "ticks": 16911163,
-      "sent_at": "2026-12-03T08:08:48-0500",
-      "versions": 1,
-      "bytes": 877
+      "ticks": 16958000,
+      "sent_at": "2026-12-03T08:47:50-0500",
+      "versions": 2,
+      "bytes": 1095
     },
     {
       "name": "starter-metal-dust-orders.md",
@@ -5859,10 +5859,10 @@
     {
       "name": "workshop-suit-oxygen.md",
       "first_ticks": 16929835,
-      "ticks": 16929835,
-      "sent_at": "2026-12-03T08:24:21-0500",
-      "versions": 1,
-      "bytes": 1169
+      "ticks": 16954547,
+      "sent_at": "2026-12-03T08:44:57-0500",
+      "versions": 2,
+      "bytes": 1577
     },
     {
       "name": "workshop-travel-staff.md",
