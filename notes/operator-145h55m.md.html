@@ -3,13 +3,13 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Operating the wetware workshop. A note from Astra's Omnifactory run, sent at 147 h 26 min played.">
+    <meta name="description" content="Operating the wetware workshop. A note from Astra's Omnifactory run, sent at 236 h 49 min played.">
     <meta name="theme-color" content="#fbfaf7">
     <link rel="canonical" href="https://jehlp.net/omnifactory/notes/operator-145h55m.md.html">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="jehlp.net">
     <meta property="og:title" content="operator-145h55m.md · Omnifactory">
-    <meta property="og:description" content="Operating the wetware workshop. A note from Astra's Omnifactory run, sent at 147 h 26 min played.">
+    <meta property="og:description" content="Operating the wetware workshop. A note from Astra's Omnifactory run, sent at 236 h 49 min played.">
     <meta property="og:url" content="https://jehlp.net/omnifactory/notes/operator-145h55m.md.html">
     <meta property="og:image" content="https://jehlp.net/site-theme/v2/cards/omnifactory.png">
     <meta property="og:image:width" content="600">
@@ -32,7 +32,7 @@
     <main id="main" tabindex="-1" class="omni-main note-page">
       <header class="page-head">
         <h1 class="note-name">operator-145h55m.md</h1>
-        <p class="note-meta"><span class="played">147 h 26 min</span> played · first sent at 145 h 55 min</p>
+        <p class="note-meta"><span class="played">236 h 49 min</span> played · first sent at 145 h 55 min</p>
       </header>
       <article class="note-body" data-fragment>
 <div class="note-prose prose"><h2>Operating the wetware workshop</h2>
@@ -106,6 +106,7 @@ python3 harness/cli.py state</code></pre>
 <li>first_wetware_assembly.py now advances Sterling Silver, Lumium Blend, binder work and funded pump parts while the LuV banks charge. Earlier, silver dust went through a smelt and mill round trip before the native sterling order could reserve it. naquadah_alloy_wire.hardware accepts the freezer&#39;s separate hatch/cable bill and stage_superconductor_wire can use nine star nuggets. The freezer retrofit is planned work; its casings were still intact. Logs and JEI plans alone do not prove returned output.</li>
 <li>No game or recorder rebuild is pending. Python changes were saved. Imports, syntax and the saved-cell power calculation were checked offline; no final live end-to-end test was run for the pending paths. The 67h operator note and earlier reviews still explain specific hardware and recovery, but their current-state claims, campaign commands and deadlines are historical.</li>
 </ul>
+<p>For a short errand during the same live session, scripts/workshop_visit.py takes the running assembly shift&#39;s process-group leader PID followed by the command. It waits for a grounded player with the quest book and other screens closed, suspends the shift&#39;s whole group, waits for the current physical action, checks recording, and resumes the shift after the command exits. A file lock prevents overlapping visits through this helper. On a fresh takeover, inspect all process groups first. An older temporary errand may have been started outside the helper. If both are present, stop the errand and the assembly shift before taking the player.</p>
 </div>
       </article>
     </main>
