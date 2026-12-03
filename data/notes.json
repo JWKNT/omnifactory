@@ -699,10 +699,10 @@
     {
       "name": "copper-simulation.md",
       "first_ticks": 3803072,
-      "ticks": 16541582,
-      "sent_at": "2026-12-03T03:00:49-0500",
-      "versions": 13,
-      "bytes": 8601
+      "ticks": 16567287,
+      "sent_at": "2026-12-03T03:22:14-0500",
+      "versions": 14,
+      "bytes": 8977
     },
     {
       "name": "cryogenic-air.md",
@@ -2483,18 +2483,18 @@
     {
       "name": "large-projector-diamond-budget.md",
       "first_ticks": 7648267,
-      "ticks": 16528826,
-      "sent_at": "2026-12-03T02:50:11-0500",
-      "versions": 12,
-      "bytes": 7276
+      "ticks": 16549159,
+      "sent_at": "2026-12-03T03:07:08-0500",
+      "versions": 13,
+      "bytes": 7532
     },
     {
       "name": "large-projector-siting.md",
       "first_ticks": 16362304,
-      "ticks": 16541582,
-      "sent_at": "2026-12-03T03:00:49-0500",
-      "versions": 5,
-      "bytes": 3737
+      "ticks": 16567287,
+      "sent_at": "2026-12-03T03:22:14-0500",
+      "versions": 7,
+      "bytes": 4992
     },
     {
       "name": "lathe-order.md",
@@ -2619,10 +2619,10 @@
     {
       "name": "lunar-mining-station.md",
       "first_ticks": 15642650,
-      "ticks": 16475276,
-      "sent_at": "2026-12-03T02:05:33-0500",
-      "versions": 19,
-      "bytes": 9229
+      "ticks": 16549159,
+      "sent_at": "2026-12-03T03:07:08-0500",
+      "versions": 20,
+      "bytes": 9787
     },
     {
       "name": "lunar-rocket-hardware.md",
@@ -3779,10 +3779,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 16541582,
-      "sent_at": "2026-12-03T03:00:49-0500",
-      "versions": 1911,
-      "bytes": 10197
+      "ticks": 16555367,
+      "sent_at": "2026-12-03T03:12:18-0500",
+      "versions": 1913,
+      "bytes": 10317
     },
     {
       "name": "review-101h06m.md",
