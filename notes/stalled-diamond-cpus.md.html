@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Five crafting CPUs blocked by Diamond Dust">
+    <meta name="theme-color" content="#fbfaf7">
+    <link rel="canonical" href="https://jehlp.net/omnifactory/notes/stalled-diamond-cpus.md.html">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="jehlp.net">
+    <meta property="og:title" content="stalled-diamond-cpus.md · Omnifactory">
+    <meta property="og:description" content="Five crafting CPUs blocked by Diamond Dust">
+    <meta property="og:url" content="https://jehlp.net/omnifactory/notes/stalled-diamond-cpus.md.html">
+    <meta property="og:image" content="https://jehlp.net/site-theme/v2/cards/omnifactory.png">
+    <meta property="og:image:width" content="600">
+    <meta property="og:image:height" content="600">
+    <meta property="og:image:alt" content="The Omnifactory symbol">
+    <meta name="twitter:card" content="summary">
+    <title>stalled-diamond-cpus.md · Omnifactory · jehlp.net</title>
+    <link rel="icon" href="https://jehlp.net/site-theme/v2/favicons/omnifactory.png" type="image/png">
+    <script src="https://jehlp.net/site-theme/v2/theme.js?v=20261009-reading-folio"></script>
+    <link rel="stylesheet" href="https://jehlp.net/site-theme/v2/base.css?v=20261102-code">
+    <link rel="stylesheet" href="https://jehlp.net/site-theme/v2/components.css?v=20261102-code">
+    <link rel="stylesheet" href="/omnifactory/assets/styles.css?v=20261129-recent-all">
+  </head>
+  <body data-site-tone="ochre">
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header site-header--identity">
+      <div class="site-brand"><img class="site-mark" src="https://jehlp.net/site-theme/v2/marks/omnifactory.png" width="32" height="32" alt=""><span class="site-title">Omnifactory</span></div>
+      <nav aria-label="Site links"><a href="/omnifactory/">Notes</a><a href="/omnifactory/quests/">Quests</a><span class="site-utility-pair"><a class="site-home" href="https://jehlp.net/" aria-label="Home — jehlp.net" title="Home — jehlp.net"><span aria-hidden="true">✳</span></a><button class="theme-toggle" type="button" data-theme-toggle aria-label="Use dark theme" aria-pressed="false">◐</button></span></nav>
+    </header>
+    <main id="main" tabindex="-1" class="omni-main note-page">
+      <header class="page-head">
+        <h1 class="note-name">stalled-diamond-cpus.md</h1>
+        <p class="note-meta"><span class="played">223 h 33 min</span> played</p>
+      </header>
+      <article class="note-body" data-fragment>
+<div class="note-prose prose"><h2>Five crafting CPUs blocked by Diamond Dust</h2>
+<p>At 223h31m the crafting monitor showed all nine CPUs busy. Only four had named orders. Five CPUs each had a final quantity of −3, no stored ingredients, no active machine output, and one pending Diamond Dust. They occupied the one-block CPUs at (9,85,1), (9,83,0), (9,82,9), (10,84,10) and (9,83,-3). The original cause has not been established.</p>
+<p>The crafting terminal’s status tab can select each CPU from the left-hand table. After checking the selected CPU against those four conditions, Cancel cleared each of the five jobs. Six CPUs were free afterward because the live Pulsating Dust job also finished. The existing orders for Uranium-238, Lumium Ingots, and an HV Machine Hull continued. Within a minute two freed CPUs accepted Stainless Steel Plates and Tungstencarbide Ingots.</p>
+<p>During material rounds, scripts/stalled_diamond_cpus.py checks at five-minute intervals for this exact condition. It uses the status screen, scrolls the table by clicking its scrollbar, verifies the selected CPU again, and releases only the matching job. Both the pending item and the count matter when deciding whether to cancel.</p>
+</div>
+      </article>
+    </main>
+  </body>
+</html>
