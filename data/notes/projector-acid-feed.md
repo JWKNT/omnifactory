@@ -1,0 +1,7 @@
+# Sulfuric acid for Quantum Compressors
+
+The first compressor after the ore shipment passed the crafting preview. Its CPU received all nine Enderpearl Plates and waited on twelve Luminessence. The LV finishing reactor held three Energetic Blend, three Aluminium Dust and only 1,000 mB of phosphoric acid. Each batch requires 2,000 mB. The apatite reactor held two stacks of Apatite Dust and 64 buckets of water but only 75 mB of sulfuric acid.
+
+At 234h05m the shared MV acid reactor at (8,81,1) held 64 buckets of oxygen and 1,600 mB of water from a phosphorus reaction. It had circuit 2 installed. Storage held 113 buckets of hydrogen sulfide. The north fluid export bus was active, set to ignore redstone and filtered for both oxygen and sulfide. A simulated transfer of 1,000 mB of sulfide to that face returned zero. Recover the residual water through the reactor screen and let the export bus feed it again. Inspect actual acid, followed by the Luminessence delivery. This supply check now runs while a compressor is on a CPU.
+
+The recovery worked. The fluid terminal received all 1,600 mB of water. The same MV reactor then accepted hydrogen sulfide through the installed bus. Its tanks reached 64 buckets each of oxygen and sulfide. Sulfuric acid reached the apatite reactor, which resumed making gypsum and phosphoric acid. The finishing reactor delivered its Luminessence and the sixteenth Quantum Compressor reached storage.

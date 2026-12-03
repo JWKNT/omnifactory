@@ -2489,6 +2489,14 @@
       "bytes": 7532
     },
     {
+      "name": "large-projector-gadget.md",
+      "first_ticks": 16866162,
+      "ticks": 16866162,
+      "sent_at": "2026-12-03T07:31:18-0500",
+      "versions": 1,
+      "bytes": 1254
+    },
+    {
       "name": "large-projector-siting.md",
       "first_ticks": 16362304,
       "ticks": 16677221,
@@ -2619,10 +2627,10 @@
     {
       "name": "lunar-mining-station.md",
       "first_ticks": 15642650,
-      "ticks": 16831817,
-      "sent_at": "2026-12-03T07:02:41-0500",
-      "versions": 25,
-      "bytes": 12982
+      "ticks": 16877681,
+      "sent_at": "2026-12-03T07:40:54-0500",
+      "versions": 26,
+      "bytes": 13428
     },
     {
       "name": "lunar-rocket-hardware.md",
@@ -3497,6 +3505,14 @@
       "bytes": 1388
     },
     {
+      "name": "projector-acid-feed.md",
+      "first_ticks": 16855920,
+      "ticks": 16859637,
+      "sent_at": "2026-12-03T07:25:51-0500",
+      "versions": 2,
+      "bytes": 1435
+    },
+    {
       "name": "projector-auto-chisel.md",
       "first_ticks": 16315110,
       "ticks": 16489065,
@@ -3523,10 +3539,10 @@
     {
       "name": "projector-ore-resupply.md",
       "first_ticks": 16738456,
-      "ticks": 16811987,
-      "sent_at": "2026-12-03T06:46:09-0500",
-      "versions": 4,
-      "bytes": 2370
+      "ticks": 16859637,
+      "sent_at": "2026-12-03T07:25:51-0500",
+      "versions": 5,
+      "bytes": 3137
     },
     {
       "name": "projector-power.md",
@@ -3811,10 +3827,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 16842224,
-      "sent_at": "2026-12-03T07:11:21-0500",
-      "versions": 1934,
-      "bytes": 11804
+      "ticks": 16877681,
+      "sent_at": "2026-12-03T07:40:54-0500",
+      "versions": 1937,
+      "bytes": 7069
     },
     {
       "name": "review-101h06m.md",
