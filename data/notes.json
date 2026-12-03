@@ -1427,10 +1427,10 @@
     {
       "name": "first-dragon-heart-cargo.md",
       "first_ticks": 17145201,
-      "ticks": 17233851,
-      "sent_at": "2026-12-03T12:37:42-0500",
-      "versions": 5,
-      "bytes": 3365
+      "ticks": 17256598,
+      "sent_at": "2026-12-03T12:56:40-0500",
+      "versions": 6,
+      "bytes": 3736
     },
     {
       "name": "first-europium-casting.md",
@@ -2619,10 +2619,10 @@
     {
       "name": "lunar-deuterium-drum.md",
       "first_ticks": 16944325,
-      "ticks": 17035911,
-      "sent_at": "2026-12-03T09:52:45-0500",
-      "versions": 4,
-      "bytes": 2258
+      "ticks": 17246311,
+      "sent_at": "2026-12-03T12:48:05-0500",
+      "versions": 5,
+      "bytes": 2657
     },
     {
       "name": "lunar-dislocator-pedestal.md",
@@ -3851,10 +3851,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 17221732,
-      "sent_at": "2026-12-03T12:27:36-0500",
-      "versions": 1975,
-      "bytes": 12755
+      "ticks": 17260862,
+      "sent_at": "2026-12-03T13:00:13-0500",
+      "versions": 1977,
+      "bytes": 12935
     },
     {
       "name": "review-101h06m.md",
@@ -4891,10 +4891,10 @@
     {
       "name": "ship-furnace-coils.md",
       "first_ticks": 16721831,
-      "ticks": 17221732,
-      "sent_at": "2026-12-03T12:27:36-0500",
-      "versions": 6,
-      "bytes": 3598
+      "ticks": 17240456,
+      "sent_at": "2026-12-03T12:43:12-0500",
+      "versions": 7,
+      "bytes": 4401
     },
     {
       "name": "ship-furnace-power.md",
@@ -4905,12 +4905,20 @@
       "bytes": 3262
     },
     {
+      "name": "ship-growth-medium.md",
+      "first_ticks": 17250984,
+      "ticks": 17260862,
+      "sent_at": "2026-12-03T13:00:13-0500",
+      "versions": 2,
+      "bytes": 1697
+    },
+    {
       "name": "ship-neuro-processing.md",
       "first_ticks": 17224658,
-      "ticks": 17224658,
-      "sent_at": "2026-12-03T12:30:03-0500",
-      "versions": 1,
-      "bytes": 1953
+      "ticks": 17256598,
+      "sent_at": "2026-12-03T12:56:40-0500",
+      "versions": 2,
+      "bytes": 2275
     },
     {
       "name": "ship-thruster-supply.md",
