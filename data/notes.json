@@ -1643,10 +1643,10 @@
     {
       "name": "fourth-shulker-chamber.md",
       "first_ticks": 10307565,
-      "ticks": 16298727,
-      "sent_at": "2026-12-02T23:38:26-0500",
-      "versions": 7,
-      "bytes": 3365
+      "ticks": 16328750,
+      "sent_at": "2026-12-03T00:03:27-0500",
+      "versions": 8,
+      "bytes": 3865
     },
     {
       "name": "freezer-capacity-at-crystal.md",
@@ -2627,10 +2627,10 @@
     {
       "name": "lunar-turf-for-projector.md",
       "first_ticks": 16322536,
-      "ticks": 16326078,
-      "sent_at": "2026-12-03T00:01:14-0500",
-      "versions": 2,
-      "bytes": 1080
+      "ticks": 16351306,
+      "sent_at": "2026-12-03T00:22:15-0500",
+      "versions": 4,
+      "bytes": 2021
     },
     {
       "name": "lunar-water-source.md",
@@ -3459,10 +3459,10 @@
     {
       "name": "projector-auto-chisel.md",
       "first_ticks": 16315110,
-      "ticks": 16315110,
-      "sent_at": "2026-12-02T23:52:05-0500",
-      "versions": 1,
-      "bytes": 972
+      "ticks": 16339907,
+      "sent_at": "2026-12-03T00:12:45-0500",
+      "versions": 2,
+      "bytes": 969
     },
     {
       "name": "projector-cargo-return.md",
@@ -3763,10 +3763,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 16313458,
-      "sent_at": "2026-12-02T23:50:43-0500",
-      "versions": 1889,
-      "bytes": 8248
+      "ticks": 16351306,
+      "sent_at": "2026-12-03T00:22:15-0500",
+      "versions": 1892,
+      "bytes": 8821
     },
     {
       "name": "review-101h06m.md",
@@ -5683,10 +5683,10 @@
     {
       "name": "workshop-bounties.md",
       "first_ticks": 683737,
-      "ticks": 683737,
-      "sent_at": "2026-11-19T21:28:47-0500",
-      "versions": 1,
-      "bytes": 915
+      "ticks": 16351306,
+      "sent_at": "2026-12-03T00:22:15-0500",
+      "versions": 2,
+      "bytes": 1535
     },
     {
       "name": "workshop-flight.md",
