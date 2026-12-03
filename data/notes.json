@@ -2473,6 +2473,14 @@
       "bytes": 1453
     },
     {
+      "name": "large-projector-controller-circuits.md",
+      "first_ticks": 16489065,
+      "ticks": 16493373,
+      "sent_at": "2026-12-03T02:20:38-0500",
+      "versions": 2,
+      "bytes": 1777
+    },
+    {
       "name": "large-projector-diamond-budget.md",
       "first_ticks": 7648267,
       "ticks": 10469669,
@@ -2611,10 +2619,10 @@
     {
       "name": "lunar-mining-station.md",
       "first_ticks": 15642650,
-      "ticks": 16464552,
-      "sent_at": "2026-12-03T01:56:37-0500",
-      "versions": 18,
-      "bytes": 8923
+      "ticks": 16475276,
+      "sent_at": "2026-12-03T02:05:33-0500",
+      "versions": 19,
+      "bytes": 9229
     },
     {
       "name": "lunar-rocket-hardware.md",
@@ -3467,10 +3475,10 @@
     {
       "name": "projector-auto-chisel.md",
       "first_ticks": 16315110,
-      "ticks": 16408684,
-      "sent_at": "2026-12-03T01:10:04-0500",
-      "versions": 5,
-      "bytes": 2194
+      "ticks": 16489065,
+      "sent_at": "2026-12-03T02:17:03-0500",
+      "versions": 7,
+      "bytes": 3156
     },
     {
       "name": "projector-cargo-return.md",
@@ -3771,10 +3779,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 16464552,
-      "sent_at": "2026-12-03T01:56:37-0500",
-      "versions": 1904,
-      "bytes": 9440
+      "ticks": 16493373,
+      "sent_at": "2026-12-03T02:20:38-0500",
+      "versions": 1907,
+      "bytes": 9723
     },
     {
       "name": "review-101h06m.md",
@@ -4875,10 +4883,10 @@
     {
       "name": "simulation-iron.md",
       "first_ticks": 8588297,
-      "ticks": 8906730,
-      "sent_at": "2026-11-24T15:50:18-0500",
-      "versions": 4,
-      "bytes": 2073
+      "ticks": 16480427,
+      "sent_at": "2026-12-03T02:09:51-0500",
+      "versions": 5,
+      "bytes": 2738
     },
     {
       "name": "sixth-crafting-cpu.md",
@@ -5291,10 +5299,10 @@
     {
       "name": "tier-seven-plating-and-projector.md",
       "first_ticks": 15304884,
-      "ticks": 16389195,
-      "sent_at": "2026-12-03T00:53:49-0500",
-      "versions": 30,
-      "bytes": 17291
+      "ticks": 16493373,
+      "sent_at": "2026-12-03T02:20:38-0500",
+      "versions": 32,
+      "bytes": 18263
     },
     {
       "name": "tier-six-enderium.md",
