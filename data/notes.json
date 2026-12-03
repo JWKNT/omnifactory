@@ -3875,10 +3875,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 17567375,
-      "sent_at": "2026-12-03T17:15:38-0500",
-      "versions": 2011,
-      "bytes": 17029
+      "ticks": 17595079,
+      "sent_at": "2026-12-03T17:38:44-0500",
+      "versions": 2014,
+      "bytes": 17272
     },
     {
       "name": "review-101h06m.md",
@@ -4923,10 +4923,10 @@
     {
       "name": "ship-calf-nursery.md",
       "first_ticks": 17372393,
-      "ticks": 17567375,
-      "sent_at": "2026-12-03T17:15:38-0500",
-      "versions": 5,
-      "bytes": 3569
+      "ticks": 17586367,
+      "sent_at": "2026-12-03T17:31:28-0500",
+      "versions": 6,
+      "bytes": 4085
     },
     {
       "name": "ship-certus-supply.md",
@@ -4955,10 +4955,10 @@
     {
       "name": "ship-furnace-coils.md",
       "first_ticks": 16721831,
-      "ticks": 17567375,
-      "sent_at": "2026-12-03T17:15:38-0500",
-      "versions": 11,
-      "bytes": 6532
+      "ticks": 17595079,
+      "sent_at": "2026-12-03T17:38:44-0500",
+      "versions": 12,
+      "bytes": 7244
     },
     {
       "name": "ship-furnace-power.md",
@@ -5011,10 +5011,10 @@
     {
       "name": "ship-wetware-capacity.md",
       "first_ticks": 17363575,
-      "ticks": 17567375,
-      "sent_at": "2026-12-03T17:15:38-0500",
-      "versions": 14,
-      "bytes": 7567
+      "ticks": 17581374,
+      "sent_at": "2026-12-03T17:27:18-0500",
+      "versions": 15,
+      "bytes": 7970
     },
     {
       "name": "ship-wetware-power.md",
