@@ -2619,10 +2619,10 @@
     {
       "name": "lunar-mining-station.md",
       "first_ticks": 15642650,
-      "ticks": 16698384,
-      "sent_at": "2026-12-03T05:11:29-0500",
-      "versions": 22,
-      "bytes": 11456
+      "ticks": 16775118,
+      "sent_at": "2026-12-03T06:15:26-0500",
+      "versions": 24,
+      "bytes": 12634
     },
     {
       "name": "lunar-rocket-hardware.md",
@@ -2899,10 +2899,10 @@
     {
       "name": "molecular-assembler-extension.md",
       "first_ticks": 16256349,
-      "ticks": 16256349,
-      "sent_at": "2026-12-02T23:03:07-0500",
-      "versions": 1,
-      "bytes": 1341
+      "ticks": 16783093,
+      "sent_at": "2026-12-03T06:22:04-0500",
+      "versions": 2,
+      "bytes": 1796
     },
     {
       "name": "motor-lubricant.md",
@@ -3499,10 +3499,10 @@
     {
       "name": "projector-ore-resupply.md",
       "first_ticks": 16738456,
-      "ticks": 16738456,
-      "sent_at": "2026-12-03T05:44:52-0500",
-      "versions": 1,
-      "bytes": 1476
+      "ticks": 16768243,
+      "sent_at": "2026-12-03T06:09:42-0500",
+      "versions": 2,
+      "bytes": 1765
     },
     {
       "name": "projector-power.md",
@@ -3787,10 +3787,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 16750596,
-      "sent_at": "2026-12-03T05:54:59-0500",
-      "versions": 1927,
-      "bytes": 11025
+      "ticks": 16768243,
+      "sent_at": "2026-12-03T06:09:42-0500",
+      "versions": 1929,
+      "bytes": 11367
     },
     {
       "name": "review-101h06m.md",
