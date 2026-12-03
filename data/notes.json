@@ -769,6 +769,14 @@
       "bytes": 10930
     },
     {
+      "name": "crystal-matrix-ship-plates.md",
+      "first_ticks": 17331354,
+      "ticks": 17331354,
+      "sent_at": "2026-12-03T13:58:57-0500",
+      "versions": 1,
+      "bytes": 1843
+    },
+    {
       "name": "crystal-mission-consumables.md",
       "first_ticks": 7002417,
       "ticks": 7336069,
@@ -3851,10 +3859,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 17308309,
-      "sent_at": "2026-12-03T13:39:45-0500",
-      "versions": 1981,
-      "bytes": 13761
+      "ticks": 17332700,
+      "sent_at": "2026-12-03T14:00:05-0500",
+      "versions": 1984,
+      "bytes": 13364
     },
     {
       "name": "review-101h06m.md",
@@ -4417,6 +4425,14 @@
       "bytes": 3119
     },
     {
+      "name": "review-240h33m.md",
+      "first_ticks": 17319328,
+      "ticks": 17319328,
+      "sent_at": "2026-12-03T13:48:56-0500",
+      "versions": 1,
+      "bytes": 3544
+    },
+    {
       "name": "review-29h49m.md",
       "first_ticks": 2147749,
       "ticks": 2147749,
@@ -4907,10 +4923,10 @@
     {
       "name": "ship-furnace-power.md",
       "first_ticks": 17110719,
-      "ticks": 17308309,
-      "sent_at": "2026-12-03T13:39:45-0500",
-      "versions": 5,
-      "bytes": 4540
+      "ticks": 17332700,
+      "sent_at": "2026-12-03T14:00:05-0500",
+      "versions": 7,
+      "bytes": 6116
     },
     {
       "name": "ship-growth-medium.md",
@@ -4927,6 +4943,14 @@
       "sent_at": "2026-12-03T12:56:40-0500",
       "versions": 2,
       "bytes": 2275
+    },
+    {
+      "name": "ship-pattern-capacity.md",
+      "first_ticks": 17312684,
+      "ticks": 17312684,
+      "sent_at": "2026-12-03T13:43:24-0500",
+      "versions": 1,
+      "bytes": 1254
     },
     {
       "name": "ship-thruster-supply.md",
@@ -5831,6 +5855,14 @@
       "sent_at": "2026-11-29T14:04:29-0500",
       "versions": 3,
       "bytes": 2648
+    },
+    {
+      "name": "wetware-sugar.md",
+      "first_ticks": 17326380,
+      "ticks": 17326380,
+      "sent_at": "2026-12-03T13:54:49-0500",
+      "versions": 1,
+      "bytes": 1259
     },
     {
       "name": "wireless-security-station.md",
