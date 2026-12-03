@@ -7,3 +7,5 @@ Start on the existing deck and hand-fit the four bottom ports. The first templat
 Use the charged lunar gadget once its station shell is in place. The Template Manager can return the previous paper master to the inventory before importing the next sheet. Page 411 must detect the loose kit before assembly. The deck and part of the RF branch exist. The projector shell has not yet been placed.
 
 At 235h the Large Projector converter was physically connected. All 28 vibrant conduit segments were on the same network as the medium trunk. Its internal buffer read 1,048,576 of 1,048,576 EU. The east service ledge beside the overhead line made the last six northward placements reachable. The drop to the pad is accessible from the north side of the deck.
+
+At 238h16m all 27 Quantum Compressors were built. Four gold ingots went through the mill when the native recipe preview requested Gold Ore. Page 411 accepted the full kit and paid one OmniQuarter. Its two cargo machines are the MV Input Bus at (21,80,−40) and HV Output Bus at (21,80,−38). Fit the west-facing controller between them. The LuV energy hatch goes at (25,80,−39), facing its converter to the east.

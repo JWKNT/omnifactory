@@ -1425,6 +1425,14 @@
       "bytes": 2121
     },
     {
+      "name": "first-dragon-heart-cargo.md",
+      "first_ticks": 17145201,
+      "ticks": 17162462,
+      "sent_at": "2026-12-03T11:38:13-0500",
+      "versions": 2,
+      "bytes": 2138
+    },
+    {
       "name": "first-europium-casting.md",
       "first_ticks": 13228380,
       "ticks": 13460800,
@@ -2491,10 +2499,10 @@
     {
       "name": "large-projector-gadget.md",
       "first_ticks": 16866162,
-      "ticks": 16922139,
-      "sent_at": "2026-12-03T08:17:57-0500",
-      "versions": 2,
-      "bytes": 1614
+      "ticks": 17156229,
+      "sent_at": "2026-12-03T11:33:01-0500",
+      "versions": 3,
+      "bytes": 2032
     },
     {
       "name": "large-projector-siting.md",
@@ -3843,10 +3851,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 17130614,
-      "sent_at": "2026-12-03T11:11:40-0500",
-      "versions": 1969,
-      "bytes": 11427
+      "ticks": 17156229,
+      "sent_at": "2026-12-03T11:33:01-0500",
+      "versions": 1971,
+      "bytes": 11675
     },
     {
       "name": "review-101h06m.md",
