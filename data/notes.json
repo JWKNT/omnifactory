@@ -2611,10 +2611,10 @@
     {
       "name": "lunar-deuterium-drum.md",
       "first_ticks": 16944325,
-      "ticks": 16944325,
-      "sent_at": "2026-12-03T08:36:26-0500",
-      "versions": 1,
-      "bytes": 1231
+      "ticks": 16988233,
+      "sent_at": "2026-12-03T09:13:01-0500",
+      "versions": 2,
+      "bytes": 1546
     },
     {
       "name": "lunar-dislocator-pedestal.md",
@@ -2635,10 +2635,10 @@
     {
       "name": "lunar-mining-station.md",
       "first_ticks": 15642650,
-      "ticks": 16968749,
-      "sent_at": "2026-12-03T08:56:47-0500",
-      "versions": 31,
-      "bytes": 15440
+      "ticks": 16988233,
+      "sent_at": "2026-12-03T09:13:01-0500",
+      "versions": 33,
+      "bytes": 16414
     },
     {
       "name": "lunar-rocket-hardware.md",
@@ -3051,10 +3051,10 @@
     {
       "name": "nether-obsidian-supply.md",
       "first_ticks": 16853125,
-      "ticks": 16853125,
-      "sent_at": "2026-12-03T07:20:26-0500",
-      "versions": 1,
-      "bytes": 1018
+      "ticks": 16986793,
+      "sent_at": "2026-12-03T09:11:49-0500",
+      "versions": 2,
+      "bytes": 1272
     },
     {
       "name": "network-furnace.md",
@@ -3539,10 +3539,10 @@
     {
       "name": "projector-compressor.md",
       "first_ticks": 3638116,
-      "ticks": 3868997,
-      "sent_at": "2026-11-21T17:44:55-0500",
-      "versions": 11,
-      "bytes": 6251
+      "ticks": 16994362,
+      "sent_at": "2026-12-03T09:18:08-0500",
+      "versions": 12,
+      "bytes": 6772
     },
     {
       "name": "projector-ore-resupply.md",
@@ -3835,10 +3835,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 16968749,
-      "sent_at": "2026-12-03T08:56:47-0500",
-      "versions": 1949,
-      "bytes": 8323
+      "ticks": 16994362,
+      "sent_at": "2026-12-03T09:18:08-0500",
+      "versions": 1954,
+      "bytes": 8672
     },
     {
       "name": "review-101h06m.md",
@@ -5603,10 +5603,10 @@
     {
       "name": "void-factory.md",
       "first_ticks": 85007,
-      "ticks": 335302,
-      "sent_at": "2026-11-19T16:38:25-0500",
-      "versions": 6,
-      "bytes": 3304
+      "ticks": 16983493,
+      "sent_at": "2026-12-03T09:09:04-0500",
+      "versions": 7,
+      "bytes": 3700
     },
     {
       "name": "void-grove.md",

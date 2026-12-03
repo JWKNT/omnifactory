@@ -5,3 +5,5 @@ One rover cycle produces 48,000 mB. The familiar Ender IO portable tank holds 16
 The installed GregTech output hatch sends fluid to the neighbor on its front face. Place one drum at (−108,83,427), east of the EV hatch, before loading three rovers. Claim and load both station chunks. Once the controller starts, use its measured remaining run time to schedule collection after three cycles. At collection, read the drum before breaking it, then confirm a deuterium drum reached the player's inventory.
 
 The factory receiving position is (25,87,−21), on the vacant east face of an active Fluix cable. A fluid import bus can drain the drum there. The cable's west side stays available for the planned transceiver. Check that ME drains the placed drum before counting the delivery. The drum transfer and rover runs are still pending.
+
+The 256-bucket drum is installed beside the lunar hatch. The first rover recipe started at 235h55m. The earliest three-load pickup is around 236h25m. Reserve one ME Fluid Import Bus for the factory receiving socket. Read the drum before breaking it, then recheck the amount after placing it on the receiving roof.

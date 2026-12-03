@@ -17,3 +17,5 @@ The original transit cake reached six bites. A fresh Void World Cake is now plac
 The only named home is now factory at (4,80,3) in the void. The redundant camp home was removed after repeated successful /spawn trips to (-172,64,205) beside the camp bench. Both /delhome camp and /sethome factory returned success. Use /spawn for camp, /home factory for the void, and the cakes during cooldowns.
 
 Both earlier camp cakes reached six bites. The repeatable quest 25 required checking the box on its page before choosing reward 2. The resulting fresh Void World Cake at (-177,64,204) reported zero bites and dimension 119. scripts/cake_trip.py checks all three positions. Return by /home factory whenever its warm-up is available.
+
+All three older camp cakes reached six bites during lunar commissioning. Page 25 again supplied a fueled Void World Cake after its checkbox and the second reward choice. The fourth cake at (−178,64,204) returned the pilot to the factory. Both travel scripts check the fourth position. A custom cake to dimension 119 accepts Pulsating Dust as fuel. The oak saplings are for the Overworld Cake.
