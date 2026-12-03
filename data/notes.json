@@ -163,10 +163,10 @@
     {
       "name": "assembly-iron-and-coal.md",
       "first_ticks": 5961706,
-      "ticks": 7409136,
-      "sent_at": "2026-11-23T19:02:18-0500",
-      "versions": 4,
-      "bytes": 2581
+      "ticks": 16306980,
+      "sent_at": "2026-12-02T23:45:19-0500",
+      "versions": 5,
+      "bytes": 3235
     },
     {
       "name": "assembly-line-item-relays.md",
@@ -923,10 +923,10 @@
     {
       "name": "drilling-fluid-mixer.md",
       "first_ticks": 16176942,
-      "ticks": 16298727,
-      "sent_at": "2026-12-02T23:38:26-0500",
-      "versions": 6,
-      "bytes": 4402
+      "ticks": 16306980,
+      "sent_at": "2026-12-02T23:45:19-0500",
+      "versions": 7,
+      "bytes": 4803
     },
     {
       "name": "dry-electronics.md",
@@ -2625,6 +2625,14 @@
       "bytes": 2869
     },
     {
+      "name": "lunar-turf-for-projector.md",
+      "first_ticks": 16322536,
+      "ticks": 16326078,
+      "sent_at": "2026-12-03T00:01:14-0500",
+      "versions": 2,
+      "bytes": 1080
+    },
+    {
       "name": "lunar-water-source.md",
       "first_ticks": 15771939,
       "ticks": 15771939,
@@ -3449,6 +3457,14 @@
       "bytes": 1388
     },
     {
+      "name": "projector-auto-chisel.md",
+      "first_ticks": 16315110,
+      "ticks": 16315110,
+      "sent_at": "2026-12-02T23:52:05-0500",
+      "versions": 1,
+      "bytes": 972
+    },
+    {
       "name": "projector-cargo-return.md",
       "first_ticks": 3963820,
       "ticks": 3963820,
@@ -3747,10 +3763,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 16298727,
-      "sent_at": "2026-12-02T23:38:26-0500",
-      "versions": 1886,
-      "bytes": 8127
+      "ticks": 16313458,
+      "sent_at": "2026-12-02T23:50:43-0500",
+      "versions": 1889,
+      "bytes": 8248
     },
     {
       "name": "review-101h06m.md",
@@ -4255,6 +4271,14 @@
       "sent_at": "2026-12-02T21:50:03-0500",
       "versions": 1,
       "bytes": 3713
+    },
+    {
+      "name": "review-226h33m.md",
+      "first_ticks": 16313169,
+      "ticks": 16313169,
+      "sent_at": "2026-12-02T23:50:28-0500",
+      "versions": 1,
+      "bytes": 3746
     },
     {
       "name": "review-29h49m.md",

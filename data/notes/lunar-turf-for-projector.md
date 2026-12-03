@@ -1,0 +1,5 @@
+# Surface turf for the large projector
+
+The west blast furnace held 10 mB of deuterium, ME held none, and 11 Microversium Ingots were ready for casings. The surface material beyond the lunar camp is Dark Moon Turf. Live JEI shows separate macerator recipes for ordinary and dark turf. Each yields one Moon Dust, which the centrifuge turns into 100 mB of deuterium. Four dust pay for two projector casings. The outstanding shell and fittings need about 240 dust.
+
+A Tier One flight supplies 64 turf and consumes a ship, a Quantum Flux and 8,000 mB rocket fuel. The charged space suit and bound pedestal already give direct access to the turf. Harvest only exposed ground west or south of the landing point. Leave the Overworld Cake, the nine-by-nine station footing and their approaches intact. Return with enough oxygen margin to use the factory home, bank the material, refill the suit and put the workshop armor back on. Run the ore mill and centrifuge alongside the furnace. Four buckets of early deuterium from 40 turf would pay for 20 casings before the rover station opens.
