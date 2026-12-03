@@ -699,10 +699,10 @@
     {
       "name": "copper-simulation.md",
       "first_ticks": 3803072,
-      "ticks": 16616823,
-      "sent_at": "2026-12-03T04:03:31-0500",
-      "versions": 16,
-      "bytes": 9881
+      "ticks": 16640759,
+      "sent_at": "2026-12-03T04:23:28-0500",
+      "versions": 17,
+      "bytes": 10191
     },
     {
       "name": "cryogenic-air.md",
@@ -2491,10 +2491,10 @@
     {
       "name": "large-projector-siting.md",
       "first_ticks": 16362304,
-      "ticks": 16609654,
-      "sent_at": "2026-12-03T03:57:32-0500",
-      "versions": 8,
-      "bytes": 5814
+      "ticks": 16640759,
+      "sent_at": "2026-12-03T04:23:28-0500",
+      "versions": 9,
+      "bytes": 6453
     },
     {
       "name": "lathe-order.md",
@@ -3779,10 +3779,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 16616823,
-      "sent_at": "2026-12-03T04:03:31-0500",
-      "versions": 1917,
-      "bytes": 9595
+      "ticks": 16656813,
+      "sent_at": "2026-12-03T04:36:50-0500",
+      "versions": 1920,
+      "bytes": 10234
     },
     {
       "name": "review-101h06m.md",
@@ -5455,6 +5455,14 @@
       "sent_at": "2026-12-02T20:22:08-0500",
       "versions": 19,
       "bytes": 12138
+    },
+    {
+      "name": "ultimate-ship-table.md",
+      "first_ticks": 16650741,
+      "ticks": 16656813,
+      "sent_at": "2026-12-03T04:36:50-0500",
+      "versions": 2,
+      "bytes": 2151
     },
     {
       "name": "vacuum-freezer.md",
