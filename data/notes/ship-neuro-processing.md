@@ -1,0 +1,9 @@
+# Neuro processing for the first Tier Seven ship
+
+The two LuV field generators need sixteen Neuro Processing Units. JEI gives one unit per Assembly Line operation, using 32 Enderium Wire, eight Draconic Stem Cells, eight Wetware Processors, four Wetware Circuit Boards and 16 buckets of Sterilized Growth Medium. The quest rewards contain none of the units, boards or cells. The sterile inlet at (30,82,−18) holds precisely one operation's 16 buckets. Solder for other assembly orders uses a different inlet.
+
+Sixteen units alone use 128 Wetware Processors. With another sixteen processors used as Master circuits, the workshop must run 36 four-processor batches. Those batches use 144 ASoCs, 144 single Naquadah Alloy wires and 36 Wetware Circuit Boards. Add the 64 boards consumed directly by the units for 100 boards if we use this circuit route throughout. Keep some Naquadah Alloy wire for processors as the furnace coils finish.
+
+A board uses eight cells, one multilayer substrate and four buckets of sterile medium, and gives back three buckets of raw medium for the heater. Including the cells the units consume directly gives 928 stem cells. One egg supplies 64 cells at 25,000 EU/t for 6,000 ticks with ten buckets of sterile medium. Fifteen egg reactions cover this bill. The workshop had 29 eggs at 239h12m. The bottleneck is sustained power and medium production. Reuse the board reactor's fluid return. Run the helium power trial before committing the factory to many egg reactions.
+
+Stage one unit first. The ship tender can count the JEI inputs in bus order, carry a tank for the sterile inlet and dispatch either the four-slot unit or the nine-slot emitter before the twelve-slot generator extension is ready. The first unit has yet to run. The live Assembly Line computes 61,440 EU/t for 215 ticks for an emitter and 122,880 EU/t for 215 ticks for a generator. Only the latter needs both independent 65,536-EU/t feeds for that load.

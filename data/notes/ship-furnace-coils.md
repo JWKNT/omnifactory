@@ -15,3 +15,5 @@ At 237h07m the sixth furnace held a full 16,000 mB of argon. The freezer recover
 At 237h32m the east furnace was again making four hot Osmiridium per heat. Its MV hatch received 16 buckets of helium. The freezer returned 14 Osmiridium to ME while the sixth furnace made more Naquadah Alloy. The workshop held nine cold Naquadah Alloy Ingots. The native wiremill pattern can now take up to 32 ingots per job before the player bundles the single wires into pairs.
 
 The first coil is complete. JEI filled eight wire slots but left the center empty. The workbench accepted the existing iron wrench when placed in the center by hand. The bench helper now does that when recipe transfer leaves the coil unfinished.
+
+At 239h11m the workshop had five coils and the casing assembler had accepted eight more double wires for a sixth. The regular steel-and-obsidian alloy recipe also brought Dark Steel to 64. Page 596 paid one OmniQuarter and left the stack intact for Dark Soularium.
