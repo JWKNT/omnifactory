@@ -1,0 +1,7 @@
+# Plasma power for wetware
+
+The LuV wetware converter at (24,85,−20) draws RF through two Vibrant Alloy Energy Conduits. In this instance each connection is limited to 8,192 RF/t, or 2,048 EU/t. Together they cover at most 4,096 EU/t. An egg consumes 150 million EU. Recharging that much through the two conduits alone takes at least 30½ minutes, before other machines draw from the same network. The converter's cells can cover one egg or a burst of ZPM processing. Sustained production calls for a direct plasma receiver, like the one already tested on the sixth furnace.
+
+The upper conduit is a junction. Removing it without a bypass would disconnect 56 of the 321 segments. The proposed six-segment Vibrant Alloy bridge rises from (23,86,−20) through (23,87,−20) and (23,88,−20), crosses to x24, follows y88 south to z−18, then drops to the existing conduit at (24,86,−18). The six spaces were clear at survey. The west converter connection will continue to receive backup RF.
+
+The workshop will trace the joined conduits around the old junction and stage the tunnel, glass cable and Memory Card before moving it. The new receiver fits between the live cable at (24,87,−20) and the top of the converter. Pair it to frequency 22252 and measure the change in stored EU during a wetware load. The bridge and receiver are pending. At 241h35m the converter held about 48 million EU after the first ship egg, including one full reinforced cell, one full hardened cell and two partially charged resonant cells.
