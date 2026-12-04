@@ -1067,10 +1067,10 @@
     {
       "name": "empowerer-drawer-routing.md",
       "first_ticks": 13945534,
-      "ticks": 14625596,
-      "sent_at": "2026-12-02T00:21:01-0500",
-      "versions": 22,
-      "bytes": 10180
+      "ticks": 19067490,
+      "sent_at": "2026-12-04T14:05:44-0500",
+      "versions": 23,
+      "bytes": 10472
     },
     {
       "name": "empowerer-return.md",
@@ -2731,10 +2731,10 @@
     {
       "name": "lunar-transceiver-pair.md",
       "first_ticks": 16853125,
-      "ticks": 19029545,
-      "sent_at": "2026-12-04T13:34:07-0500",
-      "versions": 8,
-      "bytes": 5982
+      "ticks": 19082847,
+      "sent_at": "2026-12-04T14:18:32-0500",
+      "versions": 12,
+      "bytes": 7390
     },
     {
       "name": "lunar-tritium-line.md",
@@ -3363,10 +3363,10 @@
     {
       "name": "packaged-matrix-line.md",
       "first_ticks": 17990155,
-      "ticks": 18971447,
-      "sent_at": "2026-12-04T12:45:42-0500",
-      "versions": 13,
-      "bytes": 7257
+      "ticks": 19068624,
+      "sent_at": "2026-12-04T14:06:41-0500",
+      "versions": 14,
+      "bytes": 7582
     },
     {
       "name": "packaged-miner-crafting.md",
@@ -3963,10 +3963,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 19055568,
-      "sent_at": "2026-12-04T13:55:48-0500",
-      "versions": 2163,
-      "bytes": 10863
+      "ticks": 19067977,
+      "sent_at": "2026-12-04T14:06:08-0500",
+      "versions": 2164,
+      "bytes": 11169
     },
     {
       "name": "review-101h06m.md",
@@ -5155,10 +5155,10 @@
     {
       "name": "ship-field-generators.md",
       "first_ticks": 17183724,
-      "ticks": 19049565,
-      "sent_at": "2026-12-04T13:50:48-0500",
-      "versions": 36,
-      "bytes": 22894
+      "ticks": 19068627,
+      "sent_at": "2026-12-04T14:06:41-0500",
+      "versions": 37,
+      "bytes": 23417
     },
     {
       "name": "ship-flux-thrusters.md",
@@ -5259,10 +5259,10 @@
     {
       "name": "ship-refinery-oil-reserve.md",
       "first_ticks": 19053257,
-      "ticks": 19053257,
-      "sent_at": "2026-12-04T13:53:52-0500",
-      "versions": 1,
-      "bytes": 1370
+      "ticks": 19082849,
+      "sent_at": "2026-12-04T14:18:32-0500",
+      "versions": 3,
+      "bytes": 1978
     },
     {
       "name": "ship-star-stock.md",
