@@ -3363,10 +3363,10 @@
     {
       "name": "packaged-matrix-line.md",
       "first_ticks": 17990155,
-      "ticks": 18645961,
-      "sent_at": "2026-12-04T08:14:28-0500",
-      "versions": 5,
-      "bytes": 3431
+      "ticks": 18661848,
+      "sent_at": "2026-12-04T08:27:42-0500",
+      "versions": 6,
+      "bytes": 3914
     },
     {
       "name": "packaged-miner-crafting.md",
@@ -3947,10 +3947,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 18652870,
-      "sent_at": "2026-12-04T08:20:13-0500",
-      "versions": 2131,
-      "bytes": 7177
+      "ticks": 18671498,
+      "sent_at": "2026-12-04T08:35:45-0500",
+      "versions": 2132,
+      "bytes": 7445
     },
     {
       "name": "review-101h06m.md",
@@ -5145,6 +5145,14 @@
       "bytes": 12291
     },
     {
+      "name": "ship-line-east-slice.md",
+      "first_ticks": 18671498,
+      "ticks": 18671498,
+      "sent_at": "2026-12-04T08:35:45-0500",
+      "versions": 1,
+      "bytes": 1246
+    },
+    {
       "name": "ship-neuro-processing.md",
       "first_ticks": 17224658,
       "ticks": 17256598,
@@ -5163,10 +5171,10 @@
     {
       "name": "ship-osmium-expedition.md",
       "first_ticks": 18505980,
-      "ticks": 18649923,
-      "sent_at": "2026-12-04T08:17:46-0500",
-      "versions": 14,
-      "bytes": 8089
+      "ticks": 18661848,
+      "sent_at": "2026-12-04T08:27:42-0500",
+      "versions": 15,
+      "bytes": 8564
     },
     {
       "name": "ship-pattern-capacity.md",
