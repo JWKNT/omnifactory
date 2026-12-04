@@ -2427,10 +2427,10 @@
     {
       "name": "iv-board-sterile-inlet.md",
       "first_ticks": 18050691,
-      "ticks": 18050691,
-      "sent_at": "2026-12-03T23:58:24-0500",
-      "versions": 1,
-      "bytes": 1548
+      "ticks": 18075913,
+      "sent_at": "2026-12-04T00:19:25-0500",
+      "versions": 4,
+      "bytes": 3159
     },
     {
       "name": "iv-chemical-models.md",
@@ -3899,10 +3899,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 18053931,
-      "sent_at": "2026-12-04T00:01:06-0500",
-      "versions": 2075,
-      "bytes": 20102
+      "ticks": 18078328,
+      "sent_at": "2026-12-04T00:21:26-0500",
+      "versions": 2082,
+      "bytes": 21362
     },
     {
       "name": "review-101h06m.md",
@@ -4979,10 +4979,10 @@
     {
       "name": "ship-calf-nursery.md",
       "first_ticks": 17372393,
-      "ticks": 18047400,
-      "sent_at": "2026-12-03T23:55:40-0500",
-      "versions": 18,
-      "bytes": 10379
+      "ticks": 18062760,
+      "sent_at": "2026-12-04T00:08:28-0500",
+      "versions": 21,
+      "bytes": 11521
     },
     {
       "name": "ship-certus-supply.md",
@@ -4995,10 +4995,10 @@
     {
       "name": "ship-field-generators.md",
       "first_ticks": 17183724,
-      "ticks": 18035599,
-      "sent_at": "2026-12-03T23:45:50-0500",
-      "versions": 7,
-      "bytes": 6989
+      "ticks": 18075913,
+      "sent_at": "2026-12-04T00:19:25-0500",
+      "versions": 9,
+      "bytes": 7850
     },
     {
       "name": "ship-flux-thrusters.md",
@@ -5027,10 +5027,10 @@
     {
       "name": "ship-growth-medium.md",
       "first_ticks": 17250984,
-      "ticks": 18053931,
-      "sent_at": "2026-12-04T00:01:06-0500",
-      "versions": 21,
-      "bytes": 11916
+      "ticks": 18068037,
+      "sent_at": "2026-12-04T00:12:51-0500",
+      "versions": 22,
+      "bytes": 12291
     },
     {
       "name": "ship-neuro-processing.md",
@@ -5603,10 +5603,10 @@
     {
       "name": "tier-eight-matrix-budget.md",
       "first_ticks": 18010669,
-      "ticks": 18010669,
-      "sent_at": "2026-12-03T23:25:03-0500",
-      "versions": 1,
-      "bytes": 1683
+      "ticks": 18078328,
+      "sent_at": "2026-12-04T00:21:26-0500",
+      "versions": 2,
+      "bytes": 2110
     },
     {
       "name": "tier-five-miner-materials.md",
