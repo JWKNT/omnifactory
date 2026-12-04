@@ -3883,10 +3883,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 17739598,
-      "sent_at": "2026-12-03T19:39:10-0500",
-      "versions": 2037,
-      "bytes": 18081
+      "ticks": 17759713,
+      "sent_at": "2026-12-03T19:55:55-0500",
+      "versions": 2044,
+      "bytes": 18533
     },
     {
       "name": "review-101h06m.md",
@@ -4473,6 +4473,14 @@
       "bytes": 4648
     },
     {
+      "name": "review-246h30m.md",
+      "first_ticks": 17749384,
+      "ticks": 17749384,
+      "sent_at": "2026-12-03T19:47:19-0500",
+      "versions": 1,
+      "bytes": 3306
+    },
+    {
       "name": "review-29h49m.md",
       "first_ticks": 2147749,
       "ticks": 2147749,
@@ -4971,10 +4979,10 @@
     {
       "name": "ship-furnace-coils.md",
       "first_ticks": 16721831,
-      "ticks": 17717125,
-      "sent_at": "2026-12-03T19:20:26-0500",
-      "versions": 15,
-      "bytes": 8691
+      "ticks": 17767085,
+      "sent_at": "2026-12-03T20:02:04-0500",
+      "versions": 18,
+      "bytes": 10461
     },
     {
       "name": "ship-furnace-power.md",
@@ -4987,10 +4995,10 @@
     {
       "name": "ship-growth-medium.md",
       "first_ticks": 17250984,
-      "ticks": 17665168,
-      "sent_at": "2026-12-03T18:37:08-0500",
-      "versions": 11,
-      "bytes": 6907
+      "ticks": 17767085,
+      "sent_at": "2026-12-03T20:02:04-0500",
+      "versions": 12,
+      "bytes": 7542
     },
     {
       "name": "ship-neuro-processing.md",
@@ -5019,10 +5027,10 @@
     {
       "name": "ship-thruster-electrum.md",
       "first_ticks": 17721534,
-      "ticks": 17739598,
-      "sent_at": "2026-12-03T19:39:10-0500",
-      "versions": 3,
-      "bytes": 2259
+      "ticks": 17767085,
+      "sent_at": "2026-12-03T20:02:04-0500",
+      "versions": 5,
+      "bytes": 3404
     },
     {
       "name": "ship-thruster-supply.md",
@@ -5035,10 +5043,10 @@
     {
       "name": "ship-wetware-capacity.md",
       "first_ticks": 17363575,
-      "ticks": 17719893,
-      "sent_at": "2026-12-03T19:22:44-0500",
-      "versions": 26,
-      "bytes": 15291
+      "ticks": 17757173,
+      "sent_at": "2026-12-03T19:53:48-0500",
+      "versions": 29,
+      "bytes": 16740
     },
     {
       "name": "ship-wetware-power.md",
