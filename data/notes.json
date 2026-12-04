@@ -2145,6 +2145,14 @@
       "bytes": 6816
     },
     {
+      "name": "handoff-history-through-251h19m.md",
+      "first_ticks": 18095852,
+      "ticks": 18095852,
+      "sent_at": "2026-12-04T00:36:02-0500",
+      "versions": 1,
+      "bytes": 21883
+    },
+    {
       "name": "handoff-history-through-80h48m.md",
       "first_ticks": 6009550,
       "ticks": 6009550,
@@ -2427,10 +2435,10 @@
     {
       "name": "iv-board-sterile-inlet.md",
       "first_ticks": 18050691,
-      "ticks": 18075913,
-      "sent_at": "2026-12-04T00:19:25-0500",
-      "versions": 4,
-      "bytes": 3159
+      "ticks": 18085755,
+      "sent_at": "2026-12-04T00:27:37-0500",
+      "versions": 5,
+      "bytes": 3450
     },
     {
       "name": "iv-chemical-models.md",
@@ -3151,6 +3159,14 @@
       "sent_at": "2026-11-23T00:39:34-0500",
       "versions": 8,
       "bytes": 3977
+    },
+    {
+      "name": "north-assembly-sterile-export.md",
+      "first_ticks": 18095062,
+      "ticks": 18098316,
+      "sent_at": "2026-12-04T00:38:05-0500",
+      "versions": 2,
+      "bytes": 963
     },
     {
       "name": "north-chemistry-power.md",
@@ -3899,10 +3915,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 18078328,
-      "sent_at": "2026-12-04T00:21:26-0500",
-      "versions": 2082,
-      "bytes": 21362
+      "ticks": 18098316,
+      "sent_at": "2026-12-04T00:38:05-0500",
+      "versions": 2087,
+      "bytes": 3897
     },
     {
       "name": "review-101h06m.md",
@@ -4995,18 +5011,18 @@
     {
       "name": "ship-field-generators.md",
       "first_ticks": 17183724,
-      "ticks": 18075913,
-      "sent_at": "2026-12-04T00:19:25-0500",
-      "versions": 9,
-      "bytes": 7850
+      "ticks": 18098316,
+      "sent_at": "2026-12-04T00:38:05-0500",
+      "versions": 11,
+      "bytes": 8746
     },
     {
       "name": "ship-flux-thrusters.md",
       "first_ticks": 17280755,
-      "ticks": 17975804,
-      "sent_at": "2026-12-03T22:56:00-0500",
-      "versions": 4,
-      "bytes": 3156
+      "ticks": 18092904,
+      "sent_at": "2026-12-04T00:33:35-0500",
+      "versions": 5,
+      "bytes": 3663
     },
     {
       "name": "ship-furnace-coils.md",
@@ -5363,10 +5379,10 @@
     {
       "name": "solidified-elements.md",
       "first_ticks": 1250240,
-      "ticks": 14773760,
-      "sent_at": "2026-12-02T02:24:29-0500",
-      "versions": 21,
-      "bytes": 8873
+      "ticks": 18102891,
+      "sent_at": "2026-12-04T00:41:54-0500",
+      "versions": 22,
+      "bytes": 9470
     },
     {
       "name": "soul-binder-item-return.md",
@@ -5603,10 +5619,10 @@
     {
       "name": "tier-eight-matrix-budget.md",
       "first_ticks": 18010669,
-      "ticks": 18078328,
-      "sent_at": "2026-12-04T00:21:26-0500",
-      "versions": 2,
-      "bytes": 2110
+      "ticks": 18095062,
+      "sent_at": "2026-12-04T00:35:23-0500",
+      "versions": 4,
+      "bytes": 2540
     },
     {
       "name": "tier-five-miner-materials.md",
