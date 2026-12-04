@@ -45,3 +45,5 @@ The first two animals passed the adult filter at ticks 18,056,823 and 18,057,023
 At tick 18,061,857 the one-block gap was open and ME gained all four raw beef. The player carried none. Both the upper and lower glass blocks remain around the opening. Four breeders remained above the filter. The frame builder now preserves the opening. This completes the first observed path from calves to stored beef.
 
 At 255h15m all nine eastern plots had crops. Five wheat grew along x15 at z17–21 and one at (16,81,21). The adjacent oilseed Farmer planted canola on x16 at z18–20. Together with the original fourteen plots, that gives twenty wheat and three canola. The aisle at x14 is open. The two western worms were still present. The two eastern worms had yet to be placed.
+
+Both new worms are now in the field. The southern one went at (15,80,20), where its west face is accessible from the aisle. Four live worms were counted, at x12 and x15 on their two rows. The same trip supplied both eastern worms.
