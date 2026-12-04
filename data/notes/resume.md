@@ -1,6 +1,6 @@
 # Astra session in progress
 
-This session took over at **145h56m03s**. At **267h19m** Astra was live in recorded Peaceful survival. The last verified quest count was **549 of 644 unique quests complete**. The latest strategy review was at 267h08m. The next is due at **269h09m**.
+This session took over at **145h56m03s**. At **267h36m** Astra was live in recorded Peaceful survival. The last verified quest count was **549 of 644 unique quests complete**. The latest strategy review was at 267h08m. The next is due at **269h09m**.
 
 ## Read first
 
@@ -8,7 +8,9 @@ This session took over at **145h56m03s**. At **267h19m** Astra was live in recor
 2. Read the [latest strategy review](review-267h08m.md) and the [field generator bill](ship-field-generators.md) for the Tier Seven Dragon Heart ship.
 3. Read the [warp propulsion](ship-flux-thrusters.md) and [matrix budget](tier-eight-matrix-budget.md) notes for the ship work that runs alongside the processors. The [Mk2 fusion bill](mk2-fusion-bill.md) explains why this factory will use the same production lines again.
 
-At tick 19,246,797 the workshop held the first LuV Field Generator and two of the four LuV Emitters for [generator two](second-luv-field-generator.md). The sixth emitter came from the native order at tick 19,245,397. Two emitters and the generator remain. The remaining 24 YBCO cables cover the 22 needed. Keep eight NPUs, eight Wetware Processors and 256 Fine Osmium Wires for final assembly. The last emitter left 76 foil and fourteen Quantumprocessors. The first Crystal Circuit batch used the 32-transistor lot from the replenished polyethylene assembler.
+The [Ultimate Package Crafter](packaged-matrix-line.md) now returns both Crystal Matrix and Crystaltine through ME. Both machine holders carry both verified recipes. The first Crystaltine order started at tick 19,263,068 and returned one physical ingot. Further Diamatine orders can use the same route. The Thermal Elemental fabricator's casing is ready and its five iron plates have been ordered. The laser banks share that iron supply.
+
+At tick 19,264,588 ME accepted the seventh LuV Emitter. Three of the four emitters for [generator two](second-luv-field-generator.md) are now physically in storage. One emitter and the generator remain. Keep eight NPUs, eight Wetware Processors, 256 Fine Osmium Wires, the improved star and the remaining YBCO leads for those recipes. For the last IV body, pair one stocked Crystal Circuit with one new Quantum Processor. There is no Exquisite Emerald for another batch of Crystal CPUs. The quantum route can use stored boards, QBit CPUs and SMDs. The running ship tender replenishes the small coils and the eight-output Quantumprocessors.
 
 The [lunar transceivers](lunar-transceiver-pair.md) delivered the initial 116,000 mB and then an unattended rover load. The [refinery oxygen bus](resin-nitrogen-oxygen.md) filled its reactor to 64,000 mB. The [resin export](resin-air-bypass.md) stopped at 17,000 mB naphtha with its threshold set to 19,000. The first packaged Crystal Matrix Ingot, first Fluxed Thruster and first Dislocation Normalization Field Projector reached ME. Seven Fluxed Thrusters remain. Review the [propulsion stages](ship-flux-thrusters.md) before spending the remaining parts.
 
