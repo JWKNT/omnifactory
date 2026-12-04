@@ -3883,10 +3883,10 @@
     {
       "name": "refinery-sulfur-feeder.md",
       "first_ticks": 11261944,
-      "ticks": 11339169,
-      "sent_at": "2026-11-30T01:31:32-0500",
-      "versions": 7,
-      "bytes": 3706
+      "ticks": 18275899,
+      "sent_at": "2026-12-04T03:06:05-0500",
+      "versions": 8,
+      "bytes": 4157
     },
     {
       "name": "remaining-quest-gates.md",
@@ -3923,10 +3923,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 18268333,
-      "sent_at": "2026-12-04T02:59:46-0500",
-      "versions": 2094,
-      "bytes": 4640
+      "ticks": 18277879,
+      "sent_at": "2026-12-04T03:07:44-0500",
+      "versions": 2095,
+      "bytes": 4576
     },
     {
       "name": "review-101h06m.md",
@@ -4857,6 +4857,14 @@
       "bytes": 1450
     },
     {
+      "name": "roof-board-acid.md",
+      "first_ticks": 18279846,
+      "ticks": 18279846,
+      "sent_at": "2026-12-04T03:09:22-0500",
+      "versions": 1,
+      "bytes": 1045
+    },
+    {
       "name": "roof-lumium-supply.md",
       "first_ticks": 10183762,
       "ticks": 13051924,
@@ -5087,6 +5095,14 @@
       "sent_at": "2026-12-03T16:57:28-0500",
       "versions": 3,
       "bytes": 2179
+    },
+    {
+      "name": "ship-plasma-carbon.md",
+      "first_ticks": 18290140,
+      "ticks": 18290140,
+      "sent_at": "2026-12-04T03:17:57-0500",
+      "versions": 1,
+      "bytes": 1532
     },
     {
       "name": "ship-storage-upgrades.md",
@@ -5403,10 +5419,10 @@
     {
       "name": "solidified-elements.md",
       "first_ticks": 1250240,
-      "ticks": 18113002,
-      "sent_at": "2026-12-04T00:50:20-0500",
-      "versions": 24,
-      "bytes": 10349
+      "ticks": 18277879,
+      "sent_at": "2026-12-04T03:07:44-0500",
+      "versions": 25,
+      "bytes": 10593
     },
     {
       "name": "soul-binder-item-return.md",
@@ -5643,10 +5659,10 @@
     {
       "name": "tier-eight-matrix-budget.md",
       "first_ticks": 18010669,
-      "ticks": 18112136,
-      "sent_at": "2026-12-04T00:49:36-0500",
-      "versions": 5,
-      "bytes": 3036
+      "ticks": 18282789,
+      "sent_at": "2026-12-04T03:11:49-0500",
+      "versions": 7,
+      "bytes": 4147
     },
     {
       "name": "tier-five-miner-materials.md",

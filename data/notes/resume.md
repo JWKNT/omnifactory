@@ -1,6 +1,6 @@
 # Astra session in progress
 
-This session took over at **145h56m03s**. At **253h43m** Astra was live in recorded Peaceful survival. The last verified quest count was **544 of 644 unique quests complete**. The latest strategy review was at 253h02m. The next is due at **255h02m**.
+This session took over at **145h56m03s**. At **253h51m** Astra was live in recorded Peaceful survival. The last verified quest count was **545 of 644 unique quests complete**. The latest strategy review was at 253h02m. The next is due at **255h02m**.
 
 ## Read first
 
@@ -17,11 +17,11 @@ Workshop group 48455 runs the assembly shift. Workshop visit 62833 has suspended
 - **Dragon Heart flight.** The Large Microverse Projector is formed, the lunar station supplies helium-3, and the mission requires 32 Quantum Flux, 128 Dilithium and 32 Dragon Lair Data. The 251h47m stock check found all 32 flux. The required crystals and 84 data were already on hand. The next gemstone flight needs its own flux. The Tier Seven Micro Miner is outstanding. All 54 Draconium Heavy Plating are in storage.
 - **Neuro Processing Units.** Five of sixteen reached storage. At tick 18,267,585 the sixth had four finished processors, three loose boards, two etched substrates, 80 stem cells and eighteen Enderium Wires. The north hatch was full and ME held 21,000 mB sterile. The ZPM converter was recharging after the egg run. Replenish six boards per unit, two to make its eight processors and four for final assembly. Each unit also takes 32 Enderium Wires. See the [field generator bill](ship-field-generators.md).
 - **Renewable wetware.** The [IV reactor](iv-board-sterile-inlet.md) accepted a three-board order. Its inlet meters four buckets and the outlet returns three buckets of raw medium per board. The [nursery](ship-calf-nursery.md) delivered six more beef for mince. The dedicated fiberglass extruder returned eight fibers to ME from a single dust through the kiln. Its wire die stayed in place. The wheat-only field has fourteen planted plots.
-- **Warp propulsion.** All eight elevation units are filled. All 24 Fluxed Armor Plating, four conductive thrusters and one Empty Flight Control Unit are ready.
-- **Crystal Matrix.** The first heavy plate paid page 241. Three regular plates are reserved for Tier Seven engines. All eleven lattices for the fourth plate are ready. Each plate takes eleven lattices and ten Nether Stars. Gemstone flight 15 has a Tier One ship, rocket fuel and spare flux. The factory milled four Niobium Ore and returned four Crystal Circuits through the LuV recipe. The IV Sensor and optical sensor were crafted into the Gemstone Sensor. A four-charge Thermal Elemental run in the idle Witch chamber supplies whole rods for the star cores while copper production continues.
+- **Warp propulsion.** All eight elevation units are filled. All 24 Fluxed Armor Plating and the first filled Flight Control Unit are ready. A second bat vial and empty unit were in the Soul Binder awaiting eight levels.
+- **Crystal Matrix.** The first heavy plate paid page 241. Three regular plates are reserved for Tier Seven engines. All eleven lattices for the fourth plate are ready. Each plate takes eleven lattices and ten Nether Stars. Gemstone flight 15 returned 64 Exquisite Diamonds. At tick 18,277,505 storage held 72 exquisite and 35 Quantum Flux. The fourth plate had three finished stars and five more cores. A four-charge Thermal Elemental run in the idle Witch chamber supplies whole rods for the star cores while copper production continues.
 - **Power.** Both furnace receivers and the wetware receiver use frequency 22252. Two oxygen-plasma admissions carried the rotor above 6,000 rpm and 33,000 EU/t. The fifth furnace completed its buffered Lumium heat. Check charge and discharge rates before assigning long batches. For recovery use the [lapidary restart](lapidary-offline-bench.md).
 
-The [fluorine caster](solidified-elements.md) has finished 48 pieces for the remaining halogen bounty. The caster received its final 16,000 mB and had finished fifty pieces at tick 18,267,585. Reserve 16,000 mB for polymer.
+The [fluorine bounty](solidified-elements.md) paid its OmniQuarter on page 621. The 64 pieces are in storage and 17,000 mB of fluorine remain for polymer.
 
 The [prior workshop handoff](handoff-history-through-251h19m.md) preserves the earlier project receipts and links to the lunar pedestal, power network, fusion bay and historical notes.
 

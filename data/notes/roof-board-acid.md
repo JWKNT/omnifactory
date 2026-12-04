@@ -1,0 +1,5 @@
+# Metering sulfuric acid at the HV board reactor
+
+The board reactor at (11,85,2) takes 125 mB per plain board and 250 mB per etched substrate. The last five bucket trips carried enough for twenty etched substrates. The refinery and the apatite leacher also need acid. Use the same regulator as the sterile board line, set to keep one bucket. This funds four etched substrates without filling the reactor's 64-bucket tank.
+
+At 253h53m the Fluix cable directly above the reactor had its downward part socket vacant. The reactor permits a cover on top. A flat ME Fluid Interface in that socket offers a fluid inventory through its downward face. JEI converts the full interface into the part with one shapeless craft. This layout keeps the front clear for the existing boards and leaves the isolated oxygen pipe below alone. Attach the regulator before mounting the interface, configure a sulfuric acid sample, then confirm the first automatic replenishment after an etch. Until confirmed, the existing bucket routine can supply an unfunded order.

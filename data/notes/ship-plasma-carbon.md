@@ -1,0 +1,7 @@
+# A carbon extractor for the fusion ring
+
+At 253h57m the Mk1 ring was fully charged with 6,750 mB of helium-3 but only 22 mB of carbon. ME held 750 mB oxygen plasma and the turbine held 488 mB, short of a 972 mB admission. The shared MV solder extractor was idle. The workshop loaded 41 surplus Carbon Ingots and ordered six more from dust. The fusion ring already has working carbon and helium-3 export buses.
+
+Use a separate Basic Fluid Extractor at (7,83,−4). Its underside touches a 32 V, four-amp, lossless cable. A Carbon Ingot gives 144 mB in 80 ticks at 32 EU/t. The nugget and block routes require extra packing and give the same amount per ingot. An LV machine can melt 7,200 mB in just over three minutes, faster than the turbine burns it. This also frees the solder machine for neodymium and circuit alloys. Leave the isotope extractor next door available for later Omnium materials.
+
+The existing Fluix cables north and south have free faces for a fluid import and an item export. A new item-level emitter can occupy the north face of the existing star exporter cable at (7,83,−2), pointing back toward the carbon exporter at (7,83,−3). The reciprocal face already holds the star emitter. This adds no cable and leaves both existing star parts installed. Enable the new exporter only at 65 Carbon Ingots, transfer one at a time and verify its shutoff with 64 left. Continue smelting Carbon Dust in batches against plasma demand. Verify melting and the ring-side return before retiring shared-extractor transfers.
