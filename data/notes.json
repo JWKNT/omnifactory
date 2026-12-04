@@ -155,10 +155,10 @@
     {
       "name": "assembly-gold.md",
       "first_ticks": 5989398,
-      "ticks": 9397465,
-      "sent_at": "2026-11-24T22:39:15-0500",
-      "versions": 14,
-      "bytes": 6681
+      "ticks": 17885705,
+      "sent_at": "2026-12-03T21:40:55-0500",
+      "versions": 15,
+      "bytes": 7425
     },
     {
       "name": "assembly-iron-and-coal.md",
@@ -3883,10 +3883,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 17854224,
-      "sent_at": "2026-12-03T21:14:41-0500",
-      "versions": 2055,
-      "bytes": 17798
+      "ticks": 17880833,
+      "sent_at": "2026-12-03T21:36:51-0500",
+      "versions": 2057,
+      "bytes": 18083
     },
     {
       "name": "review-101h06m.md",
@@ -4947,10 +4947,10 @@
     {
       "name": "ship-calf-nursery.md",
       "first_ticks": 17372393,
-      "ticks": 17787705,
-      "sent_at": "2026-12-03T20:19:15-0500",
-      "versions": 11,
-      "bytes": 6606
+      "ticks": 17880833,
+      "sent_at": "2026-12-03T21:36:51-0500",
+      "versions": 13,
+      "bytes": 7562
     },
     {
       "name": "ship-certus-supply.md",
@@ -4995,10 +4995,10 @@
     {
       "name": "ship-growth-medium.md",
       "first_ticks": 17250984,
-      "ticks": 17832364,
-      "sent_at": "2026-12-03T20:56:28-0500",
-      "versions": 16,
-      "bytes": 9554
+      "ticks": 17885705,
+      "sent_at": "2026-12-03T21:40:55-0500",
+      "versions": 17,
+      "bytes": 10044
     },
     {
       "name": "ship-neuro-processing.md",
@@ -5043,10 +5043,10 @@
     {
       "name": "ship-wetware-capacity.md",
       "first_ticks": 17363575,
-      "ticks": 17809087,
-      "sent_at": "2026-12-03T20:37:04-0500",
-      "versions": 33,
-      "bytes": 18562
+      "ticks": 17866907,
+      "sent_at": "2026-12-03T21:25:15-0500",
+      "versions": 34,
+      "bytes": 19087
     },
     {
       "name": "ship-wetware-power.md",
@@ -5747,10 +5747,10 @@
     {
       "name": "ultimate-ship-table.md",
       "first_ticks": 16650741,
-      "ticks": 17728235,
-      "sent_at": "2026-12-03T19:29:41-0500",
-      "versions": 9,
-      "bytes": 6462
+      "ticks": 17866907,
+      "sent_at": "2026-12-03T21:25:15-0500",
+      "versions": 10,
+      "bytes": 6770
     },
     {
       "name": "vacuum-freezer.md",
