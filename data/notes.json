@@ -771,10 +771,10 @@
     {
       "name": "crystal-matrix-ship-plates.md",
       "first_ticks": 17331354,
-      "ticks": 18004845,
-      "sent_at": "2026-12-03T23:20:12-0500",
-      "versions": 7,
-      "bytes": 4744
+      "ticks": 18013254,
+      "sent_at": "2026-12-03T23:27:12-0500",
+      "versions": 8,
+      "bytes": 5203
     },
     {
       "name": "crystal-mission-consumables.md",
@@ -3891,10 +3891,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 18004845,
-      "sent_at": "2026-12-03T23:20:12-0500",
-      "versions": 2068,
-      "bytes": 19337
+      "ticks": 18029394,
+      "sent_at": "2026-12-03T23:40:39-0500",
+      "versions": 2071,
+      "bytes": 19686
     },
     {
       "name": "review-101h06m.md",
@@ -4963,10 +4963,10 @@
     {
       "name": "ship-calf-nursery.md",
       "first_ticks": 17372393,
-      "ticks": 17982118,
-      "sent_at": "2026-12-03T23:01:16-0500",
-      "versions": 14,
-      "bytes": 8174
+      "ticks": 18029394,
+      "sent_at": "2026-12-03T23:40:39-0500",
+      "versions": 16,
+      "bytes": 9284
     },
     {
       "name": "ship-certus-supply.md",
@@ -5011,10 +5011,10 @@
     {
       "name": "ship-growth-medium.md",
       "first_ticks": 17250984,
-      "ticks": 17885705,
-      "sent_at": "2026-12-03T21:40:55-0500",
-      "versions": 17,
-      "bytes": 10044
+      "ticks": 18021484,
+      "sent_at": "2026-12-03T23:34:04-0500",
+      "versions": 19,
+      "bytes": 10927
     },
     {
       "name": "ship-neuro-processing.md",
@@ -5585,6 +5585,14 @@
       "bytes": 2941
     },
     {
+      "name": "tier-eight-matrix-budget.md",
+      "first_ticks": 18010669,
+      "ticks": 18010669,
+      "sent_at": "2026-12-03T23:25:03-0500",
+      "versions": 1,
+      "bytes": 1683
+    },
+    {
       "name": "tier-five-miner-materials.md",
       "first_ticks": 7668498,
       "ticks": 8489922,
@@ -5923,10 +5931,10 @@
     {
       "name": "wetware-board-capacity.md",
       "first_ticks": 8014502,
-      "ticks": 18004845,
-      "sent_at": "2026-12-03T23:20:12-0500",
-      "versions": 24,
-      "bytes": 14540
+      "ticks": 18019489,
+      "sent_at": "2026-12-03T23:32:24-0500",
+      "versions": 25,
+      "bytes": 15043
     },
     {
       "name": "wetware-board-interface.md",
