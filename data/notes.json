@@ -2355,10 +2355,10 @@
     {
       "name": "injector-tungsten-flight.md",
       "first_ticks": 14491241,
-      "ticks": 14684051,
-      "sent_at": "2026-12-02T01:09:44-0500",
-      "versions": 16,
-      "bytes": 8687
+      "ticks": 19201969,
+      "sent_at": "2026-12-04T15:57:48-0500",
+      "versions": 17,
+      "bytes": 9180
     },
     {
       "name": "inscriber-service-aisle.md",
@@ -3979,10 +3979,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 19180923,
-      "sent_at": "2026-12-04T15:40:16-0500",
-      "versions": 2173,
-      "bytes": 10523
+      "ticks": 19204743,
+      "sent_at": "2026-12-04T16:00:07-0500",
+      "versions": 2175,
+      "bytes": 10910
     },
     {
       "name": "review-101h06m.md",
@@ -5195,10 +5195,10 @@
     {
       "name": "ship-flux-thrusters.md",
       "first_ticks": 17280755,
-      "ticks": 19178124,
-      "sent_at": "2026-12-04T15:37:56-0500",
-      "versions": 16,
-      "bytes": 8626
+      "ticks": 19204743,
+      "sent_at": "2026-12-04T16:00:07-0500",
+      "versions": 18,
+      "bytes": 8901
     },
     {
       "name": "ship-furnace-coils.md",
@@ -5299,10 +5299,10 @@
     {
       "name": "ship-star-stock.md",
       "first_ticks": 18873423,
-      "ticks": 19172285,
-      "sent_at": "2026-12-04T15:33:04-0500",
-      "versions": 7,
-      "bytes": 4278
+      "ticks": 19204743,
+      "sent_at": "2026-12-04T16:00:07-0500",
+      "versions": 8,
+      "bytes": 4646
     },
     {
       "name": "ship-storage-upgrades.md",
@@ -5831,6 +5831,14 @@
       "sent_at": "2026-12-02T23:18:43-0500",
       "versions": 2,
       "bytes": 743
+    },
+    {
+      "name": "thermal-star-bay.md",
+      "first_ticks": 19190813,
+      "ticks": 19190813,
+      "sent_at": "2026-12-04T15:48:30-0500",
+      "versions": 1,
+      "bytes": 1702
     },
     {
       "name": "third-bay-pearl-supply.md",
