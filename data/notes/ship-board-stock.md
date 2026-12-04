@@ -13,3 +13,5 @@ The drawer now holds its one-stack downgrade. The turbine has its own Level Emit
 At 260h18m the board drawer had its emitter set to four in low-signal mode, and its north-facing export bus was active. The bus reported one Redstone Card and HIGH_SIGNAL. Its Crafting Card and board filter were still outstanding. The eight boards were in workshop stock. They have yet to prove automatic drawer replenishment.
 
 By 260h57m the export bus held both cards, ran in craft-only mode and filtered Wetware Circuit Boards. Three boards were in storage, the IV reactor had a board in progress and the network showed a board order. A board in the drawer and the cutoff at four are the remaining delivery tests.
+
+At 261h05m the drawer itself held two Wetware Circuit Boards. The network held four in total and the low-stock emitter had switched off. The reactor had been working while the demand was high. This completes the replenishment and cutoff test.

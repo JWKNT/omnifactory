@@ -13,3 +13,5 @@ The controller formed with thirteen slices at 259h43m. All twelve ULV Input Buse
 The expanded terminal at (14,82,−5) displayed the complete twelve-stack generator recipe. The four stacks of 64 Fine Osmium Wire remained separate. Its displayed Master and Elite alternatives were Nanoprocessor Mainframe and Microprocessor Mainframe. The dispatch helper in scripts/ship_extended_pattern.py selects the actual funded circuit variants, verifies the stack counts in the open grid, and checks the crafting preview before placing a real order. A generator or emitter delivery through this route remains to be proved. One Energy Laser Relay has already been reconstructed into the spare Item Laser Relay.
 
 The reconstructed relay is mounted below x31 and linked to x30. The west Item Interface now reports twelve slots. The extended terminal transfer passed with all twelve input stacks. The first generator still needs its osmium wire.
+
+At 261h14m the fine wire for both generators was in workshop storage. The first LuV emitter still needs its own Assembly Line delivery. Its HSS-G frame batch is ready.
