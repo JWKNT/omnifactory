@@ -1,0 +1,7 @@
+# Metering sterile growth medium into the IV board reactor
+
+The IV board reactor is already returning all three buckets of spent medium per board. Its clean inlet still requires a visit with a portable tank. A plain export bus into the reactor could fill the large local tank while the next egg or Neuro Processing Unit waits for ten or sixteen buckets.
+
+The remaining open reactor face is the top at (22,87,−22). Use an ME Fluid Interface above the reactor and join it to the west item interface with one Fluix cable above (21,86,−22). The installed AE2 fluid interface has nine 4,000 mB storage slots. Configure just one for sterile growth medium. Fit an LV Fluid Regulator on the top of the reactor in IMPORT and KEEP_EXACT mode with a 4,000 mB target. Together the interface and reactor would reserve eight buckets, and the 6,000-tick reaction allows ample time to replenish one charge. Keep the existing portable route until an automatic replacement charge starts a second board.
+
+JEI gives the LV regulator one LV Electric Pump and two basic-grade circuits in an assembler at 30 EU/t for 100 ticks. Refined Circuits are accepted. The interface costs five Lapis Plates, one MV pump, one MV hull and both AE cores. Five plates, two Annihilation Cores and three Formation Cores were already on hand at the design survey. The ship board inlet routine starts the missing pump and hull work. Verify the fluid face is exposed and the regulator setting before configuring the interface. Keep the east and north power conduit connectors in place.
