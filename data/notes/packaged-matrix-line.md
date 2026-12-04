@@ -33,3 +33,5 @@ Five Printed Logic Circuits and four Printed Silicon were ready at 263h26m. The 
 At 264h49m the workshop crafted the Package Recipe Encoder. The fourth Titanium Plate and the spare Quantumprocessor went into its final recipe. The terminal returned one encoder. The planned socket is (20,81,−4). Transfer the Ultimate 9×9 Crystal Matrix recipe there and read both holders back before ordering a matrix.
 
 The encoder is installed at (20,81,−4). Its Ultimate pattern now reads back the complete 9×9 bill and one Crystal Matrix Ingot as the output. The encoder gives multiple buttons the same numeric ID, so the operator selects the recipe button by its visible position in the button list. Next read the recipe from each holder in its receiving machine.
+
+Both holders were read back in the Packager and Unpackager. AE2 accepted the first Ultimate order at tick 19,109,634 and returned a Crystal Matrix Ingot by tick 19,111,510. It used eleven Diamond Lattices, ten Nether Stars, twenty-four Diamonds and four Diamond Nuggets. Four loose stars remained. The eight regular engine plates were already in storage. Future matrix orders can use the installed recipe.

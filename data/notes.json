@@ -2731,10 +2731,10 @@
     {
       "name": "lunar-transceiver-pair.md",
       "first_ticks": 16853125,
-      "ticks": 19105621,
-      "sent_at": "2026-12-04T14:37:31-0500",
-      "versions": 14,
-      "bytes": 8526
+      "ticks": 19118328,
+      "sent_at": "2026-12-04T14:48:06-0500",
+      "versions": 15,
+      "bytes": 8934
     },
     {
       "name": "lunar-tritium-line.md",
@@ -3363,10 +3363,10 @@
     {
       "name": "packaged-matrix-line.md",
       "first_ticks": 17990155,
-      "ticks": 19100692,
-      "sent_at": "2026-12-04T14:33:24-0500",
-      "versions": 15,
-      "bytes": 7934
+      "ticks": 19112595,
+      "sent_at": "2026-12-04T14:43:19-0500",
+      "versions": 16,
+      "bytes": 8341
     },
     {
       "name": "packaged-miner-crafting.md",
@@ -3953,6 +3953,14 @@
       "bytes": 4489
     },
     {
+      "name": "resin-nitrogen-oxygen.md",
+      "first_ticks": 19120323,
+      "ticks": 19126902,
+      "sent_at": "2026-12-04T14:55:15-0500",
+      "versions": 2,
+      "bytes": 1562
+    },
+    {
       "name": "resonator-red-coal.md",
       "first_ticks": 14166696,
       "ticks": 14261541,
@@ -3963,10 +3971,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 19105623,
-      "sent_at": "2026-12-04T14:37:31-0500",
-      "versions": 2167,
-      "bytes": 11627
+      "ticks": 19126906,
+      "sent_at": "2026-12-04T14:55:15-0500",
+      "versions": 2170,
+      "bytes": 12205
     },
     {
       "name": "review-101h06m.md",
@@ -5163,18 +5171,18 @@
     {
       "name": "ship-field-generators.md",
       "first_ticks": 17183724,
-      "ticks": 19100694,
-      "sent_at": "2026-12-04T14:33:24-0500",
-      "versions": 39,
-      "bytes": 24255
+      "ticks": 19123320,
+      "sent_at": "2026-12-04T14:52:16-0500",
+      "versions": 40,
+      "bytes": 24658
     },
     {
       "name": "ship-flux-thrusters.md",
       "first_ticks": 17280755,
-      "ticks": 18472467,
-      "sent_at": "2026-12-04T05:49:53-0500",
-      "versions": 14,
-      "bytes": 7830
+      "ticks": 19126904,
+      "sent_at": "2026-12-04T14:55:15-0500",
+      "versions": 15,
+      "bytes": 8099
     },
     {
       "name": "ship-furnace-coils.md",

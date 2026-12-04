@@ -33,3 +33,5 @@ The first Vibrant Thruster reached storage. It used one of the four Prescient Cr
 The MV assembler produced four Enderium Energy Conduits from a Signalum conduit, then converted one of the four into four Draconium Energy Conduits. At tick 18,449,901 all four Draconium conduits and the three spare Enderium conduits were in storage. This covers the conduit bill for the four Dark Soularium Thrusters.
 
 The first spare Numismatic Dynamo is finished. The Silver Furnace passed through gold and diamond, and the bench combined the Diamond Furnace with two Vibrant Bimetal Gears, two Vibrant Alloy Plates and the two different coils. The first Resonant Thruster still needs four Enderium Plates. Once 32 Enderium Wires are reserved for the next NPU, send up to four newly cooled Enderium Ingots to the plate press. Its two Redstone Reception Coils and 27 Red Alloy Plates were already available.
+
+At 265h36m the workshop made its first Resonant Thruster. The crafting terminal used four Enderium Plates, one Redstone Reception Coil, the spare Numismatic Dynamo and three Red Alloy Plates. Seven more Resonant Thrusters are due for the eight Flux-Infused Thrusters.

@@ -1,0 +1,7 @@
+# Oxygen for the board refinery
+
+At 265h32m the epoxy bath held just 24 mB and the resin reactor was idle. Its 31,600 mB naphtha and 5,168 mB epichlorohydrin were waiting for nitrogen dioxide. The reactor below it held 64,000 mB nitrogen and only 1,000 mB oxygen. The air separator had another 63,200 mB nitrogen in its output. Workshop ME held over 75 million mB oxygen. Repeated bucket deliveries would keep the board line dependent on the player.
+
+Feed stored oxygen to the north face of the existing nitrogen reactor at (11,80,−13). Its south neighbor is the air separator, which supplies nitrogen. The north stub at (11,80,−14) has a disabled reactor connection. Its former upward air branch now holds an ME cable, and the commissioned air bypass joins the live elbow one block west. Recover only the terminal stub, keep the elbow, and fit an oxygen-only ME fluid export bus below the existing ME cable. Inspect the upper air connection after removal. Verify nitrogen dioxide production, epoxy delivery, and enough resin for the next circuit boards.
+
+The north service window is open and the terminal stub has been recovered. Its replacement ME cable supports an active south-facing oxygen export bus. Returning the filter bucket to ME raised the reactor oxygen input from 14,000 to 20,000 mB during the test. It then reached 64,000 mB and ran its 447-tick cycle at 120 EU/t. The resin bath rose from 24 to 888 mB epoxy. The source reactor consumed 432 mB epichlorohydrin during commissioning. The new oxygen feed runs while the player works elsewhere.
