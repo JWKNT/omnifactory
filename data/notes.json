@@ -3883,10 +3883,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 17810998,
-      "sent_at": "2026-12-03T20:38:40-0500",
-      "versions": 2050,
-      "bytes": 17426
+      "ticks": 17832364,
+      "sent_at": "2026-12-03T20:56:28-0500",
+      "versions": 2053,
+      "bytes": 17777
     },
     {
       "name": "review-101h06m.md",
@@ -4995,10 +4995,10 @@
     {
       "name": "ship-growth-medium.md",
       "first_ticks": 17250984,
-      "ticks": 17787705,
-      "sent_at": "2026-12-03T20:19:15-0500",
-      "versions": 13,
-      "bytes": 8004
+      "ticks": 17832364,
+      "sent_at": "2026-12-03T20:56:28-0500",
+      "versions": 16,
+      "bytes": 9554
     },
     {
       "name": "ship-neuro-processing.md",
@@ -5027,10 +5027,10 @@
     {
       "name": "ship-thruster-electrum.md",
       "first_ticks": 17721534,
-      "ticks": 17810369,
-      "sent_at": "2026-12-03T20:38:08-0500",
-      "versions": 7,
-      "bytes": 4338
+      "ticks": 17827950,
+      "sent_at": "2026-12-03T20:52:47-0500",
+      "versions": 9,
+      "bytes": 5249
     },
     {
       "name": "ship-thruster-supply.md",
@@ -5051,10 +5051,10 @@
     {
       "name": "ship-wetware-power.md",
       "first_ticks": 17396082,
-      "ticks": 17787705,
-      "sent_at": "2026-12-03T20:19:15-0500",
-      "versions": 6,
-      "bytes": 4349
+      "ticks": 17832364,
+      "sent_at": "2026-12-03T20:56:28-0500",
+      "versions": 7,
+      "bytes": 4866
     },
     {
       "name": "shulker-fuel-restart.md",
