@@ -21,3 +21,5 @@ At 254h49m all four craft-only slots on the star-tip drawer were back on. The ol
 At tick 18,416,838 the sixth regular Crystal Matrix Plate was in storage. Two more plates finish the four-engine bill. One lattice and three loose stars were already available for the seventh. Keep the Wyvern star block and 32 Dragon Heart flight flux reserved.
 
 At tick 18,469,934 the Thermal Compactor had returned the seventh Crystal Matrix Plate. Five Nether Stars were already in stock for the eighth plate. Its bill is eleven fresh lattices and ten stars.
+
+At 257h16m the eighth regular Crystal Matrix Plate was in storage. This funds all four warp engines at two plates each. The ultimate table used eleven lattices and ten Nether Stars for the final ingot and the compactor returned its plate. Keep these eight for the engines. Price subsequent Quantum Fluxed Eternium Heavy Plating separately when its quest unlocks.

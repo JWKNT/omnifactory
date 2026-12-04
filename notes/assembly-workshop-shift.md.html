@@ -32,7 +32,7 @@
     <main id="main" tabindex="-1" class="omni-main note-page">
       <header class="page-head">
         <h1 class="note-name">assembly-workshop-shift.md</h1>
-        <p class="note-meta"><span class="played">254 h 33 min</span> played · first sent at 79 h 25 min</p>
+        <p class="note-meta"><span class="played">257 h 14 min</span> played · first sent at 79 h 25 min</p>
       </header>
       <article class="note-body" data-fragment>
 <div class="note-prose prose"><h2>Changing the Assembly Line workshop shift</h2>
@@ -41,6 +41,7 @@
 <p>For a running focused worker with the refresh logic, <code>touch run/refresh-assembly-shift</code> loads updated Python modules after its current job. It retains the same PID and recorder. <code>touch run/finish-tower-shift</code> returns a focused worker to the broad workshop at the same boundary. Check the process command and the marker before and after the change. The checks are separate from a new session takeover, which follows the original stop and verification instructions.</p>
 <p>The ship shifts now share a player lock with shorter workshop visits. A newly started shift holds the lock through the whole operation, including child processes and portable tank transfers. It yields between visits when the player is on the ground in the workshop with the screen closed. This keeps a second visit from borrowing a tank between filling and emptying it. The older shift already running at 253h40m still uses suspension. Wait for the next shift boundary for the cooperative handoff. This change was tested with two separate processes sharing a temporary lock.</p>
 <p>At 254h31m the old round yielded at a grounded, screen-closed boundary. The next wetware round started with the cooperative lock. The previous tower remains suspended while the workshop wrapper runs. Read the PID in run/ship-workshop-boundary-owner and inspect its process tree before assuming ownership. A new-session takeover still stops inherited gameplay first.</p>
+<p>In the late ship round, the same matrix, gold and Thermal Elemental housekeeping ran between nearly every workshop visit. Some trips took longer than their own one-minute check interval. Later shifts check this group every three played minutes. Furnace charge checks remain separate. For the upper Witch and metal simulation chambers, the tender now tries a visible roof landing before the longer ground approach. The repeat ore mission joins the regular ship shifts and shares the same player lock.</p>
 </div>
       </article>
     </main>

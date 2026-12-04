@@ -219,10 +219,10 @@
     {
       "name": "assembly-workshop-shift.md",
       "first_ticks": 5718286,
-      "ticks": 18327856,
-      "sent_at": "2026-12-04T03:49:22-0500",
-      "versions": 3,
-      "bytes": 2138
+      "ticks": 18521281,
+      "sent_at": "2026-12-04T06:30:34-0500",
+      "versions": 4,
+      "bytes": 2639
     },
     {
       "name": "autoclave.md",
@@ -3323,10 +3323,10 @@
     {
       "name": "osmium-fusion-route.md",
       "first_ticks": 18361581,
-      "ticks": 18505980,
-      "sent_at": "2026-12-04T06:17:49-0500",
-      "versions": 3,
-      "bytes": 2603
+      "ticks": 18517641,
+      "sent_at": "2026-12-04T06:27:32-0500",
+      "versions": 4,
+      "bytes": 3000
     },
     {
       "name": "outer-end-grave.md",
@@ -3939,10 +3939,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 18507192,
-      "sent_at": "2026-12-04T06:18:49-0500",
-      "versions": 2117,
-      "bytes": 6345
+      "ticks": 18530075,
+      "sent_at": "2026-12-04T06:37:53-0500",
+      "versions": 2121,
+      "bytes": 6549
     },
     {
       "name": "review-101h06m.md",
@@ -5051,10 +5051,10 @@
     {
       "name": "ship-board-power.md",
       "first_ticks": 18475839,
-      "ticks": 18486705,
-      "sent_at": "2026-12-04T06:01:45-0500",
-      "versions": 2,
-      "bytes": 2027
+      "ticks": 18534608,
+      "sent_at": "2026-12-04T06:41:40-0500",
+      "versions": 5,
+      "bytes": 3701
     },
     {
       "name": "ship-board-stock.md",
@@ -5147,10 +5147,10 @@
     {
       "name": "ship-osmium-expedition.md",
       "first_ticks": 18505980,
-      "ticks": 18505980,
-      "sent_at": "2026-12-04T06:17:49-0500",
-      "versions": 1,
-      "bytes": 1140
+      "ticks": 18524873,
+      "sent_at": "2026-12-04T06:33:33-0500",
+      "versions": 3,
+      "bytes": 2365
     },
     {
       "name": "ship-pattern-capacity.md",
@@ -5163,10 +5163,10 @@
     {
       "name": "ship-plasma-carbon.md",
       "first_ticks": 18290140,
-      "ticks": 18499641,
-      "sent_at": "2026-12-04T06:12:32-0500",
-      "versions": 4,
-      "bytes": 2859
+      "ticks": 18523313,
+      "sent_at": "2026-12-04T06:32:15-0500",
+      "versions": 6,
+      "bytes": 3540
     },
     {
       "name": "ship-storage-upgrades.md",
@@ -5731,10 +5731,10 @@
     {
       "name": "tier-eight-matrix-budget.md",
       "first_ticks": 18010669,
-      "ticks": 18472467,
-      "sent_at": "2026-12-04T05:49:53-0500",
-      "versions": 10,
-      "bytes": 5186
+      "ticks": 18523313,
+      "sent_at": "2026-12-04T06:32:15-0500",
+      "versions": 11,
+      "bytes": 5550
     },
     {
       "name": "tier-five-miner-materials.md",
