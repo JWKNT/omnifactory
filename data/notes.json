@@ -771,10 +771,10 @@
     {
       "name": "crystal-matrix-ship-plates.md",
       "first_ticks": 17331354,
-      "ticks": 17983102,
-      "sent_at": "2026-12-03T23:02:05-0500",
-      "versions": 4,
-      "bytes": 3382
+      "ticks": 18004845,
+      "sent_at": "2026-12-03T23:20:12-0500",
+      "versions": 7,
+      "bytes": 4744
     },
     {
       "name": "crystal-mission-consumables.md",
@@ -3313,6 +3313,14 @@
       "bytes": 5375
     },
     {
+      "name": "packaged-matrix-line.md",
+      "first_ticks": 17990155,
+      "ticks": 17999849,
+      "sent_at": "2026-12-03T23:16:02-0500",
+      "versions": 2,
+      "bytes": 1706
+    },
+    {
       "name": "packaged-miner-crafting.md",
       "first_ticks": 7682868,
       "ticks": 15127201,
@@ -3883,10 +3891,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 17982118,
-      "sent_at": "2026-12-03T23:01:16-0500",
-      "versions": 2063,
-      "bytes": 18426
+      "ticks": 18004845,
+      "sent_at": "2026-12-03T23:20:12-0500",
+      "versions": 2068,
+      "bytes": 19337
     },
     {
       "name": "review-101h06m.md",
@@ -5755,10 +5763,10 @@
     {
       "name": "ultimate-ship-table.md",
       "first_ticks": 16650741,
-      "ticks": 17975804,
-      "sent_at": "2026-12-03T22:56:00-0500",
-      "versions": 12,
-      "bytes": 7710
+      "ticks": 17986963,
+      "sent_at": "2026-12-03T23:05:18-0500",
+      "versions": 13,
+      "bytes": 8738
     },
     {
       "name": "vacuum-freezer.md",
@@ -5915,10 +5923,10 @@
     {
       "name": "wetware-board-capacity.md",
       "first_ticks": 8014502,
-      "ticks": 17983102,
-      "sent_at": "2026-12-03T23:02:05-0500",
-      "versions": 22,
-      "bytes": 13799
+      "ticks": 18004845,
+      "sent_at": "2026-12-03T23:20:12-0500",
+      "versions": 24,
+      "bytes": 14540
     },
     {
       "name": "wetware-board-interface.md",
