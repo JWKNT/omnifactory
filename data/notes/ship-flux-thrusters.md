@@ -19,3 +19,5 @@ The fifth furnace finished the Lumium needed for the eighth shell. At 251h31m ME
 All eight filled Glowstone Elevation Units are in stock. The IV assembler's final charge left the tank empty. Two ordinary eight-output Microcircuit recipes then arrived from ME and waited for solder, including one for the next gemstone flight's guidance system. The roof crystal assembler held 4,848 mB. Transfer one spare bucket to the IV assembler when these ingredients are staged. The other 3,848 mB can stay with the crystal line.
 
 At tick 18,232,751 the player withdrew 1,000 mB of solder from the roof assembler. The IV assembler then reported 48 of 50 ticks on an eight-output Microcircuit recipe. Its two electronics batches had already been staged in the item slots.
+
+Four rotten flesh at the Atomic Reconstructor topped the leather reserve up to 24. Those 24 leather made four Bat’s Wings for the first vial. This route can use the nursery's leather or replenish from the workshop's rotten flesh while keeping Hellish Matter for the matrix cores. The first Flight Control Unit remains empty until the Soul Binder returns its charged output.

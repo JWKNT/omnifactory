@@ -219,10 +219,10 @@
     {
       "name": "assembly-workshop-shift.md",
       "first_ticks": 5718286,
-      "ticks": 5718286,
-      "sent_at": "2026-11-22T19:33:14-0500",
-      "versions": 1,
-      "bytes": 1195
+      "ticks": 18268333,
+      "sent_at": "2026-12-04T02:59:46-0500",
+      "versions": 2,
+      "bytes": 1771
     },
     {
       "name": "autoclave.md",
@@ -1771,10 +1771,10 @@
     {
       "name": "fusion-board-fibers.md",
       "first_ticks": 12144928,
-      "ticks": 18229583,
-      "sent_at": "2026-12-04T02:27:29-0500",
-      "versions": 7,
-      "bytes": 4265
+      "ticks": 18258738,
+      "sent_at": "2026-12-04T02:51:47-0500",
+      "versions": 10,
+      "bytes": 5675
     },
     {
       "name": "fusion-coil-electronics.md",
@@ -3419,10 +3419,10 @@
     {
       "name": "pasture-wheat.md",
       "first_ticks": 15889418,
-      "ticks": 17300479,
-      "sent_at": "2026-12-03T13:33:14-0500",
-      "versions": 4,
-      "bytes": 2522
+      "ticks": 18250584,
+      "sent_at": "2026-12-04T02:44:59-0500",
+      "versions": 5,
+      "bytes": 2946
     },
     {
       "name": "pattern-supplies.md",
@@ -3923,10 +3923,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 18239083,
-      "sent_at": "2026-12-04T02:35:24-0500",
-      "versions": 2092,
-      "bytes": 4213
+      "ticks": 18268333,
+      "sent_at": "2026-12-04T02:59:46-0500",
+      "versions": 2094,
+      "bytes": 4640
     },
     {
       "name": "review-101h06m.md",
@@ -5035,10 +5035,10 @@
     {
       "name": "ship-flux-thrusters.md",
       "first_ticks": 17280755,
-      "ticks": 18233337,
-      "sent_at": "2026-12-04T02:30:36-0500",
-      "versions": 8,
-      "bytes": 4957
+      "ticks": 18260302,
+      "sent_at": "2026-12-04T02:53:05-0500",
+      "versions": 9,
+      "bytes": 5334
     },
     {
       "name": "ship-furnace-coils.md",
@@ -5075,10 +5075,10 @@
     {
       "name": "ship-nickel-washer.md",
       "first_ticks": 18233337,
-      "ticks": 18233337,
-      "sent_at": "2026-12-04T02:30:36-0500",
-      "versions": 1,
-      "bytes": 1197
+      "ticks": 18260297,
+      "sent_at": "2026-12-04T02:53:04-0500",
+      "versions": 2,
+      "bytes": 1655
     },
     {
       "name": "ship-pattern-capacity.md",
