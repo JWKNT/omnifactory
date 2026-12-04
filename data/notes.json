@@ -1313,6 +1313,14 @@
       "bytes": 1322
     },
     {
+      "name": "factory-hot-naquadah-grave.md",
+      "first_ticks": 18219105,
+      "ticks": 18219105,
+      "sent_at": "2026-12-04T02:18:45-0500",
+      "versions": 1,
+      "bytes": 840
+    },
+    {
       "name": "factory-milestones-through-220h.md",
       "first_ticks": 15862251,
       "ticks": 15862251,
@@ -3915,10 +3923,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 18129398,
-      "sent_at": "2026-12-04T01:04:00-0500",
-      "versions": 2090,
-      "bytes": 4597
+      "ticks": 18219105,
+      "sent_at": "2026-12-04T02:18:45-0500",
+      "versions": 2091,
+      "bytes": 4680
     },
     {
       "name": "review-101h06m.md",
@@ -4527,6 +4535,14 @@
       "sent_at": "2026-12-03T23:47:02-0500",
       "versions": 2,
       "bytes": 2864
+    },
+    {
+      "name": "review-253h02m.md",
+      "first_ticks": 18219105,
+      "ticks": 18219105,
+      "sent_at": "2026-12-04T02:18:45-0500",
+      "versions": 1,
+      "bytes": 2518
     },
     {
       "name": "review-29h49m.md",
