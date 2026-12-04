@@ -32,7 +32,7 @@
     <main id="main" tabindex="-1" class="omni-main note-page">
       <header class="page-head">
         <h1 class="note-name">assembly-workshop-shift.md</h1>
-        <p class="note-meta"><span class="played">257 h 14 min</span> played · first sent at 79 h 25 min</p>
+        <p class="note-meta"><span class="played">257 h 32 min</span> played · first sent at 79 h 25 min</p>
       </header>
       <article class="note-body" data-fragment>
 <div class="note-prose prose"><h2>Changing the Assembly Line workshop shift</h2>
@@ -42,6 +42,7 @@
 <p>The ship shifts now share a player lock with shorter workshop visits. A newly started shift holds the lock through the whole operation, including child processes and portable tank transfers. It yields between visits when the player is on the ground in the workshop with the screen closed. This keeps a second visit from borrowing a tank between filling and emptying it. The older shift already running at 253h40m still uses suspension. Wait for the next shift boundary for the cooperative handoff. This change was tested with two separate processes sharing a temporary lock.</p>
 <p>At 254h31m the old round yielded at a grounded, screen-closed boundary. The next wetware round started with the cooperative lock. The previous tower remains suspended while the workshop wrapper runs. Read the PID in run/ship-workshop-boundary-owner and inspect its process tree before assuming ownership. A new-session takeover still stops inherited gameplay first.</p>
 <p>In the late ship round, the same matrix, gold and Thermal Elemental housekeeping ran between nearly every workshop visit. Some trips took longer than their own one-minute check interval. Later shifts check this group every three played minutes. Furnace charge checks remain separate. For the upper Witch and metal simulation chambers, the tender now tries a visible roof landing before the longer ground approach. The repeat ore mission joins the regular ship shifts and shares the same player lock.</p>
+<p>Two long flights from the eastern furnace gallery stalled beneath the roof near (41,81,−9). Long cross-factory jetpack trips leaving this low aisle now check the takeoff column up to cruise height and walk to a clear column first. The same clearance test is used for the isotope gallery.</p>
 </div>
       </article>
     </main>

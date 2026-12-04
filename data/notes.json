@@ -219,10 +219,10 @@
     {
       "name": "assembly-workshop-shift.md",
       "first_ticks": 5718286,
-      "ticks": 18521281,
-      "sent_at": "2026-12-04T06:30:34-0500",
-      "versions": 4,
-      "bytes": 2639
+      "ticks": 18543544,
+      "sent_at": "2026-12-04T06:49:07-0500",
+      "versions": 5,
+      "bytes": 2930
     },
     {
       "name": "autoclave.md",
@@ -3323,10 +3323,10 @@
     {
       "name": "osmium-fusion-route.md",
       "first_ticks": 18361581,
-      "ticks": 18517641,
-      "sent_at": "2026-12-04T06:27:32-0500",
-      "versions": 4,
-      "bytes": 3000
+      "ticks": 18538811,
+      "sent_at": "2026-12-04T06:45:10-0500",
+      "versions": 5,
+      "bytes": 3514
     },
     {
       "name": "outer-end-grave.md",
@@ -3939,10 +3939,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 18530075,
-      "sent_at": "2026-12-04T06:37:53-0500",
-      "versions": 2121,
-      "bytes": 6549
+      "ticks": 18539767,
+      "sent_at": "2026-12-04T06:45:58-0500",
+      "versions": 2122,
+      "bytes": 6655
     },
     {
       "name": "review-101h06m.md",
@@ -5051,10 +5051,10 @@
     {
       "name": "ship-board-power.md",
       "first_ticks": 18475839,
-      "ticks": 18534608,
-      "sent_at": "2026-12-04T06:41:40-0500",
-      "versions": 5,
-      "bytes": 3701
+      "ticks": 18539767,
+      "sent_at": "2026-12-04T06:45:58-0500",
+      "versions": 6,
+      "bytes": 4137
     },
     {
       "name": "ship-board-stock.md",
@@ -5147,10 +5147,10 @@
     {
       "name": "ship-osmium-expedition.md",
       "first_ticks": 18505980,
-      "ticks": 18524873,
-      "sent_at": "2026-12-04T06:33:33-0500",
-      "versions": 3,
-      "bytes": 2365
+      "ticks": 18545812,
+      "sent_at": "2026-12-04T06:51:00-0500",
+      "versions": 6,
+      "bytes": 3845
     },
     {
       "name": "ship-pattern-capacity.md",
@@ -5251,10 +5251,10 @@
     {
       "name": "signalum-line.md",
       "first_ticks": 5310612,
-      "ticks": 5388917,
-      "sent_at": "2026-11-22T14:58:45-0500",
-      "versions": 5,
-      "bytes": 2833
+      "ticks": 18551665,
+      "sent_at": "2026-12-04T06:55:53-0500",
+      "versions": 6,
+      "bytes": 3561
     },
     {
       "name": "signalum-tool-bag.md",
