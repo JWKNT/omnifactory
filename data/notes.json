@@ -3883,10 +3883,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 17832364,
-      "sent_at": "2026-12-03T20:56:28-0500",
-      "versions": 2053,
-      "bytes": 17777
+      "ticks": 17854224,
+      "sent_at": "2026-12-03T21:14:41-0500",
+      "versions": 2055,
+      "bytes": 17798
     },
     {
       "name": "review-101h06m.md",
@@ -4979,10 +4979,10 @@
     {
       "name": "ship-furnace-coils.md",
       "first_ticks": 16721831,
-      "ticks": 17791438,
-      "sent_at": "2026-12-03T20:22:22-0500",
-      "versions": 20,
-      "bytes": 11496
+      "ticks": 17854224,
+      "sent_at": "2026-12-03T21:14:41-0500",
+      "versions": 22,
+      "bytes": 12622
     },
     {
       "name": "ship-furnace-power.md",
@@ -5027,10 +5027,10 @@
     {
       "name": "ship-thruster-electrum.md",
       "first_ticks": 17721534,
-      "ticks": 17827950,
-      "sent_at": "2026-12-03T20:52:47-0500",
-      "versions": 9,
-      "bytes": 5249
+      "ticks": 17844464,
+      "sent_at": "2026-12-03T21:06:33-0500",
+      "versions": 10,
+      "bytes": 5799
     },
     {
       "name": "ship-thruster-supply.md",
