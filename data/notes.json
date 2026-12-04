@@ -2115,10 +2115,10 @@
     {
       "name": "growth-mixer-crafting.md",
       "first_ticks": 18320159,
-      "ticks": 18403952,
-      "sent_at": "2026-12-04T04:52:47-0500",
-      "versions": 3,
-      "bytes": 2392
+      "ticks": 18429606,
+      "sent_at": "2026-12-04T05:14:10-0500",
+      "versions": 5,
+      "bytes": 3127
     },
     {
       "name": "gypsum-sulfur-recovery.md",
@@ -3939,10 +3939,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 18406156,
-      "sent_at": "2026-12-04T04:54:37-0500",
-      "versions": 2106,
-      "bytes": 5061
+      "ticks": 18437007,
+      "sent_at": "2026-12-04T05:20:20-0500",
+      "versions": 2110,
+      "bytes": 5329
     },
     {
       "name": "review-101h06m.md",
@@ -4883,10 +4883,10 @@
     {
       "name": "roof-board-acid.md",
       "first_ticks": 18279846,
-      "ticks": 18315460,
-      "sent_at": "2026-12-04T03:39:03-0500",
-      "versions": 3,
-      "bytes": 1819
+      "ticks": 18423776,
+      "sent_at": "2026-12-04T05:09:18-0500",
+      "versions": 4,
+      "bytes": 2264
     },
     {
       "name": "roof-lumium-supply.md",
@@ -5067,10 +5067,10 @@
     {
       "name": "ship-field-generators.md",
       "first_ticks": 17183724,
-      "ticks": 18344337,
-      "sent_at": "2026-12-04T04:03:06-0500",
-      "versions": 15,
-      "bytes": 10116
+      "ticks": 18437007,
+      "sent_at": "2026-12-04T05:20:20-0500",
+      "versions": 16,
+      "bytes": 11225
     },
     {
       "name": "ship-flux-thrusters.md",
@@ -5699,10 +5699,10 @@
     {
       "name": "tier-eight-matrix-budget.md",
       "first_ticks": 18010669,
-      "ticks": 18349359,
-      "sent_at": "2026-12-04T04:07:18-0500",
-      "versions": 8,
-      "bytes": 4723
+      "ticks": 18417273,
+      "sent_at": "2026-12-04T05:03:53-0500",
+      "versions": 9,
+      "bytes": 4986
     },
     {
       "name": "tier-five-miner-materials.md",
