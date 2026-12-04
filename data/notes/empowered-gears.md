@@ -11,3 +11,5 @@ The MV caster produced both gears. Page 354 completed and the book reached 505 o
 The portable tank recovered the last 144 mB into ME storage. The caster is empty of molten Enori and its tool slot again contains the Ball Mold. Both gears are in workshop stock.
 
 Page 321 needs one Empowered Palis Gear and the Eternal Catalyst later consumes one. The pack's solidifier takes 576 mB per gear. Only the empowered block has a melting recipe, yielding 1,296 mB. The next charge can make two gears and bank the remaining 144 mB. The factory has the raw Palis block, sapphire, Mana Infused Ingot and Elite Component. The Empowerer also needs a Water Cell with the exact fluid tag. The existing Endervoir-fed cell filler supplies it. At the survey the MV gas caster held the Block Mold. Return that mold when the gears are out.
+
+The five Palis ingredients ran together on the stands. One empowered block reached storage and the MV extractor accepted it at tick 18,464,874. The fluid terminal subsequently showed the full 1,296 mB. The Gear Mold is fitted.

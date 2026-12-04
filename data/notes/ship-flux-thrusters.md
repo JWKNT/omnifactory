@@ -31,3 +31,5 @@ One assembler run makes all four Draconium Energy Conduits for the final thruste
 The first Vibrant Thruster reached storage. It used one of the four Prescient Crystals and one of the two Vibrant Alloy Energy Conduits. Three more Energetic-to-Vibrant upgrades will use the remaining crystals. Three Vibrant Thrusters go into each Dark Soularium Thruster.
 
 The MV assembler produced four Enderium Energy Conduits from a Signalum conduit, then converted one of the four into four Draconium Energy Conduits. At tick 18,449,901 all four Draconium conduits and the three spare Enderium conduits were in storage. This covers the conduit bill for the four Dark Soularium Thrusters.
+
+The first spare Numismatic Dynamo is finished. The Silver Furnace passed through gold and diamond, and the bench combined the Diamond Furnace with two Vibrant Bimetal Gears, two Vibrant Alloy Plates and the two different coils. The first Resonant Thruster still needs four Enderium Plates. Once 32 Enderium Wires are reserved for the next NPU, send up to four newly cooled Enderium Ingots to the plate press. Its two Redstone Reception Coils and 27 Red Alloy Plates were already available.

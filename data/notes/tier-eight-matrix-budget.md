@@ -19,3 +19,5 @@ The loose-star survey missed two Blocks of Nether Stars already in storage. JEI 
 At 254h49m all four craft-only slots on the star-tip drawer were back on. The old storage holds had left every filter blank. At the audit, three of the four tips were at one or less, even though their crafting card and capacity card were installed. The ship tender now restores a filter at six and holds it at twelve while making the next ten-star lot. The existing pyrotheum reserve for Mana Dust still takes precedence. The core drawer remains on its own control. A Blizz Powder order for eight and an Aerotheum Dust order for eight were accepted while the board line ran.
 
 At tick 18,416,838 the sixth regular Crystal Matrix Plate was in storage. Two more plates finish the four-engine bill. One lattice and three loose stars were already available for the seventh. Keep the Wyvern star block and 32 Dragon Heart flight flux reserved.
+
+At tick 18,469,934 the Thermal Compactor had returned the seventh Crystal Matrix Plate. Five Nether Stars were already in stock for the eighth plate. Its bill is eleven fresh lattices and ten stars.

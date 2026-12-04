@@ -1043,10 +1043,10 @@
     {
       "name": "empowered-gears.md",
       "first_ticks": 13720181,
-      "ticks": 18454121,
-      "sent_at": "2026-12-04T05:34:36-0500",
-      "versions": 5,
-      "bytes": 2097
+      "ticks": 18472467,
+      "sent_at": "2026-12-04T05:49:53-0500",
+      "versions": 6,
+      "bytes": 2325
     },
     {
       "name": "empowerer-batch-hoppers.md",
@@ -3939,10 +3939,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 18450555,
-      "sent_at": "2026-12-04T05:31:37-0500",
-      "versions": 2111,
-      "bytes": 5694
+      "ticks": 18486705,
+      "sent_at": "2026-12-04T06:01:45-0500",
+      "versions": 2114,
+      "bytes": 5961
     },
     {
       "name": "review-101h06m.md",
@@ -5041,6 +5041,14 @@
       "bytes": 2171
     },
     {
+      "name": "ship-board-power.md",
+      "first_ticks": 18475839,
+      "ticks": 18486705,
+      "sent_at": "2026-12-04T06:01:45-0500",
+      "versions": 2,
+      "bytes": 2027
+    },
+    {
       "name": "ship-calf-nursery.md",
       "first_ticks": 17372393,
       "ticks": 18393435,
@@ -5067,18 +5075,18 @@
     {
       "name": "ship-field-generators.md",
       "first_ticks": 17183724,
-      "ticks": 18450555,
-      "sent_at": "2026-12-04T05:31:37-0500",
-      "versions": 17,
-      "bytes": 11509
+      "ticks": 18486705,
+      "sent_at": "2026-12-04T06:01:45-0500",
+      "versions": 18,
+      "bytes": 11920
     },
     {
       "name": "ship-flux-thrusters.md",
       "first_ticks": 17280755,
-      "ticks": 18450555,
-      "sent_at": "2026-12-04T05:31:37-0500",
-      "versions": 13,
-      "bytes": 7339
+      "ticks": 18472467,
+      "sent_at": "2026-12-04T05:49:53-0500",
+      "versions": 14,
+      "bytes": 7830
     },
     {
       "name": "ship-furnace-coils.md",
@@ -5699,10 +5707,10 @@
     {
       "name": "tier-eight-matrix-budget.md",
       "first_ticks": 18010669,
-      "ticks": 18417273,
-      "sent_at": "2026-12-04T05:03:53-0500",
-      "versions": 9,
-      "bytes": 4986
+      "ticks": 18472467,
+      "sent_at": "2026-12-04T05:49:53-0500",
+      "versions": 10,
+      "bytes": 5186
     },
     {
       "name": "tier-five-miner-materials.md",
