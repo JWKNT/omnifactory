@@ -3947,10 +3947,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 18600238,
-      "sent_at": "2026-12-04T07:36:21-0500",
-      "versions": 2127,
-      "bytes": 7460
+      "ticks": 18610149,
+      "sent_at": "2026-12-04T07:44:37-0500",
+      "versions": 2128,
+      "bytes": 6756
     },
     {
       "name": "review-101h06m.md",
@@ -5099,10 +5099,10 @@
     {
       "name": "ship-field-generators.md",
       "first_ticks": 17183724,
-      "ticks": 18594829,
-      "sent_at": "2026-12-04T07:31:51-0500",
-      "versions": 20,
-      "bytes": 13045
+      "ticks": 18627732,
+      "sent_at": "2026-12-04T07:59:16-0500",
+      "versions": 22,
+      "bytes": 14721
     },
     {
       "name": "ship-flux-thrusters.md",
@@ -5155,10 +5155,10 @@
     {
       "name": "ship-osmium-expedition.md",
       "first_ticks": 18505980,
-      "ticks": 18607551,
-      "sent_at": "2026-12-04T07:42:27-0500",
-      "versions": 12,
-      "bytes": 7079
+      "ticks": 18627732,
+      "sent_at": "2026-12-04T07:59:16-0500",
+      "versions": 13,
+      "bytes": 7658
     },
     {
       "name": "ship-pattern-capacity.md",
@@ -5175,6 +5175,14 @@
       "sent_at": "2026-12-04T06:32:15-0500",
       "versions": 6,
       "bytes": 3540
+    },
+    {
+      "name": "ship-pulsating-iron.md",
+      "first_ticks": 18627732,
+      "ticks": 18627732,
+      "sent_at": "2026-12-04T07:59:16-0500",
+      "versions": 1,
+      "bytes": 973
     },
     {
       "name": "ship-storage-upgrades.md",
