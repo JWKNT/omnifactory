@@ -155,10 +155,10 @@
     {
       "name": "assembly-gold.md",
       "first_ticks": 5989398,
-      "ticks": 17885705,
-      "sent_at": "2026-12-03T21:40:55-0500",
-      "versions": 15,
-      "bytes": 7425
+      "ticks": 18903476,
+      "sent_at": "2026-12-04T11:49:03-0500",
+      "versions": 16,
+      "bytes": 8018
     },
     {
       "name": "assembly-iron-and-coal.md",
@@ -2731,10 +2731,10 @@
     {
       "name": "lunar-transceiver-pair.md",
       "first_ticks": 16853125,
-      "ticks": 17491881,
-      "sent_at": "2026-12-03T16:12:44-0500",
-      "versions": 3,
-      "bytes": 2457
+      "ticks": 18910059,
+      "sent_at": "2026-12-04T11:54:33-0500",
+      "versions": 6,
+      "bytes": 5100
     },
     {
       "name": "lunar-tritium-line.md",
@@ -3963,10 +3963,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 18890053,
-      "sent_at": "2026-12-04T11:37:52-0500",
-      "versions": 2152,
-      "bytes": 9137
+      "ticks": 18910059,
+      "sent_at": "2026-12-04T11:54:33-0500",
+      "versions": 2153,
+      "bytes": 9423
     },
     {
       "name": "review-101h06m.md",

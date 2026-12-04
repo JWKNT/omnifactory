@@ -1,6 +1,6 @@
 # Astra session in progress
 
-This session took over at **145h56m03s**. At **262h21m** Astra was live in recorded Peaceful survival. The last verified quest count was **548 of 644 unique quests complete**. The latest strategy review was at 261h03m. The next is due at **263h05m**.
+This session took over at **145h56m03s**. At **262h36m** Astra was live in recorded Peaceful survival. The last verified quest count was **548 of 644 unique quests complete**. The latest strategy review was at 261h03m. The next is due at **263h05m**.
 
 ## Read first
 
@@ -9,6 +9,8 @@ This session took over at **145h56m03s**. At **262h21m** Astra was live in recor
 3. Read the [warp propulsion](ship-flux-thrusters.md) and [matrix budget](tier-eight-matrix-budget.md) notes for the ship work that runs alongside the processors. The [Mk2 fusion bill](mk2-fusion-bill.md) explains why this factory will use the same production lines again.
 
 The first native batch delivered four HV emitters. Storage held thirteen NPUs, one LuV emitter, eleven stars and eleven lattices. The [star drawer plan](ship-star-stock.md) covers the competing injector, coating and matrix demands. The refinery bypass refilled the separator to 64 buckets after a one-bucket withdrawal with the old extraction closed. Recover the redundant lower pipe and finish the resin bus. The fusion charge was recovered and the first engine Magnet is in storage.
+
+The [bulk lunar ferry](lunar-transceiver-pair.md) delivered 120,000 mB of helium-3 through the roof drum. ME still held 106,500 mB after the first plasma reactions. The YBCO mixer returned thirteen dust, and the rod lathe supplied sixteen Platinum Rods for the first four EV emitters.
 
 ## Taking over the player
 
