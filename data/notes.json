@@ -771,10 +771,10 @@
     {
       "name": "crystal-matrix-ship-plates.md",
       "first_ticks": 17331354,
-      "ticks": 17685633,
-      "sent_at": "2026-12-03T18:54:11-0500",
-      "versions": 3,
-      "bytes": 2570
+      "ticks": 17983102,
+      "sent_at": "2026-12-03T23:02:05-0500",
+      "versions": 4,
+      "bytes": 3382
     },
     {
       "name": "crystal-mission-consumables.md",
@@ -3243,10 +3243,10 @@
     {
       "name": "oil-rig.md",
       "first_ticks": 3099411,
-      "ticks": 14742773,
-      "sent_at": "2026-12-02T01:58:40-0500",
-      "versions": 68,
-      "bytes": 31105
+      "ticks": 17975804,
+      "sent_at": "2026-12-03T22:56:00-0500",
+      "versions": 69,
+      "bytes": 31689
     },
     {
       "name": "operator-145h55m.md",
@@ -3883,10 +3883,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 17907644,
-      "sent_at": "2026-12-03T21:59:12-0500",
-      "versions": 2059,
-      "bytes": 18098
+      "ticks": 17982118,
+      "sent_at": "2026-12-03T23:01:16-0500",
+      "versions": 2063,
+      "bytes": 18426
     },
     {
       "name": "review-101h06m.md",
@@ -4955,10 +4955,10 @@
     {
       "name": "ship-calf-nursery.md",
       "first_ticks": 17372393,
-      "ticks": 17880833,
-      "sent_at": "2026-12-03T21:36:51-0500",
-      "versions": 13,
-      "bytes": 7562
+      "ticks": 17982118,
+      "sent_at": "2026-12-03T23:01:16-0500",
+      "versions": 14,
+      "bytes": 8174
     },
     {
       "name": "ship-certus-supply.md",
@@ -4979,18 +4979,18 @@
     {
       "name": "ship-flux-thrusters.md",
       "first_ticks": 17280755,
-      "ticks": 17291062,
-      "sent_at": "2026-12-03T13:25:23-0500",
-      "versions": 2,
-      "bytes": 2106
+      "ticks": 17975804,
+      "sent_at": "2026-12-03T22:56:00-0500",
+      "versions": 4,
+      "bytes": 3156
     },
     {
       "name": "ship-furnace-coils.md",
       "first_ticks": 16721831,
-      "ticks": 17907644,
-      "sent_at": "2026-12-03T21:59:12-0500",
-      "versions": 23,
-      "bytes": 13011
+      "ticks": 17968264,
+      "sent_at": "2026-12-03T22:49:43-0500",
+      "versions": 24,
+      "bytes": 13409
     },
     {
       "name": "ship-furnace-power.md",
@@ -5755,10 +5755,10 @@
     {
       "name": "ultimate-ship-table.md",
       "first_ticks": 16650741,
-      "ticks": 17866907,
-      "sent_at": "2026-12-03T21:25:15-0500",
-      "versions": 10,
-      "bytes": 6770
+      "ticks": 17975804,
+      "sent_at": "2026-12-03T22:56:00-0500",
+      "versions": 12,
+      "bytes": 7710
     },
     {
       "name": "vacuum-freezer.md",
@@ -5915,10 +5915,10 @@
     {
       "name": "wetware-board-capacity.md",
       "first_ticks": 8014502,
-      "ticks": 10471412,
-      "sent_at": "2026-11-25T13:34:12-0500",
-      "versions": 21,
-      "bytes": 13215
+      "ticks": 17983102,
+      "sent_at": "2026-12-03T23:02:05-0500",
+      "versions": 22,
+      "bytes": 13799
     },
     {
       "name": "wetware-board-interface.md",
