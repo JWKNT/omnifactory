@@ -29,3 +29,5 @@ All four Flight Control Units are filled. The first Energetic Thruster has a Pre
 One assembler run makes all four Draconium Energy Conduits for the final thrusters. It takes two single Draconium Wires, six Conduit Binder and one Enderium Energy Conduit. Two Signalum Energy Conduits from earlier construction are available for the intermediate stage. The assembler makes four Enderium conduits from one Signalum conduit, two Enderium Wires and six binder. Keep the next NPU’s 32 wires available first.
 
 The first Vibrant Thruster reached storage. It used one of the four Prescient Crystals and one of the two Vibrant Alloy Energy Conduits. Three more Energetic-to-Vibrant upgrades will use the remaining crystals. Three Vibrant Thrusters go into each Dark Soularium Thruster.
+
+The MV assembler produced four Enderium Energy Conduits from a Signalum conduit, then converted one of the four into four Draconium Energy Conduits. At tick 18,449,901 all four Draconium conduits and the three spare Enderium conduits were in storage. This covers the conduit bill for the four Dark Soularium Thrusters.

@@ -1043,10 +1043,10 @@
     {
       "name": "empowered-gears.md",
       "first_ticks": 13720181,
-      "ticks": 13731550,
-      "sent_at": "2026-12-01T10:51:48-0500",
-      "versions": 4,
-      "bytes": 1537
+      "ticks": 18454121,
+      "sent_at": "2026-12-04T05:34:36-0500",
+      "versions": 5,
+      "bytes": 2097
     },
     {
       "name": "empowerer-batch-hoppers.md",
@@ -3939,10 +3939,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 18437007,
-      "sent_at": "2026-12-04T05:20:20-0500",
-      "versions": 2110,
-      "bytes": 5329
+      "ticks": 18450555,
+      "sent_at": "2026-12-04T05:31:37-0500",
+      "versions": 2111,
+      "bytes": 5694
     },
     {
       "name": "review-101h06m.md",
@@ -5059,26 +5059,26 @@
     {
       "name": "ship-chromium.md",
       "first_ticks": 18316687,
-      "ticks": 18316687,
-      "sent_at": "2026-12-04T03:40:04-0500",
-      "versions": 1,
-      "bytes": 986
+      "ticks": 18450555,
+      "sent_at": "2026-12-04T05:31:37-0500",
+      "versions": 2,
+      "bytes": 1349
     },
     {
       "name": "ship-field-generators.md",
       "first_ticks": 17183724,
-      "ticks": 18437007,
-      "sent_at": "2026-12-04T05:20:20-0500",
-      "versions": 16,
-      "bytes": 11225
+      "ticks": 18450555,
+      "sent_at": "2026-12-04T05:31:37-0500",
+      "versions": 17,
+      "bytes": 11509
     },
     {
       "name": "ship-flux-thrusters.md",
       "first_ticks": 17280755,
-      "ticks": 18403952,
-      "sent_at": "2026-12-04T04:52:47-0500",
-      "versions": 12,
-      "bytes": 7019
+      "ticks": 18450555,
+      "sent_at": "2026-12-04T05:31:37-0500",
+      "versions": 13,
+      "bytes": 7339
     },
     {
       "name": "ship-furnace-coils.md",
@@ -5131,10 +5131,10 @@
     {
       "name": "ship-plasma-carbon.md",
       "first_ticks": 18290140,
-      "ticks": 18393435,
-      "sent_at": "2026-12-04T04:44:01-0500",
-      "versions": 2,
-      "bytes": 1948
+      "ticks": 18450555,
+      "sent_at": "2026-12-04T05:31:37-0500",
+      "versions": 3,
+      "bytes": 2289
     },
     {
       "name": "ship-storage-upgrades.md",
@@ -5983,6 +5983,14 @@
       "sent_at": "2026-11-22T09:21:50-0500",
       "versions": 1,
       "bytes": 1172
+    },
+    {
+      "name": "warp-engine-dislocators.md",
+      "first_ticks": 18449800,
+      "ticks": 18449800,
+      "sent_at": "2026-12-04T05:31:00-0500",
+      "versions": 1,
+      "bytes": 1213
     },
     {
       "name": "washer-water.md",
