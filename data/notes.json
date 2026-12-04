@@ -219,10 +219,10 @@
     {
       "name": "assembly-workshop-shift.md",
       "first_ticks": 5718286,
-      "ticks": 18268333,
-      "sent_at": "2026-12-04T02:59:46-0500",
-      "versions": 2,
-      "bytes": 1771
+      "ticks": 18327856,
+      "sent_at": "2026-12-04T03:49:22-0500",
+      "versions": 3,
+      "bytes": 2138
     },
     {
       "name": "autoclave.md",
@@ -2113,6 +2113,14 @@
       "bytes": 1732
     },
     {
+      "name": "growth-mixer-crafting.md",
+      "first_ticks": 18320159,
+      "ticks": 18320159,
+      "sent_at": "2026-12-04T03:42:58-0500",
+      "versions": 1,
+      "bytes": 1511
+    },
+    {
       "name": "gypsum-sulfur-recovery.md",
       "first_ticks": 10884879,
       "ticks": 15841079,
@@ -3923,10 +3931,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 18312309,
-      "sent_at": "2026-12-04T03:36:25-0500",
-      "versions": 2098,
-      "bytes": 4618
+      "ticks": 18327856,
+      "sent_at": "2026-12-04T03:49:22-0500",
+      "versions": 2099,
+      "bytes": 4734
     },
     {
       "name": "review-101h06m.md",
@@ -5607,6 +5615,14 @@
       "sent_at": "2026-11-30T05:53:18-0500",
       "versions": 18,
       "bytes": 10553
+    },
+    {
+      "name": "telepad-crystal-grains.md",
+      "first_ticks": 18327856,
+      "ticks": 18340045,
+      "sent_at": "2026-12-04T03:59:32-0500",
+      "versions": 2,
+      "bytes": 1330
     },
     {
       "name": "thermal-compactor-plate-orders.md",

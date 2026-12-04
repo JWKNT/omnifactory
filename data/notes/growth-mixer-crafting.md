@@ -1,0 +1,7 @@
+# Stocking the growth mixer between assembly orders
+
+At 254h24m the growth mixer held 64 buckets of distilled water and one tiny salt. Its ingredient chest held one more salt. ME held two beef, 578 cane, 18 Salt and no loose mince or sugar. The four-slot robot arm already meters one mince, one tiny salt and four sugar into each reaction. The missing step is asking the network to turn food into those ingredients when the arm takes them. Without that request a full water supply and a charged heater can both sit idle.
+
+The existing ME patterns make six small mince per beef, one full mince per four small portions, and sugar from cane. JEI gives nine tiny salt for one Salt in the grid. Encode that pattern. Start the three affordable mince now and refill the feeder and cane supply while the new hardware is made.
+
+Plan to stock two charges in an ME Interface against the existing west arm. A Crafting Card in that interface can replenish two mince, two tiny salt and eight sugar. The interface can replace the small chest once all three patterns, the card and interface are ready. Empty the chest and recover its export bus and Capacity Card before the swap. The downward socket on the cable directly above the mixer is vacant. The machine accepts a top cover. A fluid-level emitter there can control production against 32,000 mB of sterile medium in ME. Test the cover's actual redstone response before enabling the crafting card. That leaves ingredients for ship fittings once the fluid reserve is full.
