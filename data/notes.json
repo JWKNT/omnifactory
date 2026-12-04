@@ -3883,10 +3883,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 17791438,
-      "sent_at": "2026-12-03T20:22:22-0500",
-      "versions": 2048,
-      "bytes": 17264
+      "ticks": 17810998,
+      "sent_at": "2026-12-03T20:38:40-0500",
+      "versions": 2050,
+      "bytes": 17426
     },
     {
       "name": "review-101h06m.md",
@@ -4963,10 +4963,10 @@
     {
       "name": "ship-field-generators.md",
       "first_ticks": 17183724,
-      "ticks": 17790805,
-      "sent_at": "2026-12-03T20:21:50-0500",
-      "versions": 4,
-      "bytes": 5244
+      "ticks": 17801409,
+      "sent_at": "2026-12-03T20:30:40-0500",
+      "versions": 5,
+      "bytes": 5722
     },
     {
       "name": "ship-flux-thrusters.md",
@@ -5027,10 +5027,10 @@
     {
       "name": "ship-thruster-electrum.md",
       "first_ticks": 17721534,
-      "ticks": 17767085,
-      "sent_at": "2026-12-03T20:02:04-0500",
-      "versions": 5,
-      "bytes": 3404
+      "ticks": 17810369,
+      "sent_at": "2026-12-03T20:38:08-0500",
+      "versions": 7,
+      "bytes": 4338
     },
     {
       "name": "ship-thruster-supply.md",
@@ -5043,10 +5043,10 @@
     {
       "name": "ship-wetware-capacity.md",
       "first_ticks": 17363575,
-      "ticks": 17777513,
-      "sent_at": "2026-12-03T20:10:45-0500",
-      "versions": 31,
-      "bytes": 17812
+      "ticks": 17809087,
+      "sent_at": "2026-12-03T20:37:04-0500",
+      "versions": 33,
+      "bytes": 18562
     },
     {
       "name": "ship-wetware-power.md",
