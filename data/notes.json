@@ -1763,10 +1763,10 @@
     {
       "name": "fusion-board-fibers.md",
       "first_ticks": 12144928,
-      "ticks": 18118016,
-      "sent_at": "2026-12-04T00:54:30-0500",
-      "versions": 5,
-      "bytes": 3475
+      "ticks": 18129398,
+      "sent_at": "2026-12-04T01:04:00-0500",
+      "versions": 6,
+      "bytes": 3890
     },
     {
       "name": "fusion-coil-electronics.md",
@@ -3915,10 +3915,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 18119551,
-      "sent_at": "2026-12-04T00:55:47-0500",
-      "versions": 2089,
-      "bytes": 4387
+      "ticks": 18129398,
+      "sent_at": "2026-12-04T01:04:00-0500",
+      "versions": 2090,
+      "bytes": 4597
     },
     {
       "name": "review-101h06m.md",
@@ -5011,10 +5011,10 @@
     {
       "name": "ship-field-generators.md",
       "first_ticks": 17183724,
-      "ticks": 18098316,
-      "sent_at": "2026-12-04T00:38:05-0500",
-      "versions": 11,
-      "bytes": 8746
+      "ticks": 18129398,
+      "sent_at": "2026-12-04T01:04:00-0500",
+      "versions": 12,
+      "bytes": 9123
     },
     {
       "name": "ship-flux-thrusters.md",
