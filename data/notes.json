@@ -3363,10 +3363,10 @@
     {
       "name": "packaged-matrix-line.md",
       "first_ticks": 17990155,
-      "ticks": 18746527,
-      "sent_at": "2026-12-04T09:38:16-0500",
-      "versions": 8,
-      "bytes": 4990
+      "ticks": 18757695,
+      "sent_at": "2026-12-04T09:47:34-0500",
+      "versions": 9,
+      "bytes": 5562
     },
     {
       "name": "packaged-miner-crafting.md",
@@ -3851,10 +3851,10 @@
     {
       "name": "refinery-diesel-return.md",
       "first_ticks": 11050108,
-      "ticks": 14193605,
-      "sent_at": "2026-12-01T18:21:02-0500",
-      "versions": 3,
-      "bytes": 1535
+      "ticks": 18769513,
+      "sent_at": "2026-12-04T09:57:25-0500",
+      "versions": 4,
+      "bytes": 2035
     },
     {
       "name": "refinery-feed.md",
@@ -3955,10 +3955,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 18732254,
-      "sent_at": "2026-12-04T09:26:22-0500",
-      "versions": 2138,
-      "bytes": 7399
+      "ticks": 18769513,
+      "sent_at": "2026-12-04T09:57:25-0500",
+      "versions": 2140,
+      "bytes": 7702
     },
     {
       "name": "review-101h06m.md",
@@ -5115,10 +5115,10 @@
     {
       "name": "ship-field-generators.md",
       "first_ticks": 17183724,
-      "ticks": 18649923,
-      "sent_at": "2026-12-04T08:17:46-0500",
-      "versions": 23,
-      "bytes": 15163
+      "ticks": 18769513,
+      "sent_at": "2026-12-04T09:57:25-0500",
+      "versions": 26,
+      "bytes": 16509
     },
     {
       "name": "ship-flux-thrusters.md",
@@ -5187,10 +5187,10 @@
     {
       "name": "ship-osmium-wire.md",
       "first_ticks": 18732254,
-      "ticks": 18751289,
-      "sent_at": "2026-12-04T09:42:14-0500",
-      "versions": 3,
-      "bytes": 3120
+      "ticks": 18769513,
+      "sent_at": "2026-12-04T09:57:25-0500",
+      "versions": 4,
+      "bytes": 3424
     },
     {
       "name": "ship-pattern-capacity.md",
@@ -6067,10 +6067,10 @@
     {
       "name": "warp-engine-dislocators.md",
       "first_ticks": 18449800,
-      "ticks": 18746527,
-      "sent_at": "2026-12-04T09:38:16-0500",
-      "versions": 2,
-      "bytes": 1713
+      "ticks": 18766569,
+      "sent_at": "2026-12-04T09:54:58-0500",
+      "versions": 3,
+      "bytes": 2664
     },
     {
       "name": "washer-water.md",
