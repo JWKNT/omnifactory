@@ -1771,10 +1771,10 @@
     {
       "name": "fusion-board-fibers.md",
       "first_ticks": 12144928,
-      "ticks": 18129398,
-      "sent_at": "2026-12-04T01:04:00-0500",
-      "versions": 6,
-      "bytes": 3890
+      "ticks": 18229583,
+      "sent_at": "2026-12-04T02:27:29-0500",
+      "versions": 7,
+      "bytes": 4265
     },
     {
       "name": "fusion-coil-electronics.md",
@@ -2443,10 +2443,10 @@
     {
       "name": "iv-board-sterile-inlet.md",
       "first_ticks": 18050691,
-      "ticks": 18123015,
-      "sent_at": "2026-12-04T00:58:40-0500",
-      "versions": 6,
-      "bytes": 3972
+      "ticks": 18229583,
+      "sent_at": "2026-12-04T02:27:29-0500",
+      "versions": 7,
+      "bytes": 4322
     },
     {
       "name": "iv-chemical-models.md",
@@ -3923,10 +3923,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 18219105,
-      "sent_at": "2026-12-04T02:18:45-0500",
-      "versions": 2091,
-      "bytes": 4680
+      "ticks": 18239083,
+      "sent_at": "2026-12-04T02:35:24-0500",
+      "versions": 2092,
+      "bytes": 4213
     },
     {
       "name": "review-101h06m.md",
@@ -5027,18 +5027,18 @@
     {
       "name": "ship-field-generators.md",
       "first_ticks": 17183724,
-      "ticks": 18129398,
-      "sent_at": "2026-12-04T01:04:00-0500",
-      "versions": 12,
-      "bytes": 9123
+      "ticks": 18239083,
+      "sent_at": "2026-12-04T02:35:24-0500",
+      "versions": 13,
+      "bytes": 9435
     },
     {
       "name": "ship-flux-thrusters.md",
       "first_ticks": 17280755,
-      "ticks": 18112136,
-      "sent_at": "2026-12-04T00:49:36-0500",
-      "versions": 6,
-      "bytes": 4278
+      "ticks": 18233337,
+      "sent_at": "2026-12-04T02:30:36-0500",
+      "versions": 8,
+      "bytes": 4957
     },
     {
       "name": "ship-furnace-coils.md",
@@ -5071,6 +5071,14 @@
       "sent_at": "2026-12-03T12:56:40-0500",
       "versions": 2,
       "bytes": 2275
+    },
+    {
+      "name": "ship-nickel-washer.md",
+      "first_ticks": 18233337,
+      "ticks": 18233337,
+      "sent_at": "2026-12-04T02:30:36-0500",
+      "versions": 1,
+      "bytes": 1197
     },
     {
       "name": "ship-pattern-capacity.md",
