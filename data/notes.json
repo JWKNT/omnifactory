@@ -1763,10 +1763,10 @@
     {
       "name": "fusion-board-fibers.md",
       "first_ticks": 12144928,
-      "ticks": 12166203,
-      "sent_at": "2026-11-30T13:00:52-0500",
-      "versions": 3,
-      "bytes": 2448
+      "ticks": 18118016,
+      "sent_at": "2026-12-04T00:54:30-0500",
+      "versions": 5,
+      "bytes": 3475
     },
     {
       "name": "fusion-coil-electronics.md",
@@ -2435,10 +2435,10 @@
     {
       "name": "iv-board-sterile-inlet.md",
       "first_ticks": 18050691,
-      "ticks": 18085755,
-      "sent_at": "2026-12-04T00:27:37-0500",
-      "versions": 5,
-      "bytes": 3450
+      "ticks": 18123015,
+      "sent_at": "2026-12-04T00:58:40-0500",
+      "versions": 6,
+      "bytes": 3972
     },
     {
       "name": "iv-chemical-models.md",
@@ -3915,10 +3915,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 18098316,
-      "sent_at": "2026-12-04T00:38:05-0500",
-      "versions": 2087,
-      "bytes": 3897
+      "ticks": 18119551,
+      "sent_at": "2026-12-04T00:55:47-0500",
+      "versions": 2089,
+      "bytes": 4387
     },
     {
       "name": "review-101h06m.md",
@@ -5019,10 +5019,10 @@
     {
       "name": "ship-flux-thrusters.md",
       "first_ticks": 17280755,
-      "ticks": 18092904,
-      "sent_at": "2026-12-04T00:33:35-0500",
-      "versions": 5,
-      "bytes": 3663
+      "ticks": 18112136,
+      "sent_at": "2026-12-04T00:49:36-0500",
+      "versions": 6,
+      "bytes": 4278
     },
     {
       "name": "ship-furnace-coils.md",
@@ -5379,10 +5379,10 @@
     {
       "name": "solidified-elements.md",
       "first_ticks": 1250240,
-      "ticks": 18102891,
-      "sent_at": "2026-12-04T00:41:54-0500",
-      "versions": 22,
-      "bytes": 9470
+      "ticks": 18113002,
+      "sent_at": "2026-12-04T00:50:20-0500",
+      "versions": 24,
+      "bytes": 10349
     },
     {
       "name": "soul-binder-item-return.md",
@@ -5619,10 +5619,10 @@
     {
       "name": "tier-eight-matrix-budget.md",
       "first_ticks": 18010669,
-      "ticks": 18095062,
-      "sent_at": "2026-12-04T00:35:23-0500",
-      "versions": 4,
-      "bytes": 2540
+      "ticks": 18112136,
+      "sent_at": "2026-12-04T00:49:36-0500",
+      "versions": 5,
+      "bytes": 3036
     },
     {
       "name": "tier-five-miner-materials.md",
