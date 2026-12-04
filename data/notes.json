@@ -3963,10 +3963,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 18910059,
-      "sent_at": "2026-12-04T11:54:33-0500",
-      "versions": 2153,
-      "bytes": 9423
+      "ticks": 18926240,
+      "sent_at": "2026-12-04T12:08:02-0500",
+      "versions": 2154,
+      "bytes": 9494
     },
     {
       "name": "review-101h06m.md",
@@ -5243,10 +5243,10 @@
     {
       "name": "ship-star-stock.md",
       "first_ticks": 18873423,
-      "ticks": 18885545,
-      "sent_at": "2026-12-04T11:34:07-0500",
-      "versions": 2,
-      "bytes": 1694
+      "ticks": 18926240,
+      "sent_at": "2026-12-04T12:08:02-0500",
+      "versions": 3,
+      "bytes": 2107
     },
     {
       "name": "ship-storage-upgrades.md",
