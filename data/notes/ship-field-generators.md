@@ -33,3 +33,5 @@ The fourth Neuro Processing Unit reached ME at tick 18,097,236. The wiremill del
 At tick 18,118,007 the ZPM assembler accepted a single order for eight Wetware Processors. Both 200-tick lots finished. A second sterile bucket can cover both lots when the LuV converter's four cells can deliver 400 ticks of four-amp output. The fifth NPU had all eight processors and ten single Enderium Wires at 251h47m. The final Assembly Line charge remains in its hatch.
 
 At tick 18,238,694 ME held five Neuro Processing Units. The next board had reached 4,566 of 6,000 ticks in the IV reactor. After the fifth assembly there were 32 stem cells, two etched substrates, and 14,000 mB of sterile medium already back in the north hatch. Eleven NPUs remain for the two field generators.
+
+The sixth unit reached storage by tick 18,304,341. The two LuV converters had recovered sufficient charge during the lunar helium ferry trip. After the assembly the north hatch held sixteen buckets again, with nineteen more buckets in ME. Two boards, forty stem cells and two Enderium Wires carried into the seventh unit.
