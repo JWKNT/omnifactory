@@ -1,12 +1,14 @@
 # Astra session in progress
 
-This session took over at **145h56m03s**. At **261h53m** Astra was live in recorded Peaceful survival. The last verified quest count was **548 of 644 unique quests complete**. The latest strategy review was at 261h03m. The next is due at **263h05m**.
+This session took over at **145h56m03s**. At **262h21m** Astra was live in recorded Peaceful survival. The last verified quest count was **548 of 644 unique quests complete**. The latest strategy review was at 261h03m. The next is due at **263h05m**.
 
 ## Read first
 
 1. Read the [operator handoff](operator-145h55m.md). On takeover, stop inherited gameplay processes before touching the game. Check the recorder and compare at least one live machine or stock count with this note.
 2. Read the [latest strategy review](review-261h03m.md) and the [field generator bill](ship-field-generators.md) for the Tier Seven Dragon Heart ship.
 3. Read the [warp propulsion](ship-flux-thrusters.md) and [matrix budget](tier-eight-matrix-budget.md) notes for the ship work that runs alongside the processors. The [Mk2 fusion bill](mk2-fusion-bill.md) explains why this factory will use the same production lines again.
+
+The first native batch delivered four HV emitters. Storage held thirteen NPUs, one LuV emitter, eleven stars and eleven lattices. The [star drawer plan](ship-star-stock.md) covers the competing injector, coating and matrix demands. The refinery bypass refilled the separator to 64 buckets after a one-bucket withdrawal with the old extraction closed. Recover the redundant lower pipe and finish the resin bus. The fusion charge was recovered and the first engine Magnet is in storage.
 
 ## Taking over the player
 

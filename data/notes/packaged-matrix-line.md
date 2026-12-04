@@ -25,3 +25,5 @@ At 260h30m all three internal grid nodes reported active on the workshop network
 At 261h03m the workshop held eight Crystaltine Ingots, five star nuggets and ten lapis. The ninth ingot can finish the first holder block. The planned encoder site is (20,81,−4), beside the Ultimate Crafter. scripts/ship_package_encoder.py compares the recipe to live JEI and checks the saved holder in each machine. The station has yet to produce a package.
 
 The ninth Crystaltine Ingot made the block. The resulting three holders brought stock to four at 261h20m. Two can go into the new encoder and the other two can serve the live matrix recipe.
+
+At 262h06m storage held a spare ME Pattern Terminal, two ME Packaging Components, four Recipe Pattern Holders, eleven Diamond Lattices and eleven Nether Stars. The AE2 Stuff Pattern Encoder still needed its HV hull and an annihilation core. Four new Titanium Plates are due for the Package Recipe Encoder itself. Finish that encoder with four holders available, then make the spares for the other package crafters. Keep the ten-star matrix order separate from the improved-star and propulsion reserves.

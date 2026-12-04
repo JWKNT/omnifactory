@@ -13,3 +13,5 @@ The first fresh basic Dislocator reached workshop stock. Three Nether Stars and 
 By 261h43m ME held five cold and two hot Draconium Ingots after the next fifth-furnace order. The item bill for the first Advanced Dislocator was funded. The basic item, four cold ingots, three pearls and a Dragon Egg were all present. The eight injector pads and core were empty, and the carried and network dislocators passed the bound-item check.
 
 The staged recipe revealed a missing tier requirement. All eight occupied injectors must be Draconic. Only one is installed. Follow the [injector expansion and recovery plan](ship-draconic-injectors.md).
+
+At 262h07m the idle core and all eight injector slots gave back the staged Advanced Dislocator ingredients. The workshop then crafted its first Magnet with the recovered Basic Dislocator, four cold Draconium Ingots and two Redstone Blocks. Storage confirmed the Magnet. The fusion bay is available for the Wyvern and Draconic injector upgrades.

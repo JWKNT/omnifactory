@@ -3363,10 +3363,10 @@
     {
       "name": "packaged-matrix-line.md",
       "first_ticks": 17990155,
-      "ticks": 18817356,
-      "sent_at": "2026-12-04T10:37:17-0500",
-      "versions": 11,
-      "bytes": 6115
+      "ticks": 18873423,
+      "sent_at": "2026-12-04T11:24:01-0500",
+      "versions": 12,
+      "bytes": 6619
     },
     {
       "name": "packaged-miner-crafting.md",
@@ -3947,10 +3947,10 @@
     {
       "name": "resin-air-bypass.md",
       "first_ticks": 18807708,
-      "ticks": 18807708,
-      "sent_at": "2026-12-04T10:29:15-0500",
-      "versions": 1,
-      "bytes": 1795
+      "ticks": 18890053,
+      "sent_at": "2026-12-04T11:37:52-0500",
+      "versions": 3,
+      "bytes": 2800
     },
     {
       "name": "resonator-red-coal.md",
@@ -3963,10 +3963,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 18861496,
-      "sent_at": "2026-12-04T11:14:04-0500",
-      "versions": 2150,
-      "bytes": 8651
+      "ticks": 18890053,
+      "sent_at": "2026-12-04T11:37:52-0500",
+      "versions": 2152,
+      "bytes": 9137
     },
     {
       "name": "review-101h06m.md",
@@ -5139,10 +5139,10 @@
     {
       "name": "ship-field-generators.md",
       "first_ticks": 17183724,
-      "ticks": 18846462,
-      "sent_at": "2026-12-04T11:01:33-0500",
-      "versions": 29,
-      "bytes": 18712
+      "ticks": 18890053,
+      "sent_at": "2026-12-04T11:37:52-0500",
+      "versions": 31,
+      "bytes": 19716
     },
     {
       "name": "ship-flux-thrusters.md",
@@ -5239,6 +5239,14 @@
       "sent_at": "2026-12-04T08:57:27-0500",
       "versions": 3,
       "bytes": 2072
+    },
+    {
+      "name": "ship-star-stock.md",
+      "first_ticks": 18873423,
+      "ticks": 18885545,
+      "sent_at": "2026-12-04T11:34:07-0500",
+      "versions": 2,
+      "bytes": 1694
     },
     {
       "name": "ship-storage-upgrades.md",
@@ -6091,10 +6099,10 @@
     {
       "name": "warp-engine-dislocators.md",
       "first_ticks": 18449800,
-      "ticks": 18861496,
-      "sent_at": "2026-12-04T11:14:04-0500",
-      "versions": 6,
-      "bytes": 3518
+      "ticks": 18877619,
+      "sent_at": "2026-12-04T11:27:31-0500",
+      "versions": 7,
+      "bytes": 3864
     },
     {
       "name": "washer-water.md",
