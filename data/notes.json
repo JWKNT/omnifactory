@@ -3321,6 +3321,14 @@
       "bytes": 4490
     },
     {
+      "name": "osmium-fusion-route.md",
+      "first_ticks": 18361581,
+      "ticks": 18361581,
+      "sent_at": "2026-12-04T04:17:29-0500",
+      "versions": 1,
+      "bytes": 1686
+    },
+    {
       "name": "outer-end-grave.md",
       "first_ticks": 14151108,
       "ticks": 14177070,
@@ -3931,10 +3939,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 18327856,
-      "sent_at": "2026-12-04T03:49:22-0500",
-      "versions": 2099,
-      "bytes": 4734
+      "ticks": 18365542,
+      "sent_at": "2026-12-04T04:20:47-0500",
+      "versions": 2102,
+      "bytes": 4786
     },
     {
       "name": "review-101h06m.md",
@@ -4553,6 +4561,14 @@
       "bytes": 2518
     },
     {
+      "name": "review-255h02m.md",
+      "first_ticks": 18364068,
+      "ticks": 18364068,
+      "sent_at": "2026-12-04T04:19:33-0500",
+      "versions": 1,
+      "bytes": 3138
+    },
+    {
       "name": "review-29h49m.md",
       "first_ticks": 2147749,
       "ticks": 2147749,
@@ -5051,10 +5067,10 @@
     {
       "name": "ship-field-generators.md",
       "first_ticks": 17183724,
-      "ticks": 18304692,
-      "sent_at": "2026-12-04T03:30:04-0500",
-      "versions": 14,
-      "bytes": 9758
+      "ticks": 18344337,
+      "sent_at": "2026-12-04T04:03:06-0500",
+      "versions": 15,
+      "bytes": 10116
     },
     {
       "name": "ship-flux-thrusters.md",
@@ -5683,10 +5699,10 @@
     {
       "name": "tier-eight-matrix-budget.md",
       "first_ticks": 18010669,
-      "ticks": 18282789,
-      "sent_at": "2026-12-04T03:11:49-0500",
-      "versions": 7,
-      "bytes": 4147
+      "ticks": 18349359,
+      "sent_at": "2026-12-04T04:07:18-0500",
+      "versions": 8,
+      "bytes": 4723
     },
     {
       "name": "tier-five-miner-materials.md",

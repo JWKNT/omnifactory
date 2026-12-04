@@ -35,3 +35,5 @@ At tick 18,118,007 the ZPM assembler accepted a single order for eight Wetware P
 At tick 18,238,694 ME held five Neuro Processing Units. The next board had reached 4,566 of 6,000 ticks in the IV reactor. After the fifth assembly there were 32 stem cells, two etched substrates, and 14,000 mB of sterile medium already back in the north hatch. Eleven NPUs remain for the two field generators.
 
 The sixth unit reached storage by tick 18,304,341. The two LuV converters had recovered sufficient charge during the lunar helium ferry trip. After the assembly the north hatch held sixteen buckets again, with nineteen more buckets in ME. Two boards, forty stem cells and two Enderium Wires carried into the seventh unit.
+
+At tick 18,344,092 the seventh NPU was in storage. The next board was 2,987 ticks into its 6,000-tick reaction while the sixth furnace ran an Enderium heat. After final assembly the dedicated hatch had refilled to 12,000 mB. There were 48 stem cells, four wire and another two boards on order. Unit eight will complete the NPU bill for one field generator.
