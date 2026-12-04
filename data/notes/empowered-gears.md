@@ -19,3 +19,7 @@ Both Empowered Palis Gears came out of the caster at tick 18,487,883. Page 321 c
 The last 144 mB reached ME fluid storage and the Block Mold is back in the caster. Both Palis gears remain available.
 
 The next color is Emeradic, page 322. A block uses nine emeralds, one Stabilized Uranium, an Argon Cell, one Vibrant Alloy Ingot and one Ultimate Component through the reconstructor and Empowerer. The survey found 41 emeralds and 55 Stabilized Uranium. Reserve four Ultimate Components for the Package Crafter and the first four Vibrant Alloy Ingots for the repeat ore ship. The remaining ingredients can be prepared while those projects run. The same block makes two gears and leaves 144 mB to recover. The caster's Block Mold is item 32308.
+
+At tick 19,054,779 the caster returned two Empowered Emeradic Gears. Page 322 completed and the book reached 549 of 644 unique quests. The MV extractor produced 1,296 mB from the block. The two casts used 576 mB each, leaving 144 mB for recovery. Keep both gears for the Eternal Catalyst and verify the Block Mold is back before reusing the caster.
+
+The terminal received the last 144 mB of molten Emeradic and the caster read back empty with its Block Mold fitted. The shared caster is available for the next production run.

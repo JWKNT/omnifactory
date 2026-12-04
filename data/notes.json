@@ -1043,10 +1043,10 @@
     {
       "name": "empowered-gears.md",
       "first_ticks": 13720181,
-      "ticks": 18607551,
-      "sent_at": "2026-12-04T07:42:27-0500",
-      "versions": 9,
-      "bytes": 3273
+      "ticks": 19062795,
+      "sent_at": "2026-12-04T14:01:49-0500",
+      "versions": 11,
+      "bytes": 3800
     },
     {
       "name": "empowerer-batch-hoppers.md",
@@ -3947,10 +3947,10 @@
     {
       "name": "resin-air-bypass.md",
       "first_ticks": 18807708,
-      "ticks": 19004097,
-      "sent_at": "2026-12-04T13:12:54-0500",
-      "versions": 5,
-      "bytes": 3697
+      "ticks": 19060795,
+      "sent_at": "2026-12-04T14:00:09-0500",
+      "versions": 7,
+      "bytes": 4489
     },
     {
       "name": "resonator-red-coal.md",
@@ -3963,10 +3963,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 19037958,
-      "sent_at": "2026-12-04T13:41:07-0500",
-      "versions": 2161,
-      "bytes": 10691
+      "ticks": 19055568,
+      "sent_at": "2026-12-04T13:55:48-0500",
+      "versions": 2163,
+      "bytes": 10863
     },
     {
       "name": "review-101h06m.md",
@@ -5155,10 +5155,10 @@
     {
       "name": "ship-field-generators.md",
       "first_ticks": 17183724,
-      "ticks": 19029548,
-      "sent_at": "2026-12-04T13:34:07-0500",
-      "versions": 35,
-      "bytes": 22263
+      "ticks": 19049565,
+      "sent_at": "2026-12-04T13:50:48-0500",
+      "versions": 36,
+      "bytes": 22894
     },
     {
       "name": "ship-flux-thrusters.md",
@@ -5255,6 +5255,14 @@
       "sent_at": "2026-12-04T08:57:27-0500",
       "versions": 3,
       "bytes": 2072
+    },
+    {
+      "name": "ship-refinery-oil-reserve.md",
+      "first_ticks": 19053257,
+      "ticks": 19053257,
+      "sent_at": "2026-12-04T13:53:52-0500",
+      "versions": 1,
+      "bytes": 1370
     },
     {
       "name": "ship-star-stock.md",
