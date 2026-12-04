@@ -1043,10 +1043,10 @@
     {
       "name": "empowered-gears.md",
       "first_ticks": 13720181,
-      "ticks": 18472467,
-      "sent_at": "2026-12-04T05:49:53-0500",
-      "versions": 6,
-      "bytes": 2325
+      "ticks": 18499641,
+      "sent_at": "2026-12-04T06:12:32-0500",
+      "versions": 8,
+      "bytes": 2729
     },
     {
       "name": "empowerer-batch-hoppers.md",
@@ -3323,10 +3323,10 @@
     {
       "name": "osmium-fusion-route.md",
       "first_ticks": 18361581,
-      "ticks": 18361581,
-      "sent_at": "2026-12-04T04:17:29-0500",
-      "versions": 1,
-      "bytes": 1686
+      "ticks": 18505980,
+      "sent_at": "2026-12-04T06:17:49-0500",
+      "versions": 3,
+      "bytes": 2603
     },
     {
       "name": "outer-end-grave.md",
@@ -3939,10 +3939,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 18486705,
-      "sent_at": "2026-12-04T06:01:45-0500",
-      "versions": 2114,
-      "bytes": 5961
+      "ticks": 18507192,
+      "sent_at": "2026-12-04T06:18:49-0500",
+      "versions": 2117,
+      "bytes": 6345
     },
     {
       "name": "review-101h06m.md",
@@ -4569,6 +4569,14 @@
       "bytes": 3138
     },
     {
+      "name": "review-257h02m.md",
+      "first_ticks": 18507192,
+      "ticks": 18507192,
+      "sent_at": "2026-12-04T06:18:49-0500",
+      "versions": 1,
+      "bytes": 2879
+    },
+    {
       "name": "review-29h49m.md",
       "first_ticks": 2147749,
       "ticks": 2147749,
@@ -5049,6 +5057,14 @@
       "bytes": 2027
     },
     {
+      "name": "ship-board-stock.md",
+      "first_ticks": 18493796,
+      "ticks": 18493796,
+      "sent_at": "2026-12-04T06:07:39-0500",
+      "versions": 1,
+      "bytes": 1405
+    },
+    {
       "name": "ship-calf-nursery.md",
       "first_ticks": 17372393,
       "ticks": 18393435,
@@ -5129,6 +5145,14 @@
       "bytes": 1655
     },
     {
+      "name": "ship-osmium-expedition.md",
+      "first_ticks": 18505980,
+      "ticks": 18505980,
+      "sent_at": "2026-12-04T06:17:49-0500",
+      "versions": 1,
+      "bytes": 1140
+    },
+    {
       "name": "ship-pattern-capacity.md",
       "first_ticks": 17312684,
       "ticks": 17545572,
@@ -5139,10 +5163,10 @@
     {
       "name": "ship-plasma-carbon.md",
       "first_ticks": 18290140,
-      "ticks": 18450555,
-      "sent_at": "2026-12-04T05:31:37-0500",
-      "versions": 3,
-      "bytes": 2289
+      "ticks": 18499641,
+      "sent_at": "2026-12-04T06:12:32-0500",
+      "versions": 4,
+      "bytes": 2859
     },
     {
       "name": "ship-storage-upgrades.md",

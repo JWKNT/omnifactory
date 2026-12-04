@@ -1,0 +1,7 @@
+# Keep four Wetware Circuit Boards on hand
+
+The IV reactor has a native ME processing recipe and metered fluid inlet. It completed its latest batch with 64 stem cells, two etched substrates and 36 buckets of sterile medium available, then stood idle between orders. The two field generators still need seven more NPUs after the ninth delivery. Each NPU takes four boards directly and another two to make its eight processors. Later wetware circuits use the same line.
+
+Add a one-stack drawer at (6,84,−11), adjoining the Nether Star Core drawer and its controller bank. The export cable at (6,84,−10) can join the existing cable to the west. The cable directly below already belongs to the workshop grid and has an empty upper face. Fit the board level emitter there first. It should signal below four boards. The new export bus needs a Redstone Card in high-signal mode, a Crafting Card and craft-only export. Set the board filter last. Four boards leave room for the processor assembler and avoid an order for a full stack competing for growth medium.
+
+The test is a real board in the drawer followed by the emitter going low when the network holds at least four. The controller should make the drawer contents available for native NPU orders. Until the test passes, the workshop continues making funded board batches. The one-stack downgrade also bounds the drawer if its redstone setting changes.

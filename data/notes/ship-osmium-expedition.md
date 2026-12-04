@@ -1,0 +1,5 @@
+# A second Tier Four ore expedition
+
+Nine NPUs have used all the free Osmium Dust. Seven more units need 224 Enderium wires before crediting the two already made. At two wires per ingot and four blend per dust, that is about 28 more dust. The eight Resonant Thrusters need another 32 Enderium Plates, about eight more dust. The field generators themselves need 64 osmium ingots for fine wire. Eleven rods are on hand and seven more IV emitters will use 28.
+
+A hundred ingots from the Mk1 would cost over 1.4 billion EU after ignition. The same ring supplies the plasma turbine. Keep the one-ingot fusion experiment and prepare one repeat Tier Four ship on the existing elite table. Its flight brings 16 Osmium Ore and 128 Iridium Ore. Both can go through the existing ore mills. Measure the returned osmium, including iridium by-products, before commissioning a third flight. Preserve 32 Quantum Flux for the Dragon Heart expedition and load the ore mission only when eight more are available. Start with heavy plating and reinforced lasers. Recycle at most six of the eleven rods for immediate Enderium, leaving five for emitter assembly.
