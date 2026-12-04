@@ -9,3 +9,5 @@ For regular plates the existing Thermal Compactor has a valid one-ingot recipe a
 The heavy grade has one recipe. Two regular plates take 125,000 EU/t for 200 ticks in the ZPM press. The same roof transformer already drives Draconium Heavy Plating. Check the available discharge rate and the idle Assembly Line before pointing the converter west. Claim page 241 for the first heavy plate and reserve the remaining eight regular plates for the engines.
 
 At 244h59m the workshop held four lattices and six Exquisite Diamonds. For the remaining lattices, the EV cutting saw can slice one diamond block into nine Diamond Plates with 2 mB lubricant. The saw has its own ME interface and lubricant supply. The workshop rotation now checks for that pattern and for a molecular lattice pattern, then requests up to four funded lattices at a time. It keeps at least 512 ordinary diamonds for generator fuel. Check each interface and the returned lattice count on the next visit.
+
+At 245h36m the EV saw interface at (17,83,−9) held the diamond-block cutting pattern. Its next downstream step is the molecular lattice pattern. Keep the 512-diamond fuel reserve when ordering more plates.

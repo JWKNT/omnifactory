@@ -771,10 +771,10 @@
     {
       "name": "crystal-matrix-ship-plates.md",
       "first_ticks": 17331354,
-      "ticks": 17639210,
-      "sent_at": "2026-12-03T18:15:30-0500",
-      "versions": 2,
-      "bytes": 2361
+      "ticks": 17685633,
+      "sent_at": "2026-12-03T18:54:11-0500",
+      "versions": 3,
+      "bytes": 2570
     },
     {
       "name": "crystal-mission-consumables.md",
@@ -2707,10 +2707,10 @@
     {
       "name": "lunar-tritium-line.md",
       "first_ticks": 17003361,
-      "ticks": 17097390,
-      "sent_at": "2026-12-03T10:43:59-0500",
-      "versions": 6,
-      "bytes": 2987
+      "ticks": 17694944,
+      "sent_at": "2026-12-03T19:01:57-0500",
+      "versions": 7,
+      "bytes": 3554
     },
     {
       "name": "lunar-turf-for-projector.md",
@@ -3529,6 +3529,14 @@
       "bytes": 3991
     },
     {
+      "name": "processing-array-scale.md",
+      "first_ticks": 17680704,
+      "ticks": 17680704,
+      "sent_at": "2026-12-03T18:50:05-0500",
+      "versions": 1,
+      "bytes": 1690
+    },
+    {
       "name": "processing-patterns.md",
       "first_ticks": 989559,
       "ticks": 1804154,
@@ -3875,10 +3883,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 17665168,
-      "sent_at": "2026-12-03T18:37:08-0500",
-      "versions": 2026,
-      "bytes": 19974
+      "ticks": 17694944,
+      "sent_at": "2026-12-03T19:01:57-0500",
+      "versions": 2029,
+      "bytes": 16755
     },
     {
       "name": "review-101h06m.md",
@@ -4963,10 +4971,10 @@
     {
       "name": "ship-furnace-coils.md",
       "first_ticks": 16721831,
-      "ticks": 17595079,
-      "sent_at": "2026-12-03T17:38:44-0500",
-      "versions": 12,
-      "bytes": 7244
+      "ticks": 17694944,
+      "sent_at": "2026-12-03T19:01:57-0500",
+      "versions": 13,
+      "bytes": 7764
     },
     {
       "name": "ship-furnace-power.md",
@@ -5019,10 +5027,10 @@
     {
       "name": "ship-wetware-capacity.md",
       "first_ticks": 17363575,
-      "ticks": 17665168,
-      "sent_at": "2026-12-03T18:37:08-0500",
-      "versions": 22,
-      "bytes": 12369
+      "ticks": 17691161,
+      "sent_at": "2026-12-03T18:58:48-0500",
+      "versions": 25,
+      "bytes": 14578
     },
     {
       "name": "ship-wetware-power.md",
