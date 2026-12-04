@@ -1,6 +1,6 @@
 # Astra session in progress
 
-This session took over at **145h56m03s**. At **263h05m** Astra was live in recorded Peaceful survival. The last verified quest count was **548 of 644 unique quests complete**. The latest strategy review was at 263h05m. The next is due at **265h06m**.
+This session took over at **145h56m03s**. At **263h39m** Astra was live in recorded Peaceful survival. The last verified quest count was **548 of 644 unique quests complete**. The latest strategy review was at 263h05m. The next is due at **265h06m**.
 
 ## Read first
 
@@ -8,7 +8,7 @@ This session took over at **145h56m03s**. At **263h05m** Astra was live in recor
 2. Read the [latest strategy review](review-263h05m.md) and the [field generator bill](ship-field-generators.md) for the Tier Seven Dragon Heart ship.
 3. Read the [warp propulsion](ship-flux-thrusters.md) and [matrix budget](tier-eight-matrix-budget.md) notes for the ship work that runs alongside the processors. The [Mk2 fusion bill](mk2-fusion-bill.md) explains why this factory will use the same production lines again.
 
-The factory has delivered four HV emitters and two EV emitters through their permanent patterns. Storage reached fourteen NPUs and one LuV emitter. The [star drawer plan](ship-star-stock.md) covers the injector, coating and matrix demands. The Thermal bays delivered the whole rods for four new star cores. The refinery bypass passed a one-bucket withdrawal test and the redundant lower pipe has been recovered. The guarded resin bus is still being installed. The fusion charge was recovered and the first engine Magnet is in storage.
+The factory has delivered eight HV emitters and six EV emitters through their permanent patterns. Storage reached fifteen NPUs and one LuV emitter. Four advanced wafers returned 24 ASoCs. The north ZPM assembler accepted an order for eight Wetware Processors at tick 18,971,141. The eight were in storage by tick 18,971,542. The IV reactor delivered the fourth board, and the native Assembly Line order at tick 18,980,284 returned NPU 15. The last NPU now needs fourteen more wires beyond the eighteen remaining. Four hot Naquadah Alloy Ingots went to the freezer for its processors. The [star drawer plan](ship-star-stock.md) covers the injector, coating and matrix demands. The Thermal bays delivered the whole rods for four new star cores. The refinery bypass passed a one-bucket withdrawal test and the redundant lower pipe has been recovered. The naphtha switch passed both threshold tests at the refinery. The separate cable branch has brought the fluid export bus online. Its cards and filters are still due. The fusion charge was recovered and the first engine Magnet is in storage.
 
 The [bulk lunar ferry](lunar-transceiver-pair.md) delivered 120,000 mB of helium-3 through the roof drum. ME still held 106,500 mB after the first plasma reactions. The YBCO mixer returned thirteen dust, and the rod lathe supplied sixteen Platinum Rods for the first four EV emitters.
 
