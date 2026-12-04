@@ -1043,10 +1043,10 @@
     {
       "name": "empowered-gears.md",
       "first_ticks": 13720181,
-      "ticks": 18499641,
-      "sent_at": "2026-12-04T06:12:32-0500",
-      "versions": 8,
-      "bytes": 2729
+      "ticks": 18607551,
+      "sent_at": "2026-12-04T07:42:27-0500",
+      "versions": 9,
+      "bytes": 3273
     },
     {
       "name": "empowerer-batch-hoppers.md",
@@ -3323,10 +3323,10 @@
     {
       "name": "osmium-fusion-route.md",
       "first_ticks": 18361581,
-      "ticks": 18579812,
-      "sent_at": "2026-12-04T07:19:20-0500",
-      "versions": 7,
-      "bytes": 4295
+      "ticks": 18585438,
+      "sent_at": "2026-12-04T07:24:02-0500",
+      "versions": 8,
+      "bytes": 4550
     },
     {
       "name": "outer-end-grave.md",
@@ -3363,10 +3363,10 @@
     {
       "name": "packaged-matrix-line.md",
       "first_ticks": 17990155,
-      "ticks": 18041592,
-      "sent_at": "2026-12-03T23:50:49-0500",
-      "versions": 3,
-      "bytes": 2360
+      "ticks": 18583926,
+      "sent_at": "2026-12-04T07:22:46-0500",
+      "versions": 4,
+      "bytes": 2900
     },
     {
       "name": "packaged-miner-crafting.md",
@@ -3471,6 +3471,14 @@
       "sent_at": "2026-12-01T00:55:19-0500",
       "versions": 7,
       "bytes": 4038
+    },
+    {
+      "name": "phytogenic-insolator.md",
+      "first_ticks": 18607551,
+      "ticks": 18607551,
+      "sent_at": "2026-12-04T07:42:27-0500",
+      "versions": 1,
+      "bytes": 1076
     },
     {
       "name": "plasma-osmium-rotor.md",
@@ -3939,10 +3947,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 18579812,
-      "sent_at": "2026-12-04T07:19:20-0500",
-      "versions": 2125,
-      "bytes": 7135
+      "ticks": 18600238,
+      "sent_at": "2026-12-04T07:36:21-0500",
+      "versions": 2127,
+      "bytes": 7460
     },
     {
       "name": "review-101h06m.md",
@@ -4891,10 +4899,10 @@
     {
       "name": "roof-board-acid.md",
       "first_ticks": 18279846,
-      "ticks": 18423776,
-      "sent_at": "2026-12-04T05:09:18-0500",
-      "versions": 4,
-      "bytes": 2264
+      "ticks": 18595734,
+      "sent_at": "2026-12-04T07:32:36-0500",
+      "versions": 5,
+      "bytes": 2624
     },
     {
       "name": "roof-lumium-supply.md",
@@ -5091,10 +5099,10 @@
     {
       "name": "ship-field-generators.md",
       "first_ticks": 17183724,
-      "ticks": 18579812,
-      "sent_at": "2026-12-04T07:19:20-0500",
-      "versions": 19,
-      "bytes": 12421
+      "ticks": 18594829,
+      "sent_at": "2026-12-04T07:31:51-0500",
+      "versions": 20,
+      "bytes": 13045
     },
     {
       "name": "ship-flux-thrusters.md",
@@ -5147,10 +5155,10 @@
     {
       "name": "ship-osmium-expedition.md",
       "first_ticks": 18505980,
-      "ticks": 18573087,
-      "sent_at": "2026-12-04T07:13:44-0500",
-      "versions": 9,
-      "bytes": 5390
+      "ticks": 18607551,
+      "sent_at": "2026-12-04T07:42:27-0500",
+      "versions": 12,
+      "bytes": 7079
     },
     {
       "name": "ship-pattern-capacity.md",

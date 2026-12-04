@@ -1,0 +1,5 @@
+# Phytogenic Insolator
+
+Page 310 pays an OmniNickel. This machine can grow Pure Certus and Pure Fluix with seeds, water and glowstone. The existing growth chamber is already in service. The insolator needs two dirt, two copper gears, a reception coil, a Thermal Machine Frame and one Lumium Gear. Two rubber saplings, a block of clay and one Overworldian Matter make sixteen dirt. The frame takes eight stainless plates and a casing of eight Mana Infused Ingots. The copper gears can come from the existing extruder at four ingots each.
+
+JEI shows only a Thermal Compactor recipe for the Lumium Gear, using four Lumium Ingots. The installed compactor is basic and runs the ME plate patterns. The workshop has the Gearworking Die from page 748 and eight Lumium Ingots. A hardened compactor can take the die. A second compactor would allow native gear orders alongside plate orders. It adds another frame and two copper gears, so first prepare the insolator frame and inspect the upgrade materials. The dirt, frame and copper gear service is in scripts/phytogenic_insolator.py.

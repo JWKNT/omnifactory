@@ -17,3 +17,5 @@ The portable tank moved the first 144 mB of tungsten into ME. The permanent impo
 The eastern tungsten hatch received 144 mB. Its companion hatch holds 1,000 mB ordinary helium. The HV extractor now has an active fluid importer. The ring passed 94 million EU under the soft-hammer hold. Once all nine 16 mB outputs return, cast and measure the ingot, restore the ball mold, then mill the ingot for the fourth Enderium batch. That batch supplies the last six wires for the tenth NPU. Leave the five remaining emitter rods in storage.
 
 All nine cycles ran at the full 150-million-EU startup heat. At tick 18,576,814 the tungsten hatch was empty, the ordinary helium hatch held 856 mB and ME held exactly 144 mB of osmium. The reactor had 2.71 million EU left. That completes the fluid trial. The fourth lunar helium-3 shipment can now return to plasma production.
+
+The west isotope caster returned one Osmium Ingot at tick 18,584,163. Its original ball mold was back at tick 18,584,265. The lunar portable tank had already deposited its 16,000 mB of helium-3 into ME. The ingot is committed to the next Enderium blend.

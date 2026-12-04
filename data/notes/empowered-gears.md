@@ -17,3 +17,5 @@ The five Palis ingredients ran together on the stands. One empowered block reach
 Both Empowered Palis Gears came out of the caster at tick 18,487,883. Page 321 completed and the quest book reached 548 of 644. This page pays no item reward. There were 144 mB left in the caster. The remaining service work is returning that fluid to ME and refitting the Block Mold.
 
 The last 144 mB reached ME fluid storage and the Block Mold is back in the caster. Both Palis gears remain available.
+
+The next color is Emeradic, page 322. A block uses nine emeralds, one Stabilized Uranium, an Argon Cell, one Vibrant Alloy Ingot and one Ultimate Component through the reconstructor and Empowerer. The survey found 41 emeralds and 55 Stabilized Uranium. Reserve four Ultimate Components for the Package Crafter and the first four Vibrant Alloy Ingots for the repeat ore ship. The remaining ingredients can be prepared while those projects run. The same block makes two gears and leaves 144 mB to recover. The caster's Block Mold is item 32308.
