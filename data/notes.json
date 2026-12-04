@@ -2707,10 +2707,10 @@
     {
       "name": "lunar-tritium-line.md",
       "first_ticks": 17003361,
-      "ticks": 17694944,
-      "sent_at": "2026-12-03T19:01:57-0500",
-      "versions": 7,
-      "bytes": 3554
+      "ticks": 17734641,
+      "sent_at": "2026-12-03T19:35:02-0500",
+      "versions": 9,
+      "bytes": 4347
     },
     {
       "name": "lunar-turf-for-projector.md",
@@ -3883,10 +3883,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 17717125,
-      "sent_at": "2026-12-03T19:20:26-0500",
-      "versions": 2031,
-      "bytes": 17324
+      "ticks": 17739598,
+      "sent_at": "2026-12-03T19:39:10-0500",
+      "versions": 2037,
+      "bytes": 18081
     },
     {
       "name": "review-101h06m.md",
@@ -4939,10 +4939,10 @@
     {
       "name": "ship-calf-nursery.md",
       "first_ticks": 17372393,
-      "ticks": 17710334,
-      "sent_at": "2026-12-03T19:14:46-0500",
-      "versions": 9,
-      "bytes": 5614
+      "ticks": 17731501,
+      "sent_at": "2026-12-03T19:32:25-0500",
+      "versions": 10,
+      "bytes": 6126
     },
     {
       "name": "ship-certus-supply.md",
@@ -5017,6 +5017,14 @@
       "bytes": 1152
     },
     {
+      "name": "ship-thruster-electrum.md",
+      "first_ticks": 17721534,
+      "ticks": 17739598,
+      "sent_at": "2026-12-03T19:39:10-0500",
+      "versions": 3,
+      "bytes": 2259
+    },
+    {
       "name": "ship-thruster-supply.md",
       "first_ticks": 4309380,
       "ticks": 4315466,
@@ -5027,10 +5035,10 @@
     {
       "name": "ship-wetware-capacity.md",
       "first_ticks": 17363575,
-      "ticks": 17691161,
-      "sent_at": "2026-12-03T18:58:48-0500",
-      "versions": 25,
-      "bytes": 14578
+      "ticks": 17719893,
+      "sent_at": "2026-12-03T19:22:44-0500",
+      "versions": 26,
+      "bytes": 15291
     },
     {
       "name": "ship-wetware-power.md",
@@ -5731,10 +5739,10 @@
     {
       "name": "ultimate-ship-table.md",
       "first_ticks": 16650741,
-      "ticks": 17355230,
-      "sent_at": "2026-12-03T14:18:51-0500",
-      "versions": 8,
-      "bytes": 6119
+      "ticks": 17728235,
+      "sent_at": "2026-12-03T19:29:41-0500",
+      "versions": 9,
+      "bytes": 6462
     },
     {
       "name": "vacuum-freezer.md",
