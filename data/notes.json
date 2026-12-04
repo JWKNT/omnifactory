@@ -443,10 +443,10 @@
     {
       "name": "cake-supplies.md",
       "first_ticks": 452849,
-      "ticks": 8021892,
-      "sent_at": "2026-11-24T03:32:56-0500",
-      "versions": 4,
-      "bytes": 2696
+      "ticks": 18708659,
+      "sent_at": "2026-12-04T09:06:43-0500",
+      "versions": 5,
+      "bytes": 3120
     },
     {
       "name": "californium-fission.md",
@@ -3457,6 +3457,14 @@
       "bytes": 9400
     },
     {
+      "name": "phantom-boosters.md",
+      "first_ticks": 18711140,
+      "ticks": 18711140,
+      "sent_at": "2026-12-04T09:08:47-0500",
+      "versions": 1,
+      "bytes": 1052
+    },
+    {
       "name": "phosphorus-chlorine.md",
       "first_ticks": 1607990,
       "ticks": 1696727,
@@ -3947,10 +3955,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 18701193,
-      "sent_at": "2026-12-04T09:00:29-0500",
-      "versions": 2135,
-      "bytes": 7966
+      "ticks": 18725527,
+      "sent_at": "2026-12-04T09:20:46-0500",
+      "versions": 2137,
+      "bytes": 8174
     },
     {
       "name": "review-101h06m.md",
@@ -5147,10 +5155,10 @@
     {
       "name": "ship-line-east-slice.md",
       "first_ticks": 18671498,
-      "ticks": 18701193,
-      "sent_at": "2026-12-04T09:00:29-0500",
-      "versions": 3,
-      "bytes": 2116
+      "ticks": 18725527,
+      "sent_at": "2026-12-04T09:20:46-0500",
+      "versions": 5,
+      "bytes": 2967
     },
     {
       "name": "ship-neuro-processing.md",
@@ -5171,10 +5179,10 @@
     {
       "name": "ship-osmium-expedition.md",
       "first_ticks": 18505980,
-      "ticks": 18691473,
-      "sent_at": "2026-12-04T08:52:23-0500",
-      "versions": 16,
-      "bytes": 9202
+      "ticks": 18725527,
+      "sent_at": "2026-12-04T09:20:46-0500",
+      "versions": 18,
+      "bytes": 10029
     },
     {
       "name": "ship-pattern-capacity.md",

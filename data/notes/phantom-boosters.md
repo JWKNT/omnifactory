@@ -1,0 +1,5 @@
+# Three Phantom Boosters
+
+Page 551 pays an OmniQuarter for three boosters and unlocks no other page. They extend the range of the Vertical Digger and other Actually Additions phantom blocks. No quest awards the boosters or their Black Quartz blocks. Their three Ender Casings together cost twelve Enderpearl Plates, twelve Pulsating Iron Plates and three Black Quartz blocks.
+
+Use the existing quartzite-processing and Black Quartz autoclave route to make the twelve Black Quartz. Each block takes four. The enderpearl blocks can be cut into nine plates, or individual pearls can use the compactor. The compressor or compactor makes one Pulsating Iron Plate per ingot. Hold the 64 ingots for page 585 before allocating twelve to these casings. The other inputs are twelve each of Restonia and Diamatine. There were two blocks of each, and each block separates into nine crystals. A direct reconstructor charge of redstone or diamonds covers the rest while preserving a block of each for empowered gears. The tender is scripts/ship_phantom_boosters.py.
