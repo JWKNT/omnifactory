@@ -3323,10 +3323,10 @@
     {
       "name": "osmium-fusion-route.md",
       "first_ticks": 18361581,
-      "ticks": 18538811,
-      "sent_at": "2026-12-04T06:45:10-0500",
-      "versions": 5,
-      "bytes": 3514
+      "ticks": 18579812,
+      "sent_at": "2026-12-04T07:19:20-0500",
+      "versions": 7,
+      "bytes": 4295
     },
     {
       "name": "outer-end-grave.md",
@@ -3939,10 +3939,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 18539767,
-      "sent_at": "2026-12-04T06:45:58-0500",
-      "versions": 2122,
-      "bytes": 6655
+      "ticks": 18579812,
+      "sent_at": "2026-12-04T07:19:20-0500",
+      "versions": 2125,
+      "bytes": 7135
     },
     {
       "name": "review-101h06m.md",
@@ -5051,18 +5051,18 @@
     {
       "name": "ship-board-power.md",
       "first_ticks": 18475839,
-      "ticks": 18539767,
-      "sent_at": "2026-12-04T06:45:58-0500",
-      "versions": 6,
-      "bytes": 4137
+      "ticks": 18559814,
+      "sent_at": "2026-12-04T07:02:40-0500",
+      "versions": 7,
+      "bytes": 4337
     },
     {
       "name": "ship-board-stock.md",
       "first_ticks": 18493796,
-      "ticks": 18493796,
-      "sent_at": "2026-12-04T06:07:39-0500",
-      "versions": 1,
-      "bytes": 1405
+      "ticks": 18570927,
+      "sent_at": "2026-12-04T07:11:56-0500",
+      "versions": 2,
+      "bytes": 1833
     },
     {
       "name": "ship-calf-nursery.md",
@@ -5091,10 +5091,10 @@
     {
       "name": "ship-field-generators.md",
       "first_ticks": 17183724,
-      "ticks": 18486705,
-      "sent_at": "2026-12-04T06:01:45-0500",
-      "versions": 18,
-      "bytes": 11920
+      "ticks": 18579812,
+      "sent_at": "2026-12-04T07:19:20-0500",
+      "versions": 19,
+      "bytes": 12421
     },
     {
       "name": "ship-flux-thrusters.md",
@@ -5147,10 +5147,10 @@
     {
       "name": "ship-osmium-expedition.md",
       "first_ticks": 18505980,
-      "ticks": 18545812,
-      "sent_at": "2026-12-04T06:51:00-0500",
-      "versions": 6,
-      "bytes": 3845
+      "ticks": 18573087,
+      "sent_at": "2026-12-04T07:13:44-0500",
+      "versions": 9,
+      "bytes": 5390
     },
     {
       "name": "ship-pattern-capacity.md",
