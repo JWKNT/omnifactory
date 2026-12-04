@@ -1043,10 +1043,10 @@
     {
       "name": "empowered-gears.md",
       "first_ticks": 13720181,
-      "ticks": 19062795,
-      "sent_at": "2026-12-04T14:01:49-0500",
-      "versions": 11,
-      "bytes": 3800
+      "ticks": 19369492,
+      "sent_at": "2026-12-04T18:17:25-0500",
+      "versions": 12,
+      "bytes": 4531
     },
     {
       "name": "empowerer-batch-hoppers.md",
@@ -2355,10 +2355,10 @@
     {
       "name": "injector-tungsten-flight.md",
       "first_ticks": 14491241,
-      "ticks": 19201969,
-      "sent_at": "2026-12-04T15:57:48-0500",
-      "versions": 17,
-      "bytes": 9180
+      "ticks": 19360013,
+      "sent_at": "2026-12-04T18:09:31-0500",
+      "versions": 18,
+      "bytes": 10016
     },
     {
       "name": "inscriber-service-aisle.md",
@@ -3987,10 +3987,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 19348530,
-      "sent_at": "2026-12-04T17:59:56-0500",
-      "versions": 2189,
-      "bytes": 12673
+      "ticks": 19370105,
+      "sent_at": "2026-12-04T18:17:55-0500",
+      "versions": 2192,
+      "bytes": 13229
     },
     {
       "name": "review-101h06m.md",
@@ -4663,6 +4663,14 @@
       "sent_at": "2026-12-04T16:25:26-0500",
       "versions": 1,
       "bytes": 4259
+    },
+    {
+      "name": "review-268h57m.md",
+      "first_ticks": 19365146,
+      "ticks": 19365146,
+      "sent_at": "2026-12-04T18:13:47-0500",
+      "versions": 1,
+      "bytes": 3998
     },
     {
       "name": "review-29h49m.md",
@@ -5907,10 +5915,10 @@
     {
       "name": "tier-seven-components.md",
       "first_ticks": 6085884,
-      "ticks": 19287101,
-      "sent_at": "2026-12-04T17:08:45-0500",
-      "versions": 7,
-      "bytes": 3881
+      "ticks": 19370104,
+      "sent_at": "2026-12-04T18:17:55-0500",
+      "versions": 8,
+      "bytes": 4447
     },
     {
       "name": "tier-seven-plating-and-projector.md",
@@ -6435,10 +6443,10 @@
     {
       "name": "wyvern-core-materials.md",
       "first_ticks": 13667673,
-      "ticks": 19211770,
-      "sent_at": "2026-12-04T16:05:58-0500",
-      "versions": 46,
-      "bytes": 21530
+      "ticks": 19360015,
+      "sent_at": "2026-12-04T18:09:31-0500",
+      "versions": 47,
+      "bytes": 22153
     },
     {
       "name": "zpm-arm-converter.md",
