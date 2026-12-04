@@ -10,4 +10,6 @@ At 260h38m the warehouse held 343 Dragon Scales. For all four engines the workin
 
 The first fresh basic Dislocator reached workshop stock. Three Nether Stars and eight regular Crystal Matrix Plates remain banked. For an advanced upgrade, reserve 16 Ender Pearls after paying its three and check storage and inventory for a bound travel dislocator before charging the fusion bay.
 
-By 261h43m ME held five cold and two hot Draconium Ingots after the next fifth-furnace order. The first Advanced Dislocator can now be funded: the basic item, four cold ingots, three pearls and a Dragon Egg were all present. The eight injector pads and core were empty, and the carried and network dislocators passed the bound-item check.
+By 261h43m ME held five cold and two hot Draconium Ingots after the next fifth-furnace order. The item bill for the first Advanced Dislocator was funded. The basic item, four cold ingots, three pearls and a Dragon Egg were all present. The eight injector pads and core were empty, and the carried and network dislocators passed the bound-item check.
+
+The staged recipe revealed a missing tier requirement. All eight occupied injectors must be Draconic. Only one is installed. Follow the [injector expansion and recovery plan](ship-draconic-injectors.md).
