@@ -3363,10 +3363,10 @@
     {
       "name": "packaged-matrix-line.md",
       "first_ticks": 17990155,
-      "ticks": 18661848,
-      "sent_at": "2026-12-04T08:27:42-0500",
-      "versions": 6,
-      "bytes": 3914
+      "ticks": 18697549,
+      "sent_at": "2026-12-04T08:57:27-0500",
+      "versions": 7,
+      "bytes": 4682
     },
     {
       "name": "packaged-miner-crafting.md",
@@ -3475,10 +3475,10 @@
     {
       "name": "phytogenic-insolator.md",
       "first_ticks": 18607551,
-      "ticks": 18607551,
-      "sent_at": "2026-12-04T07:42:27-0500",
-      "versions": 1,
-      "bytes": 1076
+      "ticks": 18685634,
+      "sent_at": "2026-12-04T08:47:31-0500",
+      "versions": 2,
+      "bytes": 1555
     },
     {
       "name": "plasma-osmium-rotor.md",
@@ -3947,10 +3947,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 18671498,
-      "sent_at": "2026-12-04T08:35:45-0500",
-      "versions": 2132,
-      "bytes": 7445
+      "ticks": 18701193,
+      "sent_at": "2026-12-04T09:00:29-0500",
+      "versions": 2135,
+      "bytes": 7966
     },
     {
       "name": "review-101h06m.md",
@@ -5147,10 +5147,10 @@
     {
       "name": "ship-line-east-slice.md",
       "first_ticks": 18671498,
-      "ticks": 18671498,
-      "sent_at": "2026-12-04T08:35:45-0500",
-      "versions": 1,
-      "bytes": 1246
+      "ticks": 18701193,
+      "sent_at": "2026-12-04T09:00:29-0500",
+      "versions": 3,
+      "bytes": 2116
     },
     {
       "name": "ship-neuro-processing.md",
@@ -5171,10 +5171,10 @@
     {
       "name": "ship-osmium-expedition.md",
       "first_ticks": 18505980,
-      "ticks": 18661848,
-      "sent_at": "2026-12-04T08:27:42-0500",
-      "versions": 15,
-      "bytes": 8564
+      "ticks": 18691473,
+      "sent_at": "2026-12-04T08:52:23-0500",
+      "versions": 16,
+      "bytes": 9202
     },
     {
       "name": "ship-pattern-capacity.md",
@@ -5195,10 +5195,10 @@
     {
       "name": "ship-pulsating-iron.md",
       "first_ticks": 18627732,
-      "ticks": 18627732,
-      "sent_at": "2026-12-04T07:59:16-0500",
-      "versions": 1,
-      "bytes": 973
+      "ticks": 18697549,
+      "sent_at": "2026-12-04T08:57:27-0500",
+      "versions": 3,
+      "bytes": 2072
     },
     {
       "name": "ship-storage-upgrades.md",
