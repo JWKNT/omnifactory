@@ -2731,10 +2731,10 @@
     {
       "name": "lunar-transceiver-pair.md",
       "first_ticks": 16853125,
-      "ticks": 18910059,
-      "sent_at": "2026-12-04T11:54:33-0500",
-      "versions": 6,
-      "bytes": 5100
+      "ticks": 19029545,
+      "sent_at": "2026-12-04T13:34:07-0500",
+      "versions": 8,
+      "bytes": 5982
     },
     {
       "name": "lunar-tritium-line.md",
@@ -3963,10 +3963,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 19003390,
-      "sent_at": "2026-12-04T13:12:19-0500",
-      "versions": 2158,
-      "bytes": 10224
+      "ticks": 19037958,
+      "sent_at": "2026-12-04T13:41:07-0500",
+      "versions": 2161,
+      "bytes": 10691
     },
     {
       "name": "review-101h06m.md",
@@ -5139,18 +5139,26 @@
     {
       "name": "ship-draconic-injectors.md",
       "first_ticks": 18861496,
-      "ticks": 18977298,
-      "sent_at": "2026-12-04T12:50:35-0500",
-      "versions": 2,
-      "bytes": 3173
+      "ticks": 19020439,
+      "sent_at": "2026-12-04T13:26:32-0500",
+      "versions": 3,
+      "bytes": 3608
+    },
+    {
+      "name": "ship-electrum-drawer.md",
+      "first_ticks": 19033307,
+      "ticks": 19033307,
+      "sent_at": "2026-12-04T13:37:15-0500",
+      "versions": 1,
+      "bytes": 1583
     },
     {
       "name": "ship-field-generators.md",
       "first_ticks": 17183724,
-      "ticks": 19003388,
-      "sent_at": "2026-12-04T13:12:19-0500",
-      "versions": 33,
-      "bytes": 21135
+      "ticks": 19029548,
+      "sent_at": "2026-12-04T13:34:07-0500",
+      "versions": 35,
+      "bytes": 22263
     },
     {
       "name": "ship-flux-thrusters.md",
