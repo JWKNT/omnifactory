@@ -3995,10 +3995,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 19493751,
-      "sent_at": "2026-12-04T20:00:57-0500",
-      "versions": 2204,
-      "bytes": 12655
+      "ticks": 19510522,
+      "sent_at": "2026-12-04T20:14:56-0500",
+      "versions": 2206,
+      "bytes": 12634
     },
     {
       "name": "review-101h06m.md",
@@ -4681,6 +4681,14 @@
       "bytes": 3998
     },
     {
+      "name": "review-270h58m.md",
+      "first_ticks": 19510522,
+      "ticks": 19510522,
+      "sent_at": "2026-12-04T20:14:56-0500",
+      "versions": 1,
+      "bytes": 3352
+    },
+    {
       "name": "review-29h49m.md",
       "first_ticks": 2147749,
       "ticks": 2147749,
@@ -5203,10 +5211,10 @@
     {
       "name": "ship-draconic-injectors.md",
       "first_ticks": 18861496,
-      "ticks": 19020439,
-      "sent_at": "2026-12-04T13:26:32-0500",
-      "versions": 3,
-      "bytes": 3608
+      "ticks": 19498759,
+      "sent_at": "2026-12-04T20:05:08-0500",
+      "versions": 4,
+      "bytes": 4742
     },
     {
       "name": "ship-electrum-drawer.md",
@@ -5483,10 +5491,10 @@
     {
       "name": "simulation-iron-supply.md",
       "first_ticks": 10970778,
-      "ticks": 19276253,
-      "sent_at": "2026-12-04T16:59:43-0500",
-      "versions": 5,
-      "bytes": 2312
+      "ticks": 19502774,
+      "sent_at": "2026-12-04T20:08:29-0500",
+      "versions": 6,
+      "bytes": 3441
     },
     {
       "name": "simulation-iron.md",
@@ -5875,10 +5883,10 @@
     {
       "name": "thermal-star-bay.md",
       "first_ticks": 19190813,
-      "ticks": 19452548,
-      "sent_at": "2026-12-04T19:26:37-0500",
-      "versions": 9,
-      "bytes": 5355
+      "ticks": 19513326,
+      "sent_at": "2026-12-04T20:17:16-0500",
+      "versions": 11,
+      "bytes": 6875
     },
     {
       "name": "third-bay-pearl-supply.md",
