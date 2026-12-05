@@ -2363,10 +2363,10 @@
     {
       "name": "injector-tungsten-flight.md",
       "first_ticks": 14491241,
-      "ticks": 19407869,
-      "sent_at": "2026-12-04T18:49:23-0500",
-      "versions": 21,
-      "bytes": 11345
+      "ticks": 19437351,
+      "sent_at": "2026-12-04T19:13:57-0500",
+      "versions": 22,
+      "bytes": 11884
     },
     {
       "name": "inscriber-service-aisle.md",
@@ -3995,10 +3995,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 19421828,
-      "sent_at": "2026-12-04T19:01:01-0500",
-      "versions": 2198,
-      "bytes": 13845
+      "ticks": 19438767,
+      "sent_at": "2026-12-04T19:15:08-0500",
+      "versions": 2200,
+      "bytes": 12441
     },
     {
       "name": "review-101h06m.md",
@@ -5875,10 +5875,10 @@
     {
       "name": "thermal-star-bay.md",
       "first_ticks": 19190813,
-      "ticks": 19415045,
-      "sent_at": "2026-12-04T18:55:22-0500",
-      "versions": 7,
-      "bytes": 4588
+      "ticks": 19434149,
+      "sent_at": "2026-12-04T19:11:17-0500",
+      "versions": 8,
+      "bytes": 4822
     },
     {
       "name": "third-bay-pearl-supply.md",
@@ -6043,10 +6043,10 @@
     {
       "name": "tungsten-carbide.md",
       "first_ticks": 5192535,
-      "ticks": 7011680,
-      "sent_at": "2026-11-23T13:31:03-0500",
-      "versions": 5,
-      "bytes": 3032
+      "ticks": 19447418,
+      "sent_at": "2026-12-04T19:22:21-0500",
+      "versions": 7,
+      "bytes": 4102
     },
     {
       "name": "tungsten-from-cargo.md",
@@ -6459,10 +6459,10 @@
     {
       "name": "wyvern-core-materials.md",
       "first_ticks": 13667673,
-      "ticks": 19404128,
-      "sent_at": "2026-12-04T18:46:16-0500",
-      "versions": 48,
-      "bytes": 22775
+      "ticks": 19437351,
+      "sent_at": "2026-12-04T19:13:57-0500",
+      "versions": 49,
+      "bytes": 23492
     },
     {
       "name": "zpm-arm-converter.md",
