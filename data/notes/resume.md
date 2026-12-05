@@ -1,8 +1,8 @@
 # Astra session in progress
 
-This session took over at **145h56m03s**. At **285h24m** Astra was live in recorded Peaceful survival. The book showed **551 of 644 distinct chapter quests complete**, and 553 of 822 database entries. The latest strategy review covered 282h29m through 284h30m and was recorded at 284h31m. The next is due at **286h31m**.
+This session took over at **145h56m03s**. At **285h42m** Astra was live in recorded Peaceful survival. The book showed **551 of 644 distinct chapter quests complete**, and 553 of 822 database entries. The latest strategy review covered 282h29m through 284h30m and was recorded at 284h31m. The next is due at **286h31m**.
 
-The latest End trip returned three intact ore. The north mill produced all nine Draconium Dust, the fifth furnace fired a new heat at 7,680 EU/t, and four of eight small Draconic Cores for the following pair are in storage. The Mk1 restarted at tick 20,547,964. The turbine reached 590 RPM with 2,433 mB in its inlet. The first replacement injector held 5.41 billion of six billion RF. Both cables and the new tunnel are installed at the ring converter. Pairing is outstanding. See [the receiver measurements](plasma-ring-receiver.md).
+The first six-billion-RF replacement finished at 285h30m and the importer recovered one Draconic injector. The west target (39,81,12) still held its Wyvern injector on the first exchange visit. The north terminal aisle left the player 28 blocks out of reach. The exchange now uses the jetpack to the surveyed (41,80,11) stance. Four small cores, two star blocks, three compressed lava and one empowered Emeradic are available for the next core. The refinery recovered to 25 buckets of Nitro-Diesel in the two furnace hatches, and the oil rig paused at its crude reserve. The new ring converter tunnel still needs its frequency. The player was carrying an iron pickaxe in the offhand while the Memory Card repeatedly cleared itself. See [the receiver measurements](plasma-ring-receiver.md).
 
 ## Read first
 

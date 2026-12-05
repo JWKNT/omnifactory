@@ -23,3 +23,9 @@ At 284h54m the north HV mill had both coal patterns installed. AE2 accepted 64 i
 The last 19 regular camp ores were still in ME after the crushed stock was paid out. At tick 20,520,342 AE2 accepted a 38-pile order through the two north-mill patterns. Raw camp ore then fell to zero; separator and centrifuge visits continued supplying Carbon Dust for the turbine.
 
 By 285h15m the separator had its second new pattern, one impure coal pile to one Coal Dust. The two mills and this separator can now accept the three ore-processing stages as native orders. The final short carbon spin still uses the separate LV machine, leaving the graphite recipe available on the electrolyzer.
+
+The old LV centrifuge has a working galena export on its west face and a fluid import above it. Keep both. The HV separator already has seven empty pattern slots after its lapis and impure-coal cards. JEI gives exactly one Carbon Dust per Coal Dust in a centrifuge. Encode that final recipe on the HV machine as well. This lets AE reserve a complete coal route for repeat plasma lots. Keep the LV machine available for overlapping bulk work and accept a proof order only when the preview pays with coal.
+
+At 285h33m the interface terminal installed the Coal Dust to Carbon Dust pattern on the HV separator at (9,84,1). The interface reports both the carbon output and the coal input. Four impure piles already completed the preceding native order and four clean Coal Dust were measured in stock. Check the new carbon order and its delivery next.
+
+The first four clean dust after installation went through the separate LV centrifuge at tick 20,565,508 and raised loose carbon from 71 to 75. The HV pattern still needs a paid native carbon order. On the next supply the tender banks the feed before asking AE and records the preview if AE chooses a different recipe.
