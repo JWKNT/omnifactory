@@ -595,10 +595,10 @@
     {
       "name": "city-drill-cores.md",
       "first_ticks": 14377604,
-      "ticks": 18300255,
-      "sent_at": "2026-12-04T03:26:22-0500",
-      "versions": 3,
-      "bytes": 1608
+      "ticks": 20143188,
+      "sent_at": "2026-12-05T05:02:09-0500",
+      "versions": 5,
+      "bytes": 3564
     },
     {
       "name": "city-library.md",
@@ -1091,10 +1091,10 @@
     {
       "name": "empowerer-power.md",
       "first_ticks": 20017630,
-      "ticks": 20017630,
-      "sent_at": "2026-12-05T03:17:31-0500",
-      "versions": 1,
-      "bytes": 1546
+      "ticks": 20130259,
+      "sent_at": "2026-12-05T04:51:23-0500",
+      "versions": 2,
+      "bytes": 1973
     },
     {
       "name": "empowerer-return.md",
@@ -1883,10 +1883,10 @@
     {
       "name": "fusion-item-automation.md",
       "first_ticks": 19815533,
-      "ticks": 20059877,
-      "sent_at": "2026-12-05T03:52:44-0500",
-      "versions": 13,
-      "bytes": 8970
+      "ticks": 20130259,
+      "sent_at": "2026-12-05T04:51:23-0500",
+      "versions": 14,
+      "bytes": 9513
     },
     {
       "name": "fusion-lumium-production.md",
@@ -4043,10 +4043,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 20114298,
-      "sent_at": "2026-12-05T04:38:05-0500",
-      "versions": 2268,
-      "bytes": 10630
+      "ticks": 20143188,
+      "sent_at": "2026-12-05T05:02:09-0500",
+      "versions": 2271,
+      "bytes": 11257
     },
     {
       "name": "review-101h06m.md",
@@ -5315,10 +5315,10 @@
     {
       "name": "ship-flux-thrusters.md",
       "first_ticks": 17280755,
-      "ticks": 20070906,
-      "sent_at": "2026-12-05T04:01:55-0500",
-      "versions": 41,
-      "bytes": 21283
+      "ticks": 20127617,
+      "sent_at": "2026-12-05T04:49:11-0500",
+      "versions": 42,
+      "bytes": 21770
     },
     {
       "name": "ship-furnace-coils.md",
@@ -5395,18 +5395,18 @@
     {
       "name": "ship-phosphoric-reactor.md",
       "first_ticks": 20096389,
-      "ticks": 20114135,
-      "sent_at": "2026-12-05T04:37:57-0500",
-      "versions": 2,
-      "bytes": 1670
+      "ticks": 20130259,
+      "sent_at": "2026-12-05T04:51:23-0500",
+      "versions": 4,
+      "bytes": 2834
     },
     {
       "name": "ship-plasma-carbon.md",
       "first_ticks": 18290140,
-      "ticks": 18746527,
-      "sent_at": "2026-12-04T09:38:16-0500",
-      "versions": 7,
-      "bytes": 4190
+      "ticks": 20143188,
+      "sent_at": "2026-12-05T05:02:09-0500",
+      "versions": 9,
+      "bytes": 5440
     },
     {
       "name": "ship-pulsating-iron.md",
