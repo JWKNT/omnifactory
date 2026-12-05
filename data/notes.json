@@ -795,10 +795,10 @@
     {
       "name": "crystal-return-line.md",
       "first_ticks": 7870640,
-      "ticks": 7928183,
-      "sent_at": "2026-11-24T02:14:51-0500",
-      "versions": 4,
-      "bytes": 2479
+      "ticks": 19476228,
+      "sent_at": "2026-12-04T19:46:21-0500",
+      "versions": 5,
+      "bytes": 3287
     },
     {
       "name": "crystal-workshop-power.md",
@@ -3995,10 +3995,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 19463797,
-      "sent_at": "2026-12-04T19:36:00-0500",
-      "versions": 2202,
-      "bytes": 12430
+      "ticks": 19493751,
+      "sent_at": "2026-12-04T20:00:57-0500",
+      "versions": 2204,
+      "bytes": 12655
     },
     {
       "name": "review-101h06m.md",
@@ -5227,10 +5227,10 @@
     {
       "name": "ship-flux-thrusters.md",
       "first_ticks": 17280755,
-      "ticks": 19460430,
-      "sent_at": "2026-12-04T19:33:11-0500",
-      "versions": 23,
-      "bytes": 11250
+      "ticks": 19493751,
+      "sent_at": "2026-12-04T20:00:57-0500",
+      "versions": 24,
+      "bytes": 12431
     },
     {
       "name": "ship-furnace-coils.md",
@@ -6459,10 +6459,10 @@
     {
       "name": "wyvern-core-materials.md",
       "first_ticks": 13667673,
-      "ticks": 19463797,
-      "sent_at": "2026-12-04T19:36:00-0500",
-      "versions": 52,
-      "bytes": 25428
+      "ticks": 19482361,
+      "sent_at": "2026-12-04T19:51:28-0500",
+      "versions": 53,
+      "bytes": 26243
     },
     {
       "name": "zpm-arm-converter.md",
