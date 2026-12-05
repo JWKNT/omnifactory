@@ -883,10 +883,10 @@
     {
       "name": "draconium-carbon-fuel.md",
       "first_ticks": 14160936,
-      "ticks": 19877723,
-      "sent_at": "2026-12-05T01:20:56-0500",
-      "versions": 7,
-      "bytes": 4145
+      "ticks": 19894773,
+      "sent_at": "2026-12-05T01:35:09-0500",
+      "versions": 8,
+      "bytes": 4450
     },
     {
       "name": "draconium-furnace-and-freezer.md",
@@ -1867,10 +1867,10 @@
     {
       "name": "fusion-item-automation.md",
       "first_ticks": 19815533,
-      "ticks": 19874351,
-      "sent_at": "2026-12-05T01:18:07-0500",
-      "versions": 5,
-      "bytes": 5233
+      "ticks": 19903167,
+      "sent_at": "2026-12-05T01:42:08-0500",
+      "versions": 7,
+      "bytes": 6163
     },
     {
       "name": "fusion-lumium-production.md",
@@ -4011,10 +4011,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 19877723,
-      "sent_at": "2026-12-05T01:20:56-0500",
-      "versions": 2241,
-      "bytes": 7481
+      "ticks": 19903167,
+      "sent_at": "2026-12-05T01:42:08-0500",
+      "versions": 2244,
+      "bytes": 7940
     },
     {
       "name": "review-101h06m.md",

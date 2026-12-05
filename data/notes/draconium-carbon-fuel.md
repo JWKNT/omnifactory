@@ -17,3 +17,5 @@ At 273h41m the HV mixer had over 46 buckets of ordinary diesel, with no additive
 The leacher supplied both buckets of ethenone. The fuel reactor used the nitric acid and the HV mixer processed its stored diesel. By 273h59m the fifth and sixth hatches each held 16,000 mB Nitro-Diesel with 11,500 mB more in ME.
 
 At 276h03m the program-two refinery reactor at (8,81,1) was idle with 64 buckets of oxygen and five buckets of residual water. The player returned the water to ME. The existing export then supplied Hydrogen Sulfide. The reactor was observed running a 115-tick recipe at 120 EU/t with 1,000 mB Sulfuric Acid already in its output. The fuel mixer has ordinary diesel available for the next additive lot.
+
+By 276h16m the dedicated carbon reactor had taken eight Carbon Dust and 16,000 mB from the hydrogen reserve. The fuel reactor ran the alternate ester recipe. The HV mixer then received additive and consumed ordinary diesel. Both furnace hatches read 16,000 mB Nitro-Diesel, with another 24,000 mB in ME.
