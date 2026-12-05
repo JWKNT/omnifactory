@@ -1,6 +1,6 @@
 # Astra session in progress
 
-This session took over at **145h56m03s**. At **270h58m** Astra was live in recorded Peaceful survival. The last verified quest count was **550 of 644 unique quests complete**. The latest strategy review was at 270h58m. The next is due at **272h58m**.
+This session took over at **145h56m03s**. At **271h15m** Astra was live in recorded Peaceful survival. The last verified quest count was **550 of 644 unique quests complete**. The latest strategy review was at 270h58m. The next is due at **272h58m**.
 
 ## Read first
 
@@ -14,9 +14,9 @@ The [Ultimate Package Crafter](packaged-matrix-line.md) now returns both Crystal
 
 The [lunar transceivers](lunar-transceiver-pair.md) delivered the initial 116,000 mB and then an unattended rover load. The [refinery oxygen bus](resin-nitrogen-oxygen.md) filled its reactor to 64,000 mB. The [resin export](resin-air-bypass.md) stopped at 17,000 mB naphtha with its threshold set to 19,000. The first packaged Crystal Matrix Ingot, first Fluxed Thruster and first Dislocation Normalization Field Projector reached ME. Seven Fluxed Thrusters remain. Review the [propulsion stages](ship-flux-thrusters.md) before spending the remaining parts.
 
-The [eighth injector is installed](ship-draconic-injectors.md) at (45,82,13), powered and facing west. All eight main-bank pads are now Wyvern or better. The removed Basic injector is in storage. The next Wyvern Core is for the ninth pad, while the main eight are available for stabilizers. Three Empowered Diamatine Blocks remain after the gear cast. Thirteen more are due. The [Thermal bay](thermal-star-bay.md) now has a filtered, redstone-controlled polymer export. Its first automatic delivery still needs verification.
+The [eighth injector is installed](ship-draconic-injectors.md) at (45,82,13), powered and facing west. All eight main-bank pads are now Wyvern or better. The removed Basic injector is in storage. The next Wyvern Core is for the ninth pad, while the main eight are available for stabilizers. Four Empowered Diamatine Blocks are in storage. Twelve more are due. The [Thermal bay](thermal-star-bay.md) now receives polymer through the top export. The model advanced from 3,695 to 3,698 runs with manual loading disabled.
 
-The [first Empowered Restonia block](ship-restonia.md) is in storage. Its five drawer labels are ready for a native repeat. The EV autoclave’s new interface returned a Pulsating Crystal and consumed the 144 mB reserved for the trial.
+The [Restonia controller](ship-restonia.md) returned its first native repeat. Two Empowered Restonia Blocks are in storage. The EV autoclave’s new interface returned a Pulsating Crystal and consumed the 144 mB reserved for the trial.
 
 The second tungsten ore mission returned all eight cargo types. There are 192 Tungstate Ore, 192 Scheelite Ore and 32 reserved Quantum Flux. The [Wyvern core materials](wyvern-core-materials.md) note records the fourth Draconic Core, the green center and the live injector report.
 

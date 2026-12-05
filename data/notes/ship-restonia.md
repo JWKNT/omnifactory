@@ -7,3 +7,5 @@ Each ordinary Particle Generator takes four red blocks, four Blaze Rods and one 
 Each red block consumes one Conflux Component. Its five smaller components together need five Black Steel Plates and five Luminessence. At the first return the workshop had five plates and seven Luminessence. Three Osmiridium Ingots and three Electrum Ingots could supply the next plates. Keep the native press working on these while the 7×7 table makes Crystaltine and the uranium line supplies the Ultimate Component.
 
 The Restonia processing pattern is installed at (43,82,2), the same interface as the proven blue and green patterns. The first native red return still needs a second Conflux Component. Keep one Ultimate Component for the nearly funded Wyvern Core first.
+
+At 271h10m ME held two Empowered Restonia and four Empowered Diamatine. The red controller returned its first native five-input order. The blue controller returned one more block. Four red and eight blue are needed for the first stabilizer, along with four Blaze Rods and a Draconic Core for its generator. All eight injector positions now meet the fusion recipe's tier.

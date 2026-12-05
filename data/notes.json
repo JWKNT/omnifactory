@@ -891,10 +891,10 @@
     {
       "name": "draconium-furnace-and-freezer.md",
       "first_ticks": 8481994,
-      "ticks": 14808119,
-      "sent_at": "2026-12-02T02:53:07-0500",
-      "versions": 52,
-      "bytes": 25718
+      "ticks": 19540244,
+      "sent_at": "2026-12-04T20:39:42-0500",
+      "versions": 54,
+      "bytes": 26554
     },
     {
       "name": "draconium-lens-autoclave.md",
@@ -3995,10 +3995,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 19510522,
-      "sent_at": "2026-12-04T20:14:56-0500",
-      "versions": 2206,
-      "bytes": 12634
+      "ticks": 19530645,
+      "sent_at": "2026-12-04T20:31:42-0500",
+      "versions": 2208,
+      "bytes": 12627
     },
     {
       "name": "review-101h06m.md",
@@ -5339,10 +5339,10 @@
     {
       "name": "ship-restonia.md",
       "first_ticks": 19421828,
-      "ticks": 19452548,
-      "sent_at": "2026-12-04T19:26:37-0500",
-      "versions": 2,
-      "bytes": 1540
+      "ticks": 19528104,
+      "sent_at": "2026-12-04T20:29:35-0500",
+      "versions": 3,
+      "bytes": 1912
     },
     {
       "name": "ship-star-stock.md",
@@ -5883,10 +5883,10 @@
     {
       "name": "thermal-star-bay.md",
       "first_ticks": 19190813,
-      "ticks": 19513326,
-      "sent_at": "2026-12-04T20:17:16-0500",
-      "versions": 11,
-      "bytes": 6875
+      "ticks": 19543321,
+      "sent_at": "2026-12-04T20:42:16-0500",
+      "versions": 14,
+      "bytes": 8595
     },
     {
       "name": "third-bay-pearl-supply.md",
@@ -6467,10 +6467,10 @@
     {
       "name": "wyvern-core-materials.md",
       "first_ticks": 13667673,
-      "ticks": 19482361,
-      "sent_at": "2026-12-04T19:51:28-0500",
-      "versions": 53,
-      "bytes": 26243
+      "ticks": 19540244,
+      "sent_at": "2026-12-04T20:39:42-0500",
+      "versions": 54,
+      "bytes": 27029
     },
     {
       "name": "zpm-arm-converter.md",
