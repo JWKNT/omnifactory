@@ -619,10 +619,10 @@
     {
       "name": "clathrate-smelter-export.md",
       "first_ticks": 13336401,
-      "ticks": 13346501,
-      "sent_at": "2026-12-01T05:30:56-0500",
-      "versions": 2,
-      "bytes": 1635
+      "ticks": 20774958,
+      "sent_at": "2026-12-05T13:52:44-0500",
+      "versions": 5,
+      "bytes": 3091
     },
     {
       "name": "clay-mill.md",
@@ -2235,10 +2235,10 @@
     {
       "name": "hardened-field-jetpack.md",
       "first_ticks": 11961437,
-      "ticks": 14540418,
-      "sent_at": "2026-12-01T23:10:02-0500",
-      "versions": 7,
-      "bytes": 2742
+      "ticks": 20764176,
+      "sent_at": "2026-12-05T13:43:45-0500",
+      "versions": 8,
+      "bytes": 3132
     },
     {
       "name": "hellish-bootstrap.md",
@@ -4083,10 +4083,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 20759123,
-      "sent_at": "2026-12-05T13:39:32-0500",
-      "versions": 2348,
-      "bytes": 17580
+      "ticks": 20774958,
+      "sent_at": "2026-12-05T13:52:44-0500",
+      "versions": 2352,
+      "bytes": 17919
     },
     {
       "name": "review-101h06m.md",
@@ -4841,6 +4841,14 @@
       "bytes": 3926
     },
     {
+      "name": "review-288h27m.md",
+      "first_ticks": 20769099,
+      "ticks": 20769099,
+      "sent_at": "2026-12-05T13:47:51-0500",
+      "versions": 1,
+      "bytes": 3072
+    },
+    {
       "name": "review-29h49m.md",
       "first_ticks": 2147749,
       "ticks": 2147749,
@@ -5363,10 +5371,10 @@
     {
       "name": "ship-draconic-injectors.md",
       "first_ticks": 18861496,
-      "ticks": 20751508,
-      "sent_at": "2026-12-05T13:33:11-0500",
-      "versions": 37,
-      "bytes": 22268
+      "ticks": 20774958,
+      "sent_at": "2026-12-05T13:52:44-0500",
+      "versions": 38,
+      "bytes": 22576
     },
     {
       "name": "ship-dragon-simulation.md",
@@ -5579,10 +5587,10 @@
     {
       "name": "shulker-polymer-feed.md",
       "first_ticks": 2048241,
-      "ticks": 12855720,
-      "sent_at": "2026-11-30T22:41:57-0500",
-      "versions": 14,
-      "bytes": 7921
+      "ticks": 20764176,
+      "sent_at": "2026-12-05T13:43:45-0500",
+      "versions": 15,
+      "bytes": 8533
     },
     {
       "name": "shulker-power.md",

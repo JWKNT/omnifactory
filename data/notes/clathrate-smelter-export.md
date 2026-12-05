@@ -7,3 +7,9 @@ The surface survey found room for a second chest at (8,84,−5), west of the liv
 The fitter is scheduled. Verify its two filters, signal threshold, conduit channel and an actual unattended delivery before retiring the emergency supply. Its installation receipt alone establishes the settings.
 
 The chest is in place. The adjacent conduit reports a west extraction connection on always-active redstone, and its original downward extraction is still active. The two planned ME cable positions were still empty at 185h21m.
+
+At 288h26m both ME cables were in place. The downward emitter reads Resonant Clathrate, HIGH_SIGNAL, threshold nine. The south-facing export bus is active with a Redstone Card and HIGH_SIGNAL. Its item filter is empty. The westward extraction from the chest reports INPUT, IGNORE, MAGENTA. Matching the export filter to the existing emitter is the remaining installation step. Then check a real surplus batch and the cutoff at eight. This route can serve the kiln even when the crafting preview selects Uraninite Ore.
+
+The bus filter is now set to Resonant Clathrate. AE accepted a 32-clathrate batch. At tick 20,770,179 ME held nine and the level emitter was on. At 20,770,205 ME held eight, the emitter was off and one clathrate was visible in the export chest. The chest cleared and one Pulsating Dust appeared in ME by 20,770,259. This repeated during the order. The tender can now replenish clathrate from quartz and pearls while the bus handles surplus. It leaves the last eight in storage and no longer carries them to the furnace. The trial samples are in run/ship-clathrate-export-trial.jsonl.
+
+A later player load still took eight clathrate at tick 20,773,963. Two other fuel routines could carry the reserve after the bus was installed. The Blaze restart and lapidary emergency supply now defer to the export and replenish the reactor. A previously started shift may still have the older code. Check another production interval for hand loads.

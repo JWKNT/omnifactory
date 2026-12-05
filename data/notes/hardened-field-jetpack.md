@@ -13,3 +13,5 @@ At 199h12m the Leadstone pack, Hardened Capacitor and twelve Invar Plates were r
 At 201h37m both Iron Furnaces and twenty Copper Ingots were ready. The workshop can craft both Copper Furnaces together before placing alloy orders for the four Dark Bimetal Gears. Both Excitation Coils, both Transmission Coils and all four Dark Steel Plates were in stock.
 
 The grid combined sixteen Copper Ingots and both Iron Furnaces. Both Copper Furnaces are now built for the Magmatic Dynamos.
+
+At 288h22m the spare Leadstone pack, Hardened Capacitor and one Copper Furnace remained available. The earlier reserves of Invar and Dark Steel Plates had been used. A new Excitation Coil was crafted from five Red Alloy Plates and two conductance coils. Storage held twenty Invar Ingots for the twelve plates. Keep the current construction jetpack equipped while building the second pack.
