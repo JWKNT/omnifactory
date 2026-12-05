@@ -1,0 +1,5 @@
+# Redstone for the ship workshop
+
+Cryotheum, eight-block engine charges and two-for-one Red Alloy heats all draw on the same redstone. At 276h52m the workshop held 37 redstone and twelve ores. The furnace interface has the six-dust recipe. There is no block-unpacking card on the surveyed molecular shelves, so that pattern does not compete for the eight blocks set aside for the alloy smelter. The grinding, washing and centrifuge route still supplies Rare Earth for the lanthanum quest. Use that route for its by-products and the furnace for automatic replenishment. The metal ore tender can restock it with coins.
+
+Extend the existing iron drawer bank east one block. The three surveyed spaces at (10,84,-11), (10,84,-10) and (10,85,-10) were vacant. A craft-only export and a downward level emitter set to 128 will use the iron drawer configuration. Two stacks pay for one engine charge and more than half a stack of coolant ingredients. Verify a physical drawer return and demand shutoff before counting this station as commissioned.
