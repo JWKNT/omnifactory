@@ -883,10 +883,10 @@
     {
       "name": "draconium-carbon-fuel.md",
       "first_ticks": 14160936,
-      "ticks": 19705942,
-      "sent_at": "2026-12-04T22:57:47-0500",
-      "versions": 5,
-      "bytes": 3511
+      "ticks": 19728585,
+      "sent_at": "2026-12-04T23:16:39-0500",
+      "versions": 6,
+      "bytes": 3742
     },
     {
       "name": "draconium-furnace-and-freezer.md",
@@ -2507,10 +2507,10 @@
     {
       "name": "lanthanum-from-rare-earth.md",
       "first_ticks": 19660017,
-      "ticks": 19687571,
-      "sent_at": "2026-12-04T22:42:28-0500",
-      "versions": 3,
-      "bytes": 1720
+      "ticks": 19728585,
+      "sent_at": "2026-12-04T23:16:39-0500",
+      "versions": 5,
+      "bytes": 2930
     },
     {
       "name": "lapidary-efficiency.md",
@@ -4003,10 +4003,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 19705942,
-      "sent_at": "2026-12-04T22:57:47-0500",
-      "versions": 2227,
-      "bytes": 5526
+      "ticks": 19728585,
+      "sent_at": "2026-12-04T23:16:39-0500",
+      "versions": 2228,
+      "bytes": 5586
     },
     {
       "name": "review-101h06m.md",
@@ -5251,10 +5251,10 @@
     {
       "name": "ship-flux-thrusters.md",
       "first_ticks": 17280755,
-      "ticks": 19705942,
-      "sent_at": "2026-12-04T22:57:47-0500",
-      "versions": 30,
-      "bytes": 16714
+      "ticks": 19728585,
+      "sent_at": "2026-12-04T23:16:39-0500",
+      "versions": 31,
+      "bytes": 17124
     },
     {
       "name": "ship-furnace-coils.md",
@@ -5355,10 +5355,10 @@
     {
       "name": "ship-restonia.md",
       "first_ticks": 19421828,
-      "ticks": 19669836,
-      "sent_at": "2026-12-04T22:27:42-0500",
-      "versions": 8,
-      "bytes": 4360
+      "ticks": 19728585,
+      "sent_at": "2026-12-04T23:16:39-0500",
+      "versions": 9,
+      "bytes": 4899
     },
     {
       "name": "ship-star-stock.md",
