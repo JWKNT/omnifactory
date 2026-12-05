@@ -2505,6 +2505,14 @@
       "bytes": 9539
     },
     {
+      "name": "lanthanum-from-rare-earth.md",
+      "first_ticks": 19660017,
+      "ticks": 19660017,
+      "sent_at": "2026-12-04T22:19:31-0500",
+      "versions": 1,
+      "bytes": 1102
+    },
+    {
       "name": "lapidary-efficiency.md",
       "first_ticks": 1244257,
       "ticks": 1934119,
@@ -3995,10 +4003,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 19636164,
-      "sent_at": "2026-12-04T21:59:38-0500",
-      "versions": 2219,
-      "bytes": 12755
+      "ticks": 19655771,
+      "sent_at": "2026-12-04T22:15:58-0500",
+      "versions": 2222,
+      "bytes": 4905
     },
     {
       "name": "review-101h06m.md",
@@ -4687,6 +4695,14 @@
       "sent_at": "2026-12-04T20:14:56-0500",
       "versions": 1,
       "bytes": 3352
+    },
+    {
+      "name": "review-272h58m.md",
+      "first_ticks": 19654821,
+      "ticks": 19654821,
+      "sent_at": "2026-12-04T22:15:11-0500",
+      "versions": 1,
+      "bytes": 4147
     },
     {
       "name": "review-29h49m.md",
@@ -5491,10 +5507,10 @@
     {
       "name": "simulation-iron-supply.md",
       "first_ticks": 10970778,
-      "ticks": 19502774,
-      "sent_at": "2026-12-04T20:08:29-0500",
-      "versions": 6,
-      "bytes": 3441
+      "ticks": 19655771,
+      "sent_at": "2026-12-04T22:15:58-0500",
+      "versions": 7,
+      "bytes": 3856
     },
     {
       "name": "simulation-iron.md",
