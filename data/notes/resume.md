@@ -1,6 +1,6 @@
 # Astra session in progress
 
-This session took over at **145h56m03s**. At **281h24m** Astra was live in recorded Peaceful survival. The book showed **551 of 644 distinct chapter quests complete**, and 553 of 822 database entries. The latest strategy review was at 280h38m. The next is due at **282h38m**.
+This session took over at **145h56m03s**. At **281h38m** Astra was live in recorded Peaceful survival. The book showed **551 of 644 distinct chapter quests complete**, and 553 of 822 database entries. The latest strategy review was at 280h38m. The next is due at **282h38m**.
 
 ## Read first
 
@@ -8,11 +8,11 @@ This session took over at **145h56m03s**. At **281h24m** Astra was live in recor
 2. Read the [strategy review](review-280h38m.md), [ship propulsion bill](ship-flux-thrusters.md) and [injector plan](ship-draconic-injectors.md).
 3. Read the [Tier Eight matrix budget](tier-eight-matrix-budget.md) and [Mk2 fusion bill](mk2-fusion-bill.md) before allocating the ship's reserves.
 
-At 281h24m the Ender Energy Manipulator was charging. The Wither Skeleton Skull was in the center. Four Draconic Cores, three Wyvern Cores and three Eyes of Ender occupied all ten injectors. All ten had begun receiving RF by tick 20,260,633. Watch scripts/fusion_charge_meter.py or run/ship-fusion-valve-observations.jsonl for progress and confirm the imported item before allocating it. The [fusion bill](remaining-fusion-bank-bill.md) includes the Draconic injector upgrades and the [tungsten line](tungsten-carbide.md) has returned its 28-carbide lot.
+At 281h38m ME storage held **one Ender Energy Manipulator** for the Tier Seven Dragon Hunter. The center and all ten injectors were empty. The fusion relay had released the turbine. The remaining seven primary pad upgrades require fourteen Wyvern Cores. [The bank bill](remaining-fusion-bank-bill.md) covers their ingredients. At the last count the workshop held 28 carbide, two cold Draconium, one Empowered Palis, one Empowered Emeradic, two Nether Star Blocks and four compressed lava blocks. Give the next four small cores to the first upgrade's Wyvern charge.
 
-Two [chemical Draconium batches](draconium-breath-batches.md) produced eight dust in total. Two Nether Star Blocks, one Empowered Emeradic and four compressed lava blocks are available for pad upgrades. The ten-injector manipulator uses 32 million RF per ingredient. The workshop tender in scripts/ship_manipulator_finish.py runs through the shared player lock and ends when the manipulator import is recorded. The charge meter now reads all ten injectors.
+Two [chemical Draconium batches](draconium-breath-batches.md) produced eight dust in total. Both cables for the [dedicated Dragon chamber](ship-dragon-simulation.md) are connected to power. Its Dark Steel plates and Carbon Mesh have started. The second egg miner has all three engine cores and all nineteen heavy plates. Thirteen eggs are on hand, nine short of the remaining upgrades and dislocators.
 
-The [dedicated MV cell extruder](empty-cell-extruder.md) holds its reusable die. Its four cable segments are on the grid. It still needs the top interface, pattern and delivery test. The [upper small-core drawer](small-core-stock-drawer.md) has its one-stack upgrade. The primary Loot Fabricator produced 32 coal, and the primary chamber has returned to Enderman. The plasma feed now reserves up to eight Carbon Dust for carbide. The ZPM assembler previously returned 24 Quantumprocessors and both Improved Nether Stars for the egg miner's fields have been recovered.
+The [dedicated MV cell extruder](empty-cell-extruder.md) holds its reusable die and its upper ME Interface contains the two-plate pattern. The first ME order returned two Empty Cells. A combined order starting with zero empties raised Water Cell stock from five to seven. The [upper small-core drawer](small-core-stock-drawer.md) has its one-stack upgrade. The primary Loot Fabricator produced 32 coal, and the primary chamber has returned to Enderman. The plasma feed now reserves up to eight Carbon Dust for carbide. The ZPM assembler previously returned 24 Quantumprocessors and both Improved Nether Stars for the egg miner's fields have been recovered.
 
 ## Tier Seven ship
 

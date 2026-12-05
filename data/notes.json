@@ -1115,10 +1115,10 @@
     {
       "name": "empty-cell-extruder.md",
       "first_ticks": 20185518,
-      "ticks": 20239874,
-      "sent_at": "2026-12-05T06:22:44-0500",
-      "versions": 3,
-      "bytes": 2097
+      "ticks": 20279565,
+      "sent_at": "2026-12-05T06:55:48-0500",
+      "versions": 5,
+      "bytes": 2831
     },
     {
       "name": "end-cake-and-draconium.md",
@@ -4003,10 +4003,10 @@
     {
       "name": "remaining-fusion-bank-bill.md",
       "first_ticks": 20054867,
-      "ticks": 20260909,
-      "sent_at": "2026-12-05T06:40:15-0500",
-      "versions": 3,
-      "bytes": 2631
+      "ticks": 20277857,
+      "sent_at": "2026-12-05T06:54:23-0500",
+      "versions": 4,
+      "bytes": 3021
     },
     {
       "name": "remaining-quest-gates.md",
@@ -4059,10 +4059,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 20260909,
-      "sent_at": "2026-12-05T06:40:15-0500",
-      "versions": 2283,
-      "bytes": 12730
+      "ticks": 20279565,
+      "sent_at": "2026-12-05T06:55:48-0500",
+      "versions": 2285,
+      "bytes": 12774
     },
     {
       "name": "review-101h06m.md",
@@ -5321,6 +5321,14 @@
       "bytes": 13661
     },
     {
+      "name": "ship-dragon-simulation.md",
+      "first_ticks": 20269908,
+      "ticks": 20274103,
+      "sent_at": "2026-12-05T06:51:15-0500",
+      "versions": 2,
+      "bytes": 1691
+    },
+    {
       "name": "ship-electrum-drawer.md",
       "first_ticks": 19033307,
       "ticks": 19033307,
@@ -5339,10 +5347,10 @@
     {
       "name": "ship-flux-thrusters.md",
       "first_ticks": 17280755,
-      "ticks": 20127617,
-      "sent_at": "2026-12-05T04:49:11-0500",
-      "versions": 42,
-      "bytes": 21770
+      "ticks": 20285613,
+      "sent_at": "2026-12-05T07:00:51-0500",
+      "versions": 43,
+      "bytes": 22377
     },
     {
       "name": "ship-furnace-coils.md",

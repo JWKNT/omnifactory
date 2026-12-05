@@ -9,3 +9,7 @@ Fit an ME Interface above the extruder, with the machine accepting inputs and ex
 At 280h58m the wiremill’s sixteen Cupronickel wires had become four quadruple wires. Those wires, an MV hull, an MV piston, a steel pipe and two microcircuits made the Advanced Extruder. It is installed at (−8,83,7). The live machine reported a 128 V input and 3,993 EU stored. A spare Cell Shape is on hand. Commission the upper item return and ME interface, then prove the two-plate recipe with an actual delivery.
 
 The machine now holds the Cell Shape in slot 1, accepts inputs from its top and automatically exports items there. All four fluix cables along the south side are on the grid. The top socket at (−8,84,7) still needs an ME Interface and the two-Iron-Plate pattern.
+
+At 281h36m the top interface was installed, pointed down and loaded with the extruder pattern. Reading the pattern back confirmed Iron Plate as an input and no Cell Shape. The first two-cell order needs four plates; the network held 131 Iron Ingots when the plate order was requested.
+
+The 24-plate order started at tick 20,276,404. Four of the plates bought two Empty Cells. ME stock went from zero to two with the die still in the extruder. The Endervoir filled both, raising Water Cells from three to five. A second request started with zero Empty Cells and asked ME directly for two Water Cells. It raised the Water Cell balance from five to seven. The Empowerer can now request water from iron through both machines in one job.
