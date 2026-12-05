@@ -25,3 +25,7 @@ At 266h57m the Silicon Press interface order had its arm, five aluminium plates 
 The 4,350 mB floor reactor also had two stacks of Apatite Dust staged, so it kept its acid. The lower board coater held 2,125 mB and the independent roof regulator and receiver held another 5,000 mB between them. With at least 4,000 mB on the roof, a waiting hull may use one bucket from the lower coater while leaving at least 1,000 mB there. At this survey that would leave 1,125 mB at the lower coater, enough for nine board charges.
 
 At 267h03m the MV assembler had finished the hull and still held 656 mB polyethylene. The ME crafting job disappeared and one full interface reached storage. The primary dehydrator had consumed a bucket of ethanol. The polyethylene supply is adequate for two more hulls at the current reading.
+
+At 281h16m the next MV hull had its casing and copper cables in the assembler but only 8 mB of polyethylene. The lower coater held 750 mB of sulfuric acid. The roof board reactor held one bucket and its regulator held another four. One bucket from the roof reactor restarted the ethanol dehydrator. The assembler subsequently showed 368 mB of polyethylene and an active 400-tick cycle. A hull order can now use the roof supply when the receiver has a full bucket and the roof and ME together hold at least four.
+
+The hull was subsequently counted in storage and the assembler retained 296 mB of polyethylene. The supply round then submitted the MV Robot Arm for the cell extruder’s interface.

@@ -203,10 +203,10 @@
     {
       "name": "assembly-polyethylene-reserve.md",
       "first_ticks": 9324549,
-      "ticks": 19229078,
-      "sent_at": "2026-12-04T16:20:23-0500",
-      "versions": 11,
-      "bytes": 6096
+      "ticks": 20259749,
+      "sent_at": "2026-12-05T06:39:17-0500",
+      "versions": 13,
+      "bytes": 6792
     },
     {
       "name": "assembly-silver.md",
@@ -889,6 +889,14 @@
       "bytes": 9228
     },
     {
+      "name": "draconium-breath-batches.md",
+      "first_ticks": 20251339,
+      "ticks": 20251339,
+      "sent_at": "2026-12-05T06:32:17-0500",
+      "versions": 1,
+      "bytes": 963
+    },
+    {
       "name": "draconium-carbon-fuel.md",
       "first_ticks": 14160936,
       "ticks": 20208387,
@@ -1107,10 +1115,10 @@
     {
       "name": "empty-cell-extruder.md",
       "first_ticks": 20185518,
-      "ticks": 20230976,
-      "sent_at": "2026-12-05T06:15:19-0500",
-      "versions": 2,
-      "bytes": 1831
+      "ticks": 20239874,
+      "sent_at": "2026-12-05T06:22:44-0500",
+      "versions": 3,
+      "bytes": 2097
     },
     {
       "name": "end-cake-and-draconium.md",
@@ -2379,10 +2387,10 @@
     {
       "name": "indium-leach-bay.md",
       "first_ticks": 6306719,
-      "ticks": 9272225,
-      "sent_at": "2026-11-24T20:54:53-0500",
-      "versions": 20,
-      "bytes": 9681
+      "ticks": 20259749,
+      "sent_at": "2026-12-05T06:39:17-0500",
+      "versions": 21,
+      "bytes": 10152
     },
     {
       "name": "injector-production-targets.md",
@@ -3995,10 +4003,10 @@
     {
       "name": "remaining-fusion-bank-bill.md",
       "first_ticks": 20054867,
-      "ticks": 20203126,
-      "sent_at": "2026-12-05T05:52:06-0500",
-      "versions": 2,
-      "bytes": 2200
+      "ticks": 20260909,
+      "sent_at": "2026-12-05T06:40:15-0500",
+      "versions": 3,
+      "bytes": 2631
     },
     {
       "name": "remaining-quest-gates.md",
@@ -4051,10 +4059,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 20230976,
-      "sent_at": "2026-12-05T06:15:19-0500",
-      "versions": 2279,
-      "bytes": 13177
+      "ticks": 20260909,
+      "sent_at": "2026-12-05T06:40:15-0500",
+      "versions": 2283,
+      "bytes": 12730
     },
     {
       "name": "review-101h06m.md",
@@ -6163,10 +6171,10 @@
     {
       "name": "tungsten-carbide.md",
       "first_ticks": 5192535,
-      "ticks": 20214856,
-      "sent_at": "2026-12-05T06:01:53-0500",
-      "versions": 8,
-      "bytes": 4787
+      "ticks": 20239874,
+      "sent_at": "2026-12-05T06:22:44-0500",
+      "versions": 9,
+      "bytes": 5294
     },
     {
       "name": "tungsten-from-cargo.md",

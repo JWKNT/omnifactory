@@ -1,6 +1,6 @@
 # Astra session in progress
 
-This session took over at **145h56m03s**. At **280h58m** Astra was live in recorded Peaceful survival. The book showed **551 of 644 distinct chapter quests complete**, and 553 of 822 database entries. The latest strategy review was at 280h38m. The next is due at **282h38m**.
+This session took over at **145h56m03s**. At **281h24m** Astra was live in recorded Peaceful survival. The book showed **551 of 644 distinct chapter quests complete**, and 553 of 822 database entries. The latest strategy review was at 280h38m. The next is due at **282h38m**.
 
 ## Read first
 
@@ -8,13 +8,11 @@ This session took over at **145h56m03s**. At **280h58m** Astra was live in recor
 2. Read the [strategy review](review-280h38m.md), [ship propulsion bill](ship-flux-thrusters.md) and [injector plan](ship-draconic-injectors.md).
 3. Read the [Tier Eight matrix budget](tier-eight-matrix-budget.md) and [Mk2 fusion bill](mk2-fusion-bill.md) before allocating the ship's reserves.
 
-At 280h29m the terminal held all three Wyvern Cores and the fusion bank was idle. The manipulator needs four additional small Draconic Cores. Seven carbon returned from the Magnesite Dust lot. AE2 used the first four carbide ingots and four cold Draconium for one small core. Storage now holds one of the four. The Wither Skeleton Skull and three Eyes of Ender are also in storage. The ZPM assembler delivered its three paid lots of basic Quantumprocessors, bringing stock to 27. Both Improved Nether Stars for the miner's two IV field generators were recovered. The dedicated Empty Cell extruder and upper small-core drawer are still being commissioned. See [the cell line](empty-cell-extruder.md), [core drawer](small-core-stock-drawer.md) and [remaining fusion bill](remaining-fusion-bank-bill.md).
+At 281h24m the Ender Energy Manipulator was charging. The Wither Skeleton Skull was in the center. Four Draconic Cores, three Wyvern Cores and three Eyes of Ender occupied all ten injectors. All ten had begun receiving RF by tick 20,260,633. Watch scripts/fusion_charge_meter.py or run/ship-fusion-valve-observations.jsonl for progress and confirm the imported item before allocating it. The [fusion bill](remaining-fusion-bank-bill.md) includes the Draconic injector upgrades and the [tungsten line](tungsten-carbide.md) has returned its 28-carbide lot.
 
-At 280h53m the EV electrolyzer was running on expedition Tungstate. The CPU ordered 28 Lithium Dust and had already received its first Tungsten Dust as a coproduct. Fourteen tungsten are funded in that batch. Storage held six cold Draconium, ten Carbon Dust, six tiny Indium and no Empowered Palis. The wiremill returned sixteen Cupronickel wires for the Empty Cell extruder. The upper small-core drawer has its one-stack upgrade. The next fusion charge still needs three small cores.
+Two [chemical Draconium batches](draconium-breath-batches.md) produced eight dust in total. Two Nether Star Blocks, one Empowered Emeradic and four compressed lava blocks are available for pad upgrades. The ten-injector manipulator uses 32 million RF per ingredient. The workshop tender in scripts/ship_manipulator_finish.py runs through the shared player lock and ends when the manipulator import is recorded. The charge meter now reads all ten injectors.
 
-At 280h55m two Elite Components had been crafted. AE2 accepted one Empowered Palis order at tick 20,226,011. The five stands held an Emeradic charge at the next inspection, with Palis queued. Wait for the return before counting either output. The primary Loot Fabricator also had one Pristine Creeper Matter waiting for a coal selection. Workshop visits now select the product for the matter actually in the input.
-
-At 280h58m the Empowerer had returned one Palis and one Emeradic block. The dedicated [MV cell extruder](empty-cell-extruder.md) is installed and powered. The Creeper payout was 32 coal, and the centrifuge returned 16 Carbon Dust from charcoal. The plasma feed now reserves up to eight Carbon Dust for the carbide furnaces.
+The [dedicated MV cell extruder](empty-cell-extruder.md) holds its reusable die. Its four cable segments are on the grid. It still needs the top interface, pattern and delivery test. The [upper small-core drawer](small-core-stock-drawer.md) has its one-stack upgrade. The primary Loot Fabricator produced 32 coal, and the primary chamber has returned to Enderman. The plasma feed now reserves up to eight Carbon Dust for carbide. The ZPM assembler previously returned 24 Quantumprocessors and both Improved Nether Stars for the egg miner's fields have been recovered.
 
 ## Tier Seven ship
 
