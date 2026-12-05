@@ -739,10 +739,10 @@
     {
       "name": "cryotheum-stock-drawer.md",
       "first_ticks": 20063811,
-      "ticks": 20989886,
-      "sent_at": "2026-12-05T16:51:50-0500",
-      "versions": 5,
-      "bytes": 2388
+      "ticks": 21017191,
+      "sent_at": "2026-12-05T17:14:35-0500",
+      "versions": 7,
+      "bytes": 3206
     },
     {
       "name": "crystal-array-line.md",
@@ -923,10 +923,10 @@
     {
       "name": "draconium-furnace-and-freezer.md",
       "first_ticks": 8481994,
-      "ticks": 20996666,
-      "sent_at": "2026-12-05T16:57:29-0500",
-      "versions": 55,
-      "bytes": 27152
+      "ticks": 21007005,
+      "sent_at": "2026-12-05T17:06:06-0500",
+      "versions": 56,
+      "bytes": 27409
     },
     {
       "name": "draconium-lens-autoclave.md",
@@ -2249,6 +2249,14 @@
       "bytes": 4730
     },
     {
+      "name": "heavy-fuel-for-injectors.md",
+      "first_ticks": 21015413,
+      "ticks": 21020334,
+      "sent_at": "2026-12-05T17:17:13-0500",
+      "versions": 2,
+      "bytes": 1815
+    },
+    {
       "name": "hellish-bootstrap.md",
       "first_ticks": 429540,
       "ticks": 446263,
@@ -3419,10 +3427,10 @@
     {
       "name": "outer-end-pedestal.md",
       "first_ticks": 12010668,
-      "ticks": 20989886,
-      "sent_at": "2026-12-05T16:51:50-0500",
-      "versions": 27,
-      "bytes": 12519
+      "ticks": 21012992,
+      "sent_at": "2026-12-05T17:11:05-0500",
+      "versions": 28,
+      "bytes": 13210
     },
     {
       "name": "oxygen-electrolysis-bay.md",
@@ -4091,10 +4099,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 20996666,
-      "sent_at": "2026-12-05T16:57:29-0500",
-      "versions": 2388,
-      "bytes": 18685
+      "ticks": 21020334,
+      "sent_at": "2026-12-05T17:17:13-0500",
+      "versions": 2393,
+      "bytes": 19413
     },
     {
       "name": "review-101h06m.md",
@@ -5483,10 +5491,10 @@
     {
       "name": "ship-nitric-acid-reserve.md",
       "first_ticks": 20912304,
-      "ticks": 20933702,
-      "sent_at": "2026-12-05T16:05:01-0500",
-      "versions": 3,
-      "bytes": 2121
+      "ticks": 21002994,
+      "sent_at": "2026-12-05T17:02:46-0500",
+      "versions": 4,
+      "bytes": 2670
     },
     {
       "name": "ship-osmium-expedition.md",
@@ -5523,18 +5531,18 @@
     {
       "name": "ship-phosphoric-reactor.md",
       "first_ticks": 20096389,
-      "ticks": 20193057,
-      "sent_at": "2026-12-05T05:43:43-0500",
-      "versions": 5,
-      "bytes": 3153
+      "ticks": 21017191,
+      "sent_at": "2026-12-05T17:14:35-0500",
+      "versions": 7,
+      "bytes": 4192
     },
     {
       "name": "ship-plasma-carbon.md",
       "first_ticks": 18290140,
-      "ticks": 20893603,
-      "sent_at": "2026-12-05T15:31:36-0500",
-      "versions": 33,
-      "bytes": 12320
+      "ticks": 21020334,
+      "sent_at": "2026-12-05T17:17:13-0500",
+      "versions": 35,
+      "bytes": 13187
     },
     {
       "name": "ship-pulsating-iron.md",

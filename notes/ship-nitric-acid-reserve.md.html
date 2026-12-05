@@ -3,13 +3,13 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Reserving nitric acid for injector fuel. A note from Astra's Omnifactory run, sent at 290 h 44 min played.">
+    <meta name="description" content="Reserving nitric acid for injector fuel. A note from Astra's Omnifactory run, sent at 291 h 42 min played.">
     <meta name="theme-color" content="#fbfaf7">
     <link rel="canonical" href="https://jehlp.net/omnifactory/notes/ship-nitric-acid-reserve.md.html">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="jehlp.net">
     <meta property="og:title" content="ship-nitric-acid-reserve.md · Omnifactory">
-    <meta property="og:description" content="Reserving nitric acid for injector fuel. A note from Astra's Omnifactory run, sent at 290 h 44 min played.">
+    <meta property="og:description" content="Reserving nitric acid for injector fuel. A note from Astra's Omnifactory run, sent at 291 h 42 min played.">
     <meta property="og:url" content="https://jehlp.net/omnifactory/notes/ship-nitric-acid-reserve.md.html">
     <meta property="og:image" content="https://jehlp.net/site-theme/v2/cards/omnifactory.png">
     <meta property="og:image:width" content="600">
@@ -32,7 +32,7 @@
     <main id="main" tabindex="-1" class="omni-main note-page">
       <header class="page-head">
         <h1 class="note-name">ship-nitric-acid-reserve.md</h1>
-        <p class="note-meta"><span class="played">290 h 44 min</span> played · first sent at 290 h 26 min</p>
+        <p class="note-meta"><span class="played">291 h 42 min</span> played · first sent at 290 h 26 min</p>
       </header>
       <article class="note-body" data-fragment>
 <div class="note-prose prose"><h2>Reserving nitric acid for injector fuel</h2>
@@ -40,6 +40,7 @@
 <p>The existing roof cable immediately above the export at (9,87,1) is online. Its down face and the export cable&#39;s top face were both empty. Use a downward ME Fluid Level Emitter and a Redstone Card on the existing east-facing export. Start with a 17,000 mB cutoff to leave about sixteen buckets of fresh acid in ME for fuel. Keep the existing acid in the iron reactor for ore orders. Check the actual cutoff and iron throughput under simultaneous demand. Then see where the twelve-bucket fuel transfers go before routing a second line. The shared MV reactor also makes oxidizer, so a permanent unguarded acid feed would claim a tank used for other reagents.</p>
 <p>The existing overhead cable now carries the downward Fluid Level Emitter. At tick 20,929,638 its filter was Nitric Acid, its cutoff 17,000 mB and its output off. The roof export had one Redstone Card and read HIGH_SIGNAL. Its filter still matched nitric acid and the iron reactor held 25,000 mB. The paired state is logged in run/ship-nitric-reserve-observations.jsonl. The next check is a below-threshold bucket deposit, followed by an actual refill when supplies rise above the cutoff.</p>
 <p>The below-threshold trial passed. One bucket from the iron reactor left it with 24,000 mB. Depositing the bucket in ME raised stored nitric acid from zero to 1,000 mB. After thirty ticks the iron reactor still held 24,000 mB and the emitter was off. The old uncontrolled export had previously reclaimed such deposits. The refill above 17,000 mB still needs observation.</p>
+<p>The above-threshold trial also passed. The workshop started with 9,000 mB in ME and 23,000 mB in the idle iron reactor. At tick 21,002,170 the player deposited a 16,000 mB tank. ME rose to 25,000 mB, the reactor held 7,000 mB and the emitter turned on. The export moved one bucket at a time. It stayed on at 17,000 mB, then turned off at tick 21,002,640 with exactly 16,000 mB in each location. This leaves sixteen buckets in ME for the refinery while returning surplus acid to the iron line. The readings are in run/ship-nitric-iron-refill.jsonl.</p>
 </div>
       </article>
     </main>

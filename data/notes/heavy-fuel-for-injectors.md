@@ -1,0 +1,9 @@
+# Turning surplus Heavy Fuel into injector fuel
+
+At 291h50m the mill and chemical reactor had supplied 43 Draconium Dust. Heating all of it takes 86,000 mB of Nitro-Diesel. The two furnace hatches held 32,000 mB together and ME held another 5,000 mB. The refinery mixer had 64,000 mB Heavy Fuel but only 2,000 mB Light Fuel. ME had another 1,014,000 mB of Heavy Fuel.
+
+The normal tower and desulfurizer can continue to make Light Fuel. JEI also lists distilling toluene one for one, hydrocracked Heavy Fuel at 60%, steam-cracked Heavy Fuel at 10%, or steam-cracked naphtha at 5%. None of those intermediates were in storage. The idle MV methanol reactor held 64,000 mB hydrogen. One bucket of Heavy Fuel and two of hydrogen make one bucket of hydrocracked Heavy Fuel. The idle program-seven MV distillery can temporarily use program zero to separate 600 mB of Light Fuel per bucket, then return to propene duty. The tower alternative makes several fractions at once but is processing crude.
+
+Test a 16,000 mB Heavy Fuel charge. The expected return is 9,600 mB Light Fuel. Five buckets of Light Fuel plus one of Heavy Fuel give six buckets of ordinary diesel. Each bucket of ordinary diesel and 20 mB of additive yields one bucket of Nitro-Diesel. The biofuel alternative gives 750 mB for twice the additive and there was no Bio Diesel in storage. Verify the cracked product, the distillation return and the restored program before making this a recurring job.
+
+The first stage passed. The MV reactor accepted 16,000 mB of Heavy Fuel, drew hydrogen through its existing supply and ran the reaction at 120 EU/t for 58 ticks per bucket. All 16,000 mB of Hydro-Cracked Heavy Fuel reached ME through the existing return. The distillery stage is tracked by scripts/ship_heavy_fuel_trial.py and run/ship-heavy-fuel-trial.
