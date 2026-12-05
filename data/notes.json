@@ -459,10 +459,10 @@
     {
       "name": "camp-lapis-vein.md",
       "first_ticks": 13908705,
-      "ticks": 20371753,
-      "sent_at": "2026-12-05T08:12:38-0500",
-      "versions": 5,
-      "bytes": 2915
+      "ticks": 20667976,
+      "sent_at": "2026-12-05T12:19:30-0500",
+      "versions": 6,
+      "bytes": 3285
     },
     {
       "name": "camp.md",
@@ -903,6 +903,14 @@
       "sent_at": "2026-12-05T11:32:30-0500",
       "versions": 11,
       "bytes": 5313
+    },
+    {
+      "name": "draconium-for-injector-pairs.md",
+      "first_ticks": 20664067,
+      "ticks": 20664067,
+      "sent_at": "2026-12-05T12:16:15-0500",
+      "versions": 1,
+      "bytes": 1365
     },
     {
       "name": "draconium-furnace-and-freezer.md",
@@ -3155,10 +3163,10 @@
     {
       "name": "native-crystal-reconstruction.md",
       "first_ticks": 20588684,
-      "ticks": 20635387,
-      "sent_at": "2026-12-05T11:52:20-0500",
-      "versions": 8,
-      "bytes": 5319
+      "ticks": 20664067,
+      "sent_at": "2026-12-05T12:16:15-0500",
+      "versions": 10,
+      "bytes": 6472
     },
     {
       "name": "neon-from-the-air-tower.md",
@@ -4075,10 +4083,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 20647358,
-      "sent_at": "2026-12-05T12:02:20-0500",
-      "versions": 2331,
-      "bytes": 16608
+      "ticks": 20667976,
+      "sent_at": "2026-12-05T12:19:30-0500",
+      "versions": 2334,
+      "bytes": 16116
     },
     {
       "name": "review-101h06m.md",
@@ -5355,10 +5363,10 @@
     {
       "name": "ship-draconic-injectors.md",
       "first_ticks": 18861496,
-      "ticks": 20635387,
-      "sent_at": "2026-12-05T11:52:20-0500",
-      "versions": 33,
-      "bytes": 20511
+      "ticks": 20667976,
+      "sent_at": "2026-12-05T12:19:30-0500",
+      "versions": 34,
+      "bytes": 20989
     },
     {
       "name": "ship-dragon-simulation.md",
