@@ -739,10 +739,10 @@
     {
       "name": "cryotheum-stock-drawer.md",
       "first_ticks": 20063811,
-      "ticks": 21017191,
-      "sent_at": "2026-12-05T17:14:35-0500",
-      "versions": 7,
-      "bytes": 3206
+      "ticks": 21038415,
+      "sent_at": "2026-12-05T17:32:17-0500",
+      "versions": 9,
+      "bytes": 3676
     },
     {
       "name": "crystal-array-line.md",
@@ -2233,6 +2233,14 @@
       "bytes": 21883
     },
     {
+      "name": "handoff-history-through-292h11m.md",
+      "first_ticks": 21043537,
+      "ticks": 21043537,
+      "sent_at": "2026-12-05T17:36:33-0500",
+      "versions": 1,
+      "bytes": 19447
+    },
+    {
       "name": "handoff-history-through-80h48m.md",
       "first_ticks": 6009550,
       "ticks": 6009550,
@@ -2251,10 +2259,10 @@
     {
       "name": "heavy-fuel-for-injectors.md",
       "first_ticks": 21015413,
-      "ticks": 21020334,
-      "sent_at": "2026-12-05T17:17:13-0500",
-      "versions": 2,
-      "bytes": 1815
+      "ticks": 21037014,
+      "sent_at": "2026-12-05T17:31:07-0500",
+      "versions": 4,
+      "bytes": 2695
     },
     {
       "name": "hellish-bootstrap.md",
@@ -4099,10 +4107,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 21020334,
-      "sent_at": "2026-12-05T17:17:13-0500",
-      "versions": 2393,
-      "bytes": 19413
+      "ticks": 21049169,
+      "sent_at": "2026-12-05T17:41:14-0500",
+      "versions": 2399,
+      "bytes": 4473
     },
     {
       "name": "review-101h06m.md",
@@ -5403,10 +5411,10 @@
     {
       "name": "ship-draconic-injectors.md",
       "first_ticks": 18861496,
-      "ticks": 20960904,
-      "sent_at": "2026-12-05T16:27:41-0500",
-      "versions": 49,
-      "bytes": 27697
+      "ticks": 21029557,
+      "sent_at": "2026-12-05T17:24:54-0500",
+      "versions": 50,
+      "bytes": 28156
     },
     {
       "name": "ship-dragon-simulation.md",
@@ -5531,10 +5539,10 @@
     {
       "name": "ship-phosphoric-reactor.md",
       "first_ticks": 20096389,
-      "ticks": 21017191,
-      "sent_at": "2026-12-05T17:14:35-0500",
-      "versions": 7,
-      "bytes": 4192
+      "ticks": 21049169,
+      "sent_at": "2026-12-05T17:41:14-0500",
+      "versions": 9,
+      "bytes": 5145
     },
     {
       "name": "ship-plasma-carbon.md",

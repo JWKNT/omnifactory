@@ -15,3 +15,7 @@ The first 52-dust order filled the east freezer to 12,750 mB. ME then accepted a
 Both cards are installed. The export reads HIGH_SIGNAL and craft-only YES, with Cryotheum Dust in its filter. The first inspection after installation found three dust physically in the drawer. The low-stock emitter was on. To keep the drawer from ordering continuously after the liquid reserve fills, the extractor tender now protects 128 solid dust at its liquid target. After four freezer recipes spend 8,000 mB it can draw down the solid stock again. The 128-dust shutoff and the extractor threshold change still need observation.
 
 At the next liquid check there were 75,750 mB across storage, the freezer and its supply, against a 48,000 mB target. The extractor emitter was subsequently seen at 129 with its signal off. The drawer continued to request Cryotheum. Check the drawer separately when it reaches 128.
+
+At tick 21,035,763 ME accepted an 80-dust batch alongside the two-dust request from the export bus. The tender counts the 128-dust drawer target and permits one bulk job while the bus is requesting two. It leaves sixteen Redstone outside the bulk order.
+
+At 292h11m total stock reached exactly 128 Cryotheum Dust. The drawer held 48, and the downward emitter reported its low-stock signal off with the correct filter and threshold 128. This completes the shutoff test.

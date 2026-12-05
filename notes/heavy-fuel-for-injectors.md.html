@@ -32,7 +32,7 @@
     <main id="main" tabindex="-1" class="omni-main note-page">
       <header class="page-head">
         <h1 class="note-name">heavy-fuel-for-injectors.md</h1>
-        <p class="note-meta"><span class="played">291 h 56 min</span> played · first sent at 291 h 52 min</p>
+        <p class="note-meta"><span class="played">292 h 10 min</span> played · first sent at 291 h 52 min</p>
       </header>
       <article class="note-body" data-fragment>
 <div class="note-prose prose"><h2>Turning surplus Heavy Fuel into injector fuel</h2>
@@ -40,6 +40,8 @@
 <p>The normal tower and desulfurizer can continue to make Light Fuel. JEI also lists distilling toluene one for one, hydrocracked Heavy Fuel at 60%, steam-cracked Heavy Fuel at 10%, or steam-cracked naphtha at 5%. None of those intermediates were in storage. The idle MV methanol reactor held 64,000 mB hydrogen. One bucket of Heavy Fuel and two of hydrogen make one bucket of hydrocracked Heavy Fuel. The idle program-seven MV distillery can temporarily use program zero to separate 600 mB of Light Fuel per bucket, then return to propene duty. The tower alternative makes several fractions at once but is processing crude.</p>
 <p>Test a 16,000 mB Heavy Fuel charge. The expected return is 9,600 mB Light Fuel. Five buckets of Light Fuel plus one of Heavy Fuel give six buckets of ordinary diesel. Each bucket of ordinary diesel and 20 mB of additive yields one bucket of Nitro-Diesel. The biofuel alternative gives 750 mB for twice the additive and there was no Bio Diesel in storage. Verify the cracked product, the distillation return and the restored program before making this a recurring job.</p>
 <p>The first stage passed. The MV reactor accepted 16,000 mB of Heavy Fuel, drew hydrogen through its existing supply and ran the reaction at 120 EU/t for 58 ticks per bucket. All 16,000 mB of Hydro-Cracked Heavy Fuel reached ME through the existing return. The distillery stage is tracked by scripts/ship_heavy_fuel_trial.py and run/ship-heavy-fuel-trial.</p>
+<p>The distillery returned exactly 9,600 mB Light Fuel. The player emptied the output at tick 21,030,930 and verified program seven restored at 21,031,527. At 292h07m ME held no Light Fuel, the MV mixer held 2,600 mB Light Fuel and 64,000 mB Heavy Fuel, and ordinary diesel in the HV mixer had risen from 26,048 to 46,048 mB. The normal refinery also ran, so the diesel total includes both routes. The HV mixer had consumed its additive. The furnace shift can repeat the surplus Heavy Fuel batch when real dust needs diesel and the Light Fuel and usable diesel buffers are low.</p>
+<p>The fuel reactor then accepted 2,000 mB Ethenone and 15,000 mB nitric acid. After enrichment, the HV mixer had 8,048 mB of ordinary diesel left, ME held 27,000 mB Nitro-Diesel, and the fifth and sixth furnaces each held 16,000 mB Nitro-Diesel. This confirms delivery through the mixer to both furnaces.</p>
 </div>
       </article>
     </main>
