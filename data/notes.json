@@ -739,10 +739,10 @@
     {
       "name": "cryotheum-stock-drawer.md",
       "first_ticks": 20063811,
-      "ticks": 20114135,
-      "sent_at": "2026-12-05T04:37:57-0500",
-      "versions": 2,
-      "bytes": 1236
+      "ticks": 20989886,
+      "sent_at": "2026-12-05T16:51:50-0500",
+      "versions": 5,
+      "bytes": 2388
     },
     {
       "name": "crystal-array-line.md",
@@ -923,10 +923,10 @@
     {
       "name": "draconium-furnace-and-freezer.md",
       "first_ticks": 8481994,
-      "ticks": 19540244,
-      "sent_at": "2026-12-04T20:39:42-0500",
-      "versions": 54,
-      "bytes": 26554
+      "ticks": 20996666,
+      "sent_at": "2026-12-05T16:57:29-0500",
+      "versions": 55,
+      "bytes": 27152
     },
     {
       "name": "draconium-lens-autoclave.md",
@@ -3419,10 +3419,10 @@
     {
       "name": "outer-end-pedestal.md",
       "first_ticks": 12010668,
-      "ticks": 20970481,
-      "sent_at": "2026-12-05T16:35:40-0500",
-      "versions": 26,
-      "bytes": 11879
+      "ticks": 20989886,
+      "sent_at": "2026-12-05T16:51:50-0500",
+      "versions": 27,
+      "bytes": 12519
     },
     {
       "name": "oxygen-electrolysis-bay.md",
@@ -3539,10 +3539,10 @@
     {
       "name": "phantom-boosters.md",
       "first_ticks": 18711140,
-      "ticks": 18711140,
-      "sent_at": "2026-12-04T09:08:47-0500",
-      "versions": 1,
-      "bytes": 1052
+      "ticks": 20982922,
+      "sent_at": "2026-12-05T16:46:02-0500",
+      "versions": 3,
+      "bytes": 1941
     },
     {
       "name": "phosphorus-chlorine.md",
@@ -4091,10 +4091,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 20970481,
-      "sent_at": "2026-12-05T16:35:40-0500",
-      "versions": 2383,
-      "bytes": 18374
+      "ticks": 20996666,
+      "sent_at": "2026-12-05T16:57:29-0500",
+      "versions": 2388,
+      "bytes": 18685
     },
     {
       "name": "review-101h06m.md",
