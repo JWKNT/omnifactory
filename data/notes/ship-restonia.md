@@ -9,3 +9,7 @@ Each red block consumes one Conflux Component. Its five smaller components toget
 The Restonia processing pattern is installed at (43,82,2), the same interface as the proven blue and green patterns. The first native red return still needs a second Conflux Component. Keep one Ultimate Component for the nearly funded Wyvern Core first.
 
 At 271h10m ME held two Empowered Restonia and four Empowered Diamatine. The red controller returned its first native five-input order. The blue controller returned one more block. Four red and eight blue are needed for the first stabilizer, along with four Blaze Rods and a Draconic Core for its generator. All eight injector positions now meet the fusion recipe's tier.
+
+At 271h30m the fifth blue block had returned. The MV extruder took 24 Iron Plates with the Cell shape installed. Its screen showed one Empty Cell per 72 ticks, using two plates at 120 EU/t. The next red order can fill a fresh cell from the fuller ground acid reactor. Include the acid already held in the roof board line when checking the four-bucket reserve.
+
+At 271h36m the extruder output had reached twelve empty cells and the cell shape stayed installed. After collection, the workshop filled an acid cell and the five physical inputs appeared on the Empowerer. The third red block reached storage. The first stabilizer now has three of four red and five of eight blue blocks. Its regular generator will also need four Blaze Rods and one small Draconic Core.
