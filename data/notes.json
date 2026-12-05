@@ -3995,10 +3995,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 19555674,
-      "sent_at": "2026-12-04T20:52:34-0500",
-      "versions": 2210,
-      "bytes": 12772
+      "ticks": 19590937,
+      "sent_at": "2026-12-04T21:21:57-0500",
+      "versions": 2212,
+      "bytes": 13081
     },
     {
       "name": "review-101h06m.md",
@@ -5235,10 +5235,10 @@
     {
       "name": "ship-flux-thrusters.md",
       "first_ticks": 17280755,
-      "ticks": 19493751,
-      "sent_at": "2026-12-04T20:00:57-0500",
-      "versions": 24,
-      "bytes": 12431
+      "ticks": 19587045,
+      "sent_at": "2026-12-04T21:18:42-0500",
+      "versions": 25,
+      "bytes": 12983
     },
     {
       "name": "ship-furnace-coils.md",
@@ -5339,10 +5339,10 @@
     {
       "name": "ship-restonia.md",
       "first_ticks": 19421828,
-      "ticks": 19555674,
-      "sent_at": "2026-12-04T20:52:34-0500",
-      "versions": 5,
-      "bytes": 2677
+      "ticks": 19572917,
+      "sent_at": "2026-12-04T21:06:56-0500",
+      "versions": 6,
+      "bytes": 3186
     },
     {
       "name": "ship-star-stock.md",
@@ -5883,10 +5883,10 @@
     {
       "name": "thermal-star-bay.md",
       "first_ticks": 19190813,
-      "ticks": 19564988,
-      "sent_at": "2026-12-04T21:00:19-0500",
-      "versions": 16,
-      "bytes": 9896
+      "ticks": 19587045,
+      "sent_at": "2026-12-04T21:18:42-0500",
+      "versions": 17,
+      "bytes": 10310
     },
     {
       "name": "third-bay-pearl-supply.md",
@@ -6467,10 +6467,10 @@
     {
       "name": "wyvern-core-materials.md",
       "first_ticks": 13667673,
-      "ticks": 19564988,
-      "sent_at": "2026-12-04T21:00:19-0500",
-      "versions": 55,
-      "bytes": 27749
+      "ticks": 19590937,
+      "sent_at": "2026-12-04T21:21:57-0500",
+      "versions": 56,
+      "bytes": 28387
     },
     {
       "name": "zpm-arm-converter.md",
