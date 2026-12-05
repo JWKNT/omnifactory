@@ -739,10 +739,10 @@
     {
       "name": "cryotheum-stock-drawer.md",
       "first_ticks": 20063811,
-      "ticks": 20063811,
-      "sent_at": "2026-12-05T03:56:00-0500",
-      "versions": 1,
-      "bytes": 971
+      "ticks": 20114135,
+      "sent_at": "2026-12-05T04:37:57-0500",
+      "versions": 2,
+      "bytes": 1236
     },
     {
       "name": "crystal-array-line.md",
@@ -3867,10 +3867,10 @@
     {
       "name": "redstone-for-the-ship.md",
       "first_ticks": 19935973,
-      "ticks": 20091311,
-      "sent_at": "2026-12-05T04:18:55-0500",
-      "versions": 3,
-      "bytes": 1955
+      "ticks": 20102559,
+      "sent_at": "2026-12-05T04:28:18-0500",
+      "versions": 4,
+      "bytes": 2208
     },
     {
       "name": "refined-circuits.md",
@@ -4043,10 +4043,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 20081284,
-      "sent_at": "2026-12-05T04:10:34-0500",
-      "versions": 2265,
-      "bytes": 9844
+      "ticks": 20114298,
+      "sent_at": "2026-12-05T04:38:05-0500",
+      "versions": 2268,
+      "bytes": 10630
     },
     {
       "name": "review-101h06m.md",
@@ -5393,6 +5393,14 @@
       "bytes": 2179
     },
     {
+      "name": "ship-phosphoric-reactor.md",
+      "first_ticks": 20096389,
+      "ticks": 20114135,
+      "sent_at": "2026-12-05T04:37:57-0500",
+      "versions": 2,
+      "bytes": 1670
+    },
+    {
       "name": "ship-plasma-carbon.md",
       "first_ticks": 18290140,
       "ticks": 18746527,
@@ -6155,10 +6163,10 @@
     {
       "name": "tungsten-throughput.md",
       "first_ticks": 7914700,
-      "ticks": 8307128,
-      "sent_at": "2026-11-24T07:30:38-0500",
-      "versions": 5,
-      "bytes": 4157
+      "ticks": 20102559,
+      "sent_at": "2026-12-05T04:28:18-0500",
+      "versions": 6,
+      "bytes": 4891
     },
     {
       "name": "tungstensteel-coil-bill.md",
