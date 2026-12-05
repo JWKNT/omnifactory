@@ -571,10 +571,10 @@
     {
       "name": "chemistry-converter-inlets.md",
       "first_ticks": 13264659,
-      "ticks": 13302102,
-      "sent_at": "2026-12-01T04:53:56-0500",
-      "versions": 3,
-      "bytes": 2324
+      "ticks": 20926548,
+      "sent_at": "2026-12-05T15:59:03-0500",
+      "versions": 5,
+      "bytes": 3832
     },
     {
       "name": "chlorine.md",
@@ -1083,10 +1083,10 @@
     {
       "name": "empowered-gears.md",
       "first_ticks": 13720181,
-      "ticks": 20902631,
-      "sent_at": "2026-12-05T15:39:07-0500",
-      "versions": 20,
-      "bytes": 7967
+      "ticks": 20920872,
+      "sent_at": "2026-12-05T15:54:19-0500",
+      "versions": 22,
+      "bytes": 8613
     },
     {
       "name": "empowerer-batch-hoppers.md",
@@ -3171,10 +3171,10 @@
     {
       "name": "native-crystal-reconstruction.md",
       "first_ticks": 20588684,
-      "ticks": 20675055,
-      "sent_at": "2026-12-05T12:25:24-0500",
-      "versions": 11,
-      "bytes": 6990
+      "ticks": 20908569,
+      "sent_at": "2026-12-05T15:44:04-0500",
+      "versions": 12,
+      "bytes": 7546
     },
     {
       "name": "neon-from-the-air-tower.md",
@@ -4091,10 +4091,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 20904277,
-      "sent_at": "2026-12-05T15:40:30-0500",
-      "versions": 2371,
-      "bytes": 19043
+      "ticks": 20926766,
+      "sent_at": "2026-12-05T15:59:14-0500",
+      "versions": 2375,
+      "bytes": 17962
     },
     {
       "name": "review-101h06m.md",
@@ -4857,6 +4857,14 @@
       "bytes": 3072
     },
     {
+      "name": "review-290h27m.md",
+      "first_ticks": 20913150,
+      "ticks": 20913150,
+      "sent_at": "2026-12-05T15:47:53-0500",
+      "versions": 1,
+      "bytes": 2890
+    },
+    {
       "name": "review-29h49m.md",
       "first_ticks": 2147749,
       "ticks": 2147749,
@@ -5387,10 +5395,10 @@
     {
       "name": "ship-draconic-injectors.md",
       "first_ticks": 18861496,
-      "ticks": 20902631,
-      "sent_at": "2026-12-05T15:39:07-0500",
-      "versions": 43,
-      "bytes": 24564
+      "ticks": 20924489,
+      "sent_at": "2026-12-05T15:57:20-0500",
+      "versions": 44,
+      "bytes": 25111
     },
     {
       "name": "ship-dragon-simulation.md",
@@ -5471,6 +5479,14 @@
       "sent_at": "2026-12-05T03:11:10-0500",
       "versions": 3,
       "bytes": 2148
+    },
+    {
+      "name": "ship-nitric-acid-reserve.md",
+      "first_ticks": 20912304,
+      "ticks": 20912304,
+      "sent_at": "2026-12-05T15:47:11-0500",
+      "versions": 1,
+      "bytes": 1261
     },
     {
       "name": "ship-osmium-expedition.md",
@@ -6307,10 +6323,10 @@
     {
       "name": "turbine-power-tunnels.md",
       "first_ticks": 15403047,
-      "ticks": 19843386,
-      "sent_at": "2026-12-05T00:52:19-0500",
-      "versions": 27,
-      "bytes": 16512
+      "ticks": 20921844,
+      "sent_at": "2026-12-05T15:55:08-0500",
+      "versions": 28,
+      "bytes": 17174
     },
     {
       "name": "ultimate-ship-table.md",

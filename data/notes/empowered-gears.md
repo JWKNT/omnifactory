@@ -39,3 +39,7 @@ The last gear color for the Eternal Catalyst is Void, on page 320. No quest give
 The LV extractor supplied one full Carbon Cell. The portable tank returned the remaining eight mB to ME, and the extractor's automatic output is back on. A check against the live Empowerer recipe found one Void Crystal Block, five Black Quartz, one Dark Steel Ingot, one Carbon Cell with the matching fluid tag and one Advanced Component. The Palis order has priority while its stands are occupied.
 
 The Eternal Catalyst's 9×9 recipe needs two Restonia and two Emeradic gears, and one each of the other four colors. ME holds two of each of the first five colors. Keep both Restonia and Emeradic gears. The JEI bill also includes 24 Motes of Omnium, an Ender Star, a Gravi Star, an Endest Star, an Improved Nether Star and The Ultimate Material. Keep the injector upgrades ahead of this bill while the motes are unavailable.
+
+All five Void ingredients were visible on the Empowerer, including the 1,000 mB Carbon Cell. The shared MV extractor took the finished block at tick 20,912,303. Its west outlet delivered 1,296 mB to fluid storage. The caster made two Empowered Void Gears and page 320 completed on pickup at tick 20,915,589. This finishes the six gear pages and brings the distinct chapter count to 556 of 644.
+
+The remaining 144 mB of molten Empowered Void Crystal reached ME. At 290h33m the caster was empty with its Block Mold fitted, the extractor was facing north, and both Void gears were in ME. The Eternal Catalyst's entire eight-gear bill is available.
