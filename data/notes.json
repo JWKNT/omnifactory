@@ -2131,10 +2131,10 @@
     {
       "name": "growth-chamber-grid.md",
       "first_ticks": 10743490,
-      "ticks": 10767488,
-      "sent_at": "2026-11-29T17:35:05-0500",
-      "versions": 3,
-      "bytes": 1732
+      "ticks": 20045234,
+      "sent_at": "2026-12-05T03:40:32-0500",
+      "versions": 4,
+      "bytes": 2167
     },
     {
       "name": "growth-mixer-crafting.md",
@@ -3859,10 +3859,10 @@
     {
       "name": "redstone-for-the-ship.md",
       "first_ticks": 19935973,
-      "ticks": 19935973,
-      "sent_at": "2026-12-05T02:09:29-0500",
-      "versions": 1,
-      "bytes": 1039
+      "ticks": 20037328,
+      "sent_at": "2026-12-05T03:33:56-0500",
+      "versions": 2,
+      "bytes": 1588
     },
     {
       "name": "refined-circuits.md",
@@ -4027,10 +4027,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 20009999,
-      "sent_at": "2026-12-05T03:11:10-0500",
-      "versions": 2258,
-      "bytes": 9317
+      "ticks": 20045234,
+      "sent_at": "2026-12-05T03:40:32-0500",
+      "versions": 2261,
+      "bytes": 9429
     },
     {
       "name": "review-101h06m.md",
@@ -5267,10 +5267,10 @@
     {
       "name": "ship-draconic-injectors.md",
       "first_ticks": 18861496,
-      "ticks": 19996162,
-      "sent_at": "2026-12-05T02:59:38-0500",
-      "versions": 16,
-      "bytes": 12794
+      "ticks": 20030317,
+      "sent_at": "2026-12-05T03:28:06-0500",
+      "versions": 18,
+      "bytes": 13661
     },
     {
       "name": "ship-electrum-drawer.md",
@@ -5291,10 +5291,10 @@
     {
       "name": "ship-flux-thrusters.md",
       "first_ticks": 17280755,
-      "ticks": 20000997,
-      "sent_at": "2026-12-05T03:03:40-0500",
-      "versions": 38,
-      "bytes": 20260
+      "ticks": 20045234,
+      "sent_at": "2026-12-05T03:40:32-0500",
+      "versions": 40,
+      "bytes": 20963
     },
     {
       "name": "ship-furnace-coils.md",
