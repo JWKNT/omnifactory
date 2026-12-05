@@ -1867,10 +1867,10 @@
     {
       "name": "fusion-item-automation.md",
       "first_ticks": 19815533,
-      "ticks": 19903167,
-      "sent_at": "2026-12-05T01:42:08-0500",
-      "versions": 7,
-      "bytes": 6163
+      "ticks": 19925605,
+      "sent_at": "2026-12-05T02:00:50-0500",
+      "versions": 10,
+      "bytes": 7337
     },
     {
       "name": "fusion-lumium-production.md",
@@ -4011,10 +4011,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 19903167,
-      "sent_at": "2026-12-05T01:42:08-0500",
-      "versions": 2244,
-      "bytes": 7940
+      "ticks": 19925605,
+      "sent_at": "2026-12-05T02:00:50-0500",
+      "versions": 2247,
+      "bytes": 8399
     },
     {
       "name": "review-101h06m.md",
@@ -5243,10 +5243,10 @@
     {
       "name": "ship-draconic-injectors.md",
       "first_ticks": 18861496,
-      "ticks": 19844705,
-      "sent_at": "2026-12-05T00:53:25-0500",
-      "versions": 10,
-      "bytes": 9141
+      "ticks": 19918884,
+      "sent_at": "2026-12-05T01:55:14-0500",
+      "versions": 12,
+      "bytes": 10661
     },
     {
       "name": "ship-electrum-drawer.md",
