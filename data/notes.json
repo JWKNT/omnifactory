@@ -2387,10 +2387,10 @@
     {
       "name": "indium-leach-bay.md",
       "first_ticks": 6306719,
-      "ticks": 20301808,
-      "sent_at": "2026-12-05T07:14:20-0500",
-      "versions": 23,
-      "bytes": 11051
+      "ticks": 20324254,
+      "sent_at": "2026-12-05T07:33:03-0500",
+      "versions": 25,
+      "bytes": 11826
     },
     {
       "name": "injector-production-targets.md",
@@ -4059,10 +4059,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 20306127,
-      "sent_at": "2026-12-05T07:17:56-0500",
-      "versions": 2288,
-      "bytes": 13373
+      "ticks": 20324254,
+      "sent_at": "2026-12-05T07:33:03-0500",
+      "versions": 2291,
+      "bytes": 13923
     },
     {
       "name": "review-101h06m.md",
@@ -5323,10 +5323,10 @@
     {
       "name": "ship-dragon-simulation.md",
       "first_ticks": 20269908,
-      "ticks": 20306127,
-      "sent_at": "2026-12-05T07:17:56-0500",
-      "versions": 4,
-      "bytes": 2460
+      "ticks": 20324254,
+      "sent_at": "2026-12-05T07:33:03-0500",
+      "versions": 7,
+      "bytes": 3787
     },
     {
       "name": "ship-electrum-drawer.md",
