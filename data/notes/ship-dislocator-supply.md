@@ -1,0 +1,7 @@
+# Fresh Dislocators for the four Warp Engines
+
+Two Dislocation Normalization Field Projectors are already in storage. The four engines still need two more and eight Advanced Dislocators. That calls for ten fresh basic Dislocators. Each takes four Draconium Dust, four Blaze Powder and a Chorus Flower. The advanced fusion then adds four cold Draconium, three pearls and one egg per device. Keep the bound factory and End travel equipment in place.
+
+At 292h34m the factory had two planted chorus beds. JEI lists three Phytogenic Insolator routes. Each uses one flower and returns at most one flower alongside two, four or six Chorus Fruit, so it does not multiply planting stock. Harvest grown flower blocks from the factory branches and keep their stems. The Blaze gallery had 39 pristine matter ready and its fabricator had no selected output. Selecting Blaze Rod brought over 200 rods into inventory and the mill supplied the powder. The first fresh Dislocator was verified in the player inventory with all 19 durability and no destination tag.
+
+All seven molecular crafting interfaces were full. The three on the south assembler still have space for 18, 27 and 27 further patterns through expansion cards. The supplier can make a blank, expand one interface and install the basic Dislocator recipe. Until that is verified, craft funded devices in batches from the garden. The reconstructor’s separate processing interface already accepts the raw Emeradic order. Inspect the player’s carried tools for bound Dislocators before making magnets or Advanced Dislocators.
