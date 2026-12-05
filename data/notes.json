@@ -595,10 +595,10 @@
     {
       "name": "city-drill-cores.md",
       "first_ticks": 14377604,
-      "ticks": 20710929,
-      "sent_at": "2026-12-05T12:59:22-0500",
-      "versions": 10,
-      "bytes": 5740
+      "ticks": 20725150,
+      "sent_at": "2026-12-05T13:11:13-0500",
+      "versions": 12,
+      "bytes": 7046
     },
     {
       "name": "city-library.md",
@@ -907,10 +907,10 @@
     {
       "name": "draconium-for-injector-pairs.md",
       "first_ticks": 20664067,
-      "ticks": 20675055,
-      "sent_at": "2026-12-05T12:25:24-0500",
-      "versions": 2,
-      "bytes": 1811
+      "ticks": 20737400,
+      "sent_at": "2026-12-05T13:21:26-0500",
+      "versions": 5,
+      "bytes": 2946
     },
     {
       "name": "draconium-furnace-and-freezer.md",
@@ -4083,10 +4083,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 20710929,
-      "sent_at": "2026-12-05T12:59:22-0500",
-      "versions": 2342,
-      "bytes": 17155
+      "ticks": 20737400,
+      "sent_at": "2026-12-05T13:21:26-0500",
+      "versions": 2344,
+      "bytes": 17352
     },
     {
       "name": "review-101h06m.md",
