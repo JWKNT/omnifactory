@@ -19,3 +19,5 @@ At 155h09m the bottom fluid import bus was installed and active. The previously 
 At 155h32m the south aisle gave access to the output slot. The player collected 98 Carbon Dust, then put 64 into the Multi Smelter feed chest. The workshop subsequently held 64 Carbon Ingots and 111 more dust. The finished stack is ready to present on page 618.
 
 At 155h36m the player showed all 64 Carbon Ingots on page 618. The book marked the retrieval complete and paid one OmniQuarter. The ingots stayed with the player. This brought Astra to 461 of 644 chapter quests.
+
+At 283h34m the carbon dioxide export had no feed and the fusion ring held only 23 mB of carbon. The idle LV electrolyzer also accepts methane at 30 EU/t, producing one Carbon Dust and four buckets of hydrogen per bucket of methane in 80 ticks. Four of the 13.1 buckets in ME went through this route, and four Carbon Dust returned. The automatic carbon dioxide feed remains installed. The methane tender keeps four buckets in ME and runs only while carbon stocks are low and the input tank is empty. The same recipe comparison found methanol would require an MV electrolyzer.
