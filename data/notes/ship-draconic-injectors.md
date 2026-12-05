@@ -57,3 +57,7 @@ At 283h39m the second Tier Six flight returned 32 Dragon Eggs. The output bus an
 At 283h49m the second Wyvern charge for the first pad had its Empowered Emeradic, two Nether Star Blocks and one of four small cores in storage. The dedicated Dragon fabricator had returned a stack of thirteen scales before the sixth furnace began drawing them. The north furnace, the Mana alloy mixer and the fifth furnace supplied the Palis line from mission rutile. The liquid reserve passed 12,000 mB after the Witch resumed her redstone runs.
 
 At 284h04m the second Wyvern Core for the first pad upgrade was in fusion. Eight pads held charge and the center reported stage 643. The first Wyvern Core is banked. Only borrow the upper east pad once the second core has landed.
+
+At 284h08m the loader returned the second core. ME held both Wyvern Cores and 32 loose Nether Stars. The center and pads were empty and the turbine demand signal had released. One existing Draconic pad is installed. The first of the seven replacements is now funded.
+
+At 284h11m the upper east Wyvern injector was in the fusion center. The six occupied pads held two Wyvern Cores, two Dragon Eggs and two Nether Stars. The comparator started the charge and the turbine demand valve opened. At 284h19m the pads held about 131 million of the six billion RF. Storage had 43 eggs. The factory can build the eight small cores for the following pair during the long charge. The first replacement still needs to be collected and installed.
