@@ -11,3 +11,7 @@ At 233h04m the fifth interface held the encoded Basic Component recipe but repor
 By 261h28m a seventh interface at (10,82,11) had joined the grid on the west face of the southern Molecular Assembler. It opened nine crafting-pattern slots. The first six interfaces were full. The gold workshop can now register the six-ingot Hellish Matter recipe without displacing a ship component.
 
 At 272h18m all seven molecular interfaces had zero usable pattern slots. The four original shelves are fully expanded. Each of the three shelves on the southern assembler still has 27 slots available through Pattern Capacity Cards. The workshop has one Advanced Card. The next expansion can reuse the shelf at (11,82,12) and the existing assembler instead of occupying the walking aisle below it. Use the next spare block interface for this card after the MV crystal shelf. Keep the iron drawer export moving alongside the card. Existing recipes for the two-input crystal chest stay in its own interface.
+
+At 273h17m the spare ME Interface and Advanced Card became a Pattern Expansion Card. The player fitted it to the southern interface at (11,82,12) and verified nine new pattern slots there. Reserve a slot for the Shulker-specific Soul Vial. The Prescient Crystal processing pattern belongs on the separate Soul Binder chest interface.
+
+At 273h26m the southern shelf offered the Shulker-tagged Soul Vial in ME. The first request consumed four Shulker Shells and the empty vial. Eight recipe slots remain on that shelf.
