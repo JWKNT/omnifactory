@@ -1081,6 +1081,14 @@
       "bytes": 12486
     },
     {
+      "name": "empowerer-power.md",
+      "first_ticks": 20017630,
+      "ticks": 20017630,
+      "sent_at": "2026-12-05T03:17:31-0500",
+      "versions": 1,
+      "bytes": 1546
+    },
+    {
       "name": "empowerer-return.md",
       "first_ticks": 13604303,
       "ticks": 13604303,
@@ -4019,10 +4027,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 19995536,
-      "sent_at": "2026-12-05T02:59:07-0500",
-      "versions": 2256,
-      "bytes": 9859
+      "ticks": 20009999,
+      "sent_at": "2026-12-05T03:11:10-0500",
+      "versions": 2258,
+      "bytes": 9317
     },
     {
       "name": "review-101h06m.md",
@@ -5283,10 +5291,10 @@
     {
       "name": "ship-flux-thrusters.md",
       "first_ticks": 17280755,
-      "ticks": 19990634,
-      "sent_at": "2026-12-05T02:55:02-0500",
-      "versions": 37,
-      "bytes": 20049
+      "ticks": 20000997,
+      "sent_at": "2026-12-05T03:03:40-0500",
+      "versions": 38,
+      "bytes": 20260
     },
     {
       "name": "ship-furnace-coils.md",
@@ -5331,10 +5339,10 @@
     {
       "name": "ship-nickel-washer.md",
       "first_ticks": 18233337,
-      "ticks": 18260297,
-      "sent_at": "2026-12-04T02:53:04-0500",
-      "versions": 2,
-      "bytes": 1655
+      "ticks": 20009999,
+      "sent_at": "2026-12-05T03:11:10-0500",
+      "versions": 3,
+      "bytes": 2148
     },
     {
       "name": "ship-osmium-expedition.md",

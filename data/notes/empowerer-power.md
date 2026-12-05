@@ -1,0 +1,7 @@
+# Power at the four Empowerer stands
+
+At tick 20,009,849 a Palis block had reached 186 of 400 processing ticks. By 20,010,775 it had reached 392. The turbine was stopped throughout. The north, west and east stands stayed near their 80,000 RF capacities. The south stand at (42,81,6) held 1,060 RF at the second reading. This lot gained one processing tick for roughly every four to five elapsed ticks. The Emeradic recipe later showed the same imbalance. The read-only sampler scripts/empowerer_power_meter.py writes tick, recipe, progress, four RF readings and turbine output to run/empowerer-power.tsv.
+
+The redstone relay under the fusion receiver has an open lower face. The cable at (52,80,-8) can extend one block north to (52,80,-9). After fitting the plating signal, place an upward-facing crafting emitter there with an Empowered Palis sample. The existing roof turbine outlet already feeds the shared RF network. Measure a paid Palis order against the stopped-turbine readings before building a dedicated FE receiver at the south stand. Other Empowerer recipes can still use the shared RF supply.
+
+The first two-block Palis hopper lot and a four-block native order overlapped while an older workshop shift was running. Six finished Palis were counted in ME with all five stands and hopper lanes empty. New order admission checks the hand-loaded lot before accepting ingredients. The native four-block and manual two-block receipts are separate. An Emeradic order then took the center while the six Palis were available for small cores.
