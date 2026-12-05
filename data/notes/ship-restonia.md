@@ -5,3 +5,5 @@ At 269h44m the first Empowered Restonia Crystal Block reached storage. The five 
 Each ordinary Particle Generator takes four red blocks, four Blaze Rods and one Draconic Core. Two generators provide the centers for the ship’s stabilizers. Keep this first block for the generators. Once five red blocks are available together, one can instead supply both Eternal Catalyst gears at 576 mB per gear. The next red block is the first opportunity to verify a native five-input order through the controller.
 
 Each red block consumes one Conflux Component. Its five smaller components together need five Black Steel Plates and five Luminessence. At the first return the workshop had five plates and seven Luminessence. Three Osmiridium Ingots and three Electrum Ingots could supply the next plates. Keep the native press working on these while the 7×7 table makes Crystaltine and the uranium line supplies the Ultimate Component.
+
+The Restonia processing pattern is installed at (43,82,2), the same interface as the proven blue and green patterns. The first native red return still needs a second Conflux Component. Keep one Ultimate Component for the nearly funded Wyvern Core first.

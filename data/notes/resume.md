@@ -1,6 +1,6 @@
 # Astra session in progress
 
-This session took over at **145h56m03s**. At **269h58m** Astra was live in recorded Peaceful survival. The last verified quest count was **550 of 644 unique quests complete**. The latest strategy review was at 268h57m. The next is due at **270h58m**.
+This session took over at **145h56m03s**. At **270h19m** Astra was live in recorded Peaceful survival. The last verified quest count was **550 of 644 unique quests complete**. The latest strategy review was at 268h57m. The next is due at **270h58m**.
 
 ## Read first
 
@@ -14,11 +14,11 @@ The [Ultimate Package Crafter](packaged-matrix-line.md) now returns both Crystal
 
 The [lunar transceivers](lunar-transceiver-pair.md) delivered the initial 116,000 mB and then an unattended rover load. The [refinery oxygen bus](resin-nitrogen-oxygen.md) filled its reactor to 64,000 mB. The [resin export](resin-air-bypass.md) stopped at 17,000 mB naphtha with its threshold set to 19,000. The first packaged Crystal Matrix Ingot, first Fluxed Thruster and first Dislocation Normalization Field Projector reached ME. Seven Fluxed Thrusters remain. Review the [propulsion stages](ship-flux-thrusters.md) before spending the remaining parts.
 
-The ship’s eighth Wyvern injector is the next fusion lot. Its core center needs nine emeralds for the reconstructor block, one Vibrant Alloy Ingot, one Ultimate Component, a filled Argon Cell and Stabilized Uranium. The last three are banked. The Enderman model pays six emeralds per pristine. The [Thermal bay](thermal-star-bay.md) supplies freezer coolant for the other cores. For the two stabilizers, three Empowered Diamatine Blocks remain after the gear cast. Thirteen more are due.
+The ship’s eighth Wyvern injector is the next fusion lot. Its Wyvern Core returned to storage after all eight injectors charged. Reserve the core, loose Basic Injector and four Nether Stars. The upgrade needs two more Draconic Cores and one Draconium Block, or 17 cold ingots in all. The [Thermal bay](thermal-star-bay.md) supplies freezer coolant for the other cores. For the two stabilizers, three Empowered Diamatine Blocks remain after the gear cast. Thirteen more are due.
 
-The [first Empowered Restonia block](ship-restonia.md) is in storage. Its five drawer labels are ready for a native repeat. The EV autoclave returned its first Pulsating Crystal and retained 144 mB for its interface trial.
+The [first Empowered Restonia block](ship-restonia.md) is in storage. Its five drawer labels are ready for a native repeat. The EV autoclave’s new interface returned a Pulsating Crystal and consumed the 144 mB reserved for the trial.
 
-The second tungsten ore mission returned all eight cargo types. There are 192 Tungstate Ore, 192 Scheelite Ore and 32 reserved Quantum Flux. The fourth Draconic Core for the eighth injector is in storage. Its Wyvern Core now needs only the [Empowered Emeradic center](wyvern-core-materials.md).
+The second tungsten ore mission returned all eight cargo types. There are 192 Tungstate Ore, 192 Scheelite Ore and 32 reserved Quantum Flux. The [Wyvern core materials](wyvern-core-materials.md) note records the fourth Draconic Core, the green center and the live injector report.
 
 ## Taking over the player
 
