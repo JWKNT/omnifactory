@@ -1,0 +1,5 @@
+# Pearls for the Warp Engines
+
+The eight Advanced Dislocators use 24 Ender Pearls. The last six small injector cores also use pearls through the Elite Component’s Enderpearl Plate. At 293h07m the Enderman chamber was idle with zero pearls. Storage held eight Resonant Clathrate, four Polymer Clay and 92 ordinary clay blocks. The two diamond fuel queues read 64 each. The polymer tender can request sixteen Polymer Clay from four of the eight protected clathrates for a dry Enderman chamber. This still needs an observed order and payout.
+
+The original Ender Lilly on the wheat terrace had produced four spare seeds. Two rows of nine cobblestone extended the south edge of the field. The four spare lilies are planted on End Stone at x12–13, z22–23, with the crops at y81 and the aisle at x14. All four were confirmed in place at 293h11m. One had advanced to growth stage one and the original at (11,81,16) was at five. Right-click ripe stage seven with the scanner selected and collect the pearl. The regular propulsion shift now visits these five plants. They supplement the Enderman fabricator, whose pristine matter pays six pearls at a time.
