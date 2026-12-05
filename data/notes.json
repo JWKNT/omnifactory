@@ -883,10 +883,10 @@
     {
       "name": "draconium-carbon-fuel.md",
       "first_ticks": 14160936,
-      "ticks": 19728585,
-      "sent_at": "2026-12-04T23:16:39-0500",
-      "versions": 6,
-      "bytes": 3742
+      "ticks": 19877723,
+      "sent_at": "2026-12-05T01:20:56-0500",
+      "versions": 7,
+      "bytes": 4145
     },
     {
       "name": "draconium-furnace-and-freezer.md",
@@ -1867,10 +1867,10 @@
     {
       "name": "fusion-item-automation.md",
       "first_ticks": 19815533,
-      "ticks": 19851457,
-      "sent_at": "2026-12-05T00:59:03-0500",
-      "versions": 2,
-      "bytes": 3339
+      "ticks": 19874351,
+      "sent_at": "2026-12-05T01:18:07-0500",
+      "versions": 5,
+      "bytes": 5233
     },
     {
       "name": "fusion-lumium-production.md",
@@ -4011,10 +4011,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 19844705,
-      "sent_at": "2026-12-05T00:53:25-0500",
-      "versions": 2238,
-      "bytes": 6814
+      "ticks": 19877723,
+      "sent_at": "2026-12-05T01:20:56-0500",
+      "versions": 2241,
+      "bytes": 7481
     },
     {
       "name": "review-101h06m.md",
@@ -5267,10 +5267,10 @@
     {
       "name": "ship-flux-thrusters.md",
       "first_ticks": 17280755,
-      "ticks": 19829516,
-      "sent_at": "2026-12-05T00:40:46-0500",
-      "versions": 32,
-      "bytes": 17647
+      "ticks": 19874351,
+      "sent_at": "2026-12-05T01:18:07-0500",
+      "versions": 34,
+      "bytes": 18554
     },
     {
       "name": "ship-furnace-coils.md",
