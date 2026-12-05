@@ -85,3 +85,5 @@ At 277h46m the eighth heavy plate was in ME. Six ordinary plates remain. The cab
 At 278h11m storage held the fourth Fluxed Thruster, three Dark Soularium Thrusters, all three miner Engine Cores and nine of nineteen Enderium Heavy Plating. The next Enderium lot uses platinum recovered from purified nickel dust.
 
 The north turbine switch passed its live plating test. The east-facing emitter at (51,81,-9) has one Crafting Card, advertises NO, and filters Enderium Heavy Plating. Order 20,043,599 took eight plates. While the press was working, plating was the only active valve request and the export bus was powered and awake. By tick 20,044,886 all four heavy plates were in ME, bringing the total to thirteen. All demand inputs, the powered flag and the awake flag had gone low.
+
+At 278h45m storage held all nineteen Enderium Heavy Plating and all three Engine Cores for the replacement egg miner. Stop pressing heavy plates for this flight. Its three Resonant Thrusters, two Quantum Chests, reactor ports and controller, fields, guidance and arrays still share production with the Tier Seven ship.
