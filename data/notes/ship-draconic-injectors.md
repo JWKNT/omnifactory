@@ -89,3 +89,7 @@ The first two small Draconic Cores for replacement four are in storage. AE accep
 At 289h02m the west center position (39,81,13) held the third replacement. It faces east in single-item mode and its feeder has a live external connection. The primary bank now has four Draconic and four Wyvern injectors. The displaced Wyvern landed by the glass cable. A short step toward the visible item recovered it after a magnet pulse left it on the ground. The exchange routine now takes that step when a matching drop remains nearby. Replacement four’s first Wyvern Core then started on the loader. At the first check the Emeradic center was seated and eight pads had accepted 12,485,465 RF in total.
 
 The first Wyvern Core for replacement four returned to ME at 289h05m. The chamber was idle, its output clear, and the network listed one Wyvern Core. Ten cold Draconium had accumulated toward the sixteen needed for the partner's four small cores.
+
+ME admitted the second Wyvern Core of replacement four at tick 20,836,538. At tick 20,837,383 six pads had reached their full 21,943,000 RF. The two remaining pads were at 3,538,192 and 10,019,471 RF. The first core remained in storage. The next injector charge is funded once this partner returns. Stock includes 39 eggs, 32 loose Nether Stars and the recovered Wyvern injector.
+
+Replacement four began charging with the recovered Wyvern injector in the center. At tick 20,850,592 the six loaded pads held 23,135,257 RF toward six billion.

@@ -915,10 +915,10 @@
     {
       "name": "draconium-for-injector-pairs.md",
       "first_ticks": 20664067,
-      "ticks": 20833420,
-      "sent_at": "2026-12-05T14:41:27-0500",
-      "versions": 9,
-      "bytes": 4732
+      "ticks": 20855932,
+      "sent_at": "2026-12-05T15:00:12-0500",
+      "versions": 10,
+      "bytes": 4980
     },
     {
       "name": "draconium-furnace-and-freezer.md",
@@ -1139,10 +1139,10 @@
     {
       "name": "end-cake-and-draconium.md",
       "first_ticks": 7893212,
-      "ticks": 20787907,
-      "sent_at": "2026-12-05T14:03:31-0500",
-      "versions": 19,
-      "bytes": 9690
+      "ticks": 20847939,
+      "sent_at": "2026-12-05T14:53:33-0500",
+      "versions": 21,
+      "bytes": 11034
     },
     {
       "name": "end-grave-and-dragon-breath.md",
@@ -2243,10 +2243,10 @@
     {
       "name": "hardened-field-jetpack.md",
       "first_ticks": 11961437,
-      "ticks": 20833420,
-      "sent_at": "2026-12-05T14:41:27-0500",
-      "versions": 11,
-      "bytes": 4185
+      "ticks": 20834732,
+      "sent_at": "2026-12-05T14:42:32-0500",
+      "versions": 12,
+      "bytes": 4730
     },
     {
       "name": "hellish-bootstrap.md",
@@ -4091,10 +4091,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 20823528,
-      "sent_at": "2026-12-05T14:33:12-0500",
-      "versions": 2358,
-      "bytes": 17426
+      "ticks": 20855932,
+      "sent_at": "2026-12-05T15:00:12-0500",
+      "versions": 2363,
+      "bytes": 18033
     },
     {
       "name": "review-101h06m.md",
@@ -5387,10 +5387,10 @@
     {
       "name": "ship-draconic-injectors.md",
       "first_ticks": 18861496,
-      "ticks": 20814373,
-      "sent_at": "2026-12-05T14:25:35-0500",
-      "versions": 40,
-      "bytes": 23436
+      "ticks": 20850595,
+      "sent_at": "2026-12-05T14:55:46-0500",
+      "versions": 42,
+      "bytes": 23978
     },
     {
       "name": "ship-dragon-simulation.md",
@@ -5515,10 +5515,10 @@
     {
       "name": "ship-plasma-carbon.md",
       "first_ticks": 18290140,
-      "ticks": 20794397,
-      "sent_at": "2026-12-05T14:08:56-0500",
-      "versions": 25,
-      "bytes": 7390
+      "ticks": 20855384,
+      "sent_at": "2026-12-05T14:59:45-0500",
+      "versions": 27,
+      "bytes": 9343
     },
     {
       "name": "ship-pulsating-iron.md",
