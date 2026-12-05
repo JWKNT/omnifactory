@@ -1,0 +1,7 @@
+# Turbine power for the Mk1 fusion ring
+
+The first six-billion-RF injector upgrade ran the turbine at 41,169 EU/t, but the ring had to stop making its fuel to rebuild its 80-million-EU ignition charge. It had both eight-bucket reagent hatches full and only 36 million EU at 284h58m. Every further Draconic upgrade needs six billion RF. Feeding some turbine output back to the ring while the rotor is at speed should extend the next run. Keep the other generator feeds for cold starts.
+
+The ring’s LuV converter at (51,81,1) faces south into its energy hatch. All its other usable faces carry Vibrant conduits. A transfer simulation on the north face accepted 100,000 RF. The conduit one block north contains only power and connects up and south. The spare south face of the nearby ME cable cannot feed the existing upper conduit directly in its present configuration. Use a dedicated FE P2P receiver against the converter’s north face. Keep its west, bottom and top Vibrant inputs. The supply cable can descend from the active ME grid at (51,82,-1) to (51,81,-1), then turn south into the recovered conduit position.
+
+JEI gives one tunnel for three stainless plates, three Fluix plates and an Engineering Processor. Reuse the turbine frequency and existing Memory Card. Confirm the new cable, tunnel and the other three power inputs before taking the north conduit. Check the paired output on frequency 22252, energy reaching the converter and the next successful oxygen plasma charge. Leave the three generator feeds available when the turbine stops.
