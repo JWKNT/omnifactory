@@ -1083,10 +1083,10 @@
     {
       "name": "empowered-gears.md",
       "first_ticks": 13720181,
-      "ticks": 20863504,
-      "sent_at": "2026-12-05T15:06:31-0500",
-      "versions": 15,
-      "bytes": 5566
+      "ticks": 20902631,
+      "sent_at": "2026-12-05T15:39:07-0500",
+      "versions": 20,
+      "bytes": 7967
     },
     {
       "name": "empowerer-batch-hoppers.md",
@@ -4091,10 +4091,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 20875698,
-      "sent_at": "2026-12-05T15:16:41-0500",
-      "versions": 2367,
-      "bytes": 18220
+      "ticks": 20904277,
+      "sent_at": "2026-12-05T15:40:30-0500",
+      "versions": 2371,
+      "bytes": 19043
     },
     {
       "name": "review-101h06m.md",
@@ -5387,10 +5387,10 @@
     {
       "name": "ship-draconic-injectors.md",
       "first_ticks": 18861496,
-      "ticks": 20850595,
-      "sent_at": "2026-12-05T14:55:46-0500",
-      "versions": 42,
-      "bytes": 23978
+      "ticks": 20902631,
+      "sent_at": "2026-12-05T15:39:07-0500",
+      "versions": 43,
+      "bytes": 24564
     },
     {
       "name": "ship-dragon-simulation.md",
@@ -5515,10 +5515,10 @@
     {
       "name": "ship-plasma-carbon.md",
       "first_ticks": 18290140,
-      "ticks": 20880314,
-      "sent_at": "2026-12-05T15:20:32-0500",
-      "versions": 32,
-      "bytes": 11762
+      "ticks": 20893603,
+      "sent_at": "2026-12-05T15:31:36-0500",
+      "versions": 33,
+      "bytes": 12320
     },
     {
       "name": "ship-pulsating-iron.md",
