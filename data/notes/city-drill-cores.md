@@ -15,3 +15,5 @@ The city library entry says the original chest yielded a core. A historical find
 The quest accepts drill metadata 3. The digger recipe accepts any drill color. The basic Fluxbore also needs a Tool Casing, made from another Drill Core, and a Drill Head made from a stainless steel drill tip. Look for two cores total unless a Fluxbore or Tool Casing is already available. The installed digger calls the normal block drop method with fortune zero. It spends 650 RF per mined block in all-block mode or 1,950 RF in ores-only mode. It has nine inventory slots and a 200,000 RF internal buffer.
 
 Walking from camp could not reach the chests at (-143,84,227), (-143,90,227) and (-141,96,229). A second outing uses the charged jetpack to approach their actual building from above and enters beside the chest column through the city roof.
+
+All three chests in that column have now been opened. None contained a Drill Core. On the next outing, look for other exposed upper-floor chests from the roof and group them by building.

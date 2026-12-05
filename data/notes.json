@@ -595,10 +595,10 @@
     {
       "name": "city-drill-cores.md",
       "first_ticks": 14377604,
-      "ticks": 20143188,
-      "sent_at": "2026-12-05T05:02:09-0500",
-      "versions": 5,
-      "bytes": 3564
+      "ticks": 20193057,
+      "sent_at": "2026-12-05T05:43:43-0500",
+      "versions": 6,
+      "bytes": 3752
     },
     {
       "name": "city-library.md",
@@ -891,10 +891,10 @@
     {
       "name": "draconium-carbon-fuel.md",
       "first_ticks": 14160936,
-      "ticks": 19894773,
-      "sent_at": "2026-12-05T01:35:09-0500",
-      "versions": 8,
-      "bytes": 4450
+      "ticks": 20208387,
+      "sent_at": "2026-12-05T05:56:29-0500",
+      "versions": 10,
+      "bytes": 4882
     },
     {
       "name": "draconium-furnace-and-freezer.md",
@@ -3995,10 +3995,10 @@
     {
       "name": "remaining-fusion-bank-bill.md",
       "first_ticks": 20054867,
-      "ticks": 20054867,
-      "sent_at": "2026-12-05T03:48:33-0500",
-      "versions": 1,
-      "bytes": 1754
+      "ticks": 20203126,
+      "sent_at": "2026-12-05T05:52:06-0500",
+      "versions": 2,
+      "bytes": 2200
     },
     {
       "name": "remaining-quest-gates.md",
@@ -4051,10 +4051,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 20159078,
-      "sent_at": "2026-12-05T05:15:24-0500",
-      "versions": 2272,
-      "bytes": 11666
+      "ticks": 20209358,
+      "sent_at": "2026-12-05T05:57:18-0500",
+      "versions": 2276,
+      "bytes": 11950
     },
     {
       "name": "review-101h06m.md",
@@ -4777,6 +4777,14 @@
       "bytes": 2757
     },
     {
+      "name": "review-280h38m.md",
+      "first_ticks": 20206985,
+      "ticks": 20206985,
+      "sent_at": "2026-12-05T05:55:19-0500",
+      "versions": 1,
+      "bytes": 2385
+    },
+    {
       "name": "review-29h49m.md",
       "first_ticks": 2147749,
       "ticks": 2147749,
@@ -5403,18 +5411,18 @@
     {
       "name": "ship-phosphoric-reactor.md",
       "first_ticks": 20096389,
-      "ticks": 20130259,
-      "sent_at": "2026-12-05T04:51:23-0500",
-      "versions": 4,
-      "bytes": 2834
+      "ticks": 20193057,
+      "sent_at": "2026-12-05T05:43:43-0500",
+      "versions": 5,
+      "bytes": 3153
     },
     {
       "name": "ship-plasma-carbon.md",
       "first_ticks": 18290140,
-      "ticks": 20143188,
-      "sent_at": "2026-12-05T05:02:09-0500",
-      "versions": 9,
-      "bytes": 5440
+      "ticks": 20200738,
+      "sent_at": "2026-12-05T05:50:07-0500",
+      "versions": 10,
+      "bytes": 1092
     },
     {
       "name": "ship-pulsating-iron.md",
@@ -5667,10 +5675,10 @@
     {
       "name": "small-core-stock-drawer.md",
       "first_ticks": 20161824,
-      "ticks": 20161824,
-      "sent_at": "2026-12-05T05:17:41-0500",
-      "versions": 1,
-      "bytes": 1199
+      "ticks": 20209358,
+      "sent_at": "2026-12-05T05:57:18-0500",
+      "versions": 2,
+      "bytes": 1477
     },
     {
       "name": "small-projector-gem-power.md",
@@ -6067,10 +6075,10 @@
     {
       "name": "tier-six-iv-fields.md",
       "first_ticks": 9578464,
-      "ticks": 20178263,
-      "sent_at": "2026-12-05T05:31:23-0500",
-      "versions": 14,
-      "bytes": 7191
+      "ticks": 20197177,
+      "sent_at": "2026-12-05T05:47:09-0500",
+      "versions": 15,
+      "bytes": 7612
     },
     {
       "name": "tier-six-quantum-chests.md",
@@ -6155,10 +6163,10 @@
     {
       "name": "tungsten-carbide.md",
       "first_ticks": 5192535,
-      "ticks": 19447418,
-      "sent_at": "2026-12-04T19:22:21-0500",
-      "versions": 7,
-      "bytes": 4102
+      "ticks": 20214856,
+      "sent_at": "2026-12-05T06:01:53-0500",
+      "versions": 8,
+      "bytes": 4787
     },
     {
       "name": "tungsten-from-cargo.md",
