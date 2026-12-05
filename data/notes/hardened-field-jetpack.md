@@ -15,3 +15,7 @@ At 201h37m both Iron Furnaces and twenty Copper Ingots were ready. The workshop 
 The grid combined sixteen Copper Ingots and both Iron Furnaces. Both Copper Furnaces are now built for the Magmatic Dynamos.
 
 At 288h22m the spare Leadstone pack, Hardened Capacitor and one Copper Furnace remained available. The earlier reserves of Invar and Dark Steel Plates had been used. A new Excitation Coil was crafted from five Red Alloy Plates and two conductance coils. Storage held twenty Invar Ingots for the twelve plates. Keep the current construction jetpack equipped while building the second pack.
+
+The compressor returned all twelve Invar Plates for the Hardened Jetpack. With one obsidian in workshop stock, the western caster still had a full 64-block output and another 64 buckets of lava. The caster returned the stack at tick 20,786,374. Use this obsidian for the two dynamos’ Dark Steel Plates and Dark Bimetal Gears.
+
+The first Magmatic Dynamo finished. Twenty steel and twenty obsidian fed the next Dark Steel batch. For the remaining gear and coil work, the extruder took 32 iron ingots for eight gears and three electrum ingots for six rods. Three Fluix cables are staged for caster access. The obsidian pickup was manual.

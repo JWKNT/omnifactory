@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Separating the clay and bauxite processing cards">
+    <meta name="theme-color" content="#fbfaf7">
+    <link rel="canonical" href="https://jehlp.net/omnifactory/notes/ship-clay-electrolysis.md.html">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="jehlp.net">
+    <meta property="og:title" content="ship-clay-electrolysis.md · Omnifactory">
+    <meta property="og:description" content="Separating the clay and bauxite processing cards">
+    <meta property="og:url" content="https://jehlp.net/omnifactory/notes/ship-clay-electrolysis.md.html">
+    <meta property="og:image" content="https://jehlp.net/site-theme/v2/cards/omnifactory.png">
+    <meta property="og:image:width" content="600">
+    <meta property="og:image:height" content="600">
+    <meta property="og:image:alt" content="The Omnifactory symbol">
+    <meta name="twitter:card" content="summary">
+    <title>ship-clay-electrolysis.md · Omnifactory · jehlp.net</title>
+    <link rel="icon" href="https://jehlp.net/site-theme/v2/favicons/omnifactory.png" type="image/png">
+    <script src="https://jehlp.net/site-theme/v2/theme.js?v=20261009-reading-folio"></script>
+    <link rel="stylesheet" href="https://jehlp.net/site-theme/v2/base.css?v=20261102-code">
+    <link rel="stylesheet" href="https://jehlp.net/site-theme/v2/components.css?v=20261102-code">
+    <link rel="stylesheet" href="/omnifactory/assets/styles.css?v=20261129-recent-all">
+  </head>
+  <body data-site-tone="ochre">
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header site-header--identity">
+      <div class="site-brand"><img class="site-mark" src="https://jehlp.net/site-theme/v2/marks/omnifactory.png" width="32" height="32" alt=""><span class="site-title">Omnifactory</span></div>
+      <nav aria-label="Site links"><a href="/omnifactory/">Notes</a><a href="/omnifactory/quests/">Quests</a><span class="site-utility-pair"><a class="site-home" href="https://jehlp.net/" aria-label="Home — jehlp.net" title="Home — jehlp.net"><span aria-hidden="true">✳</span></a><button class="theme-toggle" type="button" data-theme-toggle aria-label="Use dark theme" aria-pressed="false">◐</button></span></nav>
+    </header>
+    <main id="main" tabindex="-1" class="omni-main note-page">
+      <header class="page-head">
+        <h1 class="note-name">ship-clay-electrolysis.md</h1>
+        <p class="note-meta"><span class="played">288 h 47 min</span> played</p>
+      </header>
+      <article class="note-body" data-fragment>
+<div class="note-prose prose"><h2>Separating the clay and bauxite processing cards</h2>
+<p>The EV electrolyzer at (18,82,−9) had both aluminium cards. One consumes 39 Bauxite Dust for 16 Aluminium Dust. The other consumes seven Clay Dust for two Aluminium Dust, two Silicon Dust, two Sodium Dust and one Lithium Dust. Even with 28 Clay Dust banked, the eight-aluminium order selected thirteen missing Bauxite Ore. Moving the clay card ahead of bauxite on that interface did not cure it.</p>
+<p>The second EV electrolyzer at (20,83,−10) already had power, an output return and five free pattern slots. The clay card moved there. Its interface at (20,83,−11) now has priority three. The original EV interface still has priority two and retains the bauxite and rutile cards. A funded bauxite lot can also be ordered by requesting Rutile. The two machines can work independently.</p>
+<p>At tick 20,791,863 the terminal accepted 56 Clay Dust for sixteen Aluminium Dust. The second cell showed the clay reaction at 1,920 EU/t for nineteen ticks, with all four products. The CPU then released the aluminium job, the output slots emptied and workshop stock reached eighteen Aluminium Dust. The existing LV cell runs the same recipe in 400 ticks. The cutter, wafer chemistry and Palis component lines can now request aluminium from pre-milled clay. The fitter is scripts/clay_pattern_order.py and the production routine is scripts/fusion_aluminium_dust.py.</p>
+</div>
+      </article>
+    </main>
+  </body>
+</html>
