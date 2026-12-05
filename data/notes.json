@@ -2035,10 +2035,10 @@
     {
       "name": "fusion-witch-bay.md",
       "first_ticks": 10687584,
-      "ticks": 20954297,
-      "sent_at": "2026-12-05T16:22:11-0500",
-      "versions": 29,
-      "bytes": 14155
+      "ticks": 20958734,
+      "sent_at": "2026-12-05T16:25:53-0500",
+      "versions": 30,
+      "bytes": 14495
     },
     {
       "name": "galena-mill-and-washer.md",
@@ -3419,10 +3419,10 @@
     {
       "name": "outer-end-pedestal.md",
       "first_ticks": 12010668,
-      "ticks": 20545157,
-      "sent_at": "2026-12-05T10:37:08-0500",
-      "versions": 25,
-      "bytes": 11211
+      "ticks": 20970481,
+      "sent_at": "2026-12-05T16:35:40-0500",
+      "versions": 26,
+      "bytes": 11879
     },
     {
       "name": "oxygen-electrolysis-bay.md",
@@ -4091,10 +4091,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 20954297,
-      "sent_at": "2026-12-05T16:22:11-0500",
-      "versions": 2380,
-      "bytes": 18094
+      "ticks": 20970481,
+      "sent_at": "2026-12-05T16:35:40-0500",
+      "versions": 2383,
+      "bytes": 18374
     },
     {
       "name": "review-101h06m.md",
@@ -5395,10 +5395,10 @@
     {
       "name": "ship-draconic-injectors.md",
       "first_ticks": 18861496,
-      "ticks": 20954297,
-      "sent_at": "2026-12-05T16:22:11-0500",
-      "versions": 47,
-      "bytes": 27027
+      "ticks": 20960904,
+      "sent_at": "2026-12-05T16:27:41-0500",
+      "versions": 49,
+      "bytes": 27697
     },
     {
       "name": "ship-dragon-simulation.md",
