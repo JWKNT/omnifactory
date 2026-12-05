@@ -473,6 +473,14 @@
       "bytes": 1124
     },
     {
+      "name": "cane-ender-pearls.md",
+      "first_ticks": 19406003,
+      "ticks": 19413400,
+      "sent_at": "2026-12-04T18:54:00-0500",
+      "versions": 3,
+      "bytes": 1515
+    },
+    {
       "name": "cane.md",
       "first_ticks": 19055,
       "ticks": 1985836,
@@ -1043,10 +1051,10 @@
     {
       "name": "empowered-gears.md",
       "first_ticks": 13720181,
-      "ticks": 19395960,
-      "sent_at": "2026-12-04T18:39:28-0500",
-      "versions": 13,
-      "bytes": 4945
+      "ticks": 19404128,
+      "sent_at": "2026-12-04T18:46:16-0500",
+      "versions": 14,
+      "bytes": 4980
     },
     {
       "name": "empowerer-batch-hoppers.md",
@@ -2355,10 +2363,10 @@
     {
       "name": "injector-tungsten-flight.md",
       "first_ticks": 14491241,
-      "ticks": 19383566,
-      "sent_at": "2026-12-04T18:29:08-0500",
-      "versions": 19,
-      "bytes": 10388
+      "ticks": 19407869,
+      "sent_at": "2026-12-04T18:49:23-0500",
+      "versions": 21,
+      "bytes": 11345
     },
     {
       "name": "inscriber-service-aisle.md",
@@ -3987,10 +3995,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 19395960,
-      "sent_at": "2026-12-04T18:39:28-0500",
-      "versions": 2194,
-      "bytes": 13468
+      "ticks": 19421828,
+      "sent_at": "2026-12-04T19:01:01-0500",
+      "versions": 2198,
+      "bytes": 13845
     },
     {
       "name": "review-101h06m.md",
@@ -5219,10 +5227,10 @@
     {
       "name": "ship-flux-thrusters.md",
       "first_ticks": 17280755,
-      "ticks": 19395960,
-      "sent_at": "2026-12-04T18:39:28-0500",
-      "versions": 21,
-      "bytes": 10506
+      "ticks": 19416677,
+      "sent_at": "2026-12-04T18:56:44-0500",
+      "versions": 22,
+      "bytes": 10799
     },
     {
       "name": "ship-furnace-coils.md",
@@ -5319,6 +5327,14 @@
       "sent_at": "2026-12-04T14:18:32-0500",
       "versions": 3,
       "bytes": 1978
+    },
+    {
+      "name": "ship-restonia.md",
+      "first_ticks": 19421828,
+      "ticks": 19421828,
+      "sent_at": "2026-12-04T19:01:01-0500",
+      "versions": 1,
+      "bytes": 1285
     },
     {
       "name": "ship-star-stock.md",
@@ -5859,10 +5875,10 @@
     {
       "name": "thermal-star-bay.md",
       "first_ticks": 19190813,
-      "ticks": 19395960,
-      "sent_at": "2026-12-04T18:39:28-0500",
-      "versions": 6,
-      "bytes": 4289
+      "ticks": 19415045,
+      "sent_at": "2026-12-04T18:55:22-0500",
+      "versions": 7,
+      "bytes": 4588
     },
     {
       "name": "third-bay-pearl-supply.md",
@@ -6443,10 +6459,10 @@
     {
       "name": "wyvern-core-materials.md",
       "first_ticks": 13667673,
-      "ticks": 19360015,
-      "sent_at": "2026-12-04T18:09:31-0500",
-      "versions": 47,
-      "bytes": 22153
+      "ticks": 19404128,
+      "sent_at": "2026-12-04T18:46:16-0500",
+      "versions": 48,
+      "bytes": 22775
     },
     {
       "name": "zpm-arm-converter.md",
