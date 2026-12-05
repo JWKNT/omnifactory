@@ -1,0 +1,7 @@
+# Empty cells for the Empowerer
+
+The third Wyvern charge had raw Palis, sapphire, Mana Infused Ingots and Elite Components ready while the workshop had only a Nitrogen Dioxide Cell. JEI has one way to make a new Empty Cell. Two Iron Plates pass through a reusable Cell Shape at 30 EU/t. The Endervoir-fed water tank already has a tested ME pattern that takes an empty cell and returns a tagged Water Cell. The missing link is automatic production of the container itself.
+
+The installed extruders have plate, wire and gear shapes in their second slots. The west MV extruder can still change to the cell die and make twelve at a time during construction. Build a dedicated Advanced Extruder at (-8,83,7) on the west face of the four-amp 128 V annealed copper cable. This pack has a craftable MV extruder and no registered basic LV extruder. The spare site and the four-block cable route along z8 at y84 were clear in the world. The southern route preserves the primary landing at (-8,83,6) and the top of the obsidian caster.
+
+Fit an ME Interface above the extruder, with the machine accepting inputs and exporting items on that same top face. Omit the reusable shape from the processing pattern and keep it inside the machine. Test an order paid with Iron Plates, then test a Water Cell order that depends on it. The ship needs dozens of these containers and the same empty-cell pattern can feed other gases.
