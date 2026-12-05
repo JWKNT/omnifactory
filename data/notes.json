@@ -155,10 +155,10 @@
     {
       "name": "assembly-gold.md",
       "first_ticks": 5989398,
-      "ticks": 19602540,
-      "sent_at": "2026-12-04T21:31:37-0500",
-      "versions": 18,
-      "bytes": 8898
+      "ticks": 19973927,
+      "sent_at": "2026-12-05T02:41:06-0500",
+      "versions": 21,
+      "bytes": 10287
     },
     {
       "name": "assembly-iron-and-coal.md",
@@ -1867,10 +1867,10 @@
     {
       "name": "fusion-item-automation.md",
       "first_ticks": 19815533,
-      "ticks": 19925605,
-      "sent_at": "2026-12-05T02:00:50-0500",
-      "versions": 10,
-      "bytes": 7337
+      "ticks": 19954599,
+      "sent_at": "2026-12-05T02:25:00-0500",
+      "versions": 11,
+      "bytes": 7980
     },
     {
       "name": "fusion-lumium-production.md",
@@ -4019,10 +4019,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 19937356,
-      "sent_at": "2026-12-05T02:10:38-0500",
-      "versions": 2249,
-      "bytes": 8646
+      "ticks": 19974082,
+      "sent_at": "2026-12-05T02:41:14-0500",
+      "versions": 2253,
+      "bytes": 9323
     },
     {
       "name": "review-101h06m.md",
@@ -5283,10 +5283,10 @@
     {
       "name": "ship-flux-thrusters.md",
       "first_ticks": 17280755,
-      "ticks": 19874351,
-      "sent_at": "2026-12-05T01:18:07-0500",
-      "versions": 34,
-      "bytes": 18554
+      "ticks": 19974082,
+      "sent_at": "2026-12-05T02:41:14-0500",
+      "versions": 36,
+      "bytes": 19296
     },
     {
       "name": "ship-furnace-coils.md",
