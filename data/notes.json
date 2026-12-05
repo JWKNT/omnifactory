@@ -459,10 +459,10 @@
     {
       "name": "camp-lapis-vein.md",
       "first_ticks": 13908705,
-      "ticks": 20356625,
-      "sent_at": "2026-12-05T08:00:01-0500",
-      "versions": 4,
-      "bytes": 2282
+      "ticks": 20371753,
+      "sent_at": "2026-12-05T08:12:38-0500",
+      "versions": 5,
+      "bytes": 2915
     },
     {
       "name": "camp.md",
@@ -2387,10 +2387,10 @@
     {
       "name": "indium-leach-bay.md",
       "first_ticks": 6306719,
-      "ticks": 20356625,
-      "sent_at": "2026-12-05T08:00:01-0500",
-      "versions": 27,
-      "bytes": 12762
+      "ticks": 20364129,
+      "sent_at": "2026-12-05T08:06:16-0500",
+      "versions": 28,
+      "bytes": 13416
     },
     {
       "name": "injector-production-targets.md",
@@ -4059,10 +4059,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 20352014,
-      "sent_at": "2026-12-05T07:56:11-0500",
-      "versions": 2294,
-      "bytes": 14239
+      "ticks": 20371753,
+      "sent_at": "2026-12-05T08:12:38-0500",
+      "versions": 2296,
+      "bytes": 14457
     },
     {
       "name": "review-101h06m.md",
@@ -5331,10 +5331,10 @@
     {
       "name": "ship-dragon-simulation.md",
       "first_ticks": 20269908,
-      "ticks": 20324254,
-      "sent_at": "2026-12-05T07:33:03-0500",
-      "versions": 7,
-      "bytes": 3787
+      "ticks": 20371753,
+      "sent_at": "2026-12-05T08:12:38-0500",
+      "versions": 8,
+      "bytes": 4242
     },
     {
       "name": "ship-electrum-drawer.md",
