@@ -883,10 +883,10 @@
     {
       "name": "draconium-carbon-fuel.md",
       "first_ticks": 14160936,
-      "ticks": 14192974,
-      "sent_at": "2026-12-01T18:20:30-0500",
-      "versions": 4,
-      "bytes": 2972
+      "ticks": 19705942,
+      "sent_at": "2026-12-04T22:57:47-0500",
+      "versions": 5,
+      "bytes": 3511
     },
     {
       "name": "draconium-furnace-and-freezer.md",
@@ -4003,10 +4003,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 19687571,
-      "sent_at": "2026-12-04T22:42:28-0500",
-      "versions": 2225,
-      "bytes": 5468
+      "ticks": 19705942,
+      "sent_at": "2026-12-04T22:57:47-0500",
+      "versions": 2227,
+      "bytes": 5526
     },
     {
       "name": "review-101h06m.md",
@@ -5251,10 +5251,10 @@
     {
       "name": "ship-flux-thrusters.md",
       "first_ticks": 17280755,
-      "ticks": 19629802,
-      "sent_at": "2026-12-04T21:54:20-0500",
-      "versions": 29,
-      "bytes": 16088
+      "ticks": 19705942,
+      "sent_at": "2026-12-04T22:57:47-0500",
+      "versions": 30,
+      "bytes": 16714
     },
     {
       "name": "ship-furnace-coils.md",
@@ -5699,10 +5699,10 @@
     {
       "name": "soul-binder-processing.md",
       "first_ticks": 13863245,
-      "ticks": 19687571,
-      "sent_at": "2026-12-04T22:42:28-0500",
-      "versions": 7,
-      "bytes": 4514
+      "ticks": 19698700,
+      "sent_at": "2026-12-04T22:51:45-0500",
+      "versions": 8,
+      "bytes": 4885
     },
     {
       "name": "spare-encoded-patterns.md",
@@ -5899,10 +5899,10 @@
     {
       "name": "thermal-star-bay.md",
       "first_ticks": 19190813,
-      "ticks": 19673285,
-      "sent_at": "2026-12-04T22:30:34-0500",
-      "versions": 19,
-      "bytes": 11451
+      "ticks": 19698700,
+      "sent_at": "2026-12-04T22:51:45-0500",
+      "versions": 20,
+      "bytes": 11896
     },
     {
       "name": "third-bay-pearl-supply.md",
