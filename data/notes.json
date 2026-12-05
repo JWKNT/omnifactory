@@ -595,10 +595,10 @@
     {
       "name": "city-drill-cores.md",
       "first_ticks": 14377604,
-      "ticks": 20746013,
-      "sent_at": "2026-12-05T13:28:37-0500",
-      "versions": 13,
-      "bytes": 7533
+      "ticks": 20875698,
+      "sent_at": "2026-12-05T15:16:41-0500",
+      "versions": 14,
+      "bytes": 8228
     },
     {
       "name": "city-library.md",
@@ -915,10 +915,10 @@
     {
       "name": "draconium-for-injector-pairs.md",
       "first_ticks": 20664067,
-      "ticks": 20855932,
-      "sent_at": "2026-12-05T15:00:12-0500",
-      "versions": 10,
-      "bytes": 4980
+      "ticks": 20866662,
+      "sent_at": "2026-12-05T15:09:09-0500",
+      "versions": 11,
+      "bytes": 5237
     },
     {
       "name": "draconium-furnace-and-freezer.md",
@@ -1083,10 +1083,10 @@
     {
       "name": "empowered-gears.md",
       "first_ticks": 13720181,
-      "ticks": 19404128,
-      "sent_at": "2026-12-04T18:46:16-0500",
-      "versions": 14,
-      "bytes": 4980
+      "ticks": 20863504,
+      "sent_at": "2026-12-05T15:06:31-0500",
+      "versions": 15,
+      "bytes": 5566
     },
     {
       "name": "empowerer-batch-hoppers.md",
@@ -4091,10 +4091,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 20855932,
-      "sent_at": "2026-12-05T15:00:12-0500",
-      "versions": 2363,
-      "bytes": 18033
+      "ticks": 20875698,
+      "sent_at": "2026-12-05T15:16:41-0500",
+      "versions": 2367,
+      "bytes": 18220
     },
     {
       "name": "review-101h06m.md",
@@ -5515,10 +5515,10 @@
     {
       "name": "ship-plasma-carbon.md",
       "first_ticks": 18290140,
-      "ticks": 20855384,
-      "sent_at": "2026-12-05T14:59:45-0500",
-      "versions": 27,
-      "bytes": 9343
+      "ticks": 20880314,
+      "sent_at": "2026-12-05T15:20:32-0500",
+      "versions": 32,
+      "bytes": 11762
     },
     {
       "name": "ship-pulsating-iron.md",

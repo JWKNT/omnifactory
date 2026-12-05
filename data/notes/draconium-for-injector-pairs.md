@@ -21,3 +21,5 @@ The first three small cores for replacement four’s partner came from a native 
 At tick 20,832,591 the portable tank drew all 14,000 mB from the idle fifth hatch. The sixth accepted the fuel and spent 4,000 mB on the two queued dust, leaving 10,000 mB. The two furnaces now check which route ME proposes before starting an order. The fifth furnace's combined pattern promises cold metal directly, whereas the sixth furnace and freezer pattern explicitly schedules hot ingots. The next paid order will test these preview checks.
 
 At tick 20,855,927, replacement four held 147,147,610 RF. The five-ingot order placed at tick 20,852,450 cleared the crafting CPU. The workshop held 6 cold Draconium Ingots and 40 dust. The next pair of Wyvern Cores needs 32 cold ingots in total.
+
+At 289h48m the first 16 cold Draconium for replacement five were in storage. The fourth replacement held 420,540,984 RF. Both furnaces had resumed after the fuel reactor received sixteen buckets from the roof reactor. Workshop stock held 7 carbide ingots.
