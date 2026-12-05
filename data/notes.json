@@ -1865,6 +1865,14 @@
       "bytes": 14284
     },
     {
+      "name": "fusion-item-automation.md",
+      "first_ticks": 19815533,
+      "ticks": 19815533,
+      "sent_at": "2026-12-05T00:29:07-0500",
+      "versions": 1,
+      "bytes": 2243
+    },
+    {
       "name": "fusion-lumium-production.md",
       "first_ticks": 10553689,
       "ticks": 13350085,
@@ -2507,10 +2515,10 @@
     {
       "name": "lanthanum-from-rare-earth.md",
       "first_ticks": 19660017,
-      "ticks": 19728585,
-      "sent_at": "2026-12-04T23:16:39-0500",
-      "versions": 5,
-      "bytes": 2930
+      "ticks": 19829516,
+      "sent_at": "2026-12-05T00:40:46-0500",
+      "versions": 6,
+      "bytes": 3351
     },
     {
       "name": "lapidary-efficiency.md",
@@ -4003,10 +4011,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 19802357,
-      "sent_at": "2026-12-05T00:18:08-0500",
-      "versions": 2234,
-      "bytes": 6168
+      "ticks": 19829516,
+      "sent_at": "2026-12-05T00:40:46-0500",
+      "versions": 2236,
+      "bytes": 6515
     },
     {
       "name": "review-101h06m.md",
@@ -5259,10 +5267,10 @@
     {
       "name": "ship-flux-thrusters.md",
       "first_ticks": 17280755,
-      "ticks": 19728585,
-      "sent_at": "2026-12-04T23:16:39-0500",
-      "versions": 31,
-      "bytes": 17124
+      "ticks": 19829516,
+      "sent_at": "2026-12-05T00:40:46-0500",
+      "versions": 32,
+      "bytes": 17647
     },
     {
       "name": "ship-furnace-coils.md",
@@ -5907,10 +5915,10 @@
     {
       "name": "thermal-star-bay.md",
       "first_ticks": 19190813,
-      "ticks": 19802357,
-      "sent_at": "2026-12-05T00:18:08-0500",
-      "versions": 21,
-      "bytes": 12356
+      "ticks": 19809138,
+      "sent_at": "2026-12-05T00:23:47-0500",
+      "versions": 22,
+      "bytes": 12587
     },
     {
       "name": "third-bay-pearl-supply.md",
@@ -6123,10 +6131,10 @@
     {
       "name": "turbine-power-tunnels.md",
       "first_ticks": 15403047,
-      "ticks": 19791012,
-      "sent_at": "2026-12-05T00:08:40-0500",
-      "versions": 22,
-      "bytes": 14303
+      "ticks": 19829516,
+      "sent_at": "2026-12-05T00:40:46-0500",
+      "versions": 26,
+      "bytes": 15952
     },
     {
       "name": "ultimate-ship-table.md",
