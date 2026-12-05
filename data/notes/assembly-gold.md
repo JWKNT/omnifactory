@@ -43,3 +43,5 @@ At 277h11m the camp shaft still overlooked a gold deposit. A surface scan from (
 The third visit landed the jetpack on the stone floor at (-199,56,200). The player mined sixteen Gold Ore in the existing tunnels and had all sixteen in hand at 277h16m. Several additional drops landed on ledges; the next return walk can pulse the Fluxomagnet and approach the drops before leaving. Use visible Gold Ore faces and carry the ore back to the factory mill.
 
 The sixteen-ore lot returned to the factory. The mill accepted its impure-dust order at tick 19,964,904. At 277h20m storage held 20 Gold Ingots and seven unprocessed ore. The Energetic Blend line had also returned 13 blend. The field trip preserved the coin reserve for redstone.
+
+At 289h04m the jetpack's remaining conductance coils needed six gold rods. The workshop had no loose ingots, but 45 Hellish Matter, 111 iron and well over a stack of glowstone. The six-ingot bench recipe brought loose gold to 60. The eleventh craft encountered a full inventory while depositing its output. The bench fallback now limits each lot to ten crafts (60 ingots), while a native AE job may still output a larger lot.

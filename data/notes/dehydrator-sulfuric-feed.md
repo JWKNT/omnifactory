@@ -1,0 +1,5 @@
+# Sulfuric acid for the ethylene dehydrator
+
+The injector furnace fuel chain repeatedly draws sulfuric acid for the ethylene dehydrator at (14,83,4). During replacement four’s core order, four separate bucket visits occupied the player. The reactor had 64 buckets of ethanol. ME held 21 buckets of acid, the board coater had 4.75 and the recovery still had none. The existing fresh-acid pipe can deliver from the water-fed reactor, but that reactor’s output was empty during this shortage.
+
+The fuel routine now collects up to four buckets in one visit to the fluid terminal and pours them in one visit to the dehydrator. The longer-term option is to export surplus acid automatically. The grid already reaches the east face at (15,83,4). A separate cable at (15,84,5) can support a downward-facing fluid level emitter at (15,84,4), above the proposed bus. Leave sixteen buckets of acid in common storage for other chemistry. Test the threshold and redstone card before setting the export filter. One fluid export bus and four cables were available at the survey. The emitter still needed a Calculation Processor and a Stainless Steel Rod.

@@ -19,3 +19,5 @@ At 288h22m the spare Leadstone pack, Hardened Capacitor and one Copper Furnace r
 The compressor returned all twelve Invar Plates for the Hardened Jetpack. With one obsidian in workshop stock, the western caster still had a full 64-block output and another 64 buckets of lava. The caster returned the stack at tick 20,786,374. Use this obsidian for the two dynamos’ Dark Steel Plates and Dark Bimetal Gears.
 
 The first Magmatic Dynamo finished. Twenty steel and twenty obsidian fed the next Dark Steel batch. For the remaining gear and coil work, the extruder took 32 iron ingots for eight gears and three electrum ingots for six rods. Three Fluix cables are staged for caster access. The obsidian pickup was manual.
+
+The second Magmatic Dynamo and both Hardened Thrusters finished. JEI transfer left the capacitor and Leadstone pack out of the upgrade grid. Placing the real stacks in their recipe slots worked with the charged 800,000 RF Leadstone pack and 40,000,000 RF Hardened Capacitor. Page 553 paid two OmniNickels. The chapter count reached 554 of 644, with 556 of 822 database entries complete. Page 554 is now available.
