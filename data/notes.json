@@ -459,10 +459,10 @@
     {
       "name": "camp-lapis-vein.md",
       "first_ticks": 13908705,
-      "ticks": 14353822,
-      "sent_at": "2026-12-01T20:34:32-0500",
-      "versions": 3,
-      "bytes": 1844
+      "ticks": 20356625,
+      "sent_at": "2026-12-05T08:00:01-0500",
+      "versions": 4,
+      "bytes": 2282
     },
     {
       "name": "camp.md",
@@ -2387,10 +2387,10 @@
     {
       "name": "indium-leach-bay.md",
       "first_ticks": 6306719,
-      "ticks": 20324254,
-      "sent_at": "2026-12-05T07:33:03-0500",
-      "versions": 25,
-      "bytes": 11826
+      "ticks": 20356625,
+      "sent_at": "2026-12-05T08:00:01-0500",
+      "versions": 27,
+      "bytes": 12762
     },
     {
       "name": "injector-production-targets.md",
@@ -4059,10 +4059,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 20324254,
-      "sent_at": "2026-12-05T07:33:03-0500",
-      "versions": 2291,
-      "bytes": 13923
+      "ticks": 20352014,
+      "sent_at": "2026-12-05T07:56:11-0500",
+      "versions": 2294,
+      "bytes": 14239
     },
     {
       "name": "review-101h06m.md",
@@ -4793,6 +4793,14 @@
       "bytes": 2385
     },
     {
+      "name": "review-282h29m.md",
+      "first_ticks": 20340222,
+      "ticks": 20340222,
+      "sent_at": "2026-12-05T07:46:21-0500",
+      "versions": 1,
+      "bytes": 2927
+    },
+    {
       "name": "review-29h49m.md",
       "first_ticks": 2147749,
       "ticks": 2147749,
@@ -5347,10 +5355,10 @@
     {
       "name": "ship-flux-thrusters.md",
       "first_ticks": 17280755,
-      "ticks": 20294966,
-      "sent_at": "2026-12-05T07:08:38-0500",
-      "versions": 44,
-      "bytes": 22787
+      "ticks": 20352014,
+      "sent_at": "2026-12-05T07:56:11-0500",
+      "versions": 46,
+      "bytes": 23932
     },
     {
       "name": "ship-furnace-coils.md",
