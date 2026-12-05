@@ -53,3 +53,7 @@ At 283h18m the first upgrade had three small cores in storage. Twelve of the cam
 At 283h24m the fourth small core arrived. The first Wyvern Core for the first pad upgrade has its full material bill. The bank held four small cores, two Nether Star Blocks, four compressed lava blocks and one Empowered Emeradic. Seven carbide remained and the freezer held 3,000 mB of cryotheum.
 
 At 283h39m the second Tier Six flight returned 32 Dragon Eggs. The output bus and then ME storage were checked. Total stock is 45. The seven remaining upgrades use 14 eggs and the eight dislocators use eight, leaving 23 beyond those commitments. The first upgrade’s first Wyvern Core also returned through the fusion loader. ME held one Wyvern Core, and the fusion center and all ten pads were empty. Begin ship-draconic-1-core-2 next.
+
+At 283h49m the second Wyvern charge for the first pad had its Empowered Emeradic, two Nether Star Blocks and one of four small cores in storage. The dedicated Dragon fabricator had returned a stack of thirteen scales before the sixth furnace began drawing them. The north furnace, the Mana alloy mixer and the fifth furnace supplied the Palis line from mission rutile. The liquid reserve passed 12,000 mB after the Witch resumed her redstone runs.
+
+At 284h04m the second Wyvern Core for the first pad upgrade was in fusion. Eight pads held charge and the center reported stage 643. The first Wyvern Core is banked. Only borrow the upper east pad once the second core has landed.
