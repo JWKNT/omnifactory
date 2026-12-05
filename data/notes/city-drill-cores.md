@@ -17,3 +17,5 @@ The quest accepts drill metadata 3. The digger recipe accepts any drill color. T
 Walking from camp could not reach the chests at (-143,84,227), (-143,90,227) and (-141,96,229). A second outing uses the charged jetpack to approach their actual building from above and enters beside the chest column through the city roof.
 
 All three chests in that column have now been opened. None contained a Drill Core. On the next outing, look for other exposed upper-floor chests from the roof and group them by building.
+
+At 285h20m another return through camp used its home cooldown trying the same lower library and timed out. Long cooldowns now give the player a chance to fly to a fresh, sighted upper-floor chest and work down through one building. Short stops keep the ground search. The two cores are still outstanding. The nine Draconium Dust from the latest End trip are already in stock, so this trial can use return journeys without delaying the next furnace heat.

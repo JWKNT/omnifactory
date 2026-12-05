@@ -595,10 +595,10 @@
     {
       "name": "city-drill-cores.md",
       "first_ticks": 14377604,
-      "ticks": 20193057,
-      "sent_at": "2026-12-05T05:43:43-0500",
-      "versions": 6,
-      "bytes": 3752
+      "ticks": 20547571,
+      "sent_at": "2026-12-05T10:39:09-0500",
+      "versions": 7,
+      "bytes": 4207
     },
     {
       "name": "city-library.md",
@@ -2579,10 +2579,10 @@
     {
       "name": "lapis-for-palis.md",
       "first_ticks": 14452020,
-      "ticks": 20514122,
-      "sent_at": "2026-12-05T10:11:16-0500",
-      "versions": 4,
-      "bytes": 2827
+      "ticks": 20537314,
+      "sent_at": "2026-12-05T10:30:36-0500",
+      "versions": 6,
+      "bytes": 3559
     },
     {
       "name": "lapotron-crystal.md",
@@ -3395,10 +3395,10 @@
     {
       "name": "outer-end-pedestal.md",
       "first_ticks": 12010668,
-      "ticks": 14788269,
-      "sent_at": "2026-12-02T02:36:35-0500",
-      "versions": 24,
-      "bytes": 10878
+      "ticks": 20545157,
+      "sent_at": "2026-12-05T10:37:08-0500",
+      "versions": 25,
+      "bytes": 11211
     },
     {
       "name": "oxygen-electrolysis-bay.md",
@@ -3555,10 +3555,10 @@
     {
       "name": "plasma-ring-receiver.md",
       "first_ticks": 20522674,
-      "ticks": 20522674,
-      "sent_at": "2026-12-05T10:18:24-0500",
-      "versions": 1,
-      "bytes": 1556
+      "ticks": 20549272,
+      "sent_at": "2026-12-05T10:40:34-0500",
+      "versions": 3,
+      "bytes": 2349
     },
     {
       "name": "plasma-turbine-site.md",
@@ -4067,10 +4067,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 20524329,
-      "sent_at": "2026-12-05T10:19:47-0500",
-      "versions": 2316,
-      "bytes": 14681
+      "ticks": 20549272,
+      "sent_at": "2026-12-05T10:40:34-0500",
+      "versions": 2320,
+      "bytes": 15331
     },
     {
       "name": "review-101h06m.md",
@@ -5339,10 +5339,10 @@
     {
       "name": "ship-draconic-injectors.md",
       "first_ticks": 18861496,
-      "ticks": 20518958,
-      "sent_at": "2026-12-05T10:15:18-0500",
-      "versions": 27,
-      "bytes": 17359
+      "ticks": 20530952,
+      "sent_at": "2026-12-05T10:25:18-0500",
+      "versions": 28,
+      "bytes": 17841
     },
     {
       "name": "ship-dragon-simulation.md",
@@ -5467,10 +5467,10 @@
     {
       "name": "ship-plasma-carbon.md",
       "first_ticks": 18290140,
-      "ticks": 20524329,
-      "sent_at": "2026-12-05T10:19:47-0500",
-      "versions": 18,
-      "bytes": 4439
+      "ticks": 20539210,
+      "sent_at": "2026-12-05T10:32:11-0500",
+      "versions": 20,
+      "bytes": 4753
     },
     {
       "name": "ship-pulsating-iron.md",
@@ -5483,10 +5483,10 @@
     {
       "name": "ship-refinery-oil-reserve.md",
       "first_ticks": 19053257,
-      "ticks": 20518958,
-      "sent_at": "2026-12-05T10:15:18-0500",
-      "versions": 5,
-      "bytes": 2903
+      "ticks": 20539093,
+      "sent_at": "2026-12-05T10:32:05-0500",
+      "versions": 6,
+      "bytes": 3174
     },
     {
       "name": "ship-restonia.md",

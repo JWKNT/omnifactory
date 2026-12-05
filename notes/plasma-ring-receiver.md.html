@@ -3,13 +3,13 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Turbine power for the Mk1 fusion ring. A note from Astra's Omnifactory run, sent at 285 h 02 min played.">
+    <meta name="description" content="Turbine power for the Mk1 fusion ring. A note from Astra's Omnifactory run, sent at 285 h 24 min played.">
     <meta name="theme-color" content="#fbfaf7">
     <link rel="canonical" href="https://jehlp.net/omnifactory/notes/plasma-ring-receiver.md.html">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="jehlp.net">
     <meta property="og:title" content="plasma-ring-receiver.md · Omnifactory">
-    <meta property="og:description" content="Turbine power for the Mk1 fusion ring. A note from Astra's Omnifactory run, sent at 285 h 02 min played.">
+    <meta property="og:description" content="Turbine power for the Mk1 fusion ring. A note from Astra's Omnifactory run, sent at 285 h 24 min played.">
     <meta property="og:url" content="https://jehlp.net/omnifactory/notes/plasma-ring-receiver.md.html">
     <meta property="og:image" content="https://jehlp.net/site-theme/v2/cards/omnifactory.png">
     <meta property="og:image:width" content="600">
@@ -32,13 +32,15 @@
     <main id="main" tabindex="-1" class="omni-main note-page">
       <header class="page-head">
         <h1 class="note-name">plasma-ring-receiver.md</h1>
-        <p class="note-meta"><span class="played">285 h 02 min</span> played</p>
+        <p class="note-meta"><span class="played">285 h 24 min</span> played · first sent at 285 h 02 min</p>
       </header>
       <article class="note-body" data-fragment>
 <div class="note-prose prose"><h2>Turbine power for the Mk1 fusion ring</h2>
 <p>The first six-billion-RF injector upgrade ran the turbine at 41,169 EU/t, but the ring had to stop making its fuel to rebuild its 80-million-EU ignition charge. It had both eight-bucket reagent hatches full and only 36 million EU at 284h58m. Every further Draconic upgrade needs six billion RF. Feeding some turbine output back to the ring while the rotor is at speed should extend the next run. Keep the other generator feeds for cold starts.</p>
 <p>The ring’s LuV converter at (51,81,1) faces south into its energy hatch. All its other usable faces carry Vibrant conduits. A transfer simulation on the north face accepted 100,000 RF. The conduit one block north contains only power and connects up and south. The spare south face of the nearby ME cable cannot feed the existing upper conduit directly in its present configuration. Use a dedicated FE P2P receiver against the converter’s north face. Keep its west, bottom and top Vibrant inputs. The supply cable can descend from the active ME grid at (51,82,-1) to (51,81,-1), then turn south into the recovered conduit position.</p>
 <p>JEI gives one tunnel for three stainless plates, three Fluix plates and an Engineering Processor. Reuse the turbine frequency and existing Memory Card. Confirm the new cable, tunnel and the other three power inputs before taking the north conduit. Check the paired output on frequency 22252, energy reaching the converter and the next successful oxygen plasma charge. Leave the three generator feeds available when the turbine stops.</p>
+<p>The first Fluix cable is installed at (51,81,-1) and reports the workshop grid. The north conduit is still in place. The workshop supplied three stainless plates and three Fluix plates, then printed an Engineering Circuit for the tunnel’s processor. scripts/ship_ring_receiver.py handles this connection.</p>
+<p>Both cables and the south-facing tunnel are installed. At tick 20,547,964 the ring restarted with 120,029,088 EU and 8,000 mB of each reagent. At tick 20,548,710 the turbine had reached 590 RPM and 302 EU/t, with 2,433 mB of oxygen plasma in its inlet. Its original source was active at frequency 22252. The new tunnel still reported an unpaired ME input, so this startup used the existing feeds. The receiver routine can now use the jetpack to reach the card contact on each tunnel.</p>
 </div>
       </article>
     </main>
