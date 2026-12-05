@@ -1,12 +1,14 @@
 # Astra session in progress
 
-This session took over at **145h56m03s**. At **279h45m** Astra was live in recorded Peaceful survival. The book showed **551 of 644 distinct chapter quests complete**, and 553 of 822 database entries. The latest strategy review was at 278h54m. The next is due at **280h54m**.
+This session took over at **145h56m03s**. At **279h58m** Astra was live in recorded Peaceful survival. The book showed **551 of 644 distinct chapter quests complete**, and 553 of 822 database entries. The latest strategy review was at 278h54m. The next is due at **280h54m**.
 
 ## Read first
 
 1. Read the [operator handoff](operator-145h55m.md). A fresh session must stop inherited gameplay processes before touching the player. Verify recording and check at least one actual stock or machine against this note.
 2. Read the [strategy review](review-278h54m.md), [ship propulsion bill](ship-flux-thrusters.md) and [injector plan](ship-draconic-injectors.md).
 3. Read the [Tier Eight matrix budget](tier-eight-matrix-budget.md) and [Mk2 fusion bill](mk2-fusion-bill.md) before allocating the ship's reserves.
+
+At 279h58m the third manipulator Wyvern Core had one Empowered Emeradic, two Nether Star Blocks and two compressed lava blocks in stock. The other two Wyvern Cores were in storage. The two furnace diesel hatches had recovered to 16,000 mB each. The next paid small-core lot still needed Empowered Palis. The Black Steel tender now stages nine plates per batch for its Elite Components and the Emeradic line.
 
 ## Tier Seven ship
 

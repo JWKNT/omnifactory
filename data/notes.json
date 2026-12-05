@@ -4043,10 +4043,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 20143188,
-      "sent_at": "2026-12-05T05:02:09-0500",
-      "versions": 2271,
-      "bytes": 11257
+      "ticks": 20159078,
+      "sent_at": "2026-12-05T05:15:24-0500",
+      "versions": 2272,
+      "bytes": 11666
     },
     {
       "name": "review-101h06m.md",
@@ -5657,6 +5657,14 @@
       "bytes": 1356
     },
     {
+      "name": "small-core-stock-drawer.md",
+      "first_ticks": 20161824,
+      "ticks": 20161824,
+      "sent_at": "2026-12-05T05:17:41-0500",
+      "versions": 1,
+      "bytes": 1199
+    },
+    {
       "name": "small-projector-gem-power.md",
       "first_ticks": 7253018,
       "ticks": 7787003,
@@ -6163,10 +6171,10 @@
     {
       "name": "tungsten-throughput.md",
       "first_ticks": 7914700,
-      "ticks": 20102559,
-      "sent_at": "2026-12-05T04:28:18-0500",
-      "versions": 6,
-      "bytes": 4891
+      "ticks": 20143793,
+      "sent_at": "2026-12-05T05:02:40-0500",
+      "versions": 7,
+      "bytes": 5418
     },
     {
       "name": "tungstensteel-coil-bill.md",
