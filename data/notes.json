@@ -4139,10 +4139,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 21287553,
-      "sent_at": "2026-12-05T20:59:54-0500",
-      "versions": 2434,
-      "bytes": 7053
+      "ticks": 21296476,
+      "sent_at": "2026-12-05T21:10:39-0500",
+      "versions": 2435,
+      "bytes": 5601
     },
     {
       "name": "review-101h06m.md",
@@ -5481,6 +5481,14 @@
       "bytes": 6226
     },
     {
+      "name": "ship-dynamo-supply.md",
+      "first_ticks": 21292421,
+      "ticks": 21292421,
+      "sent_at": "2026-12-05T21:03:57-0500",
+      "versions": 1,
+      "bytes": 1514
+    },
+    {
       "name": "ship-electrum-drawer.md",
       "first_ticks": 19033307,
       "ticks": 19033307,
@@ -5719,6 +5727,14 @@
       "sent_at": "2026-11-25T14:07:55-0500",
       "versions": 1,
       "bytes": 4951
+    },
+    {
+      "name": "shutdown-295h47m.md",
+      "first_ticks": 21296476,
+      "ticks": 21296476,
+      "sent_at": "2026-12-05T21:10:39-0500",
+      "versions": 1,
+      "bytes": 12422
     },
     {
       "name": "signalum-engine-smelter.md",

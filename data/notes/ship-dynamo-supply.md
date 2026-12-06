@@ -1,0 +1,7 @@
+# Parts for the last three Lapidary Dynamos
+
+At 295h42m one Resonant Thruster was in storage. The four outstanding Fluxed Thrusters need three more. The workshop had all twelve Enderium Plates for those three, and the nine Red Alloy Plates for the thruster frames had returned. The three excitation coils require a further fifteen Red Alloy Plates. The second blast-furnace heat returned 24 ingots. The transmission coils use silver rods, and the conductance coils use gold rods.
+
+The furnace shells go through silver and gold before diamond. Stock held three silver dust and four silver rods. The upper copper simulation chamber had a trained Spider doing no work, while storage held over a thousand copper ingots. I put the Ghast model and eight polymer in that chamber. It completed four simulations and the first Hellish Matter appeared. The cyan conduit leads to the copper fabricator, where Ghast pristine matter can be changed to silver. The chamber tender restores the Spider after the shell and rod bills are covered. The Enderman chamber can keep producing pearls throughout.
+
+Four Infinity Bimetal Gears were already in stock. ME accepted 32 Energetic Blend and then sixteen Energetic Alloy Ingots. Each finished Vibrant Bimetal Gear consumes four Energetic Alloy for its middle stage and four Vibrant Alloy for its last stage. Make the middle and final gears as the ingots arrive. Retain the four Fluxed Armor Plating sets, four filled Elevation Units and two Dark Soularium Thrusters for the engines.
