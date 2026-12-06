@@ -465,12 +465,20 @@
       "bytes": 3285
     },
     {
+      "name": "camp-redstone-recovery.md",
+      "first_ticks": 21239018,
+      "ticks": 21239018,
+      "sent_at": "2026-12-05T20:19:27-0500",
+      "versions": 1,
+      "bytes": 1052
+    },
+    {
       "name": "camp-return-pedestal.md",
       "first_ticks": 21208012,
-      "ticks": 21218141,
-      "sent_at": "2026-12-05T20:02:03-0500",
-      "versions": 2,
-      "bytes": 1175
+      "ticks": 21225129,
+      "sent_at": "2026-12-05T20:07:52-0500",
+      "versions": 3,
+      "bytes": 1623
     },
     {
       "name": "camp-sapphire-vein.md",
@@ -1499,10 +1507,10 @@
     {
       "name": "first-awakened-draconium.md",
       "first_ticks": 17347269,
-      "ticks": 21211228,
-      "sent_at": "2026-12-05T19:56:17-0500",
-      "versions": 4,
-      "bytes": 3478
+      "ticks": 21218905,
+      "sent_at": "2026-12-05T20:02:41-0500",
+      "versions": 5,
+      "bytes": 3840
     },
     {
       "name": "first-cargo-processing.md",
@@ -1939,10 +1947,10 @@
     {
       "name": "fusion-item-automation.md",
       "first_ticks": 19815533,
-      "ticks": 21209864,
-      "sent_at": "2026-12-05T19:55:09-0500",
-      "versions": 15,
-      "bytes": 9854
+      "ticks": 21227513,
+      "sent_at": "2026-12-05T20:09:52-0500",
+      "versions": 16,
+      "bytes": 10227
     },
     {
       "name": "fusion-lumium-production.md",
@@ -2059,10 +2067,10 @@
     {
       "name": "fusion-witch-bay.md",
       "first_ticks": 10687584,
-      "ticks": 20958734,
-      "sent_at": "2026-12-05T16:25:53-0500",
-      "versions": 30,
-      "bytes": 14495
+      "ticks": 21219894,
+      "sent_at": "2026-12-05T20:03:31-0500",
+      "versions": 31,
+      "bytes": 15090
     },
     {
       "name": "galena-mill-and-washer.md",
@@ -4131,10 +4139,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 21208012,
-      "sent_at": "2026-12-05T19:53:36-0500",
-      "versions": 2423,
-      "bytes": 6357
+      "ticks": 21239018,
+      "sent_at": "2026-12-05T20:19:27-0500",
+      "versions": 2429,
+      "bytes": 6588
     },
     {
       "name": "review-101h06m.md",
@@ -5459,10 +5467,10 @@
     {
       "name": "ship-draconic-injectors.md",
       "first_ticks": 18861496,
-      "ticks": 21179308,
-      "sent_at": "2026-12-05T19:29:41-0500",
-      "versions": 53,
-      "bytes": 29755
+      "ticks": 21225820,
+      "sent_at": "2026-12-05T20:08:27-0500",
+      "versions": 55,
+      "bytes": 30251
     },
     {
       "name": "ship-dragon-simulation.md",
@@ -5603,10 +5611,10 @@
     {
       "name": "ship-plasma-carbon.md",
       "first_ticks": 18290140,
-      "ticks": 21202227,
-      "sent_at": "2026-12-05T19:48:47-0500",
-      "versions": 37,
-      "bytes": 14338
+      "ticks": 21222491,
+      "sent_at": "2026-12-05T20:05:40-0500",
+      "versions": 38,
+      "bytes": 14586
     },
     {
       "name": "ship-pulsating-iron.md",

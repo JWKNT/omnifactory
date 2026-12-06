@@ -1,0 +1,5 @@
+# Redstone gallery and equipment recovery
+
+The redstone survey followed the sapphire bridge from the camp lapis stair at (−199,64,230). The drill cut two passages at y34. Surveyed work positions included (−159,34,257) and (−179,34,275). Stone-host and granite-host Redstone Ore faces were visible around (−164,34,285). Both hosts smelt into six dust. The survey collected no redstone.
+
+At about 294h56m the player died in lava. The death notice puts the grave in the overworld near (−189,24,297). A queued return changed dimensions while the death screen was open, but the actual grave is in dimension zero. Respawn reached the factory bed at (17,80,6) at full health. The workshop actors were suspended. Recover equipment with a pick, building blocks and water before restarting workshops. Check the satchel, scanner, wireless terminal, drill and jetpack. Travel now checks the death screen before sending a home command. The next ore route keeps long-distance pathfinding out of the initial dig and records the deepest safe work positions.

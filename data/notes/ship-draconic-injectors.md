@@ -115,3 +115,7 @@ Replacement six is charging. The first Wyvern Core returned after the native ord
 Replacement six returned while the player was gathering ore in the End. The first read after returning found a clear chamber, zero charge on all pads, the fusion valve released and one new Draconic injector in storage. At 293h15m the pad at (45,81,14) was physically installed, powered and facing west. Seven primary injectors are Draconic. The last Wyvern is at (45,81,13). Its two Emeradics and four star blocks are ready; the remaining small cores need Palis. The workshop held 26 cold Draconium, 25 carbide, two small cores and three compressed lava blocks.
 
 The camp sapphire vein funded the final four Palis. ME ordered four small cores at tick 21,164,423, then the last Wyvern Core at tick 21,169,841. At tick 21,177,854 the final injector upgrade was charging with both Wyvern Cores, both stars and both eggs on its six pads. The turbine was at 6,900 RPM and 41,169 EU/t. Once the core returns, exchange the last Wyvern primary at (45,81,13) and test the first Advanced Dislocator.
+
+At 294h44m the six-billion-RF charge had finished. The center and pads were clear, the valve had closed, and storage held the new tier-two injector. Physical exchange and the first Advanced Dislocator are the next checks.
+
+At 294h48m the west-facing replacement at (45,81,13) passed its power check. All eight primary blocks reported tier two and single-item mode. Both item-conduit colors still had exactly their intended source and destinations after the exchange. The core import was online.
