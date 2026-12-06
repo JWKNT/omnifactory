@@ -3467,10 +3467,10 @@
     {
       "name": "outer-end-pedestal.md",
       "first_ticks": 12010668,
-      "ticks": 21135073,
-      "sent_at": "2026-12-05T18:52:50-0500",
-      "versions": 33,
-      "bytes": 16180
+      "ticks": 21274787,
+      "sent_at": "2026-12-05T20:49:15-0500",
+      "versions": 34,
+      "bytes": 16428
     },
     {
       "name": "oxygen-electrolysis-bay.md",
@@ -3963,10 +3963,10 @@
     {
       "name": "redstone-for-the-ship.md",
       "first_ticks": 19935973,
-      "ticks": 20102559,
-      "sent_at": "2026-12-05T04:28:18-0500",
-      "versions": 4,
-      "bytes": 2208
+      "ticks": 21287553,
+      "sent_at": "2026-12-05T20:59:54-0500",
+      "versions": 5,
+      "bytes": 2844
     },
     {
       "name": "refined-circuits.md",
@@ -4139,10 +4139,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 21256397,
-      "sent_at": "2026-12-05T20:33:56-0500",
-      "versions": 2432,
-      "bytes": 6663
+      "ticks": 21287553,
+      "sent_at": "2026-12-05T20:59:54-0500",
+      "versions": 2434,
+      "bytes": 7053
     },
     {
       "name": "review-101h06m.md",
@@ -5499,10 +5499,10 @@
     {
       "name": "ship-flux-thrusters.md",
       "first_ticks": 17280755,
-      "ticks": 21256397,
-      "sent_at": "2026-12-05T20:33:56-0500",
-      "versions": 52,
-      "bytes": 26705
+      "ticks": 21274787,
+      "sent_at": "2026-12-05T20:49:15-0500",
+      "versions": 53,
+      "bytes": 27025
     },
     {
       "name": "ship-furnace-coils.md",
