@@ -467,10 +467,10 @@
     {
       "name": "camp-sapphire-vein.md",
       "first_ticks": 21142440,
-      "ticks": 21142440,
-      "sent_at": "2026-12-05T18:58:58-0500",
-      "versions": 1,
-      "bytes": 1121
+      "ticks": 21162230,
+      "sent_at": "2026-12-05T19:15:27-0500",
+      "versions": 3,
+      "bytes": 2017
     },
     {
       "name": "camp.md",
@@ -4123,10 +4123,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 21140936,
-      "sent_at": "2026-12-05T18:57:43-0500",
-      "versions": 2415,
-      "bytes": 5369
+      "ticks": 21162230,
+      "sent_at": "2026-12-05T19:15:27-0500",
+      "versions": 2418,
+      "bytes": 5981
     },
     {
       "name": "review-101h06m.md",
@@ -5579,10 +5579,10 @@
     {
       "name": "ship-phosphoric-reactor.md",
       "first_ticks": 20096389,
-      "ticks": 21049169,
-      "sent_at": "2026-12-05T17:41:14-0500",
-      "versions": 9,
-      "bytes": 5145
+      "ticks": 21158157,
+      "sent_at": "2026-12-05T19:12:04-0500",
+      "versions": 10,
+      "bytes": 5615
     },
     {
       "name": "ship-plasma-carbon.md",
