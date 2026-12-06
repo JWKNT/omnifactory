@@ -467,10 +467,10 @@
     {
       "name": "camp-redstone-recovery.md",
       "first_ticks": 21239018,
-      "ticks": 21239018,
-      "sent_at": "2026-12-05T20:19:27-0500",
-      "versions": 1,
-      "bytes": 1052
+      "ticks": 21246657,
+      "sent_at": "2026-12-05T20:25:49-0500",
+      "versions": 2,
+      "bytes": 1702
     },
     {
       "name": "camp-return-pedestal.md",
@@ -4139,10 +4139,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 21239018,
-      "sent_at": "2026-12-05T20:19:27-0500",
-      "versions": 2429,
-      "bytes": 6588
+      "ticks": 21256397,
+      "sent_at": "2026-12-05T20:33:56-0500",
+      "versions": 2432,
+      "bytes": 6663
     },
     {
       "name": "review-101h06m.md",
@@ -5499,10 +5499,10 @@
     {
       "name": "ship-flux-thrusters.md",
       "first_ticks": 17280755,
-      "ticks": 21218141,
-      "sent_at": "2026-12-05T20:02:03-0500",
-      "versions": 51,
-      "bytes": 26202
+      "ticks": 21256397,
+      "sent_at": "2026-12-05T20:33:56-0500",
+      "versions": 52,
+      "bytes": 26705
     },
     {
       "name": "ship-furnace-coils.md",
@@ -5611,10 +5611,10 @@
     {
       "name": "ship-plasma-carbon.md",
       "first_ticks": 18290140,
-      "ticks": 21222491,
-      "sent_at": "2026-12-05T20:05:40-0500",
-      "versions": 38,
-      "bytes": 14586
+      "ticks": 21253810,
+      "sent_at": "2026-12-05T20:31:46-0500",
+      "versions": 39,
+      "bytes": 15292
     },
     {
       "name": "ship-pulsating-iron.md",
