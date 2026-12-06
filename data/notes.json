@@ -465,6 +465,14 @@
       "bytes": 3285
     },
     {
+      "name": "camp-return-pedestal.md",
+      "first_ticks": 21208012,
+      "ticks": 21218141,
+      "sent_at": "2026-12-05T20:02:03-0500",
+      "versions": 2,
+      "bytes": 1175
+    },
+    {
       "name": "camp-sapphire-vein.md",
       "first_ticks": 21142440,
       "ticks": 21162230,
@@ -1491,10 +1499,10 @@
     {
       "name": "first-awakened-draconium.md",
       "first_ticks": 17347269,
-      "ticks": 17347269,
-      "sent_at": "2026-12-03T14:12:13-0500",
-      "versions": 1,
-      "bytes": 1821
+      "ticks": 21211228,
+      "sent_at": "2026-12-05T19:56:17-0500",
+      "versions": 4,
+      "bytes": 3478
     },
     {
       "name": "first-cargo-processing.md",
@@ -1931,10 +1939,10 @@
     {
       "name": "fusion-item-automation.md",
       "first_ticks": 19815533,
-      "ticks": 20130259,
-      "sent_at": "2026-12-05T04:51:23-0500",
-      "versions": 14,
-      "bytes": 9513
+      "ticks": 21209864,
+      "sent_at": "2026-12-05T19:55:09-0500",
+      "versions": 15,
+      "bytes": 9854
     },
     {
       "name": "fusion-lumium-production.md",
@@ -4123,10 +4131,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 21187215,
-      "sent_at": "2026-12-05T19:36:17-0500",
-      "versions": 2420,
-      "bytes": 6028
+      "ticks": 21208012,
+      "sent_at": "2026-12-05T19:53:36-0500",
+      "versions": 2423,
+      "bytes": 6357
     },
     {
       "name": "review-101h06m.md",
@@ -4905,6 +4913,14 @@
       "bytes": 3580
     },
     {
+      "name": "review-294h26m.md",
+      "first_ticks": 21199996,
+      "ticks": 21199996,
+      "sent_at": "2026-12-05T19:46:56-0500",
+      "versions": 1,
+      "bytes": 4177
+    },
+    {
       "name": "review-29h49m.md",
       "first_ticks": 2147749,
       "ticks": 2147749,
@@ -5475,10 +5491,10 @@
     {
       "name": "ship-flux-thrusters.md",
       "first_ticks": 17280755,
-      "ticks": 21187215,
-      "sent_at": "2026-12-05T19:36:17-0500",
-      "versions": 50,
-      "bytes": 25798
+      "ticks": 21218141,
+      "sent_at": "2026-12-05T20:02:03-0500",
+      "versions": 51,
+      "bytes": 26202
     },
     {
       "name": "ship-furnace-coils.md",
@@ -5587,10 +5603,10 @@
     {
       "name": "ship-plasma-carbon.md",
       "first_ticks": 18290140,
-      "ticks": 21193987,
-      "sent_at": "2026-12-05T19:41:55-0500",
-      "versions": 36,
-      "bytes": 13961
+      "ticks": 21202227,
+      "sent_at": "2026-12-05T19:48:47-0500",
+      "versions": 37,
+      "bytes": 14338
     },
     {
       "name": "ship-pulsating-iron.md",
