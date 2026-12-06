@@ -465,6 +465,14 @@
       "bytes": 3285
     },
     {
+      "name": "camp-sapphire-vein.md",
+      "first_ticks": 21142440,
+      "ticks": 21142440,
+      "sent_at": "2026-12-05T18:58:58-0500",
+      "versions": 1,
+      "bytes": 1121
+    },
+    {
       "name": "camp.md",
       "first_ticks": 3560,
       "ticks": 7490,
@@ -3443,10 +3451,10 @@
     {
       "name": "outer-end-pedestal.md",
       "first_ticks": 12010668,
-      "ticks": 21105870,
-      "sent_at": "2026-12-05T18:28:29-0500",
-      "versions": 32,
-      "bytes": 15571
+      "ticks": 21135073,
+      "sent_at": "2026-12-05T18:52:50-0500",
+      "versions": 33,
+      "bytes": 16180
     },
     {
       "name": "oxygen-electrolysis-bay.md",
@@ -4115,10 +4123,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 21122251,
-      "sent_at": "2026-12-05T18:42:08-0500",
-      "versions": 2412,
-      "bytes": 5123
+      "ticks": 21140936,
+      "sent_at": "2026-12-05T18:57:43-0500",
+      "versions": 2415,
+      "bytes": 5369
     },
     {
       "name": "review-101h06m.md",
@@ -5427,10 +5435,10 @@
     {
       "name": "ship-dislocator-supply.md",
       "first_ticks": 21065903,
-      "ticks": 21122251,
-      "sent_at": "2026-12-05T18:42:08-0500",
-      "versions": 5,
-      "bytes": 4175
+      "ticks": 21140936,
+      "sent_at": "2026-12-05T18:57:43-0500",
+      "versions": 6,
+      "bytes": 4867
     },
     {
       "name": "ship-draconic-injectors.md",
@@ -5563,10 +5571,10 @@
     {
       "name": "ship-pearl-garden.md",
       "first_ticks": 21111855,
-      "ticks": 21111855,
-      "sent_at": "2026-12-05T18:33:29-0500",
-      "versions": 1,
-      "bytes": 1153
+      "ticks": 21123561,
+      "sent_at": "2026-12-05T18:43:14-0500",
+      "versions": 2,
+      "bytes": 1725
     },
     {
       "name": "ship-phosphoric-reactor.md",

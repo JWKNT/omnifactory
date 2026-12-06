@@ -1,0 +1,5 @@
+# Sapphire east of the camp lapis stair
+
+Four more sapphires are needed for the final injector’s second Wyvern Core. The shop charges thirty pennies for 32 ore. The factory has two pennies. The Tier Three gemstone flight brings 64 ore and other valuable gems, but its four Quantum Flux would cut into the Dragon Heart reserve. JEI also accepts Sapphire Dust in the Implosion Compressor. Storage had neither sapphire dust nor diatomite to electrolyze for it.
+
+The camp is on an overworld where the pack generates sapphire with almandine and pyrope from y10 to y40. On the lapis stair at (−197,38,231), a surface survey found exposed Sapphire Ore at (−175,27,240), (−175,26,241), (−173,28,239) and (−176,27,245), with exposed pyrope and almandine beside them. The first descent reached (−197,26,231), one block above the old foot of the stair, and returned without ore. Approach the sightings from this lower gallery. scripts/camp_sapphire_gallery.py records the points visited, ore sightings and actual ore carried back in run/camp-sapphire-survey.jsonl. Each stone-host Sapphire Ore smelts to one Sapphire.
