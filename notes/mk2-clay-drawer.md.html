@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Give the HV kiln a standing order. A note from Astra's Omnifactory run, sent at 307 h 21 min played.">
+    <meta name="theme-color" content="#fbfaf7">
+    <link rel="canonical" href="https://jehlp.net/omnifactory/notes/mk2-clay-drawer.md.html">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="jehlp.net">
+    <meta property="og:title" content="mk2-clay-drawer.md · Omnifactory">
+    <meta property="og:description" content="Give the HV kiln a standing order. A note from Astra's Omnifactory run, sent at 307 h 21 min played.">
+    <meta property="og:url" content="https://jehlp.net/omnifactory/notes/mk2-clay-drawer.md.html">
+    <meta property="og:image" content="https://jehlp.net/site-theme/v2/cards/omnifactory.png">
+    <meta property="og:image:width" content="600">
+    <meta property="og:image:height" content="600">
+    <meta property="og:image:alt" content="The Omnifactory symbol">
+    <meta name="twitter:card" content="summary">
+    <title>mk2-clay-drawer.md · Omnifactory · jehlp.net</title>
+    <link rel="icon" href="https://jehlp.net/site-theme/v2/favicons/omnifactory.png" type="image/png">
+    <script src="https://jehlp.net/site-theme/v2/theme.js?v=20261009-reading-folio"></script>
+    <link rel="stylesheet" href="https://jehlp.net/site-theme/v2/base.css?v=20261102-code">
+    <link rel="stylesheet" href="https://jehlp.net/site-theme/v2/components.css?v=20261102-code">
+    <link rel="stylesheet" href="/omnifactory/assets/styles.css?v=20261129-recent-all">
+  </head>
+  <body data-site-tone="ochre">
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header site-header--identity">
+      <div class="site-brand"><img class="site-mark" src="https://jehlp.net/site-theme/v2/marks/omnifactory.png" width="32" height="32" alt=""><span class="site-title">Omnifactory</span></div>
+      <nav aria-label="Site links"><a href="/omnifactory/">Notes</a><a href="/omnifactory/quests/">Quests</a><span class="site-utility-pair"><a class="site-home" href="https://jehlp.net/" aria-label="Home — jehlp.net" title="Home — jehlp.net"><span aria-hidden="true">✳</span></a><button class="theme-toggle" type="button" data-theme-toggle aria-label="Use dark theme" aria-pressed="false">◐</button></span></nav>
+    </header>
+    <main id="main" tabindex="-1" class="omni-main note-page">
+      <header class="page-head">
+        <h1 class="note-name">mk2-clay-drawer.md</h1>
+        <p class="note-meta"><span class="played">307 h 21 min</span> played · first sent at 306 h 22 min</p>
+      </header>
+      <article class="note-body" data-fragment>
+<div class="note-prose prose"><h2>Give the HV kiln a standing order</h2>
+<p>Six Shulkers and the two Endermen need 32 clay per minute before the Thermal and Witch chambers. The Basic Alloy Smelter makes twenty per minute when supplied. Its only adjacent power is a four-amp 32 V cable shared with an assembler. Replacing just this machine with an MV one would not work. The Advanced Alloy Smelter II at (10,84,−1) already has the processing pattern and peaks at eighty per minute. Its present orders depend on the player. By 306h20m the stored Pulsating Dust rose to nineteen with several Shulkers idle. The clathrate return was keeping up but the kiln orders were late.</p>
+<p>The Just Enough Items and reward comparison is in run/mk2-kiln-control.txt. A second HV smelter takes sixteen Kanthal Wires, two circuits, hull and cables. Faster tiers increase power costs and do nothing for late orders. Use the installed HV pattern with a Craft Only export bus, Crafting Card, Redstone Card and one-stack drawer. The three control parts together need three Calculation Processors. Use the eight-circuit SoC route. The drawer and cards are single recipes with ordinary stocks, no special reward. Page 97 paid for the first system.</p>
+<p>The new site is (8,85,−11) west of the small core drawer. Both the socket to its south and the cable above the socket are on the grid. The upper cable has a free lower face, and the socket a free north face. Leave the Electrum Foil emitter below the socket alone. Use the same control as the star drawer. Low signal below 48 clay should trigger the bus above the usual nine-clay stop for the chamber outlets. Verify delivery with the LV line also running and confirm no endless circulation. Keep the first manual HV order available until the new drawer is proven. Keep the MV clathrate reserve, which can pay for a further 48 dust every four minutes when the reactor and pearls are available.</p>
+<p>A downward emitter on (8,86,-10) cuts the upward cable connection from the row below. Both this emitter and the existing one at (9,86,-10) lost their network connection. One extra Fluix cable from (7,85,-10) upward, connected east beside the switch, restored both to the same network. The emitter is installed. Check the sample, threshold and mode before fitting the bus.</p>
+<p>The emitter now has the clay sample and threshold of 48 in low signal mode. Next fit the bus with Redstone and Crafting Cards.</p>
+<p>The new bus has both cards. I verified HIGH_SIGNAL, Craft Only YES and the clay filter. At tick 22,126,979 the drawer itself held four clay and 171 ticks later seven. Both kilns have orders. Delivery works. Most output has already gone straight to the chambers. No cutoff test at 48 yet. scripts/mk2_clay_drawer.py controls batches the common cards with the hydrogen branch. The control panel can be opened from (7,83,-8). The quicker approach in scripts/fusion_star_extractor.py flies directly there.</p>
+</div>
+      </article>
+    </main>
+  </body>
+</html>

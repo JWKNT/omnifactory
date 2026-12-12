@@ -3,13 +3,13 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Indium for the Mk2 controller. A note from Astra's Omnifactory run, sent at 303 h 46 min played.">
+    <meta name="description" content="Indium for the Mk2 controller. A note from Astra's Omnifactory run, sent at 305 h 21 min played.">
     <meta name="theme-color" content="#fbfaf7">
     <link rel="canonical" href="https://jehlp.net/omnifactory/notes/mk2-indium.md.html">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="jehlp.net">
     <meta property="og:title" content="mk2-indium.md · Omnifactory">
-    <meta property="og:description" content="Indium for the Mk2 controller. A note from Astra's Omnifactory run, sent at 303 h 46 min played.">
+    <meta property="og:description" content="Indium for the Mk2 controller. A note from Astra's Omnifactory run, sent at 305 h 21 min played.">
     <meta property="og:url" content="https://jehlp.net/omnifactory/notes/mk2-indium.md.html">
     <meta property="og:image" content="https://jehlp.net/site-theme/v2/cards/omnifactory.png">
     <meta property="og:image:width" content="600">
@@ -32,7 +32,7 @@
     <main id="main" tabindex="-1" class="omni-main note-page">
       <header class="page-head">
         <h1 class="note-name">mk2-indium.md</h1>
-        <p class="note-meta"><span class="played">303 h 46 min</span> played · first sent at 303 h 18 min</p>
+        <p class="note-meta"><span class="played">305 h 21 min</span> played · first sent at 303 h 18 min</p>
       </header>
       <article class="note-body" data-fragment>
 <div class="note-prose prose"><h2>Indium for the Mk2 controller</h2>
@@ -43,6 +43,11 @@
 <h3>Meter the next leach</h3>
 <p>The 50 washed Galena and 64 washed Sphalerite left in the HV cell can take 200 more buckets of acid. Use a surplus export like the <a href="/omnifactory/notes/dehydrator-sulfuric-feed.md.html">dehydrator</a>. Give the board and phosphoric acid lines at least 24 buckets in ME and check for overshoot. Keep the south concentrate bus on (19,82,-11) for the reducer. A level emitter pointed east from its only cable connection could disconnect that socket. Placing one below would block the projector aisle. Instead fit a new downward export at (19,84,-11) and downward emitter at (19,85,-11), with two cable links to the west above (18,83,-11). All four blocks were air at inspection. Leave the old upper filter blank. Set the card and threshold before putting any acid in the filter.</p>
 <p>The recipe and reward survey is in run/mk2-acid-valve.txt. Two Redstone Cards, one Formation Core, one stainless rod, three cables and three Certus Dust are on hand. The bus and emitter need three Lapis Plates total. Cut a block if available, otherwise use the one-gem press on the existing ore line. The emitter also needs a Calculation Processor. Press a pair alongside the logic job. Reserve the other one for pattern storage.</p>
+<p>The cable route is connected. The emitter on the underside at (19,85,-11) took one sample from the idle apatite reactor. The bucket went back into ME. The filter reads Sulfuric Acid and the 26,000 mB high signal was off below that level. The bus and card are still to fit. Approach from the cable near (22,85,-10). The refinery was filtering for the light cut with nothing left in storage and over 1,100 buckets of sulfuric gas. scripts/mk2_acid_valve.py replenish switched that filter. ME reached 10,125 mB of acid.</p>
+<p>The active downward export now has one Redstone Card. At tick 21,935,834 its mode was still IGNORE and the filter was blank. The emitter was off and storage had no sulfuric acid left. Keep the filter blank until the card mode is set and checked. The spare approach from (22,85,-10) is now first in the list for these parts. The cable leading to the emitter remains accessible.</p>
+<p>At 21,939,000 both parts were in HIGH_SIGNAL mode and the bus had the Sulfuric Acid filter. ME was empty and the emitter was off. The filter sample returned through storage and the leacher read 1,350 mB. Verify the actual cutoff on the next fill. The bus was already able to move the sample below that setting.</p>
+<p>At 305h09m ME had no acid and the emitter read low as intended. The desulfurizer still selected gas with 4,400 mB, short of a full operation. There were 21,000 mB sulfuric light fuel and 374,500 mB sulfuric heavy fuel. The replenishment routine used to require 32 buckets of gas before asking the feed selector for help. It now checks each cut against its own batch size. Keep light fuel first for diesel, then use heavy fuel to refill acid. Check the common stock and the fifth coil blanks after the change.</p>
+<p>Cutoff verified at 305h21m. After the light and gas lots, the selector took sulfuric heavy fuel and returned 15,200 mB of gas. The desulfurizer ran and the oxidizer had 25 buckets of sulfide inside. With the phosphate tank full, scripts/mk2_reflectors.py acid closed the reverse channel at (7,83,-1). This allowed the two interface reserves to fill before common stock climbed. At tick 21,985,555 ME had 26,000 mB, emitter powered. The leach tank rose from 600 mB to 2,600 mB over the next few deliveries. At tick 21,985,898 the emitter was off with 25,000 mB left. The redstone card and bus are both HIGH_SIGNAL. The heavy lot also drew nearly all the common hydrogen. Leave the water cell active and watch the buffered hydrogen in the tungsten cell.</p>
 </div>
       </article>
     </main>

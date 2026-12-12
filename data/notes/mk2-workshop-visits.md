@@ -1,0 +1,9 @@
+# Short workshop visits
+
+scripts/mk2_round_status.py now groups the seventh pair, alloy wires, casing metal, sensors, Matrix stock and simulation queues. A zero with an x is an idle chamber, a zero on its own means a simulation in progress and none queued.
+
+For a single pass between two steps of the running workshop shift use, for example, python3 -u scripts/mk2_progress.py kiln controls drawer leads wet. Run at most one such command alongside the shift and wait for it to exit before the next one. The workshop lock yields the same player. Each word names a routine imported in route. Read those imports before choosing a set of orders. The helper checks recording, uses a fresh count and records the time of each step in run/awakening-visits.tsv. The regular shift resumes when the visit ends. A long installation can postpone checks on other machines, so interleave visits that just order parts from storage. Keep the sampler read only.
+
+scripts/inscriber_job.py now approaches the advanced press from (10,80,7) by air after long trips. The column was clear, and walking from the drawer bank could send the player around the base for nearly a minute. Collect a pending ticket before starting a different lot.
+
+At tick 22,142,951 closing the first Enderman inlet from the Witch ledge had taken 1,239 ticks. The visible switch worked from (6,85,6). scripts/ender_pearl_stock.py now tries that roof by air before walking the long list of stands. The next workshop reload also gives the clathrate check priority over the kiln every 1,000 ticks. There is a separate script step, advance, for heating the eighth lot of iridium at the sixth furnace while the seventh pair is already paid at the MV assembler. It uses the same heat and freezer receipts as blanks. Require both current blanks or their finished or committed reflectors before starting.

@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="The missing bucket for iron. A note from Astra's Omnifactory run, sent at 307 h 35 min played.">
+    <meta name="theme-color" content="#fbfaf7">
+    <link rel="canonical" href="https://jehlp.net/omnifactory/notes/mk2-iron-surplus.md.html">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="jehlp.net">
+    <meta property="og:title" content="mk2-iron-surplus.md · Omnifactory">
+    <meta property="og:description" content="The missing bucket for iron. A note from Astra's Omnifactory run, sent at 307 h 35 min played.">
+    <meta property="og:url" content="https://jehlp.net/omnifactory/notes/mk2-iron-surplus.md.html">
+    <meta property="og:image" content="https://jehlp.net/site-theme/v2/cards/omnifactory.png">
+    <meta property="og:image:width" content="600">
+    <meta property="og:image:height" content="600">
+    <meta property="og:image:alt" content="The Omnifactory symbol">
+    <meta name="twitter:card" content="summary">
+    <title>mk2-iron-surplus.md · Omnifactory · jehlp.net</title>
+    <link rel="icon" href="https://jehlp.net/site-theme/v2/favicons/omnifactory.png" type="image/png">
+    <script src="https://jehlp.net/site-theme/v2/theme.js?v=20261009-reading-folio"></script>
+    <link rel="stylesheet" href="https://jehlp.net/site-theme/v2/base.css?v=20261102-code">
+    <link rel="stylesheet" href="https://jehlp.net/site-theme/v2/components.css?v=20261102-code">
+    <link rel="stylesheet" href="/omnifactory/assets/styles.css?v=20261129-recent-all">
+  </head>
+  <body data-site-tone="ochre">
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header site-header--identity">
+      <div class="site-brand"><img class="site-mark" src="https://jehlp.net/site-theme/v2/marks/omnifactory.png" width="32" height="32" alt=""><span class="site-title">Omnifactory</span></div>
+      <nav aria-label="Site links"><a href="/omnifactory/">Notes</a><a href="/omnifactory/quests/">Quests</a><span class="site-utility-pair"><a class="site-home" href="https://jehlp.net/" aria-label="Home — jehlp.net" title="Home — jehlp.net"><span aria-hidden="true">✳</span></a><button class="theme-toggle" type="button" data-theme-toggle aria-label="Use dark theme" aria-pressed="false">◐</button></span></nav>
+    </header>
+    <main id="main" tabindex="-1" class="omni-main note-page">
+      <header class="page-head">
+        <h1 class="note-name">mk2-iron-surplus.md</h1>
+        <p class="note-meta"><span class="played">307 h 35 min</span> played · first sent at 305 h 45 min</p>
+      </header>
+      <article class="note-body" data-fragment>
+<div class="note-prose prose"><h2>The missing bucket for iron</h2>
+<p>At tick 22,010,900 three jobs had paid for 48 Iron Ore. The roof reactor held three Dense Iron Ore and no acid. There were another 185 dense in storage but zero ingots, dust, ordinary ore or Rotten Flesh. The <a href="/omnifactory/notes/ship-nitric-acid-reserve.md.html">iron emitter</a> opens at 17,000 mB while the north <a href="/omnifactory/notes/fusion-nitric-acid.md.html">nitric acid producer</a> stopped at 16,000. With exactly that much in ME the iron orders could stay there indefinitely. The producer now calls for another batch when the roof holds less than eight buckets and at least 48 hydrogen are available. Preserve the sixteen for refinery work. Verify all three ore inputs before considering the fault cleared.</p>
+<p>The longer term solution is a separate west-facing machine input on the HV reactor (42,83,-19). See run/mk2-hydrogen-bus.txt for recipes and rewards. A survey showed open space at (41,83,-19) for a Fluid Export Bus facing east. The existing north return at (42,83,-20) can extend west, up and south with three glass cables to (41,84,-19). Use a downward fluid emitter there and a Redstone Card set to require power on the new bus. Only fit the hydrogen filter after both settings are confirmed. A cutoff of 57,000 mB leaves 56 buckets in ME. Do not gate the existing oxygen and nitrogen inlet on hydrogen. It has a Capacity Card with room for a third gas but would lose oxygen supply at the cutoff. Give the new still its bus first.</p>
+<p>The reactor can fill the iron and ME buffers in this layout and then its own tanks. A full input prevents the old timed switch to program 23. All three injector ore missions are finished. Keep program 24 on the HV reactor and use the <a href="/omnifactory/notes/mk2-three-flight-fuel.md.html">MV flight line</a> for oxidizer. The first measured three-flight load already paid for the gemstone projector.</p>
+<p>The first refill passed. The north cell accepted 16 buckets of hydrogen. By 22,016,744 the roof reactor was empty of dense ore and retained one bucket. Each of the three waiting jobs was grinding ore, including the Energetic Thruster, and the buffer held 185 dense blocks. The north reactor was still running. The spare feed in scripts/mk2_iron_feed.py is staged for testing. Its bus must wait for the still.</p>
+<p>The downward face of (41,84,-19) was absent from the suggested standing places. The floor at x41 is solid, with air over (41,79,-18). Flying down the open column there lets the player aim up and north. Both the downward Fluid Level Emitter and the hydrogen sample were verified by 22,123,430. The sample bucket went back to ME. Finish the 57,000 mB high signal setting before fitting the Fluid Export Bus. The space over x40 to the west has no floor.</p>
+<p>At 22,140,855 I verified the new west Fluid Export Bus on the network with a hydrogen filter, one Redstone Card and HIGH_SIGNAL. The fluid emitter was active with its hydrogen sample, threshold 57,000 and HIGH_SIGNAL. The switch was off at 55,088 mB. Check the next rise in storage for delivery to the reactor. scripts/mk2_iron_feed.py prints both devices and the switch state.</p>
+<p>I saw the older portable refill withdraw sixteen buckets with 26 buckets of acid already in the roof and fifteen in storage. That delayed the first demand test for the new bus. After the next workshop reload, scripts/fusion_nitric_acid.py leaves the job to the automatic branch while the roof has eight or more buckets. A previously filled tank can still be deposited, and the emergency refill remains available below eight.</p>
+</div>
+      </article>
+    </main>
+  </body>
+</html>
