@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Orders for the last Wyvern Core. A note from Astra's Omnifactory run, sent at 297 h 40 min played.">
+    <meta name="theme-color" content="#fbfaf7">
+    <link rel="canonical" href="https://jehlp.net/omnifactory/notes/awakening-orders.md.html">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="jehlp.net">
+    <meta property="og:title" content="awakening-orders.md · Omnifactory">
+    <meta property="og:description" content="Orders for the last Wyvern Core. A note from Astra's Omnifactory run, sent at 297 h 40 min played.">
+    <meta property="og:url" content="https://jehlp.net/omnifactory/notes/awakening-orders.md.html">
+    <meta property="og:image" content="https://jehlp.net/site-theme/v2/cards/omnifactory.png">
+    <meta property="og:image:width" content="600">
+    <meta property="og:image:height" content="600">
+    <meta property="og:image:alt" content="The Omnifactory symbol">
+    <meta name="twitter:card" content="summary">
+    <title>awakening-orders.md · Omnifactory · jehlp.net</title>
+    <link rel="icon" href="https://jehlp.net/site-theme/v2/favicons/omnifactory.png" type="image/png">
+    <script src="https://jehlp.net/site-theme/v2/theme.js?v=20261009-reading-folio"></script>
+    <link rel="stylesheet" href="https://jehlp.net/site-theme/v2/base.css?v=20261102-code">
+    <link rel="stylesheet" href="https://jehlp.net/site-theme/v2/components.css?v=20261102-code">
+    <link rel="stylesheet" href="/omnifactory/assets/styles.css?v=20261129-recent-all">
+  </head>
+  <body data-site-tone="ochre">
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header site-header--identity">
+      <div class="site-brand"><img class="site-mark" src="https://jehlp.net/site-theme/v2/marks/omnifactory.png" width="32" height="32" alt=""><span class="site-title">Omnifactory</span></div>
+      <nav aria-label="Site links"><a href="/omnifactory/">Notes</a><a href="/omnifactory/quests/">Quests</a><span class="site-utility-pair"><a class="site-home" href="https://jehlp.net/" aria-label="Home — jehlp.net" title="Home — jehlp.net"><span aria-hidden="true">✳</span></a><button class="theme-toggle" type="button" data-theme-toggle aria-label="Use dark theme" aria-pressed="false">◐</button></span></nav>
+    </header>
+    <main id="main" tabindex="-1" class="omni-main note-page">
+      <header class="page-head">
+        <h1 class="note-name">awakening-orders.md</h1>
+        <p class="note-meta"><span class="played">297 h 40 min</span> played · first sent at 297 h 37 min</p>
+      </header>
+      <article class="note-body" data-fragment>
+<div class="note-prose prose"><h2>Orders for the last Wyvern Core</h2>
+<p>AE2 can combine partly processed lapis with a fresh ore batch. Three crushed lapis had caused a long trip to the north mill at 21,417,911 even though the mill, separator and autoclave all had the right patterns. The two-core order then used three impure dust and two ores. The remaining nine crushed plus one ore paid for the order of 21 lapis at tick 21,422,018. All 21 returned. scripts/ship_lapis_milling.py now includes the loose material in the preview. scripts/ship_upgrade_core_round.py subtracts cores already in the CPU before funding more Palis.</p>
+<p>At 297h34m the last two tungsten ingots were ready but Carbon Dust had run down. There were 390 tiny piles left from separation. JEI gives one dust for nine piles in either the packer or the grid. The shelf at (11,82,12) had the grid recipe. The actual AE preview preferred six Coal Dust and sixteen Coal. scripts/awakening_carbon.py rejected it and ran 24 crafts from 216 tiny piles in one grid visit. The order for four carbide at tick 21,425,457 finished and the last small core returned. Another 32 graphite ore had already cost five pennies. Bank and mill it for the next rounds. Leave two clean graphite dust for circuits.</p>
+<p>The final compressed block needed 31 Infused Lava Crystals in addition to five blocks and five loose crystals. JEI lists the Magma Block reactor recipe and transfers from filled containers. The existing Nether pump was refilling the receiver slowly. The neighboring caster held over 59 buckets of lava with over half a stack of obsidian in its output. scripts/awakening_lava.py moved two 16-bucket loads from (-6,84,7) to (-6,83,6) while standing at (-7,84,6). This brought the receiver to 35,950 mB. ME accepted the whole compressed block order at 21,428,127. The caster retained over 27 buckets. Check the obsidian and tank levels before repeating.</p>
+<p>The first measured Thermal visit took 1,147 ticks. Two old floor columns now have cables on the roof that keep the jetpack from landing at the requested height. The Ender Chest at (15,84,10) gives a view of the top, west and south of the fabricator from its lid at Y84.875. scripts/dml_status.py now approaches it first. The MV extruder can similarly be reached from the conduit top at (9,84.594,7). Check future durations in run/awakening-visits.tsv.</p>
+<p>AE accepted the last Wyvern Core at tick 21,430,178. At tick 21,432,371 the four finished cores were in storage, all eight pads were discharged, and the bank was idle. A second pair of furnace orders produced three cold and five hot Draconium. The freezer took the five hot at tick 21,430,051. The stock of cold ingots is now eighteen. Nine intact End ore cover the 27 still missing for the center.</p>
+<p>The Empowerer took the final Emeradic order at 21,428,224. While it was running the old supply routine started another raw crystal, Void Crystals and a Uranium 235 Ingot. Those will go toward later cores. scripts/wyvern_emeradic.py now subtracts both active and pending orders before spending the ingredients for another set.</p>
+</div>
+      </article>
+    </main>
+  </body>
+</html>

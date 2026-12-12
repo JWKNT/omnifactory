@@ -1,0 +1,9 @@
+# Four reflectors at a time on the north still
+
+The MV distillery at (10,81,-12) is empty. The previous commitments for rubber, light fuel and benzene have ended. There is no propene on the network, so return it to program seven when done and check for a fresh commitment before the next run.
+
+I compared all eight single-block machines and the tower in run/mk2-distillery-costs.txt. Heavy Fuel gives the best return here, 400 mB of Toluene per bucket. The tower handles other inputs and offers several useful by-products, but no direct Heavy Fuel recipe for this output. There are 823 buckets of Heavy Fuel from the existing oil line. The next 64 reflectors would use 256 buckets at the trial rate. An MV machine needs about 171 minutes of machine time for that work. HV halves that at four times the draw. The same 64 reflectors already need more than 213 minutes on the assembler. Keep the current MV still for the next four, with one 16-bucket tank of input giving 6,400 mB of output. Use a separate machine if the propene line needs this one back. Verify the full return, including the idle ball mold station at (5,83,-4).
+
+The first assembly pair needs the eight Iridium Plates on hand, eight Tungsten Plates and two Diamond Dust. The twelve carbide plates in ME are reserved for the gemstone program. Add another eight. The [reflector interface](mk2-reflector-feed.md) is ready for the two final orders after reinforcement. Verify both outputs before feeding the second upgraded coil. For the next pair, restock iridium first.
+
+The MV machine showed 96 EU/t for six ticks per operation, faster than my original eight-tick estimate. It used all sixteen buckets. The exact 6,400 mB transferred from the still to the empty caster. Program seven is back and run/mk2-still-four-receipt exists. Keep the still available while the caster and assembler work. The next [iridium bill](mk2-iridium.md) can be paid from existing dust.

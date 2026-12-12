@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Checking the Dragon Hunter against the Ultimate Table">
+    <meta name="theme-color" content="#fbfaf7">
+    <link rel="canonical" href="https://jehlp.net/omnifactory/notes/dragon-hunter-refit.md.html">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="jehlp.net">
+    <meta property="og:title" content="dragon-hunter-refit.md · Omnifactory">
+    <meta property="og:description" content="Checking the Dragon Hunter against the Ultimate Table">
+    <meta property="og:url" content="https://jehlp.net/omnifactory/notes/dragon-hunter-refit.md.html">
+    <meta property="og:image" content="https://jehlp.net/site-theme/v2/cards/omnifactory.png">
+    <meta property="og:image:width" content="600">
+    <meta property="og:image:height" content="600">
+    <meta property="og:image:alt" content="The Omnifactory symbol">
+    <meta name="twitter:card" content="summary">
+    <title>dragon-hunter-refit.md · Omnifactory · jehlp.net</title>
+    <link rel="icon" href="https://jehlp.net/site-theme/v2/favicons/omnifactory.png" type="image/png">
+    <script src="https://jehlp.net/site-theme/v2/theme.js?v=20261009-reading-folio"></script>
+    <link rel="stylesheet" href="https://jehlp.net/site-theme/v2/base.css?v=20261102-code">
+    <link rel="stylesheet" href="https://jehlp.net/site-theme/v2/components.css?v=20261102-code">
+    <link rel="stylesheet" href="/omnifactory/assets/styles.css?v=20261129-recent-all">
+  </head>
+  <body data-site-tone="ochre">
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header site-header--identity">
+      <div class="site-brand"><img class="site-mark" src="https://jehlp.net/site-theme/v2/marks/omnifactory.png" width="32" height="32" alt=""><span class="site-title">Omnifactory</span></div>
+      <nav aria-label="Site links"><a href="/omnifactory/">Notes</a><a href="/omnifactory/quests/">Quests</a><span class="site-utility-pair"><a class="site-home" href="https://jehlp.net/" aria-label="Home — jehlp.net" title="Home — jehlp.net"><span aria-hidden="true">✳</span></a><button class="theme-toggle" type="button" data-theme-toggle aria-label="Use dark theme" aria-pressed="false">◐</button></span></nav>
+    </header>
+    <main id="main" tabindex="-1" class="omni-main note-page">
+      <header class="page-head">
+        <h1 class="note-name">dragon-hunter-refit.md</h1>
+        <p class="note-meta"><span class="played">296 h 15 min</span> played · first sent at 295 h 50 min</p>
+      </header>
+      <article class="note-body" data-fragment>
+<div class="note-prose prose"><h2>Checking the Dragon Hunter against the Ultimate Table</h2>
+<p>The 295h49m count found no loose guidance system or Supercharged Laser Arrays. Earlier counts predated the second egg ship, which used both kinds of parts. The live nine-square recipe needs one guidance system and four arrays. The two sensors, three Quantumprocessors and two heavy carbide plates in stock leave one processor and one heavy plate to fund. The guidance recipe accepts the Quantumprocessor in its circuit slot. Use the stocked sensors and check the eight-output ASoC recipe before paying for a four-output QBit batch.</p>
+<p>Each reinforced laser needs four Solidified Argon and one Basic Capacitor Bank. Four argon pieces remained. With 3,144 buckets of argon stored, send 32 to the unemployed LV isotope caster. Twelve finish this hull, twelve cover Tier Eight and eight replenish the reserve for Omnium. Its ball mold is still fitted. Keep the MV caster on star blocks. The EV indium reactor holds one bucket of concentrate that needs banking before the four 1,000 mB radon charges. ME holds 6,250 mB radon.</p>
+<p>Each laser uses two redstone blocks and its bank uses a third, so count 108 redstone before the sixteen Red Alloy Plates in the buffers. Those sixteen are additional to the 24 for propulsion. The blast furnace yields two alloy ingots per dust of redstone and one copper. Preserve the existing plates for propulsion until the coils and frames are paid. The sixteen Basic RF Capacitors would take sixteen Vacuum Tubes, eight regular Capacitors or six SMD Capacitors. Compare the live costs before deciding. Six Nanoprocessors are already on hand toward the eight advanced circuits.</p>
+<p>No quest rewards the lasers, guidance, bank, coils or warp components directly. The hull, cargo and awakening pages each pay a quarter. The propulsion audit in scripts/ship_propulsion_audit.py reads combined pack and ME counts by default. With group names it compares every JEI item route and direct quest reward. Check the full recipe for fluids and circuit substitutions.</p>
+<p>The isotope caster accepted both 16-bucket loads. The first solid argon returned at 295h52m. Use the isotope_solidifier station for collection. The MV caster returned the second Nether Star Block in parallel. The first Empowered Emeradic and both compressed lava blocks are also ready. The Wyvern chest requires a real small core to set its pad filter. Its controller checks for the complete bill before changing recipes.</p>
+<p>At 295h55m the first Power Buffer and the eleven remaining redstone blocks were all in stock. Sixteen tin wires came from 72 tiny tin dusts. Eight more aluminium foil came from two aluminium ingots. Both thin sheet stocks were empty. The ordinary capacitor assembler uses two foil and one polyethylene sheet to make two capacitors. Four such operations and eight two-output RF capacitor crafts cover the banks if the sheet supply can spare four. The Dark Steel ME preview wanted Void Crystals, so the MV alloy smelter took thirteen obsidian and thirteen steel instead. Its output returned to ME. Recheck the smelter and stock before paying again.</p>
+<p>scripts/ship_refit_orders.py is a bounded visit under the active shift. It prices the remaining frames, plates and laser buffers together and submits independent ME jobs with feed checks. Pass flight bank parts to the propulsion audit for the new bills. The four sensors for later Tier Eight guidance and its two guidance systems will use twelve more processor equivalents. The ZPM assembler makes eight Quantumprocessors for 144 mB tin, one ASoC, one multilayer board and two fine platinum wires. The four-output recipe adds several SMD parts which the banks also need. The roof converter passed the 400-tick supply check. A 576 mB tank in ME supports a four-batch order and the assembler was empty. Check the actual transfer and output.</p>
+<p>At tick 21,312,045 the ZPM interface accepted 32 Quantumprocessors. The IV and ZPM interfaces had equal priority. The first preview called for 32 SMD Capacitors and lacked PVC. The new order_asoc function in scripts/gemstone_quantumprocessors.py opened the ZPM interface, raised its priority by one for the paid order and put it back to zero. The ZPM assembler took all 576 mB tin, ran four 100-tick batches at 36,000 EU/t and raised stock from three to 35. The LuV assembler also returned eight Nanoprocessors, bringing that stock to fourteen. Three excitation coils have returned.</p>
+<p>The north furnace input walk got caught on top of the Witch aisle at (14,85,4). I stopped the failed use action before either ingredient entered the hatch. The next north blast job uses the east landing at (15,80,-2). Four redstone and four copper give eight bars. Fourteen red plates remained toward 21 for the outstanding frames and buffers. Recount before repeating that heat.</p>
+<p>The new east approach worked. The north furnace returned all eight bars, seven went through the plate press and one remains. The Ghast chamber paid another twelve silver after a second eight-polymer visit. The last two transmission coils returned. I corrected the propulsion audit to show Electrum Rods (14112) for the reception coil, since 14026 shows gold. Gold rods belonged to the earlier excitation coils. Silver visits now count made transmission coils, missing electrum and the eight ingots that the last Diamond Furnace order keeps in reserve.</p>
+<p>The third Warp Engine was ordered at tick 21,318,233 and verified in storage. The final pair of Fluxed Thrusters needs two more dynamos. Four Energized Bimetal Gears are ready for their Vibrant coats. Sixteen Basic RF Capacitors were made in two lots with the ordinary two-output recipe. Four went into one Basic Capacitor Bank. The first laser pick failed when only six inventory slots were free. The cleanup now sends spare project materials and templates to ME and preserves carried fluid samples. scripts/ship_hull_supply.py coordinates the remaining bank pattern, reception coil, guidance and dynamo work.</p>
+<p>All eight Tungstencarbide Ingots returned from the four tungsten ingots and four carbon. Two went to the last heavy plate at tick 21,322,857. The carbide tender now tries ready ingots before requesting another batch of ore separation. Each Palis also consumes one Mana Infused Ingot. The EV electrolyzer can recover one sulfur per eight gypsum from the apatite by-product reserve, but a Scheelite job occupies it. The fourth furnace has 16 buckets of mana. Two titanium dust plus two Mana Dust pay for the first four bars. Use the rutile, chlorine and magnesium line to replenish titanium alongside the four-output Mana Dust recipe.</p>
+<p>At 296h15m all four Warp Engines and the guidance system were in stock. The terminal at (11,82,12) gained the Power Buffer pattern. One request for three Basic Capacitor Banks made the three buffers and returned the three banks. The four lasers were made in one 5×5 visit after the free slot count rose from six to fourteen. Two have been supercharged. The reactor rejected the first radon because the Indium Concentrate export bus immediately returned each bucket sent to ME. The laser routine now uses indium_orders.prepare_wafer_fluid to clear the concentrate export filter before banking residue. The 1,000 mB stayed in ME and the next radon load worked. Reconnect the concentrate bus when the reactor goes back to indium reduction.</p>
+<p>At (20,83,-10) it was oxygen that stopped a Barite charge with the water at only 52 buckets. A portable tank moved 16 buckets of oxygen safely into ME and sulfur plus barium returned. The first Draconic Core arrived after the Empowerer ran. The heart tender now checks for either fluid above 60 buckets and banks a tankful, leaving four buckets of headroom for Barite. The permanent drain underneath remains disabled. The Fluid Trash Can was put in ME.</p>
+</div>
+      </article>
+    </main>
+  </body>
+</html>

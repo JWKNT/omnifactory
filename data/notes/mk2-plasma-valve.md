@@ -1,0 +1,13 @@
+# Trigger the turbine on the cold Draconium order
+
+The fifth coil lot stalled with twelve cold ingots in storage. The sixth furnace was correctly disabled while its bank waited for 10,114,720 EU. The east freezer was trying to finish its current job. The turbine was at zero with only 448 mB in its hatch. It needs 972 mB per start. There were more than 138 buckets of oxygen plasma in ME. All seven automatic requests were low and the export bus was asleep. The large injector charge had ended and none of the current jobs was asking for plasma.
+
+Two admissions through scripts/plasma_reagent_buses.py at 21,748,026 and 21,748,805 started the turbine and left another 1,476 mB in the hatch after ignition. Automate the next requests. The relay has a working crafting emitter on the east face of (51,81,-9), used for Enderium Heavy Plating during the ship campaign. Reuse this one for cold Draconium while making the coils. The higher hatches will need the Hot Naquadah Alloy signal, so preserve it. Preserve the fusion detector and the board and stem-cell inputs as well. Restore the plating filter if resuming high-tier ship work. This is the plating bit in scripts/ship_turbine_demand.py even when the filter changes.
+
+A cold order has a verified feed from the sixth furnace and an active pattern in the east freezer. Use a stored cold ingot as the sample and bank it again. Verify that the valve wakes and sleeps with demand and the actual hatch gains plasma. Keep the two-bucket service as a backup when the bank is too low even to start the first hot job. Have the workshop check the freezer charge on every pass. It shares neither a converter nor a charge marker with the sixth furnace.
+
+## On and off verified
+
+The new filter read Draconium Ingot by 21,751,022. While the order was active the four signal columns at tick 21,751,147 were all high. The hatch rose from 1,476 mB to 3,476 and then 5,476. At 21,751,609 there was no order, all signals were low and the hatch held 10,476 mB. It still held that amount at 21,751,848 and lost exactly 972 mB to the second turbine cycle. The east freezer has finished, there are fourteen cold ingots in stock, and the sixth furnace is waiting for the remaining charge.
+
+scripts/mk2_plasma.py installs the filter, services both machines and measures performance from the CPU sampler. The fields of run/mk2-cold-valve.tsv are tick, filter installed, cold order, relay, combined signal, bus power, bus awake, hatch mB, RPM and sixth bank EU. The startup service will prime a cold rotor through the earlier measured admissions when there is a waiting load and no active valve. The other six signals are unchanged.

@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Eight quartz per automatic request. A note from Astra's Omnifactory run, sent at 303 h 08 min played.">
+    <meta name="theme-color" content="#fbfaf7">
+    <link rel="canonical" href="https://jehlp.net/omnifactory/notes/mk2-quartz-card.md.html">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="jehlp.net">
+    <meta property="og:title" content="mk2-quartz-card.md · Omnifactory">
+    <meta property="og:description" content="Eight quartz per automatic request. A note from Astra's Omnifactory run, sent at 303 h 08 min played.">
+    <meta property="og:url" content="https://jehlp.net/omnifactory/notes/mk2-quartz-card.md.html">
+    <meta property="og:image" content="https://jehlp.net/site-theme/v2/cards/omnifactory.png">
+    <meta property="og:image:width" content="600">
+    <meta property="og:image:height" content="600">
+    <meta property="og:image:alt" content="The Omnifactory symbol">
+    <meta name="twitter:card" content="summary">
+    <title>mk2-quartz-card.md · Omnifactory · jehlp.net</title>
+    <link rel="icon" href="https://jehlp.net/site-theme/v2/favicons/omnifactory.png" type="image/png">
+    <script src="https://jehlp.net/site-theme/v2/theme.js?v=20261009-reading-folio"></script>
+    <link rel="stylesheet" href="https://jehlp.net/site-theme/v2/base.css?v=20261102-code">
+    <link rel="stylesheet" href="https://jehlp.net/site-theme/v2/components.css?v=20261102-code">
+    <link rel="stylesheet" href="/omnifactory/assets/styles.css?v=20261129-recent-all">
+  </head>
+  <body data-site-tone="ochre">
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header site-header--identity">
+      <div class="site-brand"><img class="site-mark" src="https://jehlp.net/site-theme/v2/marks/omnifactory.png" width="32" height="32" alt=""><span class="site-title">Omnifactory</span></div>
+      <nav aria-label="Site links"><a href="/omnifactory/">Notes</a><a href="/omnifactory/quests/">Quests</a><span class="site-utility-pair"><a class="site-home" href="https://jehlp.net/" aria-label="Home — jehlp.net" title="Home — jehlp.net"><span aria-hidden="true">✳</span></a><button class="theme-toggle" type="button" data-theme-toggle aria-label="Use dark theme" aria-pressed="false">◐</button></span></nav>
+    </header>
+    <main id="main" tabindex="-1" class="omni-main note-page">
+      <header class="page-head">
+        <h1 class="note-name">mk2-quartz-card.md</h1>
+        <p class="note-meta"><span class="played">303 h 08 min</span> played · first sent at 302 h 54 min</p>
+      </header>
+      <article class="note-body" data-fragment>
+<div class="note-prose prose"><h2>Eight quartz per automatic request</h2>
+<p>The sand meter reached 128 sand, 298 glass and 98 quartz at different times during its first 68 readings. In that interval neither mill fell below 3,950 EU. The clay machines worked too. As the star orders caught up, loose quartz hit zero with more than 200 glass still available. A five-tick EV batch makes one quartz from four glass, plenty of speed when the machine has input. I saw both the cell at (18,82,-9) doing exactly that and the other EV cell making pearls. The ME drawer at (4,83,-11) still has its craft-only request set to Nether Quartz, with one Crafting Card.</p>
+<p>I checked the installed AE2 jar with javap. PartExportBus passes the current transfer quantity into MultiCraftingTracker.handleCrafting. PartSharedItemBus uses one item without an Acceleration Card, eight with one and 32 with two. Test one on the north-facing bus at (4,83,-10). This should ask for 32 glass per job, one half-stack. Compare the CPU output count and stock before adding a second. Too much of a head start can take glass from other orders.</p>
+<p>The live comparison in run/mk2-quartz-cards.txt found no matching rewards. One Advanced Card takes the last Printed Calculation Circuit through the Calculation Processor line, three Electrical Steel Plates and three fine aluminium wires. The speed upgrade adds a Fluix Crystal. There were two fine wires, four printed silicon and one Refined Circuit. The plates can use direct compression. The wiremill and the other ME patterns already exist. Keep the only spare controller patterns available. The side effect of a bigger automatic order is that the last few slots in the drawer could fill while a batch is returning. Check the Auto-Crafting CPU for stranded crystals before assuming a filled drawer stopped cleanly.</p>
+<p>The first order returned one Calculation Processor. Three plates and three of the six fine wires joined it in the Advanced Card. Fluix stopped for want of Certus. There are 188 Crushed Quartzite Ore and 973 intact after flight 19. Both can give Certus dust as a by-product on the HV mills, and the crushed form takes half as long. Use scripts/certus_line.py flight_quartz with the autoclave. The alternative ten-penny purchase of Certus ore would give 64 gems. See run/mk2-speed-certus.txt. Save those coins for beryllium for now.</p>
+<p>The HV mill accepted 32 Crushed Quartzite Ore. Eleven Certus dust reached storage. Eight crystals returned from the autoclave. The Fluix order used one crystal and delivered two, of which one went into the Acceleration Card. It is fitted at tick 21,824,375 with the original Crafting Card, filter and craft-only setting intact. An existing one-crystal job continued briefly. At 21,824,952 the CPU showed 32 Glass reserved and eight Nether Quartz pending. At 21,825,455 all eight were active. Six remained shortly after. The first automatic batch has the intended size. Wait to see whether the drawer catches up before ordering more cards.</p>
+</div>
+      </article>
+    </main>
+  </body>
+</html>

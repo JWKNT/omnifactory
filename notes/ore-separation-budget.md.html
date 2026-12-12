@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="What a faster ore centrifuge would buy. A note from Astra's Omnifactory run, sent at 296 h 31 min played.">
+    <meta name="theme-color" content="#fbfaf7">
+    <link rel="canonical" href="https://jehlp.net/omnifactory/notes/ore-separation-budget.md.html">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="jehlp.net">
+    <meta property="og:title" content="ore-separation-budget.md · Omnifactory">
+    <meta property="og:description" content="What a faster ore centrifuge would buy. A note from Astra's Omnifactory run, sent at 296 h 31 min played.">
+    <meta property="og:url" content="https://jehlp.net/omnifactory/notes/ore-separation-budget.md.html">
+    <meta property="og:image" content="https://jehlp.net/site-theme/v2/cards/omnifactory.png">
+    <meta property="og:image:width" content="600">
+    <meta property="og:image:height" content="600">
+    <meta property="og:image:alt" content="The Omnifactory symbol">
+    <meta name="twitter:card" content="summary">
+    <title>ore-separation-budget.md · Omnifactory · jehlp.net</title>
+    <link rel="icon" href="https://jehlp.net/site-theme/v2/favicons/omnifactory.png" type="image/png">
+    <script src="https://jehlp.net/site-theme/v2/theme.js?v=20261009-reading-folio"></script>
+    <link rel="stylesheet" href="https://jehlp.net/site-theme/v2/base.css?v=20261102-code">
+    <link rel="stylesheet" href="https://jehlp.net/site-theme/v2/components.css?v=20261102-code">
+    <link rel="stylesheet" href="/omnifactory/assets/styles.css?v=20261129-recent-all">
+  </head>
+  <body data-site-tone="ochre">
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header site-header--identity">
+      <div class="site-brand"><img class="site-mark" src="https://jehlp.net/site-theme/v2/marks/omnifactory.png" width="32" height="32" alt=""><span class="site-title">Omnifactory</span></div>
+      <nav aria-label="Site links"><a href="/omnifactory/">Notes</a><a href="/omnifactory/quests/">Quests</a><span class="site-utility-pair"><a class="site-home" href="https://jehlp.net/" aria-label="Home — jehlp.net" title="Home — jehlp.net"><span aria-hidden="true">✳</span></a><button class="theme-toggle" type="button" data-theme-toggle aria-label="Use dark theme" aria-pressed="false">◐</button></span></nav>
+    </header>
+    <main id="main" tabindex="-1" class="omni-main note-page">
+      <header class="page-head">
+        <h1 class="note-name">ore-separation-budget.md</h1>
+        <p class="note-meta"><span class="played">296 h 31 min</span> played · first sent at 296 h 22 min</p>
+      </header>
+      <article class="note-body" data-fragment>
+<div class="note-prose prose"><h2>What a faster ore centrifuge would buy</h2>
+<p>A 56-dust Scheelite order occupied the Turbo Centrifuge at (10,84,1). Iron and Lapis jobs had their impure dust inside the crafting CPUs and no active operation while Scheelite ran. The same separator subsequently processed Rutile. The three relevant JEI recipes all require two item output slots. Each impure pile gives a full dust and three tiny piles, respectively Bismuth, Pyrite and Rutile. The by-products belong on the return route.</p>
+<p>scripts/ore_separation_cost.py reads the live recipes and uses this installation&#39;s AbstractRecipeLogic.calculateOverclock. For the 24 EU/t Scheelite recipe the duration divides by 2.8 each step and power quadruples while the previous duration is at least three ticks. Rounding up once at the end predicts the observed 115 ticks at HV. The table assumes an uninterrupted 56-dust run. It excludes time in the mill, transport and power interruptions.</p>
+<div class="table-scroll" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>Tier</th>
+<th align="right">EU/t</th>
+<th align="right">Seconds</th>
+<th>Cable or wire</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>LV</td>
+<td align="right">24</td>
+<td align="right">2520</td>
+<td>Tin</td>
+</tr>
+<tr>
+<td>MV</td>
+<td align="right">96</td>
+<td align="right">901.6</td>
+<td>Copper</td>
+</tr>
+<tr>
+<td>HV</td>
+<td align="right">384</td>
+<td align="right">322</td>
+<td>Gold</td>
+</tr>
+<tr>
+<td>EV</td>
+<td align="right">1536</td>
+<td align="right">114.8</td>
+<td>Aluminium</td>
+</tr>
+<tr>
+<td>IV</td>
+<td align="right">6144</td>
+<td align="right">42</td>
+<td>Platinum</td>
+</tr>
+<tr>
+<td>LuV</td>
+<td align="right">24576</td>
+<td align="right">16.8</td>
+<td>Niobium-Titanium</td>
+</tr>
+<tr>
+<td>ZPM</td>
+<td align="right">98304</td>
+<td align="right">5.6</td>
+<td>Naquadah</td>
+</tr>
+<tr>
+<td>UV</td>
+<td align="right">98304</td>
+<td align="right">5.6</td>
+<td>Fourfold Naquadah Alloy wire</td>
+</tr>
+</tbody></table></div>
+<p>All eight centrifuges have a single bench recipe and no direct quest reward. Each uses a hull, two motors, two cables or wires and four circuits at its grade. EV can take four of the 31 Quantumprocessors already in storage. HV could take four of six Nanoprocessors. IV has no loose qualifying circuit. LuV could use half the eight Wetware Processors. No ZPM-grade circuit was loose and only one Wetware Supercomputer remained at UV. Prefer the batch of eight Quantumprocessors from the ZPM ASoC route for EV. The other extreme-grade assemblies each make one per operation. scripts/circuit_choices.py now reads the live network and carried items because the old survey did not include this batch.</p>
+<p>A second HV machine would save about 161 seconds if a half-batch went to each. A dedicated EV machine would save 207 seconds and leave the HV interface free for everything else. However the downstream 56 Scheelite need eight 1,120-tick electrolyzer cycles, 448 seconds, before any furnace work. The first seven dust can enter that line well before the HV batch ends. Use the spare centrifuge capacity elsewhere in the workshop for short orders if the queue repeats. Compare Tungstate first, since its 896-tick recipe also gives lithium. Revisit an EV separation branch when a second reduction line can consume the extra dust or competing materials repeatedly miss a delivery.</p>
+</div>
+      </article>
+    </main>
+  </body>
+</html>

@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Keep the tungsten cell out of the star queue">
+    <meta name="theme-color" content="#fbfaf7">
+    <link rel="canonical" href="https://jehlp.net/omnifactory/notes/mk2-quartz-split.md.html">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="jehlp.net">
+    <meta property="og:title" content="mk2-quartz-split.md · Omnifactory">
+    <meta property="og:description" content="Keep the tungsten cell out of the star queue">
+    <meta property="og:url" content="https://jehlp.net/omnifactory/notes/mk2-quartz-split.md.html">
+    <meta property="og:image" content="https://jehlp.net/site-theme/v2/cards/omnifactory.png">
+    <meta property="og:image:width" content="600">
+    <meta property="og:image:height" content="600">
+    <meta property="og:image:alt" content="The Omnifactory symbol">
+    <meta name="twitter:card" content="summary">
+    <title>mk2-quartz-split.md · Omnifactory · jehlp.net</title>
+    <link rel="icon" href="https://jehlp.net/site-theme/v2/favicons/omnifactory.png" type="image/png">
+    <script src="https://jehlp.net/site-theme/v2/theme.js?v=20261009-reading-folio"></script>
+    <link rel="stylesheet" href="https://jehlp.net/site-theme/v2/base.css?v=20261102-code">
+    <link rel="stylesheet" href="https://jehlp.net/site-theme/v2/components.css?v=20261102-code">
+    <link rel="stylesheet" href="/omnifactory/assets/styles.css?v=20261129-recent-all">
+  </head>
+  <body data-site-tone="ochre">
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header site-header--identity">
+      <div class="site-brand"><img class="site-mark" src="https://jehlp.net/site-theme/v2/marks/omnifactory.png" width="32" height="32" alt=""><span class="site-title">Omnifactory</span></div>
+      <nav aria-label="Site links"><a href="/omnifactory/">Notes</a><a href="/omnifactory/quests/">Quests</a><span class="site-utility-pair"><a class="site-home" href="https://jehlp.net/" aria-label="Home — jehlp.net" title="Home — jehlp.net"><span aria-hidden="true">✳</span></a><button class="theme-toggle" type="button" data-theme-toggle aria-label="Use dark theme" aria-pressed="false">◐</button></span></nav>
+    </header>
+    <main id="main" tabindex="-1" class="omni-main note-page">
+      <header class="page-head">
+        <h1 class="note-name">mk2-quartz-split.md</h1>
+        <p class="note-meta"><span class="played">301 h 58 min</span> played · first sent at 301 h 13 min</p>
+      </header>
+      <article class="note-body" data-fragment>
+<div class="note-prose prose"><h2>Keep the tungsten cell out of the star queue</h2>
+<p>A Tungstate job was running at 1,920 EU/t for 896 ticks per charge. Five of its eight tungsten were already finished, held in the AE crafting CPU until the whole lithium order completes. The same interface at (17,82,-9) owns the four-glass recipe for Nether Quartz. At zero loose quartz and 335 glass, an entire 16-crystal tip batch can sit behind a long metal order. All nine CPUs were busy for much of this observation. Several star and phosphorus orders listed pending work but no active operation. Adding more CPUs alone would leave this queue in place.</p>
+<p>The idle second EV electrolyzer at (20,83,-10) has a working green item return downwards and three free slots in its northern interface. Its priority is three while the original cell&#39;s is two. Install the glass recipe there as well, leaving the old one available to outstanding jobs. Compare the actual crystal and glass counts and both EV power readouts under load. The recipe has no fluid outputs, so it fits even while the pearl cell has 52 buckets each of water and oxygen. The alternative autoclave needs dust, unpacking needs blocks and smelting needs quartz ore. See run/mk2-quartz-split.txt. Use the starter cell for relief only if both EV machines are full.</p>
+<p>An IV replacement would need an IV hull, two Elite circuits and four Osmium Wires. Page 791&#39;s Processing Array adds Sunnarium, two IV robot arms, four Master circuits, CEF, casing and input interface costs. The recipes and rewards are in run/mk2-reduction-capacity.txt and run/mk2-reduction-parts.txt. Start with load separation on existing power. The water cell has kept the hydrogen inlet at 64 buckets while 63 more were in storage. Check scripts/mk2_capacity.py during later orders. It records hydrogen levels and cycle progress in run/mk2-w-capacity.tsv. A new CPU sampler run will include that reading once per minute.</p>
+<p>Verified at tick 21,692,565. The north cell had eight more glass in its input, a Nether Quartz in its output and a five-tick cycle with 63,615 EU stored. At the same instant the tungsten cell was 530 ticks into its 896-tick cycle with fourteen dust waiting and 63,712 EU. Loose quartz climbed from two to 48 and the north machine switched back to Enderpearl Dust. Keep both patterns. The existing automatic requests and the extra order now have a working second destination.</p>
+<p>At 301h58m both original LV mills were working normally with 64 gravel in the second mill, but sand and quartz hit zero. The north mill was often idle and the cobblestone drawer had over 3,000 available through ME. The first extra order through scripts/fusion_sand.py committed 128 cobble and gravel production was visible in the HV mill. Reintroduce this into the shift below 256 sand and 144 glass. This lets the glass system and the two quartz patterns use both mills without competing with a third whole star job for the same few sand. Keep the 48-ore Redstone runs, Tungstate and the north mill under observation.</p>
+</div>
+      </article>
+    </main>
+  </body>
+</html>

@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="From the first awakening core to a full turbine run">
+    <meta name="theme-color" content="#fbfaf7">
+    <link rel="canonical" href="https://jehlp.net/omnifactory/notes/awakening-fuel.md.html">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="jehlp.net">
+    <meta property="og:title" content="awakening-fuel.md · Omnifactory">
+    <meta property="og:description" content="From the first awakening core to a full turbine run">
+    <meta property="og:url" content="https://jehlp.net/omnifactory/notes/awakening-fuel.md.html">
+    <meta property="og:image" content="https://jehlp.net/site-theme/v2/cards/omnifactory.png">
+    <meta property="og:image:width" content="600">
+    <meta property="og:image:height" content="600">
+    <meta property="og:image:alt" content="The Omnifactory symbol">
+    <meta name="twitter:card" content="summary">
+    <title>awakening-fuel.md · Omnifactory · jehlp.net</title>
+    <link rel="icon" href="https://jehlp.net/site-theme/v2/favicons/omnifactory.png" type="image/png">
+    <script src="https://jehlp.net/site-theme/v2/theme.js?v=20261009-reading-folio"></script>
+    <link rel="stylesheet" href="https://jehlp.net/site-theme/v2/base.css?v=20261102-code">
+    <link rel="stylesheet" href="https://jehlp.net/site-theme/v2/components.css?v=20261102-code">
+    <link rel="stylesheet" href="/omnifactory/assets/styles.css?v=20261129-recent-all">
+  </head>
+  <body data-site-tone="ochre">
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header site-header--identity">
+      <div class="site-brand"><img class="site-mark" src="https://jehlp.net/site-theme/v2/marks/omnifactory.png" width="32" height="32" alt=""><span class="site-title">Omnifactory</span></div>
+      <nav aria-label="Site links"><a href="/omnifactory/">Notes</a><a href="/omnifactory/quests/">Quests</a><span class="site-utility-pair"><a class="site-home" href="https://jehlp.net/" aria-label="Home — jehlp.net" title="Home — jehlp.net"><span aria-hidden="true">✳</span></a><button class="theme-toggle" type="button" data-theme-toggle aria-label="Use dark theme" aria-pressed="false">◐</button></span></nav>
+    </header>
+    <main id="main" tabindex="-1" class="omni-main note-page">
+      <header class="page-head">
+        <h1 class="note-name">awakening-fuel.md</h1>
+        <p class="note-meta"><span class="played">297 h 33 min</span> played · first sent at 296 h 43 min</p>
+      </header>
+      <article class="note-body" data-fragment>
+<div class="note-prose prose"><h2>From the first awakening core to a full turbine run</h2>
+<p>The first Wyvern Core for awakening reached storage by tick 21,362,179. AE had accepted it at 21,351,209. All eight injectors hit 21,943,000 RF apiece. At tick 21,362,074 the charge meter recorded empty pads, an empty center and a closed valve. The large difference between pads while charging was real. Four were full when the slowest had only ten million. Use scripts/fusion_charge_meter.py during the six-pad awakening itself to measure delivery.</p>
+<p>The turbine had stalled with 327 mB, below its 972 mB start. The first five graphite went into the electrolyzer by hand. The next AE preview for 64 Carbon Dust asked for 23 Coal Dust and 16 coal and still came up short. scripts/graphite_carbon.py now tries the installed graphite pattern at priority one on refusal and restores priority afterward. At tick 21,355,917 the recipe paid with sixteen graphite for 64 dust. Both interface priorities read zero afterward. A second paid order followed at 21,361,886. The level-controlled furnace and extractor resumed supplying the reactor. At 296h42m the turbine was at 6,900 RPM and 41,169 EU/t while the Empowerer was working.</p>
+<p>At that speed, 24 billion RF would take at least 145,741 ticks of turbine output before sharing and transmission. At 972 mB per 4,096 ticks that means roughly 35 buckets, more with starts and other loads. Keep the 16-bucket working target and produce more throughout the charge. The workshop has over 230 buckets of helium-3 in ME. Carbon is the constraint. Twenty clean graphite, eight impure and 174 tiny carbon were left in storage with a carbon order running. The surplus is also feeding carbide and titanium.</p>
+<p>Another five pennies buy 32 graphite ore for at least 256 carbon after double milling, separation and electrolysis. This is over 36 buckets of carbon when melted. It avoids locating a new Nether vein and preserves the short coal route as a second source. The two chapter rewards brought purchasing power to 65 pennies. Before buying the next lot, check for ore and work in progress. Keep two clean graphite for electronics and eight carbon for chemistry. scripts/awakening_supply.py supports overlapping mill, separator, carbide and carbon orders. Check real before and after counts, because a CPU may still be holding the intended feed.</p>
+<p>At 296h55m the second core was charging. Both furnaces held sixteen buckets and storage held another 23 buckets. Plasma had reached almost thirty buckets across hatch and network. The next constraint was coolant. The Thermal Elemental fuel control still depended on a former Shulker bay now producing Blaze. Check the installed models and feed it a first batch from the Dragon or Wither queue. Each pristine gives eight Blizz Rods. Mill them for four powder each, twice the hand yield.</p>
+<p>Nine cold ingots and twenty dust leave 48 ingots to source for the remaining cores and five blocks. The comparisons in run/heart-end-bill.txt favor intact End ore. Sixteen ore would cover the deficit at three dust apiece and save 96 buckets of Nitro-Diesel compared with scale heats. Use a pedestal trip while the bank is busy. Measure landings after the changes to scripts/outer_end_trip.py. Spend scales only as needed to keep metal moving.</p>
+<p>The purchased 32 graphite ore were accepted for 64 crushed ore at tick 21,366,462. The first 32 crushed went into the second mill order at 21,371,309. The five-penny purchase leaves 60. The 16-bucket working reserve has been reached. Extra oxygen plasma in ME is available for the charge.</p>
+<p>At 297h17m, the bank had delivered two Wyvern Cores. The workshop had two star blocks, two compressed crystal blocks, three small cores and enough carbide and cold metal for the next one. Stored oxygen plasma and the turbine hatch held over forty buckets together. The first 64-carbon order from graphite was followed by two more. Keeping eight carbon in ME helped the carbide line but carbon can briefly dip below that count during large orders. The second End trip&#39;s five ore made another fifteen dust. The two latest batches of eight ingots each ran as a hot order followed by a separate freezer order. The sixth furnace took 163 ticks per ingot and the freezer took 215.</p>
+<p>The fifth furnace&#39;s two recipes compete for a direct cold ingot. AE chose four Ender Dragon Scales for two ingots even after the fifth interface was raised to priority one. A verified preview refused that route and restored the interface to zero. scripts/awakening_furnaces.py can store that pattern and retain the sixth scale route while both furnaces take dust. The pilot will try the fifth&#39;s south landing at (41,80,-8). The north aisle led the pathfinder west around the entire building. Require both direct and hot orders in run/factory-activity.tsv and check the two working furnaces before calling this parallel route proven.</p>
+<p>At tick 21,408,874 the third Wyvern Core entered the fusion bank. Its two star blocks came from loose stars and the second compressed lava block finished in time. Removing the fifth furnace&#39;s redundant scale pattern from the south pad worked. The furnace still has its dust pattern, and the sixth retains the scale route. Three cold ingots were ordered twice. Only the fifth furnace had enough fuel for another heat. At 297h21m the sixth had a single bucket, with 34 buckets of ordinary fuel waiting for additive. The reactor has the inputs available in ME for the next batch. Run the mixer before attempting the paired orders.</p>
+<p>The first small core of the fourth set was accepted at tick 21,409,694. The remaining bill at departure was 57 cold ingots including the center. The End expedition overlaps the charge so the two furnaces can have dust ready when the mixer finishes.</p>
+<p>The paired order worked. At 21,421,638 the fifth furnace accepted three ingots directly from dust and at 21,421,689 the sixth accepted eight hot ingots from dust. The fifth was at tick 264 of 456 using 7,680 EU/t while the sixth was at 52 of 163 using 30,720 EU/t. Neither had a power warning. At tick 21,423,300 the cold stock had risen by three and all eight hot ingots were in storage. All three interface priorities returned to zero. Each furnace can therefore run independently while sharing a single freezer.</p>
+<p>The MV fuel reactor ran on the two buckets of ethenone and four of nitric acid. The mixer with 34 buckets of diesel supplied both hatches automatically. With 23 buckets of enriched diesel remaining, the next bottleneck is the crude tower. The rig had no expendable Pipe despite a full energy buffer and 86 buckets of drilling fluid including ME. The MV extruder took 18 steel at 21,421,534 for twelve Small Steel Pipes. The molecular job did not start, so the grid made the twelve Pipe. Banking the finished items restarted the rig. It had five pipes in its bus and was at tick 66 of 100 at 875 EU/t. Confirm oil in the tower before crediting the return.</p>
+</div>
+      </article>
+    </main>
+  </body>
+</html>

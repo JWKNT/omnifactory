@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="The iridium shelf for 64 remaining reflectors">
+    <meta name="theme-color" content="#fbfaf7">
+    <link rel="canonical" href="https://jehlp.net/omnifactory/notes/mk2-iridium.md.html">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="jehlp.net">
+    <meta property="og:title" content="mk2-iridium.md · Omnifactory">
+    <meta property="og:description" content="The iridium shelf for 64 remaining reflectors">
+    <meta property="og:url" content="https://jehlp.net/omnifactory/notes/mk2-iridium.md.html">
+    <meta property="og:image" content="https://jehlp.net/site-theme/v2/cards/omnifactory.png">
+    <meta property="og:image:width" content="600">
+    <meta property="og:image:height" content="600">
+    <meta property="og:image:alt" content="The Omnifactory symbol">
+    <meta name="twitter:card" content="summary">
+    <title>mk2-iridium.md · Omnifactory · jehlp.net</title>
+    <link rel="icon" href="https://jehlp.net/site-theme/v2/favicons/omnifactory.png" type="image/png">
+    <script src="https://jehlp.net/site-theme/v2/theme.js?v=20261009-reading-folio"></script>
+    <link rel="stylesheet" href="https://jehlp.net/site-theme/v2/base.css?v=20261102-code">
+    <link rel="stylesheet" href="https://jehlp.net/site-theme/v2/components.css?v=20261102-code">
+    <link rel="stylesheet" href="/omnifactory/assets/styles.css?v=20261129-recent-all">
+  </head>
+  <body data-site-tone="ochre">
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header site-header--identity">
+      <div class="site-brand"><img class="site-mark" src="https://jehlp.net/site-theme/v2/marks/omnifactory.png" width="32" height="32" alt=""><span class="site-title">Omnifactory</span></div>
+      <nav aria-label="Site links"><a href="/omnifactory/">Notes</a><a href="/omnifactory/quests/">Quests</a><span class="site-utility-pair"><a class="site-home" href="https://jehlp.net/" aria-label="Home — jehlp.net" title="Home — jehlp.net"><span aria-hidden="true">✳</span></a><button class="theme-toggle" type="button" data-theme-toggle aria-label="Use dark theme" aria-pressed="false">◐</button></span></nav>
+    </header>
+    <main id="main" tabindex="-1" class="omni-main note-page">
+      <header class="page-head">
+        <h1 class="note-name">mk2-iridium.md</h1>
+        <p class="note-meta"><span class="played">303 h 22 min</span> played · first sent at 302 h 50 min</p>
+      </header>
+      <article class="note-body" data-fragment>
+<div class="note-prose prose"><h2>The iridium shelf for 64 remaining reflectors</h2>
+<p>The immediate shortfall is plates. At 302h49m the two new alloy blanks were paid. ME holds nine bars, 369 dust and another 65 bars’ worth in 591 tiny piles. No more ore is needed for the next 62 blanks, which will use 248 plates. Keep the Tier Four mission for osmium and the later tiers.</p>
+<p>The live comparison is in run/mk2-iridium-prices.txt. There is no matching quest payout. The compressor and extrusion recipes both take one ingot per plate. The hammer and mold smelter take two. The saw cuts blocks at the same yield as the compressor. There is no liquid supply and no reason to melt these bars. Use the installed plate pattern. The blast furnace followed by freezing is the sole route from dust to bar. The base recipe is 10,440 ticks at MV, with another 169 ticks to freeze it. Verify the actual overclock on the east line with four bars first. The existing ME pattern at (27,80,-10) includes the freezer. The shared fourth furnace must keep making Lumium. The sixth furnace uses plasma power and can be tried later if the east line has no time between tungsten lots. Keep an eight-plate shelf after the first test and increase the target only if the next reflectors are delayed.</p>
+<p>At tick 21,812,558 the east furnace accepted four dust after the eight plates had been delivered, leaving one cold bar before this new test. The east furnace showed 1,332 ticks at 1,920 EU/t. I checked the controller overclock against the same JEI constants on all four relevant machines. The fourth matches the east, the fifth would use 476 ticks at 7,680 EU/t, and the sixth 170 ticks at 30,720 EU/t. The 240 more plates after this eight would occupy one east furnace for 266 minutes plus freezing. That would interfere with the tungsten line. The sixth would take 34 minutes plus freezing, and the fifth 95.2 minutes. The sixth already has the plasma supply and the heat for this work. Try eight there after the current Draconium lot. Verify return as hot metal, then cool it on the east freezer. Reserve the last two blank patterns for this test and restore the shelf with the next Certus crystals.</p>
+<p>At tick 21,819,660 the receipt found five bars and eight plates, no iridium job, and an empty furnace. The four new bars had all returned by tick 21,818,079. The receipt includes the time between visits. scripts/mk2_iridium.py fast handles the separate hot and cold recipes. It waits out Draconium freezer priority and requires 43,279,200 EU in the bank, both diamond buffers above the restart floor, and 24 buckets of plasma before committing eight dust.</p>
+<p>Both processing patterns are installed. With the 16 Draconium complete, the priority reset to normal. AE2 accepted eight dust at tick 21,826,872 with five cold bars already in storage. The live furnace read 30,720 EU/t and 170 ticks, exactly as projected. At 21,827,761 four hot bars were in storage, one nearly ready and over 46 million EU remained. The two diamond queues each had 64 and there was no energy fault. The monitor in run/mk2-cold-valve.tsv covers this order too.</p>
+<p>All eight hot bars reached the network. The first cold preview on equal priorities proposed eight more dust, and the feed check prevented the purchase. The Draconium order had already released the freezer. Use the same one-step freezer preference temporarily and restore it to zero after the click. The first attempt at switching failed before opening the panel because the pattern loop reused the name of the opening function. The marker cleared with zero priority and the names are now separate. Verify eight hot bars in the preview and thirteen cold bars in the result.</p>
+<p>The preference test succeeded. At 21,836,479 there were ten cold bars and the freezer was working. At 21,836,653 there were thirteen, no hot bars and 357 dust. Priority was already zero. No additional dust was consumed. The receipt at 21,837,026 includes the time spent getting the correct pattern chosen. The heat itself finished between ticks 21,828,195 and 21,828,435. The converter returned to full before the next wire order. Use this route in batches of eight for more plates.</p>
+<p>The second reinforcement stopped after loading. The <a href="/omnifactory/notes/mk2-hv-branch.md.html">HV branch</a> was missing and is now rebuilt. The new alloy reached the reflector assembler. The next two blanks can use the eight plates stored before the furnace trial. Top the shelf back up from the thirteen bars after that, then repeat the hot route as needed.</p>
+</div>
+      </article>
+    </main>
+  </body>
+</html>

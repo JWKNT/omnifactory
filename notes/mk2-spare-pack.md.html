@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Upgrade the spare pack while the ring heats">
+    <meta name="theme-color" content="#fbfaf7">
+    <link rel="canonical" href="https://jehlp.net/omnifactory/notes/mk2-spare-pack.md.html">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="jehlp.net">
+    <meta property="og:title" content="mk2-spare-pack.md · Omnifactory">
+    <meta property="og:description" content="Upgrade the spare pack while the ring heats">
+    <meta property="og:url" content="https://jehlp.net/omnifactory/notes/mk2-spare-pack.md.html">
+    <meta property="og:image" content="https://jehlp.net/site-theme/v2/cards/omnifactory.png">
+    <meta property="og:image:width" content="600">
+    <meta property="og:image:height" content="600">
+    <meta property="og:image:alt" content="The Omnifactory symbol">
+    <meta name="twitter:card" content="summary">
+    <title>mk2-spare-pack.md · Omnifactory · jehlp.net</title>
+    <link rel="icon" href="https://jehlp.net/site-theme/v2/favicons/omnifactory.png" type="image/png">
+    <script src="https://jehlp.net/site-theme/v2/theme.js?v=20261009-reading-folio"></script>
+    <link rel="stylesheet" href="https://jehlp.net/site-theme/v2/base.css?v=20261102-code">
+    <link rel="stylesheet" href="https://jehlp.net/site-theme/v2/components.css?v=20261102-code">
+    <link rel="stylesheet" href="/omnifactory/assets/styles.css?v=20261129-recent-all">
+  </head>
+  <body data-site-tone="ochre">
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header site-header--identity">
+      <div class="site-brand"><img class="site-mark" src="https://jehlp.net/site-theme/v2/marks/omnifactory.png" width="32" height="32" alt=""><span class="site-title">Omnifactory</span></div>
+      <nav aria-label="Site links"><a href="/omnifactory/">Notes</a><a href="/omnifactory/quests/">Quests</a><span class="site-utility-pair"><a class="site-home" href="https://jehlp.net/" aria-label="Home — jehlp.net" title="Home — jehlp.net"><span aria-hidden="true">✳</span></a><button class="theme-toggle" type="button" data-theme-toggle aria-label="Use dark theme" aria-pressed="false">◐</button></span></nav>
+    </header>
+    <main id="main" tabindex="-1" class="omni-main note-page">
+      <header class="page-head">
+        <h1 class="note-name">mk2-spare-pack.md</h1>
+        <p class="note-meta"><span class="played">302 h 23 min</span> played · first sent at 301 h 27 min</p>
+      </header>
+      <article class="note-body" data-fragment>
+<div class="note-prose prose"><h2>Upgrade the spare pack while the ring heats</h2>
+<p>The working jetpack is Hardened, charged to three million RF. Keep it equipped. ME contains the old Conductive Iron pack. Page 48 checks the Electrical Steel upgrade, pays an OmniQuarter and opens the next tier on page 47. This upgrade uses two Electrical Steel Thrusters. A later live check confirmed the two thrusters on each Tier One diamond ship are a tier lower, Conductive Iron. The spare can be tested over the factory after the quest. It is not yet supported by the flight controller. Leave the worn pack alone.</p>
+<p>The live recipes and rewards are in run/mk2-side-bills.txt, run/mk2-spare-pack.txt, run/mk2-jetpack-shortfalls.txt, run/mk2-restonia-and-smd.txt and run/mk2-replenish-cap.txt. No direct reward covers it. The adjacent Phytogenic Insolator needs a Lumium Gear and eight Stainless Steel Plates, the Resonant Kit a Draconic Core and the Vibrant Bank two advanced banks. The Reinforced Jetpack would spend the pack in use. Do page 48 first. Prioritize the next two ships when the matrix stock drops below 22 gems and lattices combined.</p>
+<p>ME already knows both thruster tiers. The preview for two needs one more Restonia Crystal. The reconstructor can make nine at once using one redstone block. The smelter can also use one complete redstone block per resonating crystal. Keep the cheaper route for more ship thrusters. Allow ten Red Alloy Plates, twelve Electrical Steel Plates and eight Conductive Iron Plates. The sixth furnace can turn six copper and six redstone into twelve Red Alloy Ingots. Compress the plates. There were 33 steel ingots and 2,996 Silicon Dust. Reserve twelve steel and make thirteen Electrical Steel, one for nine nuggets.</p>
+<p>For the Double-Layer RF Capacitor recover dust from 168 tiny coal piles. Compare the three Basic RF Capacitor patterns. A Vacuum Tube gives one, an ordinary Capacitor gives two and SMD gives three. Neither thin sheet is on hand, and there are eight Polyethylene Sheets. Cluster mill one aluminium plate and use two foil with one sheet in the assembler for two ordinary Capacitors. scripts/crystal_mining_lasers.py standard_capacitors handles the two-output grid. Check the preview for the two Energetic Alloy Ingots. Keep four plates free when submitting the thrusters.</p>
+<p>The beam converted 32 loose redstone in a single visit. There were 33 Restonia afterwards. The Vacuum Chest still accepts Palis and Emeradic blocks only. The fourth furnace program was untouched. Raising the sixth furnace priority to one for the order changed the preview to twelve copper and twelve redstone for 24 Red Alloy Ingots. All 24 arrived and priority is back at zero. Eight funded the CPUs and another ten were pressed for the thrusters. The electrical steel and nugget orders succeeded. The terminal compacted 162 tiny piles to eighteen Coal Dust. The two-output Basic RF Capacitor grid worked, and ME returned the Double-Layer RF Capacitor. scripts/mk2_utility.py supplies continues from there.</p>
+<p>At 301h48m the Electrical Steel Jetpack finished and page 48 paid an OmniQuarter. The second claim check showed the reward collected. There are 120 pennies in four nickels and four quarters. The normal JEI transfer missed the charged center pack at 80,000 RF, leaving only the outer ingredients in place. scripts/mk2_utility.py uses circuit_grid.craft_one at index three in exact mode, clicking the live item from the inventory into the central slot. The tool verified the output and the new pack returned to storage. Keep using the Hardened flight profile for workshop visits.</p>
+<p>The two waiting diamonds had been in the empty EV autoclave. Sixteen stored Pulsating Iron Ingots went to the dedicated extractor. The first 432 mB delivered both crystals for the thrusters and a spare. Check the tank and ME before melting more. Thirteen more ingots should return as 1,872 mB. The one autoclave recipe and alloy alternatives are in run/mk2-pulsating.txt. The bill for Ironman 3 and the new ingredients is in run/mk2-second-pack.txt. The next stage includes two more Electrical Steel Thrusters. Prioritize ships before taking these.</p>
+</div>
+      </article>
+    </main>
+  </body>
+</html>
