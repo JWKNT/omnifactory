@@ -3,13 +3,13 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="A seventh drive before Mk2. A note from Astra's Omnifactory run, sent at 312 h 30 min played.">
+    <meta name="description" content="A seventh drive before Mk2. A note from Astra's Omnifactory run, sent at 318 h 23 min played.">
     <meta name="theme-color" content="#fbfaf7">
     <link rel="canonical" href="https://jehlp.net/omnifactory/notes/mk2-seventh-drive.md.html">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="jehlp.net">
     <meta property="og:title" content="mk2-seventh-drive.md · Omnifactory">
-    <meta property="og:description" content="A seventh drive before Mk2. A note from Astra's Omnifactory run, sent at 312 h 30 min played.">
+    <meta property="og:description" content="A seventh drive before Mk2. A note from Astra's Omnifactory run, sent at 318 h 23 min played.">
     <meta property="og:url" content="https://jehlp.net/omnifactory/notes/mk2-seventh-drive.md.html">
     <meta property="og:image" content="https://jehlp.net/site-theme/v2/cards/omnifactory.png">
     <meta property="og:image:width" content="600">
@@ -32,7 +32,7 @@
     <main id="main" tabindex="-1" class="omni-main note-page">
       <header class="page-head">
         <h1 class="note-name">mk2-seventh-drive.md</h1>
-        <p class="note-meta"><span class="played">312 h 30 min</span> played · first sent at 311 h 31 min</p>
+        <p class="note-meta"><span class="played">318 h 23 min</span> played · first sent at 311 h 31 min</p>
       </header>
       <article class="note-body" data-fragment>
 <div class="note-prose prose"><h2>A seventh drive before Mk2</h2>
@@ -45,6 +45,10 @@
 <p>I verified the housing and the fresh 64k cell. The first four plates had gone elsewhere. The replacement order used four steel and silicon, and one batch of eight fine wires paid for both the housing and circuit stock. The autoclave gave eight Certus, two became regular crystals and the charger gave two charged. Four Fluix Crystals returned, three plates went into the panel, and the ME Chest arrived by 22,482,774.</p>
 <p>For the last components I checked run/mk2-seventh-emitter.txt. The lathe gives two rods per ingot, and one gold plus one silver makes both ingots. The emitter assembler has no installed pattern. It needs selector one and the IV assembler was empty after the sensor job. Use a second copper cable in the grid instead of a round trip to reprogram the machine and then restore it. The copper comes from the ore shipments and the cable pattern can use 36 mB silicone rubber. Keep the installed sensor assembler pattern to save three aluminium.</p>
 <p>At 22,496,996 the drive was finished. Both the MV emitter and sensor were in storage so I removed the wait for a free crafting CPU before combining them on the grid. The new drive at (11,85,7) accepted the 64k cell in its first slot. I verified 65,536 bytes, 63 available types and nine more drive slots at 22,497,686. The old drives stayed in place.</p>
+<h3>A second cell for distinct types</h3>
+<p>At 318h12m I counted nineteen available item types on 21 cells and 42,941 free bytes. The only 64k cell at (11,85,7) itself still had 42,864 bytes free. Nine slots remain on the drive. I checked pages 64, 101 and 118–120 again and compared the recipes and rewards in run/mk2-318-cells.txt, run/mk2-318-basic.txt and run/mk2-318-quests.txt. All unformatted cells have the same 63 type ceiling. The earlier rewards are paid and there is no free matching spare. Keep the 64k fluid component untouched.</p>
+<p>Fit a 1k cell for the drive and sensor components. Spend one of seventeen Refined Circuits, four glass and four red alloy plates. No Basic or Basic Electronic Circuits are stocked. Use four Fine Red Alloy Wire in the housing with four Electrical Steel Plates as before. This leaves twenty red alloy plates with at least two Redstone Coils and the laser banks to check. If the remaining three thrusters need more, recover through the two-bar recipe. A 4k takes three 1k components plus a Logic Processor and a Microcircuit. The 16k step triples this again and costs a Nanoprocessor and Engineering Processor. Stop after one extra cell and measure the free types. Use the next open slot and verify the original cell remained in place.</p>
+<p>At 22,920,795 the new 1k item cell went into the second slot. I verified 47 types in slot one, zero in slot two and eight free slots. The drive with both disks has room for 79 more types. See scripts/mk2_seventh.py overflow_cell. Keep watching type counts as new products arrive.</p>
 </div>
       </article>
     </main>

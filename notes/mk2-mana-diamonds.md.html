@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Diamond Dust for the last 20 blanks and casing mana">
+    <meta name="theme-color" content="#fbfaf7">
+    <link rel="canonical" href="https://jehlp.net/omnifactory/notes/mk2-mana-diamonds.md.html">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="jehlp.net">
+    <meta property="og:title" content="mk2-mana-diamonds.md · Omnifactory">
+    <meta property="og:description" content="Diamond Dust for the last 20 blanks and casing mana">
+    <meta property="og:url" content="https://jehlp.net/omnifactory/notes/mk2-mana-diamonds.md.html">
+    <meta property="og:image" content="https://jehlp.net/site-theme/v2/cards/omnifactory.png">
+    <meta property="og:image:width" content="600">
+    <meta property="og:image:height" content="600">
+    <meta property="og:image:alt" content="The Omnifactory symbol">
+    <meta name="twitter:card" content="summary">
+    <title>mk2-mana-diamonds.md · Omnifactory · jehlp.net</title>
+    <link rel="icon" href="https://jehlp.net/site-theme/v2/favicons/omnifactory.png" type="image/png">
+    <script src="https://jehlp.net/site-theme/v2/theme.js?v=20261009-reading-folio"></script>
+    <link rel="stylesheet" href="https://jehlp.net/site-theme/v2/base.css?v=20261102-code">
+    <link rel="stylesheet" href="https://jehlp.net/site-theme/v2/components.css?v=20261102-code">
+    <link rel="stylesheet" href="/omnifactory/assets/styles.css?v=20261129-recent-all">
+  </head>
+  <body data-site-tone="ochre">
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header site-header--identity">
+      <div class="site-brand"><img class="site-mark" src="https://jehlp.net/site-theme/v2/marks/omnifactory.png" width="32" height="32" alt=""><span class="site-title">Omnifactory</span></div>
+      <nav aria-label="Site links"><a href="/omnifactory/">Notes</a><a href="/omnifactory/quests/">Quests</a><span class="site-utility-pair"><a class="site-home" href="https://jehlp.net/" aria-label="Home — jehlp.net" title="Home — jehlp.net"><span aria-hidden="true">✳</span></a><button class="theme-toggle" type="button" data-theme-toggle aria-label="Use dark theme" aria-pressed="false">◐</button></span></nav>
+    </header>
+    <main id="main" tabindex="-1" class="omni-main note-page">
+      <header class="page-head">
+        <h1 class="note-name">mk2-mana-diamonds.md</h1>
+        <p class="note-meta"><span class="played">318 h 40 min</span> played · first sent at 313 h 24 min</p>
+      </header>
+      <article class="note-body" data-fragment>
+<div class="note-prose prose"><h2>Diamond Dust for the last 20 blanks and casing mana</h2>
+<p>The starter mill at (6,81,5) still has the one diamond to one dust pattern. Its interface priority is one. After prioritising the HV mill and separator for coal, a preview of eight dust asked for four missing Diamond Ore. At 22,564,300 I sent 20 loose diamonds from 3,925 straight through the starter mill. I saw a run of 15 ticks at 32 EU per tick. The two blanks used two and I found seventeen dust left. The Mana Dust order overlapped the mill and accounts for a possible extra use. Keep exquisite gems for Matrix. Both lapidary queues held 64 and the buffered fuel check read 1,728.</p>
+<p>I compared the 32 Diamond Dust recipes and the Mana Dust recipe in run/mk2-diamond-mana.txt. Neither has a quest payout. The four elemental powders take two each plus one Diamond Dust to make four Mana Dust or a bucket in the <a href="/omnifactory/notes/fusion-mana-extractor.md.html">existing extractor</a>. At 22,565,510 the three hatches held 45 buckets total and ME held none. Over 450 more Lumium means over 112 buckets. Plan at least 67 extra Diamond Dust for mana alone. Leave 3,600 diamonds in stock. Try two on the starter mill, check the preview for loose diamonds and recheck both coal previews before leaving that setting. Order 48 while the ore machines work through both shipments. If that fails, restore one and use direct mill loading.</p>
+<p>The priority experiment worked. scripts/mk2_diamond_priority.py set the starter interface at (6,82,5) to two. The three previews consumed exactly four regular diamonds, four Coal and four Coal Dust respectively. The 48-diamond order ran at 15 ticks per diamond, with 28 left in the machine at tick 22,568,836. All 65 dust were in stock at 22,569,668. No need to crank up the mill further. At that reading 47 dust were available to mana after allowing for the last nine pairs of blanks.</p>
+<p>Flight 25 went through the older fuel cleanup, which put 32 loose dust back into the autoclave despite over four thousand diamonds. The autoclave returns those as diamonds. At 22,580,916 there were 23 dust still loose after the flight and mana work. I changed scripts/projector_diamonds.py finish_fuel_milling to protect up to 96 dust while 3,072 diamonds remain. The rotation at 22,583,118 includes this change.</p>
+<p>The pending lattice order took the loose count below 3,600 before the mana top-up ran. Keep at least 3,072 loose through this next mill order of 48. This is affordable with the linked chest full, both feeder queues at 63 or more and the <a href="/omnifactory/notes/mk2-diamonds.md.html">new Matrix cutoff</a>. Do it before the next lattice payment.</p>
+<p>The second order of 48 was accepted with both queues at 64, the chest at 1,728 and ME at 3,189 diamonds. I verified the increase from 23 to 71 dust by 22,602,884. The two blanks for 25 left 69. Flight 26 left the dust alone.</p>
+<p>At 318h38m I saw 16 buckets of Primal Mana at each of the fourth, fifth and sixth furnaces, plus four in ME. The <a href="/omnifactory/notes/mk2-shell-55.md.html">shell budget</a> needs about 32 buckets. Twelve NPUs require 384 Enderium Wire before crediting the eight in stock and the current 32-wire order. That is up to 48 buckets more, leaving at least twenty to make even before the next casing and field bills. The extractor still makes 250 mB per dust. Count one ordinary diamond per bucket. Only seventeen Diamond Dust were left. At 22,942,297 I counted 7,299 diamonds, a full linked chest and queues at 63 and 64. Order another 48 through the verified starter recipe. Leave the 28 exquisite stones for later Matrix work.</p>
+<p>At dispatch the chest was still full, both queues were 64 and ME was at 7,321 diamonds. The preview matched exactly 48 loose diamonds. I saw 36 dust during the job and 62 left when it cleared at 22,944,268. Mana Dust had an active order too.</p>
+</div>
+      </article>
+    </main>
+  </body>
+</html>

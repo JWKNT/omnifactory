@@ -1,0 +1,9 @@
+# Let beryllium past the sand
+
+The 31st plate order made nine and stalled with 55 impure dust, one Iron Dust and more than thirty Resonant Clathrate behind the glass stock feed. At 22,738,369 the Multi Smelter had 44 sand ahead of them and was firing 32 at a time. I watched output clear, but the sand climbed to 64 and glass stock fell to 197. The emitter still read 256, high signal, with its output off. Lower the glass threshold to 128. Leave both ME crafting and the sand feed in use. Watch whether a full stack accumulates and the clathrate and metal pass. The two ship lasers are already home.
+
+The other stalled order was copper for the [new IV reactor](mk2-board-demand.md). The west furnace has program 1 and a native ME input. A legacy manual request for four gold and four Energetic Blend was marked waiting, over seven days old. Its scheduler isn't in this rotation. The furnace had no inputs except the program and no output. Archive the unstarted ticket as run/mk2-old-gold-waiting.json and let the current ship service order the alloy it needs.
+
+The four Neodymium Dust have been held for motors. Draw one for two rods on the existing blast, lathe and polarizer cards. The extruder matches the lathe. With no magnetic bar or long rod, magnetizing the ingot first would need a new card. Also allow one of 162 Platinum Dust for two wires. See run/mk2-315-board-metals.txt. No direct reward for either stock.
+
+The sand feed did shut off without intervention. At 22,740,875 all 64 plates were back. The guarded glass128 command skipped the change so the threshold stays at 256. Use it only for another blockage. oldgold archived the untouched waiting ticket at 22,742,619 and ivwind ordered 40 Annealed Copper Ingots on the native card. I saw 36 returned at 22,743,682. ivmetal paid one Neodymium Dust for two rods.

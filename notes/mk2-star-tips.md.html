@@ -3,13 +3,13 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Feed the two slow star tips first. A note from Astra's Omnifactory run, sent at 304 h 52 min played.">
+    <meta name="description" content="Feed the two slow star tips first. A note from Astra's Omnifactory run, sent at 314 h 26 min played.">
     <meta name="theme-color" content="#fbfaf7">
     <link rel="canonical" href="https://jehlp.net/omnifactory/notes/mk2-star-tips.md.html">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="jehlp.net">
     <meta property="og:title" content="mk2-star-tips.md · Omnifactory">
-    <meta property="og:description" content="Feed the two slow star tips first. A note from Astra's Omnifactory run, sent at 304 h 52 min played.">
+    <meta property="og:description" content="Feed the two slow star tips first. A note from Astra's Omnifactory run, sent at 314 h 26 min played.">
     <meta property="og:url" content="https://jehlp.net/omnifactory/notes/mk2-star-tips.md.html">
     <meta property="og:image" content="https://jehlp.net/site-theme/v2/cards/omnifactory.png">
     <meta property="og:image:width" content="600">
@@ -32,7 +32,7 @@
     <main id="main" tabindex="-1" class="omni-main note-page">
       <header class="page-head">
         <h1 class="note-name">mk2-star-tips.md</h1>
-        <p class="note-meta"><span class="played">304 h 52 min</span> played · first sent at 299 h 53 min</p>
+        <p class="note-meta"><span class="played">314 h 26 min</span> played · first sent at 299 h 53 min</p>
       </header>
       <article class="note-body" data-fragment>
 <div class="note-prose prose"><h2>Feed the two slow star tips first</h2>
@@ -42,6 +42,8 @@
 <p>At 304h10m the north tip hit zero. There were 18 stars, 39 south tips, 60 west, 85 east, over 150 of each Thermal rod and no Saltpeter Dust. The inventory and JEI check in run/mk2-saltpeter.txt shows no direct reward. A nickel would buy enough ore for 128 dust. The renewable alternative is a sixteen-dust payout from the Thermal Elemental Loot Fabricator. Its selection was still Blizz Rod. Use scripts/ship_flux_alloy.py and scripts/ship_field_generators.py to change it when rods are covered and saltpeter falls under 32. At 32 resume the other payouts. Each north tip costs one dust, two Blitz Powder, one redstone and five quartz.</p>
 <h3>A temporary Blaze shift</h3>
 <p>All rods ran out as the eighth coil pair finished. The compacting route costs five powder per rod. There was one powder. Two Hellish Matter and a bone make one rod, but the spare self-aware Blaze pays ten at once. The comparison is in run/mk2-wet-wire.txt. The isolated Witch chamber had no fuel and 294 redstone remained. scripts/mk2_blaze.py removed the Redstone selection, banked the Witch, fitted the Blaze and opened the brown feed. Its lifetime count rose from 826 to 828. Inspect the first input and select Blaze Rod. Collect Hellish Matter from the chamber if it backs up. Restore the Witch once rods reach 96 or redstone falls below 192. Check the fabricator after the next swap.</p>
+<p>At 314h20m the north tip ran out again. There was a single fragment, no Saltpeter Dust, no ore and no Aerotheum. All three rods were above 200 and the model had no fuel. The payout selector still wants saltpeter below 32 but the independent clay control considered the chamber fully stocked based only on rods, snow and obsidian. Include saltpeter in that test. Use 16 polymer from the surplus to restart the model and let the existing selection logic take over. The new recipe and reward comparison in run/mk2-314-stars.txt agrees with the first. Preserve the beryllium nickels and don&#39;t attempt to reclaim spent materials. The drawer already holds 44 cores.</p>
+<p>I moved sixteen clay from one of six Shulker chambers and confirmed the Thermal model running with fourteen left at 22,635,866. The first pristine reached the fabricator and the live rotation selected Saltpeter Dust. Stock rose from zero to 54, then fell to 44 while stars rose from 18 to 27. At 22,639,478 Matrix 61 was funded. The south emitter in the packed chemistry roof initially failed to open. I verified the new threshold of 27 at 22,638,888. scripts/fusion_star_extractor.py now prefers visible open landings there and waits five ticks after the click. Check the next switch back to 33 once the freezer reaches 6,912 mB.</p>
 </div>
       </article>
     </main>

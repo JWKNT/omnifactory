@@ -1,0 +1,11 @@
+# IV solder after the expedition
+
+At 22,575,466 the IV assembler had all seven solids and 32 mB solder. The circuit needs 72. HV had 1,056 mB and EV had 336. Neither could lend a bucket safely. No antimony bars or stibnite remained but there was one Antimony Dust. JEI comparisons are in run/mk2-solder.txt. Four combinations of tin and antimony all give ten solder ingots. The native recipes want an antimony bar. A visit through load_stations to mv_alloy_smelter took nine Tin Dust and the one Antimony Dust. It ran for 250 ticks at 64 EU/t. The ten ingots reached the HV tank via the export bus and extractor.
+
+I used ev_solder_reserve.service with the IV destination to move a bucket from HV. At 22,578,472 the Quantum Processor had progressed to 94 of 100, with 960 mB left in IV, 1,496 in HV and 336 in EV. The sensor finished. The next reload checks circuit_solder in the short orders. Leave the nine beryllium payments alone. The workshop has no spare Tetrahedrite or Battery Alloy Dust for the other two antimony recipes. Nether veins are an option. After Matrix pays one quarter, allow four of those five nickels for a 32-ore Stibnite order. Direct smelting gives one bar per ore. Compare the old [higher yield](antimony-reserve.md) against actual spare mill capacity.
+
+## Roof solder after coil 28
+
+At 315h24m I found an order for eight Nanoprocessors loaded with one SoC, one fiber board and two Fine Aluminium Wires. The LuV assembler had just 48 mB. The other levels were 1,496 HV, 48 EV and 384 IV. No solder, stibnite, antimony bars or dust in storage. The 32 Tin Dust can fund three more mixes. I verified the routes and no direct payouts again in run/mk2-315-antimony.txt. The furnace has an installed Stibnite Ore to Antimony Ingot pattern. Page 651 has already paid.
+
+Spend the four loose nickels for 32 ore and reserve the remaining quarter for beryllium on 30–33. Use the first eight ore for a fast return on the direct furnace route. That is 80 solder bars with enough tin. Keep the rest intact for the [higher yield](antimony-reserve.md). The extra ore keeps the emitters and assembly line supplied without a trip to the Nether in the middle of the ship and coil work. Send a bucket to the roof assembler once HV is above 1,500 mB. Check the EV and IV levels too.

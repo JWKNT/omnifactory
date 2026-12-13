@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="320h22m — keep the fast mill, separate the power peaks">
+    <meta name="theme-color" content="#fbfaf7">
+    <link rel="canonical" href="https://jehlp.net/omnifactory/notes/review-320h22m.md.html">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="jehlp.net">
+    <meta property="og:title" content="review-320h22m.md · Omnifactory">
+    <meta property="og:description" content="320h22m — keep the fast mill, separate the power peaks">
+    <meta property="og:url" content="https://jehlp.net/omnifactory/notes/review-320h22m.md.html">
+    <meta property="og:image" content="https://jehlp.net/site-theme/v2/cards/omnifactory.png">
+    <meta property="og:image:width" content="600">
+    <meta property="og:image:height" content="600">
+    <meta property="og:image:alt" content="The Omnifactory symbol">
+    <meta name="twitter:card" content="summary">
+    <title>review-320h22m.md · Omnifactory · jehlp.net</title>
+    <link rel="icon" href="https://jehlp.net/site-theme/v2/favicons/omnifactory.png" type="image/png">
+    <script src="https://jehlp.net/site-theme/v2/theme.js?v=20261009-reading-folio"></script>
+    <link rel="stylesheet" href="https://jehlp.net/site-theme/v2/base.css?v=20261102-code">
+    <link rel="stylesheet" href="https://jehlp.net/site-theme/v2/components.css?v=20261102-code">
+    <link rel="stylesheet" href="/omnifactory/assets/styles.css?v=20261129-recent-all">
+  </head>
+  <body data-site-tone="ochre">
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header site-header--identity">
+      <div class="site-brand"><img class="site-mark" src="https://jehlp.net/site-theme/v2/marks/omnifactory.png" width="32" height="32" alt=""><span class="site-title">Omnifactory</span></div>
+      <nav aria-label="Site links"><a href="/omnifactory/">Notes</a><a href="/omnifactory/quests/">Quests</a><span class="site-utility-pair"><a class="site-home" href="https://jehlp.net/" aria-label="Home — jehlp.net" title="Home — jehlp.net"><span aria-hidden="true">✳</span></a><button class="theme-toggle" type="button" data-theme-toggle aria-label="Use dark theme" aria-pressed="false">◐</button></span></nav>
+    </header>
+    <main id="main" tabindex="-1" class="omni-main note-page">
+      <header class="page-head">
+        <h1 class="note-name">review-320h22m.md</h1>
+        <p class="note-meta"><span class="played">320 h 23 min</span> played</p>
+      </header>
+      <article class="note-body" data-fragment>
+<div class="note-prose prose"><h2>320h22m — keep the fast mill, separate the power peaks</h2>
+<p>Page 31 paid a nickel. The book stands at <strong>568/644</strong>. The main goal is still the second fusion ring on page 749 for Tritanium. Six north orders returned NPUs since the <a href="/omnifactory/notes/review-318h20m.md.html">previous review</a>, bringing us to ten. At twenty minutes per NPU this is much closer to the two IVs&#39; fifteen-minute floor than the old 31-minute interval. The first LuV emitter and the 64-cell batch ran together. The controller still needs both generators, three more Wetware Supercomputers, the other electronics and its solder. Keep making casings and reserve the osmium for sixteen UV hatches. Leave the stars, 33 coils and wiring in ME for their assigned jobs.</p>
+<h3>The queue that mattered</h3>
+<p>The sample in run/mk2-320-review-final.txt reached 16 of 17 CPUs twice and never filled all seventeen. Storage had 55 type slots free across 22 cells. We requested 1,440 Electrum Foil, 512 fine osmium wire and 491 Resonant Clathrate. The slow half of a split foil order left a CPU tied up while the fast machine sat idle. The <a href="/omnifactory/notes/mk2-electrum-budget.md.html">HV change</a> returned 56 foil in 666 ticks. The old LV needs 303 ticks per plate, the HV 39, both yielding four. Even three plates stranded on LV take 909 ticks. The seven remaining emitters need 336 plates before boards. At 39 ticks each that is eleven minutes of mill time, without extra trips.</p>
+<p>I checked the live circuits and recipes in run/mk2-320-foil-bill.txt. A second HV mill takes six HV motors, a hull and both spare Advanced circuits using Nanoprocessors. An independent HV converter would need one more, four conduits, two thick Vibrant wires and a second hull. EV takes six EV motors, a hull and two of the 63 Extreme circuits reserved for emitters or another circuit batch. The LV foil recipe already reaches 384 EU/t at HV. Keep the existing powered mill and reserve LV for other foil. The EV mill would also need a new feed. Check whether 128 foil returns before the next board and emitter orders overtake it. Keep the ZPM eight-output Quantumprocessor recipe and four-output Wetware Processor recipe. The latter is the economical Master. The sixteen Crystal Circuits are fully committed. There is one Wetware Supercomputer and no Crystal Processor Mainframe. Keep one type for the controller bus.</p>
+<h3>Work that still costs trips</h3>
+<p>The log saw 58 player-loaded stacks and six verified NPU returns. It counts specific transfers, not all ME jobs. Fourteen EV assembler stacks were largely the finite lower emitter run. Leave those recipes available. Ten solder transfers moved 9,208 mB, including the five buckets carried together for the north line. A single trip with a portable tank should pay the next controller hatch. Keep the sterile and solder hatches separate, as page 730 suggests. The canola reactor still took four small charges. Before the next repeated run check whether a dedicated hydroxide input can sit on a free face. Keep the oil limited so it cannot consume every seed. Pages 53, 104, 109, 133 and 790 favor limited stocks, processing patterns and local controls. The <a href="/omnifactory/notes/mk2-blaze-sulfur.md.html">Blaze swap</a> is already feeding the mana extractor again.</p>
+<p>The scarce resource during simultaneous Enderium and board work is now sustained power. The sixth bank fell below 30,000 EU while the turbine was producing 41,169 EU/t, and the IV bank had only fifteen million. I paused the sixth furnace for a 55 million EU recharge. Check that the three outstanding Enderium heats finish on this charge and that the board bank recovers past 24 million. Before adding a third IV on the roof, meter both branches, stagger long heats and check the turbine channel. A third IV would take two Elite circuits, a hull, motor, rotor and two cables. The existing spare LuV reactor made a board in 2,143 ticks and returned both fluid buckets. Use that gap first. Keep the north landing clear for the remaining fluid deliveries.</p>
+</div>
+      </article>
+    </main>
+  </body>
+</html>

@@ -1,0 +1,13 @@
+# Seventy-two YBCO cables for the fields
+
+Fourteen cables and eleven bars are ready. The eight emitters take seven each and the two field generators take another sixteen between them. Draw two wires per bar in the wiremill. Use the silicone assembler at 72 mB instead of 144 mB of the other synthetic rubber. The 58 additional cables need 29 ingots. Eighteen more ingots need fresh dust. Use two mixer batches for 26 and leave eight dust or bars. At 23,002,869 the cable wrapper had 2,996 mB silicone. Refill before coating all 58. The second alloy mixer holds 13 buckets of oxygen. The two lots need fourteen.
+
+JEI and reward comparisons are in run/mk2-319-ybco.txt, run/mk2-319-yttrium.txt and run/mk2-319-barite.txt. I counted 95 small piles of yttrium and four Copper Dust. Compact eight small piles, then take two more copper from the ore line. Do not decompose existing alloy to make either feed.
+
+The bottleneck is four Barium Dust. I have one nickel and the ore card costs two. The four crushed barite won't fill that gap. Instead the 832 impure quartzite piles in ME are good for three tiny barite each in the centrifuge. I have 39 tiny and five regular barite now. Charge 44 quartzite in the HV ore centrifuge for the missing 132 tiny, then pack nineteen dust. Adjust to the actual return. Four six-dust electrolyzer runs make four barium and yield sulfur for silicone. Use fieldba in scripts/mk2_cuprate.py.
+
+At 50 ticks per quartzite the centrifuge returned all 132 tiny barite. Packed nineteen, leaving none loose after the Barium Dust request reserved all 24. The second EV electrolyzer is finishing pearl dust. Oxygen reached 56 of 64 buckets. Use fieldgas to make space for sixteen more. The first eleven ingots became 22 cables, bringing stock to 36. Aim for 72 with fieldyb and watch rubber. Both yttrium piles are ready.
+
+The first thirteen dust went through the fourth furnace and freezer. At 23,040,731 all 62 cables so far were back and the wrapper had 4,724 mB silicone. It used 36 polymer dust and four sulfur from the compacted piles. One mix for the last ten cables needs three copper, two barium and one yttrium. I had one yttrium left. The helper still counted two mixes, so it packed two additional dust from eight small piles. Leave the two extra full dust intact. Changed the calculation to count the remaining mixes less existing dust. This applies to new visits.
+
+All **72 cables** were back at 23,063,203. The first LuV emitter used seven and the balance was 65. The existing fieldyb counts both emitters and generators, and pauses during the line receipt. Do not replace those cables.

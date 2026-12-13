@@ -1,0 +1,15 @@
+# Four thrusters from the inside out
+
+At 315h58m both groups of sixteen upper plates and all four Vibrant Crystals were funded. The work order kept asking for the outer thruster or the middle one while the base had no Conductive Iron or Resonating Redstone Crystals. No direct payout. See run/mk2-315-jets.txt and run/mk2-315-jets-parts.txt.
+
+Use sixteen Conductive Iron Ingots from sixteen redstone and sixteen of 52 iron through the alloy smelter. Compress one for one rather than spending two per plate with a hammer. Put four redstone through the existing Reconstructor for Restonia. Each with one of five stored Ender Shards makes one Resonating Redstone Crystal. The block recipe would use nine redstone per crystal. Use the installed grid pattern for the four Conductive Iron Thrusters. They cost twelve Red Alloy Plates of the 19 in stock.
+
+Seven ordinary conduits are one short across the base and middle. One more Conductive Iron Ingot makes two wires to go with the single in stock. Five gravel, two clay and two sand make eight composite. Smelt three to six binder. The assembler returns four conduits compared to three in the grid. The middle layer needs four Pulsating Crystals using a diamond and 144 mB Pulsating Iron each. Check the EV autoclave before another job. Keep four of the five Energetic Alloy conduits for the last layer. Buy no gems or coal.
+
+Four diamonds had arrived in the EV autoclave. The supply function only checked for the outermost order even though AE2 could request Pulsating Crystal separately. Extended both checks to that order and the middle thruster. The four ingots were ordered through the existing Pulsating Dust route. See run/mk2-316-pulse.txt.
+
+The [Reconstructor](native-crystal-reconstruction.md) has six free slots on its dropper interface and a vacant third filter slot on the Vacuum Chest. Use one Restonia from a first manual conversion to set that slot, preserving Palis, Emeradic, range three, metadata matching and whitelist. Encode the redstone recipe on that same shelf with one of seven blanks. Test from the south aisle. Check for a return before using the pattern to fund later crystals.
+
+The interface now has the Restonia pattern at (9,81,5). At 22,768,719 I ordered three crystals with one already stored. ME received two. I found the Dropper empty, the beam on, no drops nearby, one redstone in my inventory and one crystal outstanding at the CPU. The recovery in scripts/mk2_restonia.py put that one dust back through the Dropper from the south aisle. At 22,772,716 I verified **four Restonia in ME**, no order and all three whitelist samples intact. This proves recovery. It still needs a second test without intervention before relying on the beam while walking in the aisle. Consider an enclosed precision Dropper if another item escapes.
+
+The EV autoclave returned four Pulsating Crystals from 576 mB. The sixteen Conductive Iron Plates came back, with one ingot left for wire. Both furnaces reached silver. The threshold on drive_spares now also admits the thrusters once 32 coils are already upgraded. They won't need to wait for another two field generators after the final pair are used.

@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Try a board in the gap between eggs. A note from Astra's Omnifactory run, sent at 320 h 11 min played.">
+    <meta name="theme-color" content="#fbfaf7">
+    <link rel="canonical" href="https://jehlp.net/omnifactory/notes/mk2-spare-board.md.html">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="jehlp.net">
+    <meta property="og:title" content="mk2-spare-board.md · Omnifactory">
+    <meta property="og:description" content="Try a board in the gap between eggs. A note from Astra's Omnifactory run, sent at 320 h 11 min played.">
+    <meta property="og:url" content="https://jehlp.net/omnifactory/notes/mk2-spare-board.md.html">
+    <meta property="og:image" content="https://jehlp.net/site-theme/v2/cards/omnifactory.png">
+    <meta property="og:image:width" content="600">
+    <meta property="og:image:height" content="600">
+    <meta property="og:image:alt" content="The Omnifactory symbol">
+    <meta name="twitter:card" content="summary">
+    <title>mk2-spare-board.md · Omnifactory · jehlp.net</title>
+    <link rel="icon" href="https://jehlp.net/site-theme/v2/favicons/omnifactory.png" type="image/png">
+    <script src="https://jehlp.net/site-theme/v2/theme.js?v=20261009-reading-folio"></script>
+    <link rel="stylesheet" href="https://jehlp.net/site-theme/v2/base.css?v=20261102-code">
+    <link rel="stylesheet" href="https://jehlp.net/site-theme/v2/components.css?v=20261102-code">
+    <link rel="stylesheet" href="/omnifactory/assets/styles.css?v=20261129-recent-all">
+  </head>
+  <body data-site-tone="ochre">
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header site-header--identity">
+      <div class="site-brand"><img class="site-mark" src="https://jehlp.net/site-theme/v2/marks/omnifactory.png" width="32" height="32" alt=""><span class="site-title">Omnifactory</span></div>
+      <nav aria-label="Site links"><a href="/omnifactory/">Notes</a><a href="/omnifactory/quests/">Quests</a><span class="site-utility-pair"><a class="site-home" href="https://jehlp.net/" aria-label="Home — jehlp.net" title="Home — jehlp.net"><span aria-hidden="true">✳</span></a><button class="theme-toggle" type="button" data-theme-toggle aria-label="Use dark theme" aria-pressed="false">◐</button></span></nav>
+    </header>
+    <main id="main" tabindex="-1" class="omni-main note-page">
+      <header class="page-head">
+        <h1 class="note-name">mk2-spare-board.md</h1>
+        <p class="note-meta"><span class="played">320 h 11 min</span> played · first sent at 319 h 52 min</p>
+      </header>
+      <article class="note-body" data-fragment>
+<div class="note-prose prose"><h2>Try a board in the gap between eggs</h2>
+<p>I verified NPU nine at 23,030,076, with eight stem cells, 140 eggs and 14 buckets of sterile medium in the LuV reactor. The two IV board reactors are both running. The <a href="/omnifactory/notes/review-318h20m.md.html">earlier review</a> priced a third IV at two Elite circuits plus the hull, rotor, cable and motor. Before spending those, check the spare time in the existing LuV cell reactor. It already has a working spent-medium bus at (24,85,-22), confirmed with wetware_fluid_loop.returning_board_medium. Its output goes up into the ME Interface at (24,86,-21). The only board pattern there was moved away when the IV line became independent.</p>
+<p>The local recipe comparison in run/mk2-318-reactors.txt still applies. The machine&#39;s live overclock calculation gives 25,716,000 EU, suggesting 2,143 ticks instead of 3,000. Test one batch. After the next egg finishes, check the converter faces north, at least 100 million EU is available, enough cells and substrates are free for both IVs, both other consumers are idle and no solder loan is pending. Directly load eight cells and one substrate using the wetware reactor station. The automatic item and fluid returns should handle the rest. Inspect time, charge and return before repeating. Keep the egg recipe on the interface. Installing the same board pattern here would let the network load an unpowered machine when the other two are occupied.</p>
+<p>The next 64 cells finished near 23,041,330. The craft-only board drawer had commissioned the egg inside its own job. The active board immediately took eight cells, and the remaining 56 stayed in CPU storage for that entire 6,000-tick board cycle. The spare reactor could not take them. Count this in the egg budget. A CPU job with no pending items can still hold cells. The previous board test at 145h confirmed the 2,143-tick cycle in <a href="/omnifactory/notes/wetware-board-capacity.md.html">the original setup</a>.</p>
+<p>Move the standalone egg trigger to 72 through NPU fourteen. With seven units remaining there is demand for at least 392 more cells before the two additional Master payments. At 56 tied up plus no loose cells there is room for one more egg. This refills the free pool ahead of the drawer. Wait for the two IVs to be active and do the trial with 48 or more loose cells, three substrates and a powered converter. Prioritize the four ZPM circuits for each board whenever power is already facing east.</p>
+<p>The separate egg returned 64, taking storage from 40 to 104. At 23,050,803 the LuV machine started one board at 12,000 EU/t for 2,143 ticks. The first IV output raised stock to seven. The LuV run took it to eight at 23,052,948 and its two buckets of raw medium drained by 23,053,023. Both before and after, the bank held 158,548,576 EU. The existing transfer and return paths work. Keep run/mk2-first-spare-board for the trial. Subsequent runs use run/mk2-latest-spare-board. The service now allows another run when stock is below five boards, at least 56 cells and five substrates are free, both IVs are busy, and the converter has no immediate ZPM job. Wait for the second Quantumprocessor run first.</p>
+</div>
+      </article>
+    </main>
+  </body>
+</html>

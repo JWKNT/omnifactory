@@ -3,13 +3,13 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Move iron off the crowded HV mill. A note from Astra's Omnifactory run, sent at 310 h 55 min played.">
+    <meta name="description" content="Move iron off the crowded HV mill. A note from Astra's Omnifactory run, sent at 314 h 41 min played.">
     <meta name="theme-color" content="#fbfaf7">
     <link rel="canonical" href="https://jehlp.net/omnifactory/notes/mk2-iron-mill.md.html">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="jehlp.net">
     <meta property="og:title" content="mk2-iron-mill.md · Omnifactory">
-    <meta property="og:description" content="Move iron off the crowded HV mill. A note from Astra's Omnifactory run, sent at 310 h 55 min played.">
+    <meta property="og:description" content="Move iron off the crowded HV mill. A note from Astra's Omnifactory run, sent at 314 h 41 min played.">
     <meta property="og:url" content="https://jehlp.net/omnifactory/notes/mk2-iron-mill.md.html">
     <meta property="og:image" content="https://jehlp.net/site-theme/v2/cards/omnifactory.png">
     <meta property="og:image:width" content="600">
@@ -32,7 +32,7 @@
     <main id="main" tabindex="-1" class="omni-main note-page">
       <header class="page-head">
         <h1 class="note-name">mk2-iron-mill.md</h1>
-        <p class="note-meta"><span class="played">310 h 55 min</span> played · first sent at 310 h 41 min</p>
+        <p class="note-meta"><span class="played">314 h 41 min</span> played · first sent at 310 h 41 min</p>
       </header>
       <article class="note-body" data-fragment>
 <div class="note-prose prose"><h2>Move iron off the crowded HV mill</h2>
@@ -41,6 +41,11 @@
 <h3>Emergency heat</h3>
 <p>At 22,379,392 zero iron bars, seven loose ore and 162 dense ore remained. The roof still has 64 buckets of nitric acid with another 195 stored. An Iron Ingot and a Wrought Iron Ingot order both had one ore committed behind the Scheelite job. The new hulls and flight want iron now. The comparison in run/mk2-iron-quick.txt shows one ingot per ordinary ore when smelted, and sixteen ore per dense block in the HV reactor. Pay four dense ores to restock 64 raw. Allow 32 direct into the parallel furnace only below 24 bars, with a full 32 loose ore in hand, at most once every 12,000 ticks. Keep the regular mill route and its tin return for all other heats. No coin purchases.</p>
 <p>At 22,383,150 storage had received the 32 direct ingots. I verified both iron patterns at the new mill and neither at the old one at 22,386,462. scripts/mk2_be_mill.py now treats items already in CPU storage separately from pending and active work when checking for a safe move. The old mill and its pending jobs were clear of both milling steps at the transfer.</p>
+<h3>Share the paid iron jobs</h3>
+<p>At tick 22,628,638 the EV mill had six Beryllium Ore and two iron jobs were still waiting to start the first pass on seventeen ore. The first HV mill was empty, with four free interface slots. The north HV mill has two free slots but is already busy with apatite. Iron ore is back up to 83. The last plan assumed the gap between plate orders was free. Scheelite and the second passes on iridium and osmium have since taken that time. The flight needs its steel while the reflector line needs 31 or 32 iron per pair.</p>
+<p>I rechecked the tiers and yields in run/mk2-314-mills.txt and run/mk2-314-circuits.txt. Duplicate both iron passes on the first HV mill with two of the six blank cards. Preserve the originals at EV. The two-step route returns two impure piles, chances at nickel, and three tiny tin from each final dust. Encode only the guaranteed primary outputs. Don&#39;t change the <a href="/omnifactory/notes/mk2-coal-order.md.html">coal priorities</a>. Check whether the EV mill continues taking work alongside it. If the high priority monopolizes the feed behind long Tungstate jobs revisit the choice of port. Keep the last two HV slots free. Add the iron and apatite second separator routes at the lunar centrifuge if its queue stays clear.</p>
+<p>scripts/mk2_iron_parallel.py installed the ore card at 22,632,630 and the second pass at 22,635,277. The previous iron and beryllium orders had already cleared their milling steps. Check the next pair for overlap. The <a href="/omnifactory/notes/review-314h23m.md.html">review</a> was published at 314h22m with checkpoint 22,635,167.</p>
+<p>At ticks 22,651,687 and 22,651,791 both mills were crushing iron. By 22,651,895 the EV mill had started the second pass, the HV mill kept crushing ore and the original HV centrifuge was returning Iron Dust. The overlap lasted through 22,652,315. Keep both sets of cards. The samples in run/mk2-mill-usage.tsv also show simultaneous Tungstate Dust at both centrifuges at 22,657,130. Use two of the three remaining cards for iron and apatite at the lunar centrifuge. There are long runs of apatite on the original separator while the second one is free.</p>
 </div>
       </article>
     </main>

@@ -1,0 +1,11 @@
+# Recover the frame metal from spare heating coils
+
+I checked the full HSS-G bill in run/mk2-319-hssg.txt, the uses of gregtech:wire_coil@4 and the book. Page 313 is paid and is the only quest calling for that coil. The twelve loose heating coils aren't a full furnace set of sixteen. Keep the sixteen installed in the fifth furnace. The 33 Fusion Coil Blocks at meta 8 are a different block. Never put them through this line.
+
+Two frames are ready. Two lots of four cost six plates and ten rods. The generators need another twelve plates. With one rod in stock the net bill is eighteen plates and five ingots for the lathe. There are ten dust, no plates or bars. Two fresh mixes require ten tungstensteel and two chrome, competing with shells and stainless. The alternative is to recycle two spare heating coils for sixteen ingots' worth. The macerator would send all sixteen dust through the blast furnace and freezer again. The HV extractor directly gives 1,152 mB each in 640 ticks at 512 EU/t. Cast the 2,304 mB as sixteen plates. That leaves only seven dust for the furnace.
+
+Use the powered tungsten extractor at (46,82,-10). Its live unfiltered fluid import faces west from (47,82,-10). I verified no molten HSS-G on the network and an idle, empty plate mold at (7,81,-4). Only deliver after checking that the vinyl reactor to its west is still idle. The plate caster outputs down into storage. Use a single portable transfer once both coils have melted. Stop at ten remaining loose coils. The two frame crafts can use the assembler if the selector is free, otherwise use the existing reusable wrench recipe at equal metal cost.
+
+Both melts worked. At 23,014,472 I measured 2,304 mB in storage and at 23,018,545 all sixteen plates were back, with ten heating coils and 33 fusion coils. Use framemelt for the final stock receipt and framebars for the hot work, freezer, rods, two more plates and assembler. Stop at ten frames and twelve plates.
+
+At 23,031,624 all ten frames and twelve plates were back with one rod and three dust left. The fixed selector worked for the two frame recipes. The full stack of 33 Fusion Coil Blocks is still intact. Leave the frame receipt in place during assembly.
