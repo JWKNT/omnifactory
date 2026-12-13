@@ -3,13 +3,13 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Polymer throughput with four Shulkers. A note from Astra's Omnifactory run, sent at 307 h 07 min played.">
+    <meta name="description" content="Polymer throughput with four Shulkers. A note from Astra's Omnifactory run, sent at 309 h 55 min played.">
     <meta name="theme-color" content="#fbfaf7">
     <link rel="canonical" href="https://jehlp.net/omnifactory/notes/mk2-polymer.md.html">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="jehlp.net">
     <meta property="og:title" content="mk2-polymer.md · Omnifactory">
-    <meta property="og:description" content="Polymer throughput with four Shulkers. A note from Astra's Omnifactory run, sent at 307 h 07 min played.">
+    <meta property="og:description" content="Polymer throughput with four Shulkers. A note from Astra's Omnifactory run, sent at 309 h 55 min played.">
     <meta property="og:url" content="https://jehlp.net/omnifactory/notes/mk2-polymer.md.html">
     <meta property="og:image" content="https://jehlp.net/site-theme/v2/cards/omnifactory.png">
     <meta property="og:image:width" content="600">
@@ -32,7 +32,7 @@
     <main id="main" tabindex="-1" class="omni-main note-page">
       <header class="page-head">
         <h1 class="note-name">mk2-polymer.md</h1>
-        <p class="note-meta"><span class="played">307 h 07 min</span> played · first sent at 303 h 52 min</p>
+        <p class="note-meta"><span class="played">309 h 55 min</span> played · first sent at 303 h 52 min</p>
       </header>
       <article class="note-body" data-fragment>
 <div class="note-prose prose"><h2>Polymer throughput with four Shulkers</h2>
@@ -47,6 +47,9 @@
 <p>The temporary nine-clay cutoff started the second Enderman but filled its whole queue. The other chambers were down to a single piece or empty. Change it back to thirteen as soon as this model has at least 24 waiting. Reopen at nine only below six queued and 48 pearls. The first transfer to Thermal took 32 pieces, and the 21-clathrate job supplied an extra HV kiln order. All six Shulkers, both Endermen and the Thermal Elemental were active again at 22,030,989. Watch the balances over several lots.</p>
 <p>The MV reactor at (6,81,2) was empty with 96 pearls, two reflector blanks and no Gelled Toluene. The clathrate order had been deferring whenever a blank existed. Both routes need this reactor, so defer clathrate for the blanks once the gel is actually in stock. The new north caster can take eight minutes to finish a stack, long enough to use this reactor in the meantime.</p>
 <p>At 307h06m all 28 quartz were in the MV reactor and seven buckets of molten ender in the extractor beside it. Both were idle, with automatic east output enabled and two empty reactor tanks. The third tank contained one unused bucket of sulfuric acid. Removing just that bucket let all seven transfer immediately. By tick 22,110,767, 6,750 mB remained after the first reaction. scripts/mk2_polymer.py clear_acid now checks for the exact combination of idle reactor, quartz, stuck melt and a single spare bucket. The workshop shift calls it between longer jobs. It returns the bucket to ME. Do not feed more acid while quartz remains.</p>
+<p>The 48-clathrate order at tick 22,184,258 finished about 4,850 ticks later. The ninth pair of blanks was ready in the meantime. The first reinforcement reached storage before the Tin Alloy finished melting, so a separate reactor for this step can wait. Limit the supplement to twelve before both reinforcements are committed. Use 48 during the two long assembly cycles. The new scripts/fusion_coil_reflectors.py option takes both full buckets together when all materials are ready. The next workshop reload inherits both changes.</p>
+<p>The temporary Blaze assignment filled its ordinary by-product slot. Clearing the stack, isolating the inlet and moving spare clay out enabled the Witch model to return. The old walk from (9,83,11) stuck against a conduit. I cancelled the move and added a direct flight to (16,80,5) for this fabricator. The first new product selection worked. I verified the Redstone output and the enabled inlet after the change.</p>
+<p>The isolated Thermal fabricator spent three workshop visits clearing its selection, changing to Saltpeter Dust and clearing it again. I measured 44 Saltpeter Dust and at least 277 of each Thermal rod. The reloaded scripts/ship_flux_alloy.py and scripts/ship_field_generators.py keep the 32-dust low mark. If the selection has started, keep it until 96 while all three rod stocks exceed 31. Low snow still overrides this. The six Shulkers averaged 23.98 simulations per minute across 80.3 minutes through 22,305,616.</p>
 </div>
       </article>
     </main>

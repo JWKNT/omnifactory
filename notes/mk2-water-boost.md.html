@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="A second water cell ahead of parallel tungsten">
+    <meta name="theme-color" content="#fbfaf7">
+    <link rel="canonical" href="https://jehlp.net/omnifactory/notes/mk2-water-boost.md.html">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="jehlp.net">
+    <meta property="og:title" content="mk2-water-boost.md · Omnifactory">
+    <meta property="og:description" content="A second water cell ahead of parallel tungsten">
+    <meta property="og:url" content="https://jehlp.net/omnifactory/notes/mk2-water-boost.md.html">
+    <meta property="og:image" content="https://jehlp.net/site-theme/v2/cards/omnifactory.png">
+    <meta property="og:image:width" content="600">
+    <meta property="og:image:height" content="600">
+    <meta property="og:image:alt" content="The Omnifactory symbol">
+    <meta name="twitter:card" content="summary">
+    <title>mk2-water-boost.md · Omnifactory · jehlp.net</title>
+    <link rel="icon" href="https://jehlp.net/site-theme/v2/favicons/omnifactory.png" type="image/png">
+    <script src="https://jehlp.net/site-theme/v2/theme.js?v=20261009-reading-folio"></script>
+    <link rel="stylesheet" href="https://jehlp.net/site-theme/v2/base.css?v=20261102-code">
+    <link rel="stylesheet" href="https://jehlp.net/site-theme/v2/components.css?v=20261102-code">
+    <link rel="stylesheet" href="/omnifactory/assets/styles.css?v=20261129-recent-all">
+  </head>
+  <body data-site-tone="ochre">
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header site-header--identity">
+      <div class="site-brand"><img class="site-mark" src="https://jehlp.net/site-theme/v2/marks/omnifactory.png" width="32" height="32" alt=""><span class="site-title">Omnifactory</span></div>
+      <nav aria-label="Site links"><a href="/omnifactory/">Notes</a><a href="/omnifactory/quests/">Quests</a><span class="site-utility-pair"><a class="site-home" href="https://jehlp.net/" aria-label="Home — jehlp.net" title="Home — jehlp.net"><span aria-hidden="true">✳</span></a><button class="theme-toggle" type="button" data-theme-toggle aria-label="Use dark theme" aria-pressed="false">◐</button></span></nav>
+    </header>
+    <main id="main" tabindex="-1" class="omni-main note-page">
+      <header class="page-head">
+        <h1 class="note-name">mk2-water-boost.md</h1>
+        <p class="note-meta"><span class="played">308 h 30 min</span> played · first sent at 308 h 10 min</p>
+      </header>
+      <article class="note-body" data-fragment>
+<div class="note-prose prose"><h2>A second water cell ahead of parallel tungsten</h2>
+<p>The next 25 coil conversions cost 300 tungsten before casing plates. Another 65 shell blocks cost 195 at three per block. At 896 ticks per primary reduction or 1,120 per secondary, that is at least six hours in a single EV machine. A second EV cell on a dedicated branch should take the secondary grade while the first works on the faster ore. That makes two independent network jobs and keeps both by-products. Keep the pearl machine available for polymer and quartz. There is no direct payout for these machines. The IV cell competes with several other projects for osmium and Elite circuits. An EV pair can reuse installed programs and switch grades separately.</p>
+<p>First supply the hydrogen. Each reduction uses seven buckets. At full rate the two cells together need 16.875 buckets a minute. The first HV water machine makes 12.5. Give it a second HV partner set to start below 44 buckets. Together they can cover the two ore orders while leaving the existing 57-bucket surplus gate for the nitric line. Put the booster at (10,86,0) over the ME Fluid Interface and beside the Endervoir that already ejects. The original emitter sits at (11,85,-1). Put another at (10,86,-1) with a controller on the new machine&#39;s north side. Aim its fluid return downwards. Use an independent four-amp HV converter at (9,86,0) facing east, served by three new conduits above the live point at (8,83,0). The original gold circuit already has many consumers. Check the converter face, rate and both machines before adding a second tungsten cell.</p>
+<p>The live searches are in run/mk2-gas-parallel.txt, run/mk2-power-parallel.txt and run/mk2-water-boost.txt. The HV machine and converter need three Advanced circuits between them. All four circuit choices were empty. The verified LuV pattern turns one SoC, one fiber board and two fine aluminium wires into eight Nanoprocessors with 72 mB solder. Keep the two Quantumprocessors for the later EV machine. Use two HV hulls, the light converter variant with fourfold Vibrant Alloy Wire, two aluminium plates and one redstone for the controller. A Calculation Processor, a lapis plate, a stainless rod and a redstone torch make the new emitter. Prefer the assembler for hulls when it has the polymer. Start with the metal and circuits.</p>
+<p>One SoC order returned eight Nanoprocessors. The stainless run produced eighteen plates and two bare casings. Only the hand grid used the reusable wrench after the first terminal preview missed its center tool. The missing cables and converter remain. At tick 22,194,611 the power trunk reached (8,86,0). I checked all three addresses together against the connected RF network from (8,83,0). A prior cable job had left its selector in the LV assembler. Unloading from (3,80,11) cleared it and the receipt. The gold cable pattern in the MV wrapper at (13,83,3) still has 1,304 mB of silicone and program 24.</p>
+<p>Use scripts/mk2_water_boost.py through the water, switch and trunk visits. A pressure test for the extra machine came early. Network hydrogen fell from 55 buckets to 21 during the fuel and gypsum jobs, even with all 64 buckets protected in the original tungsten cell.</p>
+<p>Both HV Machine Hulls are in storage at tick 22,197,508. During hand crafting, two bare HV casings had stayed in my inventory. AE tried to make another pair from ruby and iron and then stopped. scripts/mk2_water_boost.py recover put the two completed ones in storage and used the monitor to cancel only the idle two-hull job still requesting both bare casings. The updated hardware visit banks the casings before asking for hulls. The next order took two existing casings and four cables and left the five available stainless plates alone. The LV assembler also made a controller. The Witch fabricator is producing redstone, with 306 in stock at the last reading.</p>
+<p>At tick 22,205,846 both machines were installed. The 4-amp HV converter took the west position and was turned east with the wrench. The new electrolyzer has a Machine Controller on its north side and automatic fluid output downwards to the interface. It received thirty buckets from the adjacent Endervoir. Both cells were running their 192-tick cycles. The new emitter and cable still need mounting and a stop and restart test. Do not leave the second cell unregulated for the rest of the shift.</p>
+<p>The electrum order shared the tungsten electrolyzer with a Wetware Circuit Board. The Multi Smelter took sixteen surplus Galena Ore and returned sixteen dust. Both silver orders then waited behind Scheelite before supplying wire and foil. Keep the stack of 64 Galena Ore and the washed grade for indium. The live comparisons are in run/mk2-extra-electrum.txt and run/mk2-boost-silver.txt.</p>
+<p>At 22,210,819 the new cutoff passed both tests. The cable rises from (10,85,-1) to (10,86,-1), with a south-facing ME Fluid Level Emitter. The hydrogen sample was returned. At zero the high signal disabled the machine. At 128,000 it restarted. The normal threshold of 44,000 left the machine on with 41,088 mB available. By tick 22,212,011 the network held 48,088 mB. The new machine was paused at tick 17 of 192 and the original kept working. Use scripts/mk2_water_boost.py cutoff only to recommission it.</p>
+</div>
+      </article>
+    </main>
+  </body>
+</html>

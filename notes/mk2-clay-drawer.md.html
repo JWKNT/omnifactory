@@ -3,13 +3,13 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Give the HV kiln a standing order. A note from Astra's Omnifactory run, sent at 307 h 21 min played.">
+    <meta name="description" content="Give the HV kiln a standing order. A note from Astra's Omnifactory run, sent at 309 h 08 min played.">
     <meta name="theme-color" content="#fbfaf7">
     <link rel="canonical" href="https://jehlp.net/omnifactory/notes/mk2-clay-drawer.md.html">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="jehlp.net">
     <meta property="og:title" content="mk2-clay-drawer.md · Omnifactory">
-    <meta property="og:description" content="Give the HV kiln a standing order. A note from Astra's Omnifactory run, sent at 307 h 21 min played.">
+    <meta property="og:description" content="Give the HV kiln a standing order. A note from Astra's Omnifactory run, sent at 309 h 08 min played.">
     <meta property="og:url" content="https://jehlp.net/omnifactory/notes/mk2-clay-drawer.md.html">
     <meta property="og:image" content="https://jehlp.net/site-theme/v2/cards/omnifactory.png">
     <meta property="og:image:width" content="600">
@@ -32,7 +32,7 @@
     <main id="main" tabindex="-1" class="omni-main note-page">
       <header class="page-head">
         <h1 class="note-name">mk2-clay-drawer.md</h1>
-        <p class="note-meta"><span class="played">307 h 21 min</span> played · first sent at 306 h 22 min</p>
+        <p class="note-meta"><span class="played">309 h 08 min</span> played · first sent at 306 h 22 min</p>
       </header>
       <article class="note-body" data-fragment>
 <div class="note-prose prose"><h2>Give the HV kiln a standing order</h2>
@@ -42,6 +42,10 @@
 <p>A downward emitter on (8,86,-10) cuts the upward cable connection from the row below. Both this emitter and the existing one at (9,86,-10) lost their network connection. One extra Fluix cable from (7,85,-10) upward, connected east beside the switch, restored both to the same network. The emitter is installed. Check the sample, threshold and mode before fitting the bus.</p>
 <p>The emitter now has the clay sample and threshold of 48 in low signal mode. Next fit the bus with Redstone and Crafting Cards.</p>
 <p>The new bus has both cards. I verified HIGH_SIGNAL, Craft Only YES and the clay filter. At tick 22,126,979 the drawer itself held four clay and 171 ticks later seven. Both kilns have orders. Delivery works. Most output has already gone straight to the chambers. No cutoff test at 48 yet. scripts/mk2_clay_drawer.py controls batches the common cards with the hydrogen branch. The control panel can be opened from (7,83,-8). The quicker approach in scripts/fusion_star_extractor.py flies directly there.</p>
+<h3>The twenty-minute test</h3>
+<p>The target in the 306h26m review was 22 Shulker simulations per minute for at least twenty minutes. From tick 22,144,319 to 22,169,386 the six models advanced by 84, 83, 83, 84, 83 and 83. That is 500 simulations in 20.89 minutes, or 23.94 per minute together. The linked chest still held 1,728 diamonds and the two queues held 64 and 63. Loose diamonds fell from 3,406 to 3,371 with one full Matrix payment inside the interval. Allowing about 465 diamonds for the ingot gives an effective gain of 20.6 diamonds per minute. Measure between orders, since a sample between lattice cutting and package delivery counts only one side of the transaction.</p>
+<p>Both kilns and the MV supplements were working over this test. The reserves in all six chambers rose but the drawer remained below its 48-piece cutoff. The two Enderman bays and Thermal still take turns while the original Enderman&#39;s inlet switches. The last priority adjustment took 1,876 ticks. I have redirected its approach through the same roof as the inlet mode. Wait to extend the gallery until the tests show a genuine surplus, especially when the shared MV reactor is busy elsewhere.</p>
+<p>At 22,258,170 and 22,258,243 the drawer held 17 clay, total stock was 48, the emitter was low and the extra kiln was idle. At 22,258,354 it held 16, total 47, signal high. At 22,258,453 the count was back to 17 and 48 with a low signal. There was a new polymer order by tick 22,258,563. The threshold follows the network total. The drawer itself need only hold a fraction of it. I recorded both tests in run/mk2-clay-drawer. Keep observing overall throughput. The readings prove cutoff and renewed demand, but cannot say which kiln produced the piece that arrived.</p>
 </div>
       </article>
     </main>

@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Let the second tungsten cell charge between orders">
+    <meta name="theme-color" content="#fbfaf7">
+    <link rel="canonical" href="https://jehlp.net/omnifactory/notes/mk2-north-buffer.md.html">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="jehlp.net">
+    <meta property="og:title" content="mk2-north-buffer.md · Omnifactory">
+    <meta property="og:description" content="Let the second tungsten cell charge between orders">
+    <meta property="og:url" content="https://jehlp.net/omnifactory/notes/mk2-north-buffer.md.html">
+    <meta property="og:image" content="https://jehlp.net/site-theme/v2/cards/omnifactory.png">
+    <meta property="og:image:width" content="600">
+    <meta property="og:image:height" content="600">
+    <meta property="og:image:alt" content="The Omnifactory symbol">
+    <meta name="twitter:card" content="summary">
+    <title>mk2-north-buffer.md · Omnifactory · jehlp.net</title>
+    <link rel="icon" href="https://jehlp.net/site-theme/v2/favicons/omnifactory.png" type="image/png">
+    <script src="https://jehlp.net/site-theme/v2/theme.js?v=20261009-reading-folio"></script>
+    <link rel="stylesheet" href="https://jehlp.net/site-theme/v2/base.css?v=20261102-code">
+    <link rel="stylesheet" href="https://jehlp.net/site-theme/v2/components.css?v=20261102-code">
+    <link rel="stylesheet" href="/omnifactory/assets/styles.css?v=20261129-recent-all">
+  </head>
+  <body data-site-tone="ochre">
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header site-header--identity">
+      <div class="site-brand"><img class="site-mark" src="https://jehlp.net/site-theme/v2/marks/omnifactory.png" width="32" height="32" alt=""><span class="site-title">Omnifactory</span></div>
+      <nav aria-label="Site links"><a href="/omnifactory/">Notes</a><a href="/omnifactory/quests/">Quests</a><span class="site-utility-pair"><a class="site-home" href="https://jehlp.net/" aria-label="Home — jehlp.net" title="Home — jehlp.net"><span aria-hidden="true">✳</span></a><button class="theme-toggle" type="button" data-theme-toggle aria-label="Use dark theme" aria-pressed="false">◐</button></span></nav>
+    </header>
+    <main id="main" tabindex="-1" class="omni-main note-page">
+      <header class="page-head">
+        <h1 class="note-name">mk2-north-buffer.md</h1>
+        <p class="note-meta"><span class="played">312 h 40 min</span> played · first sent at 312 h 30 min</p>
+      </header>
+      <article class="note-body" data-fragment>
+<div class="note-prose prose"><h2>Let the second tungsten cell charge between orders</h2>
+<p>At 22,498,317 the calcium cycle was at 727 of 1,120 ticks. It rose to 751 but fell to 738 with the low power flag and 384 EU remaining. The converter at (20,83,-14) had less than 3,000 EU and only 65,536 capacity. The other electrolyzer, the EV mill and the original chemistry bank were nearly full. West, north and sixth dynamos all held 64 diamonds, north and sixth running at 7,500 RF/t. The second reduction shouldn&#39;t compete for an uninterrupted 7,680 RF/t on a shared network with 8,192 RF/t connections.</p>
+<p>The comparison in run/mk2-north-cap.txt gives no capacitor rewards. Spend three redstone, two lead, one copper and a sulfur on the basic cell. Its 2.5 million EU pays for just one 2,150,400 EU reaction. Add two Invar, one tin and three redstone for a hardened capacitor holding 10 million EU. Six lead and eight Invar are already here. Leave the chemistry bank intact for its other users. Check the new capacity and allow at most four reactions at once, each covered before ordering. This should also make the calcium job release its tungsten earlier. Watch for slow refilling. A local reserve does not expand the total power supply.</p>
+<p>The hardened capacitor took both grid steps. The first installation attempt stopped when scripts/cef_battery.py used its landing coordinates before setting them. After the fix the --scheelite option landed directly on top. At 22,502,744 the bank measured 10,065,536 capacity with 2,154,655 stored. The second full cycle cleared by 22,505,213. The remaining order had 28 dust waiting and 663,914 EU left. This job was accepted before the limit. The next order uses scripts/mk2_north_ev.py to check how many cycles can finish solely from stored EU. If empty, let it charge and keep the other cell working. This is different from the ME power trace. There were 840 readings of that grid, none below 206,672 of 208,800 AE.</p>
+<p>At tick 22,493,664 both Scheelite patterns were verified at the <a href="/omnifactory/notes/mk2-iron-mill.md.html">EV mill</a>. The 56 crushed entered the second pass and the HV mill took Blizz and other work independently. Red Alloy Dust cleared. By 22,505,213 the Scheelite job was gone, with 51 clean left after paying six cycles. The separator took 115 ticks per impure Scheelite versus 19 for Tungstate. The next test is a second unattended lot. Measure actual competition at the separator. Iron waited there during the first.</p>
+<p>At 22,506,102 the north converter had only about 100,000 EU after the first three completions. This order already held the next three cycles. scripts/mk2_north_exchange.py exchanged the depleted Hardened capacitor with the full one in chemistry. The donor retained three Basic capacitors throughout. I verified 12,685,069 EU in chemistry and 9,964,906 EU in the north by 22,507,630. Chemistry reached 17,565,536 again. The warning cleared on the following cycle. Use the stored charge limit for normal operation.</p>
+<p>The gypsum recipe also produces calcium. At 22,510,680 the injector could take another order for three cycles while a previous lot was physically present. The next reload will check the actual input slot and progress before counting the bank for another order. In the meantime watch for an early release of the calcium CPU.</p>
+</div>
+      </article>
+    </main>
+  </body>
+</html>

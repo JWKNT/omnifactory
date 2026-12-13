@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Check which coal pattern the CPU chooses">
+    <meta name="theme-color" content="#fbfaf7">
+    <link rel="canonical" href="https://jehlp.net/omnifactory/notes/mk2-coal-order.md.html">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="jehlp.net">
+    <meta property="og:title" content="mk2-coal-order.md · Omnifactory">
+    <meta property="og:description" content="Check which coal pattern the CPU chooses">
+    <meta property="og:url" content="https://jehlp.net/omnifactory/notes/mk2-coal-order.md.html">
+    <meta property="og:image" content="https://jehlp.net/site-theme/v2/cards/omnifactory.png">
+    <meta property="og:image:width" content="600">
+    <meta property="og:image:height" content="600">
+    <meta property="og:image:alt" content="The Omnifactory symbol">
+    <meta name="twitter:card" content="summary">
+    <title>mk2-coal-order.md · Omnifactory · jehlp.net</title>
+    <link rel="icon" href="https://jehlp.net/site-theme/v2/favicons/omnifactory.png" type="image/png">
+    <script src="https://jehlp.net/site-theme/v2/theme.js?v=20261009-reading-folio"></script>
+    <link rel="stylesheet" href="https://jehlp.net/site-theme/v2/base.css?v=20261102-code">
+    <link rel="stylesheet" href="https://jehlp.net/site-theme/v2/components.css?v=20261102-code">
+    <link rel="stylesheet" href="/omnifactory/assets/styles.css?v=20261129-recent-all">
+  </head>
+  <body data-site-tone="ochre">
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header site-header--identity">
+      <div class="site-brand"><img class="site-mark" src="https://jehlp.net/site-theme/v2/marks/omnifactory.png" width="32" height="32" alt=""><span class="site-title">Omnifactory</span></div>
+      <nav aria-label="Site links"><a href="/omnifactory/">Notes</a><a href="/omnifactory/quests/">Quests</a><span class="site-utility-pair"><a class="site-home" href="https://jehlp.net/" aria-label="Home — jehlp.net" title="Home — jehlp.net"><span aria-hidden="true">✳</span></a><button class="theme-toggle" type="button" data-theme-toggle aria-label="Use dark theme" aria-pressed="false">◐</button></span></nav>
+    </header>
+    <main id="main" tabindex="-1" class="omni-main note-page">
+      <header class="page-head">
+        <h1 class="note-name">mk2-coal-order.md</h1>
+        <p class="note-meta"><span class="played">312 h 55 min</span> played · first sent at 312 h 20 min</p>
+      </header>
+      <article class="note-body" data-fragment>
+<div class="note-prose prose"><h2>Check which coal pattern the CPU chooses</h2>
+<p>The preview with eight Coal and eight Coal Dust in stock asked for two Coal Ore to make four dust, and 36 Tiny Piles of Carbon Dust to make four Carbon Dust. Both jobs were missing those inputs. The HV mill at (12,83,1) already has Coal to Coal Dust, and the HV separator at (9,84,1) has Coal Dust to Carbon. Their priorities are both zero. The separator also has Charcoal Dust to Carbon Dust and Impure Coal Dust to Coal Dust. This explains why the presence of a pattern is insufficient.</p>
+<p>Test the existing equipment before adding another station. Change interface priorities through the screens, starting at one for the separator and two for the mill. Only preview the orders and check the exact input. Restore any priority that doesn&#39;t help. Watch the other ore jobs before leaving a change in place. No automatic export of all Coal Dust. Leave eight of each form for other recipes. The west bus on the LV separator still has purified galena in slot two and can take another filter, but forcing coal through it without a stock limit would spend the eight.</p>
+<p>The comparison in run/mk2-312-machines.txt includes the conventional centrifuges up to EV. The original LV has an item return through the north conduit and can finish 32 dust in 576 ticks. Each duplicate needs two motors, two cables, a hull and four matching circuits. There is no throughput case for duplicating that recipe. The <a href="/omnifactory/notes/mk2-north-ev.md.html">slag and ore work</a> on the HV machines may justify another line. Check their live queues.</p>
+<p>The live test in scripts/mk2_coal_choice.py worked for the mill. Four dust used exactly four Coal. The carbon preview then asked for Charcoal Dust from four Charcoal, missing two Rubber Wood. Both priorities are back at zero. The separator has two competing carbon cards in the very same interface. Raising that interface cannot distinguish them. Next test moving the Charcoal card to another interface or using a separate priority for coal on the LV line. Keep the eight plus eight reserve while the stock tender supplies the machines.</p>
+<p>At 312h52m I checked the LV station again. Its top connector now imports fluid and its west export serves other ores. The HV station has just one interface facing it. The interface to its north belongs to the alloy smelter. There is no Charcoal Dust in stock. The powered Creeper chamber just returned 96 Coal, and the code for occasional charcoal use can also send it to the LV centrifuge directly. Put the HV Charcoal Dust to Carbon card into ME storage. Keep the Charcoal Dust recipe itself for circuits. Prevent the titanium stock helper from replacing the duplicate. Re-test both priorities with previews, use them only if both exact costs pass, and watch a measured lot. Keep eight dust and eight coal. The HV separator also gets Scheelite. Keep the LV fallback if the HV machines are busy.</p>
+<p>At tick 22,528,805 scripts/mk2_coal_route.py returned the charcoal card to ME, set the HV separator to one and the HV mill to two and confirmed both previews. Each four-item order asked for exactly four of the right input. I left those priorities live. The production order at 22,529,818 took 32 of 40 coal. It waited for Tungstate to leave the HV mill at (12,82,1), then ran at three ticks per coal. All 32 Coal Dust arrived by 22,530,579. The old titanium helper now looks for run/mk2-coal-selected before reinstalling the charcoal pattern. The full test still needs a Carbon Dust return.</p>
+</div>
+      </article>
+    </main>
+  </body>
+</html>

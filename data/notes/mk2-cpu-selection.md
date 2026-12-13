@@ -1,0 +1,5 @@
+# Save larger crafting CPUs for deep orders
+
+A direct iron or plate order can occupy a large crafting CPU for several minutes, leaving the short chain of supporting recipes for the next machine unable to start. A free 1k can carry the direct request. The confirmation screen on the running pack cycles through the available CPUs and shows the selected capacity. The installed AE2 code and a screen trial both supported using this control. The first three subsequent orders needed 896, 70 and 17 bytes. Each selected a 1k unit with a 4k free. Beryllium Plate started returning and the first EV case appeared.
+
+scripts/workshop_cpu_choice.py checks storage inputs, recipe contents and byte counts on each selection. Automatic stays selected for requests above 1k or if only one size class is available. The helper writes actual choices in run/mk2-cpu-choice.tsv. scripts/verified_processing_order.py calls it after verifying the feed. The shared heavy_plating.order helper also opts in for general workshop requests through harness/tools_ae2.py. Check that both large and small jobs start as the shift progresses. A new CPU still helps if all fifteen are busy.

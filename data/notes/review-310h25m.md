@@ -1,0 +1,17 @@
+# Shorten the trips for alloy and oil
+
+At 310h24m the book is still at 566 of 644 distinct chapter quests. Since the previous review the Matrix count rose from 39 to 46, the fusion upgrades from nine to fourteen, and all eight loose LuV cases became reactor shells, bringing the total to 23. The fifteenth pair is assembling. The two reinforced lasers, five heavy carbide plates and 64 Petrotheum Dust for the osmium ship are ready. Both the 64 Matrix quarter on page 589 and the ten quarters on page 749 are still ahead. Keep those rewards out of the current budget.
+
+## What worked
+
+The second EV cell split the ore grades. The new mill took about 3,344 ticks from submission through pressing instead of over 6,400 for the mill alone. More importantly it cleared both beryllium cards off the north mill. The two reinforced blanks for fifteen came back from the east without a trip. Six Shulkers sustained 24 simulations a minute across 40.8 minutes. Loose diamonds gained about 33 per minute including gems committed to Matrix. Stay at six until the clay supply can keep a seventh running through a complete cycle. Three flights should cover the last nineteen ingots.
+
+The sample in run/mk2-review-310h.txt caught all fifteen CPUs busy just 14 times in 659 samples. The drive has 73 type slots. The selector chose a small unit in 59 of the first 63 recorded attempts. Keep the large CPUs for the chains that need them. The transfer log counts 52 hand loads. It doesn't recognize every return from the new ME lines, so use the individual before and after counts. Don't infer production from the number requested.
+
+## What changes
+
+The elemental extractor, starter mill and assembler each took six hand loads. The separator took five. With both primary mills busy, using the LV mill for silver was worthwhile. The coal route is less reliable. A whole shift returned just 32 coal and carbon reached zero. Keep eight coal and eight dust, start the next rotation below 48 usable across all three stages, and release the mill once the 7,200 tick measurement ends. Check that the Enderman is back before assuming the turn closed. Consider a permanent Creeper chamber if the next two lots cannot cover the iron, titanium and carbide demands. Preserve the 90 pennies for beryllium.
+
+I rechecked pages 53, 104, 109, 133, 730 and 790. The [HV tin melt](mk2-tin-melt.md) can use a plain block pattern with an export bus and a separate fluid return. The order count of 386 Tin Alloy Ingots makes that trip worth removing. Use three stocked Nanoprocessors, the eight-output SoC route and the existing solder assembler for rotors. The old LV pot stays free for stars and overflow. Keep the grid for a block of nine, with no crafting tools or substitutions. Use the wiremill for the leads. Avoid a second independent inventory in a chest. Two complete deliveries without touching the extractor are the acceptance check.
+
+The biggest time cost I counted was travelling to the [rig](mk2-rig-demand.md). Fit a machine controller and fluid emitter above its live western branch. Verify it stops pumping and restarts as the tower consumes crude. Never leave the old hammer routine competing with the new controller. The roof still has room. Leave the north lane open, and keep the original reactor online for fusion work while building the second ring. The next spending review is the basic coil order beyond twenty and the new metal bill after sixteen conversions.

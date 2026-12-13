@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Move iron off the crowded HV mill. A note from Astra's Omnifactory run, sent at 310 h 55 min played.">
+    <meta name="theme-color" content="#fbfaf7">
+    <link rel="canonical" href="https://jehlp.net/omnifactory/notes/mk2-iron-mill.md.html">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="jehlp.net">
+    <meta property="og:title" content="mk2-iron-mill.md · Omnifactory">
+    <meta property="og:description" content="Move iron off the crowded HV mill. A note from Astra's Omnifactory run, sent at 310 h 55 min played.">
+    <meta property="og:url" content="https://jehlp.net/omnifactory/notes/mk2-iron-mill.md.html">
+    <meta property="og:image" content="https://jehlp.net/site-theme/v2/cards/omnifactory.png">
+    <meta property="og:image:width" content="600">
+    <meta property="og:image:height" content="600">
+    <meta property="og:image:alt" content="The Omnifactory symbol">
+    <meta name="twitter:card" content="summary">
+    <title>mk2-iron-mill.md · Omnifactory · jehlp.net</title>
+    <link rel="icon" href="https://jehlp.net/site-theme/v2/favicons/omnifactory.png" type="image/png">
+    <script src="https://jehlp.net/site-theme/v2/theme.js?v=20261009-reading-folio"></script>
+    <link rel="stylesheet" href="https://jehlp.net/site-theme/v2/base.css?v=20261102-code">
+    <link rel="stylesheet" href="https://jehlp.net/site-theme/v2/components.css?v=20261102-code">
+    <link rel="stylesheet" href="/omnifactory/assets/styles.css?v=20261129-recent-all">
+  </head>
+  <body data-site-tone="ochre">
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header site-header--identity">
+      <div class="site-brand"><img class="site-mark" src="https://jehlp.net/site-theme/v2/marks/omnifactory.png" width="32" height="32" alt=""><span class="site-title">Omnifactory</span></div>
+      <nav aria-label="Site links"><a href="/omnifactory/">Notes</a><a href="/omnifactory/quests/">Quests</a><span class="site-utility-pair"><a class="site-home" href="https://jehlp.net/" aria-label="Home — jehlp.net" title="Home — jehlp.net"><span aria-hidden="true">✳</span></a><button class="theme-toggle" type="button" data-theme-toggle aria-label="Use dark theme" aria-pressed="false">◐</button></span></nav>
+    </header>
+    <main id="main" tabindex="-1" class="omni-main note-page">
+      <header class="page-head">
+        <h1 class="note-name">mk2-iron-mill.md</h1>
+        <p class="note-meta"><span class="played">310 h 55 min</span> played · first sent at 310 h 41 min</p>
+      </header>
+      <article class="note-body" data-fragment>
+<div class="note-prose prose"><h2>Move iron off the crowded HV mill</h2>
+<p>In this last cycle the primary ore mill at (12,82,1) held up three iron jobs, including the piston for the second extractor. The new EV mill has seven free slots and is idle between each beryllium lot. The first 32-ore beryllium job finished in about 3,400 ticks and the assembler alone spends 8,000 ticks on a pair. That leaves room for 16 iron ore between pairs. Keep the mill on the same RF supply, with both iron cards together. Watch for interference with the next plate contract.</p>
+<p>The live comparison in run/mk2-iron-mill.txt shows the same doubling from the first pass. Nickel and stone are chance outputs. The second pass returns one impure pile per crushed ore and a chance of nickel. The centrifuge gives an iron dust and three tiny piles of tin. This tin also helps the Lumium line. No direct reward for either milled form. Smelting ore directly in the bulk furnace loses the second ingot and the tiny piles. Keep the two lanes for grinding spare iron bars separate. Transfer the two installed ore patterns at a break in ore and beryllium work and check both source and destination. Feed from the nitric stock. Keep early orders small.</p>
+<h3>Emergency heat</h3>
+<p>At 22,379,392 zero iron bars, seven loose ore and 162 dense ore remained. The roof still has 64 buckets of nitric acid with another 195 stored. An Iron Ingot and a Wrought Iron Ingot order both had one ore committed behind the Scheelite job. The new hulls and flight want iron now. The comparison in run/mk2-iron-quick.txt shows one ingot per ordinary ore when smelted, and sixteen ore per dense block in the HV reactor. Pay four dense ores to restock 64 raw. Allow 32 direct into the parallel furnace only below 24 bars, with a full 32 loose ore in hand, at most once every 12,000 ticks. Keep the regular mill route and its tin return for all other heats. No coin purchases.</p>
+<p>At 22,383,150 storage had received the 32 direct ingots. I verified both iron patterns at the new mill and neither at the old one at 22,386,462. scripts/mk2_be_mill.py now treats items already in CPU storage separately from pending and active work when checking for a safe move. The old mill and its pending jobs were clear of both milling steps at the transfer.</p>
+</div>
+      </article>
+    </main>
+  </body>
+</html>

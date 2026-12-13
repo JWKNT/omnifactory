@@ -1,0 +1,15 @@
+# Upgrades nine through twelve
+
+Page 749 needs 32 Fusion Coil Blocks and its controller consumes one more. It pays ten quarters, too late for the initial metal. Page 589's quarter can free some working money after 64 Matrix Ingots. Hold the five current quarters against the twenty-five beryllium contracts after number eight. The ninth contract can break one quarter into five nickels. Use four across these four upgrades, with an individual receipt each time. The fifth nickel stays for thirteen. Do not spend the other four quarters. See [the ore alternatives](mk2-beryllium.md) and run/mk2-nine-twelve.txt for the live recipe and reward comparison. None of the sixteen checked components pays directly.
+
+## Metal and fields
+
+At the end of number eight there will be twelve unconverted blocks if the combined inventory stays at twenty. Keep the limit at twenty. Allocate four of the twelve to this batch. Each conversion needs two more reflectors and two more MV fields. The four pairs require 256 beryllium plates, 36,864 mB Tin Alloy, 32 carbide plates and eight reinforced blanks. Keep twelve extra carbide plates for sensors. The blanks take 32 iridium plates, 32 tungsten plates and eight diamond dust. The carbide line takes another sixteen tungsten with carbon. That makes 48 more tungsten before casing orders. Keep the north still enabled for its automatic consumable supply. Use the existing quarter change, tin and iron, fast iridium, compressor and reflector recipes. Eight plates per lot on the metal press give the full yield. Charge the fast furnace only with its power bank and plasma checks passing. Restore priority after every freezer order.
+
+The next eight MV fields take 32 Microcircuits, 32 Energetic Alloy Wires and eight Ender Eyes through the molecular patterns. The grid avoids changing the assembler fluid. Two circuits remain after the eighth pair. Four SoCs through the IV recipe will suffice with four epoxy boards, eight fine wires and 288 mB solder. The new 29-chip shelf can also serve Refined Circuits.
+
+## Processor reserve
+
+Use the verified Wetware corner substitution. Restock four processors before each conversion and preserve eight. Each of the four runs takes one Wetware Circuit Board, four advanced chips, four Naquadah Alloy Wires and 1,000 mB of medium. More boards need eight cells, a multilayer board and four buckets apiece. The three advanced wafers beside nine advanced chips cover the new sixteen after two cuts. The 13 Naquadah and eleven Osmiridium Ingots cover four more heats on the two-for-one alloy recipe. The wiremill and extruder both give two wires per bar. The wiremill already has a pattern. Leave room for the UV hatch line afterward.
+
+The furnace and freezer receipts will use the upgrade number. Start only the next pair when the previous conversion is visible. The tin assembler consumes 9,216 mB per pair even when one reflector is already in storage. Watch the actual charge before refilling. The 12th upgrade is the next stop to reassess the split between blocks, controller and hatch stock.

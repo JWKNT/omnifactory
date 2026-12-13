@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Free the north mill for short orders. A note from Astra's Omnifactory run, sent at 310 h 16 min played.">
+    <meta name="theme-color" content="#fbfaf7">
+    <link rel="canonical" href="https://jehlp.net/omnifactory/notes/mk2-be-mill.md.html">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="jehlp.net">
+    <meta property="og:title" content="mk2-be-mill.md · Omnifactory">
+    <meta property="og:description" content="Free the north mill for short orders. A note from Astra's Omnifactory run, sent at 310 h 16 min played.">
+    <meta property="og:url" content="https://jehlp.net/omnifactory/notes/mk2-be-mill.md.html">
+    <meta property="og:image" content="https://jehlp.net/site-theme/v2/cards/omnifactory.png">
+    <meta property="og:image:width" content="600">
+    <meta property="og:image:height" content="600">
+    <meta property="og:image:alt" content="The Omnifactory symbol">
+    <meta name="twitter:card" content="summary">
+    <title>mk2-be-mill.md · Omnifactory · jehlp.net</title>
+    <link rel="icon" href="https://jehlp.net/site-theme/v2/favicons/omnifactory.png" type="image/png">
+    <script src="https://jehlp.net/site-theme/v2/theme.js?v=20261009-reading-folio"></script>
+    <link rel="stylesheet" href="https://jehlp.net/site-theme/v2/base.css?v=20261102-code">
+    <link rel="stylesheet" href="https://jehlp.net/site-theme/v2/components.css?v=20261102-code">
+    <link rel="stylesheet" href="/omnifactory/assets/styles.css?v=20261129-recent-all">
+  </head>
+  <body data-site-tone="ochre">
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header site-header--identity">
+      <div class="site-brand"><img class="site-mark" src="https://jehlp.net/site-theme/v2/marks/omnifactory.png" width="32" height="32" alt=""><span class="site-title">Omnifactory</span></div>
+      <nav aria-label="Site links"><a href="/omnifactory/">Notes</a><a href="/omnifactory/quests/">Quests</a><span class="site-utility-pair"><a class="site-home" href="https://jehlp.net/" aria-label="Home — jehlp.net" title="Home — jehlp.net"><span aria-hidden="true">✳</span></a><button class="theme-toggle" type="button" data-theme-toggle aria-label="Use dark theme" aria-pressed="false">◐</button></span></nav>
+    </header>
+    <main id="main" tabindex="-1" class="omni-main note-page">
+      <header class="page-head">
+        <h1 class="note-name">mk2-be-mill.md</h1>
+        <p class="note-meta"><span class="played">310 h 16 min</span> played · first sent at 309 h 41 min</p>
+      </header>
+      <article class="note-body" data-fragment>
+<div class="note-prose prose"><h2>Free the north mill for short orders</h2>
+<p>Number thirteen has a 64-plate job in the north HV mill. At tick 22,296,974 I counted 29 crushed ore remaining and another 32 crushed Quartzite, twelve Tin Ingots and part of a Phosphorus order waiting on the same machine. All three workshop mill interfaces are full. An independent EV pulverizer should save 3,200 of 6,400 ticks on each of the remaining twenty stacks, or about 53 minutes of mill time. The dual pass keeps the two plates per ore yield. It also frees the north mill for casing and network supplies.</p>
+<p>I compared the prices in run/mk2-be-mill-choice.txt and run/mk2-mill-prices.txt. No mill reward. A third HV would release the queue but still take over five minutes per lot. The IV option needs double the annealed copper, plus tungstensteel, platinum and two Elite circuits just as we need more sensors and casings. The EV version uses six of eleven Titanium Rods, both magnetic rods, one stocked small gear and two of three Quantumprocessors. Assemble two EV hulls with plastic. Use the last Quantumprocessor for a new converter, then the four-output IV recipe before the next sensor. The ZPM circuit assembler still holds growth medium. Use four of the 34 steel bars, four Diamond Dust and one normal diamond for the head. Keep twelve steel bars free. Budget nineteen titanium plates and thirteen single aluminium cables altogether.</p>
+<p>The chemistry line has no spare face and the east converter feeds a furnace directly. The projector power trunk is live at (21,83,-13). Fit a converter at (21,84,-13) facing west to (20,84,-13). The full ME Interface at (20,84,-12) would sit on the live glass cable. All three spaces were clear. Keep the walking route and hydrogen ports below intact. Install both beryllium cards only between paid lots. Confirm both passes and all 64 plates before relying on the time saving. Reserve the first interface for the east compressor.</p>
+<p>At 22,311,449 the diamond head and both motors were ready. A single request for two motors needed 1,082 bytes and waited behind the larger jobs. Two separate calls to drive worked. The first seven Rutile Ore returned 42 crushed, and the mill took 36 for a second pass. Run millti, drive, frame, feeder, spin and linkparts with the east interface installed. scripts/mk2_be_mill.py now has millmount and millcards for the two final visits. Make sure the main shift has reloaded the new scripts/mk2_reflector_feed.py before moving the cards. Check all outstanding Beryllium orders.</p>
+<h3>Commissioning</h3>
+<p>The second case used the five new titanium ingots and three remaining plates. All three machines or interfaces fitted in the surveyed positions. I read 65,536 EU in both the converter and the Universal Pulverizer. The west-facing converter powers the mill directly. The mill points north. Its output, input override and automatic return all use the south side. The new ME Interface at (20,84,-12) was online at 22,332,619.</p>
+<p>The first stack for fourteen cleared the old mill before the move. At 22,333,181 both cards had reached the new interface, with neither in the north mill or the pack. scripts/mk2_reflector_feed.py follows the new destination when run/mk2-mill-beryllium is present. Seven free recipe slots remain on the EV machine, two on the north. At 22,335,253 the first real order was under way. The first pass takes 50 ticks per ore with 32 ore in the job. Verify crushed ore and plate counts on the second pass.</p>
+<p>I measured the second pass by its product. At 22,336,839 the input list showed crushed ore but the last raw-ore operation was still completing. The next work record showed 25 ticks, 768 EU/t and an Impure Pile of Beryllium Dust. At 22,338,597 all 64 plates were in stock. About 3,344 ticks from the end of the order visit, including the smelter and press, against 6,400 ticks of HV mill time alone. Keep both passes here.</p>
+</div>
+      </article>
+    </main>
+  </body>
+</html>

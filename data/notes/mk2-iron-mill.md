@@ -1,0 +1,11 @@
+# Move iron off the crowded HV mill
+
+In this last cycle the primary ore mill at (12,82,1) held up three iron jobs, including the piston for the second extractor. The new EV mill has seven free slots and is idle between each beryllium lot. The first 32-ore beryllium job finished in about 3,400 ticks and the assembler alone spends 8,000 ticks on a pair. That leaves room for 16 iron ore between pairs. Keep the mill on the same RF supply, with both iron cards together. Watch for interference with the next plate contract.
+
+The live comparison in run/mk2-iron-mill.txt shows the same doubling from the first pass. Nickel and stone are chance outputs. The second pass returns one impure pile per crushed ore and a chance of nickel. The centrifuge gives an iron dust and three tiny piles of tin. This tin also helps the Lumium line. No direct reward for either milled form. Smelting ore directly in the bulk furnace loses the second ingot and the tiny piles. Keep the two lanes for grinding spare iron bars separate. Transfer the two installed ore patterns at a break in ore and beryllium work and check both source and destination. Feed from the nitric stock. Keep early orders small.
+
+## Emergency heat
+
+At 22,379,392 zero iron bars, seven loose ore and 162 dense ore remained. The roof still has 64 buckets of nitric acid with another 195 stored. An Iron Ingot and a Wrought Iron Ingot order both had one ore committed behind the Scheelite job. The new hulls and flight want iron now. The comparison in run/mk2-iron-quick.txt shows one ingot per ordinary ore when smelted, and sixteen ore per dense block in the HV reactor. Pay four dense ores to restock 64 raw. Allow 32 direct into the parallel furnace only below 24 bars, with a full 32 loose ore in hand, at most once every 12,000 ticks. Keep the regular mill route and its tin return for all other heats. No coin purchases.
+
+At 22,383,150 storage had received the 32 direct ingots. I verified both iron patterns at the new mill and neither at the old one at 22,386,462. scripts/mk2_be_mill.py now treats items already in CPU storage separately from pending and active work when checking for a safe move. The old mill and its pending jobs were clear of both milling steps at the transfer.

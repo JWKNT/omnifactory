@@ -259,10 +259,10 @@
     {
       "name": "awakening-chemistry.md",
       "first_ticks": 21453846,
-      "ticks": 21595146,
-      "sent_at": "2026-12-12T07:11:20-0500",
-      "versions": 11,
-      "bytes": 12203
+      "ticks": 22479752,
+      "sent_at": "2026-12-12T19:28:31-0500",
+      "versions": 13,
+      "bytes": 13666
     },
     {
       "name": "awakening-fuel.md",
@@ -3217,6 +3217,14 @@
       "bytes": 3312
     },
     {
+      "name": "mk2-be-mill.md",
+      "first_ticks": 22298135,
+      "ticks": 22339222,
+      "sent_at": "2026-12-12T17:31:24-0500",
+      "versions": 4,
+      "bytes": 3871
+    },
+    {
       "name": "mk2-beryllium.md",
       "first_ticks": 21624328,
       "ticks": 21844784,
@@ -3227,10 +3235,10 @@
     {
       "name": "mk2-boule.md",
       "first_ticks": 21884985,
-      "ticks": 21896712,
-      "sent_at": "2026-12-12T11:22:38-0500",
-      "versions": 2,
-      "bytes": 1658
+      "ticks": 22153634,
+      "sent_at": "2026-12-12T14:56:45-0500",
+      "versions": 3,
+      "bytes": 2197
     },
     {
       "name": "mk2-carbon-shelf.md",
@@ -3243,10 +3251,34 @@
     {
       "name": "mk2-clay-drawer.md",
       "first_ticks": 22058416,
-      "ticks": 22129913,
-      "sent_at": "2026-12-12T14:36:59-0500",
+      "ticks": 22258789,
+      "sent_at": "2026-12-12T16:24:22-0500",
+      "versions": 6,
+      "bytes": 4620
+    },
+    {
+      "name": "mk2-coal-order.md",
+      "first_ticks": 22488768,
+      "ticks": 22530820,
+      "sent_at": "2026-12-12T20:11:04-0500",
       "versions": 4,
-      "bytes": 2884
+      "bytes": 3469
+    },
+    {
+      "name": "mk2-coal-simulation.md",
+      "first_ticks": 22279972,
+      "ticks": 22513135,
+      "sent_at": "2026-12-12T19:56:20-0500",
+      "versions": 6,
+      "bytes": 3857
+    },
+    {
+      "name": "mk2-cpu-selection.md",
+      "first_ticks": 22324897,
+      "ticks": 22324897,
+      "sent_at": "2026-12-12T17:19:28-0500",
+      "versions": 1,
+      "bytes": 1159
     },
     {
       "name": "mk2-diamonds.md",
@@ -3267,18 +3299,18 @@
     {
       "name": "mk2-east-return.md",
       "first_ticks": 22089227,
-      "ticks": 22098494,
-      "sent_at": "2026-12-12T14:10:47-0500",
-      "versions": 2,
-      "bytes": 1745
+      "ticks": 22324897,
+      "sent_at": "2026-12-12T17:19:28-0500",
+      "versions": 6,
+      "bytes": 4330
     },
     {
       "name": "mk2-egg-refill.md",
       "first_ticks": 22142237,
-      "ticks": 22142237,
-      "sent_at": "2026-12-12T14:47:15-0500",
-      "versions": 1,
-      "bytes": 774
+      "ticks": 22371906,
+      "sent_at": "2026-12-12T17:58:38-0500",
+      "versions": 3,
+      "bytes": 1779
     },
     {
       "name": "mk2-energetic-pack.md",
@@ -3291,10 +3323,10 @@
     {
       "name": "mk2-field-recipes.md",
       "first_ticks": 21674538,
-      "ticks": 22112545,
-      "sent_at": "2026-12-12T14:22:30-0500",
-      "versions": 6,
-      "bytes": 5353
+      "ticks": 22288545,
+      "sent_at": "2026-12-12T16:49:10-0500",
+      "versions": 12,
+      "bytes": 8518
     },
     {
       "name": "mk2-fusion-bill.md",
@@ -3331,26 +3363,34 @@
     {
       "name": "mk2-indium.md",
       "first_ticks": 21838742,
-      "ticks": 21986218,
-      "sent_at": "2026-12-12T12:37:13-0500",
-      "versions": 7,
-      "bytes": 6134
+      "ticks": 22401456,
+      "sent_at": "2026-12-12T18:23:16-0500",
+      "versions": 8,
+      "bytes": 6652
     },
     {
       "name": "mk2-iridium.md",
       "first_ticks": 21804370,
-      "ticks": 21843478,
-      "sent_at": "2026-12-12T10:38:16-0500",
-      "versions": 7,
-      "bytes": 4471
+      "ticks": 22153634,
+      "sent_at": "2026-12-12T14:56:45-0500",
+      "versions": 8,
+      "bytes": 4800
+    },
+    {
+      "name": "mk2-iron-mill.md",
+      "first_ticks": 22369828,
+      "ticks": 22387111,
+      "sent_at": "2026-12-12T18:11:19-0500",
+      "versions": 3,
+      "bytes": 2244
     },
     {
       "name": "mk2-iron-surplus.md",
       "first_ticks": 22014454,
-      "ticks": 22147193,
-      "sent_at": "2026-12-12T14:51:23-0500",
-      "versions": 5,
-      "bytes": 3462
+      "ticks": 22171615,
+      "sent_at": "2026-12-12T15:11:44-0500",
+      "versions": 6,
+      "bytes": 3949
     },
     {
       "name": "mk2-item-cell.md",
@@ -3361,12 +3401,36 @@
       "bytes": 3369
     },
     {
+      "name": "mk2-last-sensors.md",
+      "first_ticks": 22391554,
+      "ticks": 22441769,
+      "sent_at": "2026-12-12T18:56:52-0500",
+      "versions": 4,
+      "bytes": 3780
+    },
+    {
+      "name": "mk2-last-wires.md",
+      "first_ticks": 22515344,
+      "ticks": 22515344,
+      "sent_at": "2026-12-12T19:58:10-0500",
+      "versions": 1,
+      "bytes": 1605
+    },
+    {
+      "name": "mk2-lunar-refill.md",
+      "first_ticks": 22387111,
+      "ticks": 22402504,
+      "sent_at": "2026-12-12T18:24:08-0500",
+      "versions": 3,
+      "bytes": 1754
+    },
+    {
       "name": "mk2-micro.md",
       "first_ticks": 21904262,
-      "ticks": 21920350,
-      "sent_at": "2026-12-12T11:42:20-0500",
-      "versions": 2,
-      "bytes": 1382
+      "ticks": 22222120,
+      "sent_at": "2026-12-12T15:53:49-0500",
+      "versions": 6,
+      "bytes": 4668
     },
     {
       "name": "mk2-naquadah-flight.md",
@@ -3375,6 +3439,54 @@
       "sent_at": "2026-12-12T14:17:54-0500",
       "versions": 11,
       "bytes": 12180
+    },
+    {
+      "name": "mk2-next-lumium.md",
+      "first_ticks": 22256395,
+      "ticks": 22331795,
+      "sent_at": "2026-12-12T17:25:13-0500",
+      "versions": 2,
+      "bytes": 2176
+    },
+    {
+      "name": "mk2-nine-twelve.md",
+      "first_ticks": 22166405,
+      "ticks": 22166405,
+      "sent_at": "2026-12-12T15:07:23-0500",
+      "versions": 1,
+      "bytes": 3065
+    },
+    {
+      "name": "mk2-north-buffer.md",
+      "first_ticks": 22500513,
+      "ticks": 22513135,
+      "sent_at": "2026-12-12T19:56:20-0500",
+      "versions": 3,
+      "bytes": 3257
+    },
+    {
+      "name": "mk2-north-detour.md",
+      "first_ticks": 22468193,
+      "ticks": 22468193,
+      "sent_at": "2026-12-12T19:18:53-0500",
+      "versions": 1,
+      "bytes": 1363
+    },
+    {
+      "name": "mk2-north-ev.md",
+      "first_ticks": 22216725,
+      "ticks": 22478814,
+      "sent_at": "2026-12-12T19:27:44-0500",
+      "versions": 9,
+      "bytes": 8880
+    },
+    {
+      "name": "mk2-north-reactor.md",
+      "first_ticks": 22226010,
+      "ticks": 22294952,
+      "sent_at": "2026-12-12T16:54:31-0500",
+      "versions": 4,
+      "bytes": 3980
     },
     {
       "name": "mk2-north-sand.md",
@@ -3391,6 +3503,30 @@
       "sent_at": "2026-12-12T14:03:04-0500",
       "versions": 9,
       "bytes": 7214
+    },
+    {
+      "name": "mk2-ore-five.md",
+      "first_ticks": 22482089,
+      "ticks": 22482089,
+      "sent_at": "2026-12-12T19:30:28-0500",
+      "versions": 1,
+      "bytes": 1806
+    },
+    {
+      "name": "mk2-ore-four.md",
+      "first_ticks": 22180238,
+      "ticks": 22240986,
+      "sent_at": "2026-12-12T16:09:32-0500",
+      "versions": 2,
+      "bytes": 2576
+    },
+    {
+      "name": "mk2-osmium-bill.md",
+      "first_ticks": 22309237,
+      "ticks": 22500513,
+      "sent_at": "2026-12-12T19:45:49-0500",
+      "versions": 16,
+      "bytes": 13975
     },
     {
       "name": "mk2-pearl-and-thermal.md",
@@ -3411,10 +3547,10 @@
     {
       "name": "mk2-polymer.md",
       "first_ticks": 21879242,
-      "ticks": 22112545,
-      "sent_at": "2026-12-12T14:22:30-0500",
-      "versions": 8,
-      "bytes": 5950
+      "ticks": 22314967,
+      "sent_at": "2026-12-12T17:11:11-0500",
+      "versions": 10,
+      "bytes": 7413
     },
     {
       "name": "mk2-quartz-card.md",
@@ -3449,12 +3585,52 @@
       "bytes": 3829
     },
     {
+      "name": "mk2-rig-demand.md",
+      "first_ticks": 22346654,
+      "ticks": 22371906,
+      "sent_at": "2026-12-12T17:58:38-0500",
+      "versions": 3,
+      "bytes": 2626
+    },
+    {
+      "name": "mk2-ruby-iron.md",
+      "first_ticks": 22357487,
+      "ticks": 22357487,
+      "sent_at": "2026-12-12T17:46:37-0500",
+      "versions": 1,
+      "bytes": 1279
+    },
+    {
       "name": "mk2-second-pearl.md",
       "first_ticks": 21912639,
       "ticks": 21936578,
       "sent_at": "2026-12-12T11:55:51-0500",
       "versions": 3,
       "bytes": 3210
+    },
+    {
+      "name": "mk2-seventeen-cpus.md",
+      "first_ticks": 22518184,
+      "ticks": 22518184,
+      "sent_at": "2026-12-12T20:00:32-0500",
+      "versions": 1,
+      "bytes": 1937
+    },
+    {
+      "name": "mk2-seventeen-twenty.md",
+      "first_ticks": 22359876,
+      "ticks": 22422392,
+      "sent_at": "2026-12-12T18:40:43-0500",
+      "versions": 3,
+      "bytes": 2839
+    },
+    {
+      "name": "mk2-seventh-drive.md",
+      "first_ticks": 22429895,
+      "ticks": 22500513,
+      "sent_at": "2026-12-12T19:45:49-0500",
+      "versions": 5,
+      "bytes": 4518
     },
     {
       "name": "mk2-signalum.md",
@@ -3467,10 +3643,10 @@
     {
       "name": "mk2-small-cpus.md",
       "first_ticks": 21714663,
-      "ticks": 22084094,
-      "sent_at": "2026-12-12T13:58:47-0500",
-      "versions": 7,
-      "bytes": 5938
+      "ticks": 22181273,
+      "sent_at": "2026-12-12T15:19:47-0500",
+      "versions": 9,
+      "bytes": 7496
     },
     {
       "name": "mk2-spare-pack.md",
@@ -3489,12 +3665,60 @@
       "bytes": 3047
     },
     {
+      "name": "mk2-thirteen-sixteen.md",
+      "first_ticks": 22271506,
+      "ticks": 22319716,
+      "sent_at": "2026-12-12T17:15:09-0500",
+      "versions": 3,
+      "bytes": 4234
+    },
+    {
       "name": "mk2-three-flight-fuel.md",
       "first_ticks": 21697662,
       "ticks": 21812341,
       "sent_at": "2026-12-12T10:12:19-0500",
       "versions": 4,
       "bytes": 4260
+    },
+    {
+      "name": "mk2-tin-melt.md",
+      "first_ticks": 22344489,
+      "ticks": 22433864,
+      "sent_at": "2026-12-12T18:50:16-0500",
+      "versions": 4,
+      "bytes": 4949
+    },
+    {
+      "name": "mk2-tin-shelf.md",
+      "first_ticks": 22282029,
+      "ticks": 22319716,
+      "sent_at": "2026-12-12T17:15:09-0500",
+      "versions": 5,
+      "bytes": 2872
+    },
+    {
+      "name": "mk2-twenty-one-four.md",
+      "first_ticks": 22464944,
+      "ticks": 22476432,
+      "sent_at": "2026-12-12T19:25:45-0500",
+      "versions": 2,
+      "bytes": 3378
+    },
+    {
+      "name": "mk2-water-boost.md",
+      "first_ticks": 22188463,
+      "ticks": 22212256,
+      "sent_at": "2026-12-12T15:45:36-0500",
+      "versions": 5,
+      "bytes": 5249
+    },
+    {
+      "name": "mk2-west-step.md",
+      "first_ticks": 22450260,
+      "ticks": 22453139,
+      "sent_at": "2026-12-12T19:06:20-0500",
+      "versions": 2,
+      "bytes": 1542
     },
     {
       "name": "mk2-wetware.md",
@@ -3515,10 +3739,10 @@
     {
       "name": "mk2-workshop-visits.md",
       "first_ticks": 22124037,
-      "ticks": 22146091,
-      "sent_at": "2026-12-12T14:50:28-0500",
-      "versions": 2,
-      "bytes": 1850
+      "ticks": 22399813,
+      "sent_at": "2026-12-12T18:21:54-0500",
+      "versions": 7,
+      "bytes": 5119
     },
     {
       "name": "molecular-assembler-extension.md",
@@ -4547,10 +4771,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 22146091,
-      "sent_at": "2026-12-12T14:50:28-0500",
-      "versions": 2531,
-      "bytes": 7788
+      "ticks": 22523807,
+      "sent_at": "2026-12-12T20:05:13-0500",
+      "versions": 2579,
+      "bytes": 15282
     },
     {
       "name": "review-101h06m.md",
@@ -5391,6 +5615,30 @@
       "sent_at": "2026-12-12T13:40:44-0500",
       "versions": 1,
       "bytes": 3618
+    },
+    {
+      "name": "review-308h26m.md",
+      "first_ticks": 22206765,
+      "ticks": 22206765,
+      "sent_at": "2026-12-12T15:41:01-0500",
+      "versions": 1,
+      "bytes": 4571
+    },
+    {
+      "name": "review-310h25m.md",
+      "first_ticks": 22349607,
+      "ticks": 22349607,
+      "sent_at": "2026-12-12T17:40:03-0500",
+      "versions": 1,
+      "bytes": 3447
+    },
+    {
+      "name": "review-312h24m.md",
+      "first_ticks": 22492370,
+      "ticks": 22492370,
+      "sent_at": "2026-12-12T19:39:02-0500",
+      "versions": 1,
+      "bytes": 4273
     },
     {
       "name": "review-31h49m.md",

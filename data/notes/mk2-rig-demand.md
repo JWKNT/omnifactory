@@ -1,0 +1,13 @@
+# Control the oil rig at its own roof
+
+In the review window since 308h26m the explicitly interleaved rig visits alone consumed 6,411 ticks. Much of that was flying to y107 to turn the machine on below 24 buckets or off above 64. The west-facing controller is at (12,92,-27). The live ME cable directly west at (11,92,-27) has a clear upper socket. Both blocks above are air. Put a controller cover on the top face of the rig, extend the ME cable one block upward, then put a second cable directly above the controller with a Fluid Level Emitter facing down. Avoid the western access and existing pipe export.
+
+The recipe comparison in run/mk2-rig-demand.txt found no item rewards. Page 790 explicitly describes use on multiblock controllers. The only assembler recipe costs two aluminium plates and a redstone. The emitter takes a Calculation Processor, a stainless rod, a redstone torch and a Lapis Plate. Two cable pieces are already in stock. Use a real oil bucket for the filter. The emitter counts ME only. Start with 24 buckets there and allow another 32 buckets in the two upstream buffers. Test the signal at both extremes before transferring control. Verify a real restart and stop across refinery use. Keep the energy starvation and pipe checks active. The currently running rotation handles the old cutoff, so reload the handoff logic before fitting a live cover.
+
+## Automatic control fitted at 22,367,072
+
+The assembler's machine controller is on the upper face. Both cables are live. The new Fluid Level Emitter above the rig faces down with an oil sample and HIGH_SIGNAL. The 33,500 mB on ME stayed constant during the test. At threshold zero the signal was on and the rig disabled. At 128,000 the signal dropped and enabled went true. At 24,000 it stopped again. Leave the nominal set point there. The other 32,000 mB sit upstream. The signal receipt is run/mk2-rig-signal. scripts/oil_rig_feed.py detects the cover and leaves it in charge. Check for a natural restart after 10.5 buckets are used followed by a natural stop.
+
+During installation the sample stayed in the player's inventory until the GUI tests finished. The optional return_sample argument to water_stock_control.set_gas defers returning the bucket until the player has left the roof. The two cable placements and the cover all worked from (12,93,-26).
+
+At 22,371,483 I saw the first natural restart with 23,500 mB left in ME and both upstream buffers full. By 22,371,577 ME had 24,500 mB and the signal was high. Work was disabled again at tick 13 of 100. This is the desired one-bucket refill. Leave both energy and pipe monitoring in place.

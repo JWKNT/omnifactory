@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Another Tier Two order for tungsten. A note from Astra's Omnifactory run, sent at 308 h 54 min played.">
+    <meta name="theme-color" content="#fbfaf7">
+    <link rel="canonical" href="https://jehlp.net/omnifactory/notes/mk2-ore-four.md.html">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="jehlp.net">
+    <meta property="og:title" content="mk2-ore-four.md · Omnifactory">
+    <meta property="og:description" content="Another Tier Two order for tungsten. A note from Astra's Omnifactory run, sent at 308 h 54 min played.">
+    <meta property="og:url" content="https://jehlp.net/omnifactory/notes/mk2-ore-four.md.html">
+    <meta property="og:image" content="https://jehlp.net/site-theme/v2/cards/omnifactory.png">
+    <meta property="og:image:width" content="600">
+    <meta property="og:image:height" content="600">
+    <meta property="og:image:alt" content="The Omnifactory symbol">
+    <meta name="twitter:card" content="summary">
+    <title>mk2-ore-four.md · Omnifactory · jehlp.net</title>
+    <link rel="icon" href="https://jehlp.net/site-theme/v2/favicons/omnifactory.png" type="image/png">
+    <script src="https://jehlp.net/site-theme/v2/theme.js?v=20261009-reading-folio"></script>
+    <link rel="stylesheet" href="https://jehlp.net/site-theme/v2/base.css?v=20261102-code">
+    <link rel="stylesheet" href="https://jehlp.net/site-theme/v2/components.css?v=20261102-code">
+    <link rel="stylesheet" href="/omnifactory/assets/styles.css?v=20261129-recent-all">
+  </head>
+  <body data-site-tone="ochre">
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header site-header--identity">
+      <div class="site-brand"><img class="site-mark" src="https://jehlp.net/site-theme/v2/marks/omnifactory.png" width="32" height="32" alt=""><span class="site-title">Omnifactory</span></div>
+      <nav aria-label="Site links"><a href="/omnifactory/">Notes</a><a href="/omnifactory/quests/">Quests</a><span class="site-utility-pair"><a class="site-home" href="https://jehlp.net/" aria-label="Home — jehlp.net" title="Home — jehlp.net"><span aria-hidden="true">✳</span></a><button class="theme-toggle" type="button" data-theme-toggle aria-label="Use dark theme" aria-pressed="false">◐</button></span></nav>
+    </header>
+    <main id="main" tabindex="-1" class="omni-main note-page">
+      <header class="page-head">
+        <h1 class="note-name">mk2-ore-four.md</h1>
+        <p class="note-meta"><span class="played">308 h 54 min</span> played · first sent at 308 h 03 min</p>
+      </header>
+      <article class="note-body" data-fragment>
+<div class="note-prose prose"><h2>Another Tier Two order for tungsten</h2>
+<p>At 308h02m there were 66 Scheelite Ore, three Tungstate Ore and 48 clean dust. The next mill lot lowered the secondary ore to 52. Even 48 further reductions would cover only four reflector pairs without any more shells. The next ore order should start while we can still pay for two more pairs. Keep the existing trigger below 168 units of unprocessed dust equivalent, counting four per rock, and under 32 carbide bars. The ship assembler itself waits until at most 32 rocks remain.</p>
+<p>The twelve JEI searches in run/mk2-fourth-ore.txt include rewards. Neither ore pays directly. A Nether trip could supply both grades. The Small Projector recipe gives 192 of each together and returns titanium feed, copper, niobium and more. Last trip matched all eight cargo lines. The secondary grade gives calcium. Prefer primary again after this trip for the faster cycle and lithium. Avoid dismantling valuable tungsten alloys to make more blanks.</p>
+<p>Reserve two flux and twelve buckets of fuel. Five flux were in storage, with another four needed across the remaining gemstone trips. Moon turf is still at 64. Prefer the lunar route for the shortage if the existing centrifuge can spare it, since that saves a Pulsating Crystal for the miner. Check the alternate matter and IV extractor routes if needed. Use the existing Microcircuit pattern for the MV diesel generator, three Electrical Steel Thrusters, six Titanium Heavy Plating, a guidance unit, both lasers, two LV fields, chest and engine core.</p>
+<p>The old third shipment receipt still enables the tungsten line. scripts/awakening_ore_ship.py now uses separate next_ship and next_fuel visits. It checks the latest gemstone cargo before starting, and all three gemstone scheduling routines defer to a pending fourth shipment. Do not send a second mission before verifying the first cargo. Check the input and output buses at (18,80,-12) and (20,80,-12), fuel hatch and run/injector-ore-4-miner-received-lines.json. If the mill is running when the shipment arrives, compare the actual projector output before moving it.</p>
+<p>Launched at 308h52m. By tick 22,240,852 the projector was empty and all eight lines had checked out against the preflight counts. Both tungsten ores rose from three to 195. There were also 128 Bauxite Ore, 64 Niobium Ore, 64 Copper Ore, 128 Sphalerite Ore, 128 Radium Salt and 64 Cassiterite Ore. The hatch retained two buckets of fuel. Three flux remain. Resume gemstone work. The next reduction can use Tungstate while the last calcium order finishes on the primary machine.</p>
+</div>
+      </article>
+    </main>
+  </body>
+</html>

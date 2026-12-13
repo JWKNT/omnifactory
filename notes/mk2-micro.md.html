@@ -3,13 +3,13 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Three boards from the idle bath. A note from Astra's Omnifactory run, sent at 304 h 26 min played.">
+    <meta name="description" content="Three boards from the idle bath. A note from Astra's Omnifactory run, sent at 308 h 38 min played.">
     <meta name="theme-color" content="#fbfaf7">
     <link rel="canonical" href="https://jehlp.net/omnifactory/notes/mk2-micro.md.html">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="jehlp.net">
     <meta property="og:title" content="mk2-micro.md · Omnifactory">
-    <meta property="og:description" content="Three boards from the idle bath. A note from Astra's Omnifactory run, sent at 304 h 26 min played.">
+    <meta property="og:description" content="Three boards from the idle bath. A note from Astra's Omnifactory run, sent at 308 h 38 min played.">
     <meta property="og:url" content="https://jehlp.net/omnifactory/notes/mk2-micro.md.html">
     <meta property="og:image" content="https://jehlp.net/site-theme/v2/cards/omnifactory.png">
     <meta property="og:image:width" content="600">
@@ -32,13 +32,21 @@
     <main id="main" tabindex="-1" class="omni-main note-page">
       <header class="page-head">
         <h1 class="note-name">mk2-micro.md</h1>
-        <p class="note-meta"><span class="played">304 h 26 min</span> played · first sent at 304 h 13 min</p>
+        <p class="note-meta"><span class="played">308 h 38 min</span> played · first sent at 304 h 13 min</p>
       </header>
       <article class="note-body" data-fragment>
 <div class="note-prose prose"><h2>Three boards from the idle bath</h2>
 <p>At 304h13m the remaining three MV generators for the first five upgraded blocks needed twelve Microcircuits. Nine 4k components will need nine more. There are three in stock. The IV assembler gives eight per SoC, Epoxy Circuit Board and two Fine Red Alloy Wire with 72 mB solder. See run/mk2-epoxy.txt and run/mk2-micro-fills.txt for the other assembler routes. Four fine wires have arrived, and a single bar through the wiremill twice makes eight more.</p>
 <p>The coater has foil export, 1,875 mB acid, space for water and a northbound caster immediately south. There are no Epoxid Bars or sheets. The resin reactor needs more epichlorhydrin, but the idle fiber bath at (13,80,-12) holds 464 mB resin. Move that to the 104 mB in the plate caster. Three sheets cost 432 mB, leaving 136. That only delays the next fiber order. Eight Wetware Processors were ready before the ASoC run and twelve are now in storage. Check both the boards and the return path, then replenish epichlorhydrin with the existing board line.</p>
 <p>The transfer succeeded at 21,906,113. Three sheets went north automatically. The coater kept replacing its single foil. The first board went by direct fallback, then the pair made sixteen more Microcircuits. There were 19 available before the last MV generator and fifteen after it. The IV line spent 216 mB solder on the three cycles.</p>
+<h3>A second run with the star lens</h3>
+<p>At 307h43m both ordinary SoCs and their wafers ran out. The eighth coil needs eight Microcircuits for two generators and there are two on hand. Two epoxy boards and four fine wires are ready. The live recipes still favor IV at eight per chip and board over four with a CPU and components at HV. Use 72 mB solder in the IV assembler. There is no direct quest payout. One doped wafer engraved with the Nether Star Lens yields two ordinary wafers. All three saw methods yield six chips per wafer. Use 22 mB lubricant per cut on the dedicated saw. Four of the 57 unengraved wafers give 48 chips. Leave the 13 advanced chips and three advanced wafers for the processors.</p>
+<p>The old EV laser proposal at (19,84,-9) now has an Advanced Chemical Reactor III. Use the IV laser at (21,86,-18) with a direct swap from the Amethyst Lens, and return the Emerald Lens for crystal orders afterward. The three lenses were accounted for on the machine and in storage. Keep both laser tickets consistent and check the output before another load.</p>
+<p>The star lens returned eight ordinary wafers at 72 ticks per pair. The first saw order gave six chips. The IV assembler used one for eight Microcircuits. At 22,162,131 the Emerald Lens was back in the laser. A four-wafer cut brought the total to 29 chips, with another three wafers available. The two fields for the eighth coil are in storage. The new engrave step in scripts/mk2_progress.py can hand the laser directly from the advanced chip pattern to the ordinary pattern when the chip bin is empty.</p>
+<h3>Glycerol covers the tenth coil</h3>
+<p>At 308h29m the allyl route had two Sodium Hydroxide Dust, seven tiny piles and no brine. See run/mk2-epoxy-soda.txt. Glycerol was already in storage, with three buckets of it and plenty of hydrochloric acid. The first bucket went into the crop reactor at (6,82,-7). It reacted for 480 ticks and the network returned its epichlorohydrin. The resin cell at (11,81,-13) took seven charges. A second bucket followed. Together they raised epoxy from 8 to 4,040 mB in the fiber bath. One glycerol remains. The old refill also tied up the player preparing hypochlorous acid in the light reactor. At (11,81,-11) program one is installed, with six buckets of each product and ten buckets of water and one chlorine remaining. Check these before asking it for light fuel. The shorter routine in scripts/mk2_micro.py now returns after a crop charge.</p>
+<p>Use the cast visit to draw one whole bucket from the idle bath, reserving at least half a bucket for fiber. The first transfer at tick 22,220,009 added a bucket of sulfuric acid to the coater and a bucket of resin to the caster. At tick 22,220,347 six Epoxid Sheets were waiting in the coater and the first was processing. The caster had 120 mB left. Each cycle takes 500 ticks. The coater replaces its copper foil from ME.</p>
+<p>A second caster visit started before the first board came back. That left 2,040 mB in the bath and 112 mB in the caster after another seven sheets. By 22,221,687 the first board and SoC had returned eight Microcircuits, bringing stock to nine. Ten sheets were still queued. The new check defers transfers when either the coater is working or sheets are waiting. Use coating for the extra copper foil and sulfuric acid.</p>
 </div>
       </article>
     </main>
