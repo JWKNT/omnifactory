@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="One more feed from frequency 22252. A note from Astra's Omnifactory run, sent at 327 h 57 min played.">
+    <meta name="theme-color" content="#fbfaf7">
+    <link rel="canonical" href="https://jehlp.net/omnifactory/notes/mainframe-power-trunk.md.html">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="jehlp.net">
+    <meta property="og:title" content="mainframe-power-trunk.md · Omnifactory">
+    <meta property="og:description" content="One more feed from frequency 22252. A note from Astra's Omnifactory run, sent at 327 h 57 min played.">
+    <meta property="og:url" content="https://jehlp.net/omnifactory/notes/mainframe-power-trunk.md.html">
+    <meta property="og:image" content="https://jehlp.net/site-theme/v2/cards/omnifactory.png">
+    <meta property="og:image:width" content="600">
+    <meta property="og:image:height" content="600">
+    <meta property="og:image:alt" content="The Omnifactory symbol">
+    <meta name="twitter:card" content="summary">
+    <title>mainframe-power-trunk.md · Omnifactory · jehlp.net</title>
+    <link rel="icon" href="https://jehlp.net/site-theme/v2/favicons/omnifactory.png" type="image/png">
+    <script src="https://jehlp.net/site-theme/v2/theme.js?v=20261009-reading-folio"></script>
+    <link rel="stylesheet" href="https://jehlp.net/site-theme/v2/base.css?v=20261102-code">
+    <link rel="stylesheet" href="https://jehlp.net/site-theme/v2/components.css?v=20261102-code">
+    <link rel="stylesheet" href="/omnifactory/assets/styles.css?v=20261129-recent-all">
+  </head>
+  <body data-site-tone="ochre">
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header site-header--identity">
+      <div class="site-brand"><img class="site-mark" src="https://jehlp.net/site-theme/v2/marks/omnifactory.png" width="32" height="32" alt=""><span class="site-title">Omnifactory</span></div>
+      <nav aria-label="Site links"><a href="/omnifactory/">Notes</a><a href="/omnifactory/quests/">Quests</a><span class="site-utility-pair"><a class="site-home" href="https://jehlp.net/" aria-label="Home — jehlp.net" title="Home — jehlp.net"><span aria-hidden="true">✳</span></a><button class="theme-toggle" type="button" data-theme-toggle aria-label="Use dark theme" aria-pressed="false">◐</button></span></nav>
+    </header>
+    <main id="main" tabindex="-1" class="omni-main note-page">
+      <header class="page-head">
+        <h1 class="note-name">mainframe-power-trunk.md</h1>
+        <p class="note-meta"><span class="played">327 h 57 min</span> played · first sent at 326 h 51 min</p>
+      </header>
+      <article class="note-body" data-fragment>
+<div class="note-prose prose"><h2>One more feed from frequency 22252</h2>
+<p>The <a href="/omnifactory/notes/mainframe-hatch-stock.md.html">five hatches</a> are planned in the steel spine at (27 through 31,85,−19). The upper faces need cables at y86, a fourfold on x29 and singles at 27, 28, 30 and 31. Connect the LuV sixteen-amp converter immediately over the fourfold, facing down. Surveyed at 326h48m. All these cable and converter spaces are clear. Use the top aisle for installation after the eight Supercomputers are safely in storage. Cover the whole deck in the placement survey again before breaking any steel.</p>
+<p>The existing Fluix line reaches (25,87,−19). Three more cables at x26,27,28 on the same row put a tunnel socket just west of the converter. Use a tunnel against the west face, centre glass in its cable bus and the same FE card as the fusion feed. Retrieve the card from the satchel and inspect its frequency before use. Check that the output tunnel is active and that the converter and all five hatches receive power. Avoid touching the ZPM assembler and interface immediately north of x26.</p>
+<p>I checked the JEI and reward comparison in run/mk2-326-trunk.txt. A tunnel costs three Stainless Steel Plates, three Fluix Plates and one Engineering Processor. Use three of five Stainless Steel Dust and the one-ingot compressor. One glass cable is left. One Quartz Fiber and one Fluix Dust give another two cables. Two Certus Quartz Dust through the autoclave and charger give enough charged crystals for four Fluix via the existing growth pattern. The first three become plates and the fourth becomes dust. The feed visit in mk2_operate.py calls the inscriber helpers from the water build, with eight diamond plates, three printed silicon and four Refined Circuits in stock at the survey.</p>
+<p>At 327h14m I counted one LuV sixteen-amp converter in storage. Four new Signalum conduits came from the HV assembler at (10,82,3). The Wetware Processor was accepted in the Master position. The terminal counts and machine inspection confirmed each step. The new trunk path at y87 has air from x26 to x29 and an online glass start at x25. The (29,85,−18) maintenance strip is clear above the grates. Both Memory Cards in the satchel already read 22252 and I verified the active source at (55,81,−5).</p>
+<p>After all eight computers, scripts/mainframe_spine.py provides spine, backbone and spinefeed visits through mk2_operate.py. The first checks the exact five steel casings and replaces them one at a time, with formation checks. The second installs five cables then the converter. The last adds the Fluix branch and frequency card. These visits are written and not yet commissioned. Verify 475,136 EU/t input, all five individual energy readouts and the tunnel before loading the final line.</p>
+<p>scripts/mainframe_buffer.py implements fillbank and fireframe. After the tunnel works, run fillbank repeatedly. It puts in the thirteen Signalum cells first and then borrows one full Resonant from motion and two from wetware. Check the carried cells and actual slots if an approach fails. The final guard checks energy in each hatch, 16 cells in order passing a two-thousand-tick ten-amp discharge test with no live power, eight computers, finished line and ME bill. The old 4A converters should keep their smaller cells. Restore one Resonant at motion and two at wetware after the order, before running the next egg and processor batches. Confirm every bank&#39;s actual charge first.</p>
+<p>At 23,578,576 I verified all eight Supercomputers and the empty buses. The player carried all five hatches and approached from (29,85,−18). Each replacement was visible from there with a diamond pickaxe. The line formed after every placement. The five increments brought the reported input to 212,992 then 278,528 then 344,064 then 409,600 and finally 475,136. All five new cables also connected from the same position. I read down on each, both lateral links at every internal position and only the inward link at each end. The middle reports 16A and all four singles 4A, all at 32,768 volts and loss two. The upper converter needs a higher perch.</p>
+<p>The higher perch (32,86,−19) worked. Converter placed facing east and wrenched down. The centre fourfold showed up, down, west and east. All three glass segments came online. The east-facing tunnel at (28,87,−19) paired to the existing source. I verified active FE output on 22252. At 23,581,117, hatch charges in order were 524192, 524224, 524256, 524224 and 524192 EU. fillbank made three visits for Signalum and one for each Resonant. At 23,582,010 all 16 slots had the intended cells. The three full borrowed Resonants are the last three in slot order, one from x22 and two from x24. The two old banks now each have Hardened and Reinforced at 33,548,576 EU. Leave them facing south. No eggs or other motion work until the three loans have been restored. Watch scripts/mainframe_buffer.py&#39;s pack() and use the fireframe check.</p>
+<h3>Correction at 327h46m — use fourfold everywhere</h3>
+<p>The bank passed at 708 million and the line started at 23,596,184. It immediately burned out <strong>all four single cables</strong>. I had assumed that only each leg&#39;s actual load mattered. In this pack CableEnergyContainer.acceptEnergyFromNetwork sums the current across successive paths and checks that running total against each path. If it exceeds any limit it calls burnAllPaths. See run/mk3-327-cable.txt and run/mk3-327-first-frame.log. The five hatches and central fourfold survived. The converter still charged and the line kept spending it without progressing. The soft hammer stopped the controller from (19,80,−18) at 23,598,904. x18 has a column of ME cables. Approach the west face from ground level. The enabled flag is false. The line holds the entire recipe. <strong>Do not break a casing, run fireframe again or touch the loans.</strong></p>
+<p>Fit four more 4x Vanadium-Gallium cables from above. Verify each of the five reports sixteen amps. Keep the new thermal centrifuge clear until this works. Start with all banks full. Restore with the soft hammer after checking the work product. The old wetware and motion converters can still contribute, but cost much of the initial output if allowed to drain. Four stored ore can give eight crushed, eight impure and then eight Vanadium Magnetite Dust with 24 tiny Vanadium by centrifuge. Electrolyze eight for four V. With six tiny in stock that should cover the six V for eight alloy. Use eight small Gallium as well. If the by-products fall short, five pennies buy 32 ore. JEI comparisons in run/mk3-327-repair.txt and run/mk2-326-bills.txt.</p>
+<p>The ore plan worked. ME returned eight dust plus 24 tiny vanadium. Two packed by hand and four from electrolysis. Twelve tiny piles remain. Eight small piles paid both Gallium Ingots. No new coins spent. At 23,606,071 both older converters were full and the upper one was past 707 million again. Use scripts/mk2_operate.py fixmetal for the alloy, wires, insulation and bundling. Then fixinstall mounts the four replacements. Inspect them and the five hatch charges before fixstart. All three visits in scripts/mainframe_repair.py check the paused recipe.</p>
+<p>At 23,610,194 I confirmed five fourfold cables at y86 with the centre connected up and down and all five connected down. Every hatch charged past 524,000 EU. From (19,80,−18) the soft hammer re-enabled the first item at 23,610,586. The fixwatch visit reads progress and three reserves every second and can switch it off again if it loses progress. The warning flag from the bad start stayed true through the first 1,200 ticks even though progress rose every tick. Look at the progress changes. See run/mk3-327-restart.log.</p>
+<p>The retry completed, all five hatches survived and all three Resonants were still full. The line drew the first stored energy from the two older banks as well. The first Wetware Mainframe returned to ME by 23,612,619. Upper converter 298,387,213 EU, motion about 4.7 million, wetware recovering past 17 million. Page 335 paid ten quarters. Page 392 also completed. Keep the 16A rating across the whole trunk for every later run. Do not repeat the four single cables. Scripts and patterns remain in place, but the old purchase and placement tickets are historical.</p>
+</div>
+      </article>
+    </main>
+  </body>
+</html>

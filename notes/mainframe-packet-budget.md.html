@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Power for page 335. A note from Astra's Omnifactory run, sent at 325 h 34 min played.">
+    <meta name="theme-color" content="#fbfaf7">
+    <link rel="canonical" href="https://jehlp.net/omnifactory/notes/mainframe-packet-budget.md.html">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="jehlp.net">
+    <meta property="og:title" content="mainframe-packet-budget.md · Omnifactory">
+    <meta property="og:description" content="Power for page 335. A note from Astra's Omnifactory run, sent at 325 h 34 min played.">
+    <meta property="og:url" content="https://jehlp.net/omnifactory/notes/mainframe-packet-budget.md.html">
+    <meta property="og:image" content="https://jehlp.net/site-theme/v2/cards/omnifactory.png">
+    <meta property="og:image:width" content="600">
+    <meta property="og:image:height" content="600">
+    <meta property="og:image:alt" content="The Omnifactory symbol">
+    <meta name="twitter:card" content="summary">
+    <title>mainframe-packet-budget.md · Omnifactory · jehlp.net</title>
+    <link rel="icon" href="https://jehlp.net/site-theme/v2/favicons/omnifactory.png" type="image/png">
+    <script src="https://jehlp.net/site-theme/v2/theme.js?v=20261009-reading-folio"></script>
+    <link rel="stylesheet" href="https://jehlp.net/site-theme/v2/base.css?v=20261102-code">
+    <link rel="stylesheet" href="https://jehlp.net/site-theme/v2/components.css?v=20261102-code">
+    <link rel="stylesheet" href="/omnifactory/assets/styles.css?v=20261129-recent-all">
+  </head>
+  <body data-site-tone="ochre">
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header site-header--identity">
+      <div class="site-brand"><img class="site-mark" src="https://jehlp.net/site-theme/v2/marks/omnifactory.png" width="32" height="32" alt=""><span class="site-title">Omnifactory</span></div>
+      <nav aria-label="Site links"><a href="/omnifactory/">Notes</a><a href="/omnifactory/quests/">Quests</a><span class="site-utility-pair"><a class="site-home" href="https://jehlp.net/" aria-label="Home — jehlp.net" title="Home — jehlp.net"><span aria-hidden="true">✳</span></a><button class="theme-toggle" type="button" data-theme-toggle aria-label="Use dark theme" aria-pressed="false">◐</button></span></nav>
+    </header>
+    <main id="main" tabindex="-1" class="omni-main note-page">
+      <header class="page-head">
+        <h1 class="note-name">mainframe-packet-budget.md</h1>
+        <p class="note-meta"><span class="played">325 h 34 min</span> played · first sent at 325 h 00 min</p>
+      </header>
+      <article class="note-body" data-fragment>
+<div class="note-prose prose"><h2>Power for page 335</h2>
+<p>The existing Assembly Line at (20,84,−19) reports 147,456 EU/t input. I checked this pack&#39;s TileEntityAssemblyLine, MultiblockRecipeLogic and EnergyContainerList. The relevant limit adds voltage times input amps across hatches. With two LuV and one IV at two amps each, the controller matches exactly. The 300,000 EU/t for 2,000 ticks in the live mainframe recipe is out of reach on this line. Keep this line on its proven hatch mix for the eight Supercomputers and the field parts. Adding hatches could change the overclocks of lower recipes.</p>
+<p>Compare a second Assembly Line with five LuV hatches at 327,680 EU/t against two ZPM hatches at 524,288 EU/t. JEI and rewards in run/mk2-325-line-power.txt. The 16-amp LuV CEF takes a LuV hull, four Signalum conduits, two sixteen-wire bundles, chest and Master circuit. The ZPM equivalent uses Enderium and a Wetware Assembly or equivalent. The UV version costs Draconium and a Supercomputer or equivalent. Check substitutions before choosing. A single 4A LuV converter with ZPM step-up delivers just one ZPM amp. Higher input voltage alone will not supply the full load.</p>
+<p>scripts/mainframe_packets.py exercises the existing slot-order discharge model at full packets, ignoring any grid help. A LuV ten-amp discharge for the whole run needs twelve full Resonants. Three ZPM amps take fourteen. Each full cell is 62.5 million EU. Individual converters feeding each LuV hatch need four full cells apiece in the same test. These are comparisons, not a purchase list. Check actual converter slots, cable losses and hatch input ratings, the other storage options and the current machine pattern before buying. The 300,000 EU/t run itself is 600 million EU. The turbine now reports 41,169 EU/t at full RPM, shared with both fusion rings and other machinery. Budget separate charging time, even with a new line.</p>
+<p>The installed CEU code creates an input inventory of size squared. I checked the actual LuV, ZPM and UV machines in the GregTech registry. The four-amp versions have four battery slots. The sixteen-amp versions have sixteen. This makes the single LuV source with five hatches worth testing on the second line. Look at 16x superconducting wire and high-current LuV distribution, and include the idle energy budget for recharging. A full UV packet test for every tick over two thousand ticks exceeded sixteen cells. That test would deliver much more power than the base recipe takes. Check the controller&#39;s actual requests before ruling any route out.</p>
+<h3>Revised plan after checking the overclock calculation</h3>
+<p>Keep the current Assembly Line. The installed gregtech.api.util.GTUtility.getTierByVoltage rounds down between tier boundaries. AbstractRecipeLogic.calculateOverclock compares against the previous tier. The existing 147,456 EU/t and an expanded 475,136 EU/t both fall in the 131,072 to 524,287 range. Even at maximum overclock that expansion leaves the 120,000 and 122,880 EU/t recipes above the 32,768 threshold. The 300,000 recipe becomes admissible, still with no overclock. The bytecode checks are in run/mk2-325-oc.txt and run/mk2-325-line.txt. TileEntityAssemblyLine accepts energy input hatches in the Y positions along its whole steel spine.</p>
+<p>The survey at 23,431,708 showed six consecutive steel casings at x27 through 32, y85 z−19 with open air above and both sides clear. Keep all the electronics in the west half. Compare three new hatches against five. Three require 103,392 EU/t from the existing banks for the entire run, at least 206,784,000 EU. The wetware bank at x24 also has to feed the egg reactor and ZPM assembler. Five can cover the whole new run independently. Prefer a single LuV 16A CEF above or beside the centre of five, splitting current between two on each side and one in the middle, after testing loss and capacity. This saves all the other parts of a second line and keeps the same ordering and automatic solder. Check for any unpowered hatch or cable before depending on its contents. Reserve x32 for extension work.</p>
+<p>The insulated fourfold Vanadium-Gallium Cable at metadata 7195 accepts 16A at LuV. A single at 5195 accepts 4A. Both lose 2 EU per block. Use a fourfold on top of x29 and singles on either side, two per arm, feeding two hatches per arm. The worst loss over three segments is 6 EU per packet. A Superconductor is lossless at any voltage, but is needed elsewhere and the existing 27,680 EU/t margin covers this. Check disconnected cable faces and actual stored energy in all hatches before filling the input buses.</p>
+<p>I compared the available batteries in run/mk2-325-batteries.txt and run/mk2-325-core.txt. A Draconic capacitor has 256 million RF and needs Awakened Draconium. The Wyvern tier holds 64 million RF. The Lapotronic Energy Orb Cluster takes four Europium and eight orbs. A tier four Draconic Energy Core could store 9.88 billion RF, but its stabilizers alone take 32 Empowered Diamatine Blocks, plus the Particle Generators. Favor Thermal cells for this stage. In slot order with smaller cells first, three Resonant and thirteen Signalum pass the ten amp full-load model. So do ten Resonant and two Signalum. Compare the extra seven Resonant upgrades against the cost of four additional Signalum cells and reuse any proven reserves before choosing.</p>
+</div>
+      </article>
+    </main>
+  </body>
+</html>

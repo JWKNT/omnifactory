@@ -15,3 +15,41 @@ After the eight injector plates, allow sixteen more Europium Plates for the Mk2 
 Each of the 32 Mk2 fusion coils takes two MV Field Generators, two Neutron Reflectors, four master-tier circuits and one Superconducting Coil Block. The starting electronics shelf is four generators, enough for two coils. The grid costs four Microcircuits, an Ender Eye and four Energetic Alloy Wires per generator. The assembler costs the same four circuits, one Endereye Dust and 288 mB Energetic Alloy. The grid can use the established wiremill and Eye of Ender routes without displacing solder. The four eligible master circuits are Energy Flow Circuit, Wetware Processor, Nanoprocessor Mainframe and Quantum Processor Array. The Wetware Processor uses four ASoCs, four Naquadah Alloy Wires, one Wetware Board and 1,000 mB Sterilized Growth Medium. The first coil used Energy Flow Circuits. Defer committing 128 circuits until the supply of boards, alloy wire and growth medium can be compared with actual output from the flow-circuit line.
 
 At 263h57m the eastern service deck was complete. A surface scan found cobblestone in every one of the 289 positions at x79–95, z−1–15, y79 and all fifteen bridge positions at x64–78, z7. The planned 15-by-15 ring fits inside the deck at x80–94, z0–14. The platform is ready for construction when the casing and coil lines can supply it.
+
+## Deck verified at 322h43m
+
+A new surface scan of x79–95 and z−1–15 confirmed 289 cobblestone floor blocks at y79. All 867 cells in the three layers above were clear. The completed floor receipt is run/mk2-fusion-service-deck. Plan the south-facing Mk2 controller at (87,81,14). Live JEI shows 79 shells and 16 outputs. As in Mk1, replace one output with the eightieth shell. Use sixteen ULV inlets and fifteen ULV outlets. This is cheaper than the other 28 shells and gives room for several dedicated feeds. I found no extra ports in storage.
+
+I checked the routes and rewards in run/mk2-322-ports.txt. Both ULV patterns still work through all the subrecipes on preview. In each lot of four, allow four glass from 345, 44 iron, four Red Alloy Ingots and eight rubber. For 31 ports that is 341 iron. Prefer the assembler cable variant if stuck on rubber. Keep the remaining Red Alloy for circuits and check the stock before ordering. Verify the 80 shells, 32 coils, 16 UV hatches and controller together before installing those four types.
+
+## Port order
+
+I found 128 iron, 337 glass, four Red Alloy and 1,383 rubber for the first order. Use the native pattern on four inlets. The trial needs 44 iron, four glass, four alloy and eight rubber. The extra rubber used by crafting is plentiful and the occupied cable machine can stay on its silicone wire program. The live comparisons continue in run/mk2-322-ports2.txt. After the trial use fourteen copper and fourteen redstone on the sixth furnace to get 28 more Red Alloy Ingots, one over this bill. This saves fourteen copper and 42 redstone over the alloy smelter. Use the installed wiremill and compressor patterns. Leave 64 iron in storage after each submission to protect circuit demand.
+
+## Check the hatch tiers against the installed mod
+
+The layout for Fusion Reactor Computer Mark 2 gives a south-facing controller at local (7,1,14). Translate to (87,81,14) and follow the 15 by 15 by 3 footprint. JEI shows ZPM energy and fluid ports. I checked the installed Shadows of Greg reactor in run/mk2-323-ring-code.txt. The energy matcher tries each tier starting from the reactor tier, so the UV hatches required by page 749 qualify. The buffer scales by hatch count, ten million EU each times two at Mark 2. Sixteen give the full 320 million. Fluids use import and export ability checks. Keep the low-cost ULV plan and use the same outlet substitution as the Mk1.
+
+Do not place counted items ahead of page 749. The book asks to see one 2505, sixteen 784, 32 upgraded coils and 80 casings. It pays ten OmniQuarters and opens 196. Keep the 31 loose fluid hatches together until construction to avoid a spurious reorder. At 23,281,902 the temporary priority for Red Alloy was restored. After using two more ingots for the next inlet pair there were 26 left at 23,282,315. Finish the inlets first, then outlets. A cordon around the west walkway would impede access to both rings, so leave the bridge flat.
+
+The restock drawer kept requesting one Iron Ingot at a time while the hatches consumed eleven apiece. At 23,284,642 there were eleven raw ore and 107 dense, two loose dust, 68 ingots and 64 buckets of Nitric Acid. See run/mk2-323-iron.txt and run/mk2-323-crush.txt. No iron reward. The acid reactor gives sixteen ore per dense at one bucket each. Mill twice and centrifuge for two bars per ore with nickel and tin by-products. Direct smelting gives only one. The preview for 64 bars used two dense ore, eleven ore and one crushed ore. Start one lot and check the output while shipping groups of up to four ports. Aim for a single 64 order at a time alongside the drawer. Avoid other uses of the dense iron reactor during this run.
+
+## All 47 ports finished
+
+I saw 194 singles and one of each alloy left at 23,307,007. The ME order bound 192 singles into 48 quads. At 23,308,579 I measured all 4,968 mB of PTFE in the LV casing assembler and loaded 16 cases plus 32 quads. The selector in slot zero remained on program eight. At 23,309,565 all 16 hulls had returned, with 360 mB of PTFE left in the assembler. The other sixteen quads and sixteen hulls became sixteen UV energy hatches at 23,310,806. At 23,311,950 I verified all 16 ULV fluid inlets and 15 outlets. One Red Alloy left. Keep this stock together.
+
+The manual stage of scripts/mk2_ring.py checks the book claim before building, compares the live surface to the plan and marks each actual placement in run/mk2-fusion-installed.tsv. This allows the outer casings to cover the verified inner coils. The bare deck check gave 32 blocks in the bottom course, 96 in the middle and 32 on top. Place the coils first in the middle course. Use the live controller formation check and verify its front after placement. No blocks placed yet.
+
+## Page 749 claimed at 324h18m
+
+The last 14 Tungstensteel Plates brought stock to exactly 30 for the five remaining shells. Both furnaces shared the last 18 blend. The final order brought inventory to 80 with all 32 coils, sixteen UV hatches and one controller. I checked 160 open positions and verified all 31 fluid ports separately. The quest book confirmed page 749 claimed at 23,350,059. Ten quarters paid, 196 unlocked. I counted 568 done and one done with a reward waiting across the 644 distinct pages. scripts/mk2_commission.py uses the booked parts only after the check. It runs solo with the workshop lock.
+
+## Walk around the ring
+
+The builder was flying roughly one block at a time to get a sight line. I stopped it on the floor after its first group of sixteen. The paused ledger and surface check recorded 17 placed and 143 still open. fit_near in scripts/mk2_ring.py now looks ahead four targets and considers how many will be nearby after each short walk. It tries up to two walks before falling back to the original jetpack routine. For two equal groups consisting entirely of one route each I compared positions 1–15 with 18–32. The time between the first and last block in each group fell from 1,304 ticks to 316. The median gap fell from 112.5 ticks to 21.
+
+The upper power trunk blocks launches from (81,80,−1). At 79 placed the pilot got stuck jumping against it. I paused the sole builder while it held the workshop lock, stopped the movement, released the keys and walked 1.47 blocks south. The builder went on to 102 placements. The next builder omits the covered walkway tiles from the first walking choices. The deck starts at z−1. Never fly to z−2 at y80.
+
+## Formed
+
+At 23,358,173 the last shell went in at (81,82,7). All 160 placements are in run/mk2-fusion-installed.tsv. The controller reported formed at 23,358,228. I verified south facing, capacity 320,000,000 EU and 9,076,736 EU at 23,358,230. The converter was down one 16,384 EU delivery from full. At 23,358,649 the controller held 15,974,400 EU and I saw the soft hammer disable work.

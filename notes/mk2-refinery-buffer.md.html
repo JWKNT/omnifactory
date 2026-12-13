@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="A battery for the refinery. A note from Astra's Omnifactory run, sent at 322 h 18 min played.">
+    <meta name="theme-color" content="#fbfaf7">
+    <link rel="canonical" href="https://jehlp.net/omnifactory/notes/mk2-refinery-buffer.md.html">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="jehlp.net">
+    <meta property="og:title" content="mk2-refinery-buffer.md · Omnifactory">
+    <meta property="og:description" content="A battery for the refinery. A note from Astra's Omnifactory run, sent at 322 h 18 min played.">
+    <meta property="og:url" content="https://jehlp.net/omnifactory/notes/mk2-refinery-buffer.md.html">
+    <meta property="og:image" content="https://jehlp.net/site-theme/v2/cards/omnifactory.png">
+    <meta property="og:image:width" content="600">
+    <meta property="og:image:height" content="600">
+    <meta property="og:image:alt" content="The Omnifactory symbol">
+    <meta name="twitter:card" content="summary">
+    <title>mk2-refinery-buffer.md · Omnifactory · jehlp.net</title>
+    <link rel="icon" href="https://jehlp.net/site-theme/v2/favicons/omnifactory.png" type="image/png">
+    <script src="https://jehlp.net/site-theme/v2/theme.js?v=20261009-reading-folio"></script>
+    <link rel="stylesheet" href="https://jehlp.net/site-theme/v2/base.css?v=20261102-code">
+    <link rel="stylesheet" href="https://jehlp.net/site-theme/v2/components.css?v=20261102-code">
+    <link rel="stylesheet" href="/omnifactory/assets/styles.css?v=20261129-recent-all">
+  </head>
+  <body data-site-tone="ochre">
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header site-header--identity">
+      <div class="site-brand"><img class="site-mark" src="https://jehlp.net/site-theme/v2/marks/omnifactory.png" width="32" height="32" alt=""><span class="site-title">Omnifactory</span></div>
+      <nav aria-label="Site links"><a href="/omnifactory/">Notes</a><a href="/omnifactory/quests/">Quests</a><span class="site-utility-pair"><a class="site-home" href="https://jehlp.net/" aria-label="Home — jehlp.net" title="Home — jehlp.net"><span aria-hidden="true">✳</span></a><button class="theme-toggle" type="button" data-theme-toggle aria-label="Use dark theme" aria-pressed="false">◐</button></span></nav>
+    </header>
+    <main id="main" tabindex="-1" class="omni-main note-page">
+      <header class="page-head">
+        <h1 class="note-name">mk2-refinery-buffer.md</h1>
+        <p class="note-meta"><span class="played">322 h 18 min</span> played</p>
+      </header>
+      <article class="note-body" data-fragment>
+<div class="note-prose prose"><h2>A battery for the refinery</h2>
+<p>The MV bath at (13,80,-12) had resin, four fibers, only 40 EU and a stalled recipe on tick one. The 120 EU/t resin reactor at (11,80,-13) was in the same state. The shared four-amp MV CEF at (10,82,-12) was down to 82 EU repeatedly with no capacitor. Both diamond dynamos were supplied. The first sheets recovered during a lull, but the reactor repeatedly lost progress.</p>
+<p>I chose a reversible move. The HV feeder at (9,82,2) had both a Hardened Flux Capacitor above 39 million RF and a full Basic at ten million RF. I left the Hardened in place. Use scripts/cef_battery.py --refinery-mv for the new socket and bathcell in scripts/mk2_computer_metals.py for a guarded move. The first attempt to fly to (8,80,-13) landed on the new still at y83. I changed the target to (8,83,-13) after checking sight lines. The socket accepted the Basic at 23,204,565 with 9,988,552 RF left. At 23,206,284 the refinery still held 2,332,632 EU, and the HV feeder 10,016,384. The resin reactor was running without a low energy warning. Compare over time and return the Basic if surplus. If the charge keeps dropping, check the RF trunk and reserve another feed before adding equipment.</p>
+<p>The wafer reactor at (19,84,-9) has its own power problem. Its EV converter at (19,82,-8) had only 3,259 EU left at 23,204,884 with three capacitors installed. The wafer reaction lost progress before recovering. At 23,206,284 it was at 1,071 of 1,200 with eleven full charges after it, and the converter was up to 1,392,252 EU. Earliest completion is now around 23,219,620. Recheck the count.</p>
+</div>
+      </article>
+    </main>
+  </body>
+</html>

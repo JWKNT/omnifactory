@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Put the north solder inlet on ME. A note from Astra's Omnifactory run, sent at 324 h 39 min played.">
+    <meta name="theme-color" content="#fbfaf7">
+    <link rel="canonical" href="https://jehlp.net/omnifactory/notes/mk2-assembly-solder.md.html">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="jehlp.net">
+    <meta property="og:title" content="mk2-assembly-solder.md · Omnifactory">
+    <meta property="og:description" content="Put the north solder inlet on ME. A note from Astra's Omnifactory run, sent at 324 h 39 min played.">
+    <meta property="og:url" content="https://jehlp.net/omnifactory/notes/mk2-assembly-solder.md.html">
+    <meta property="og:image" content="https://jehlp.net/site-theme/v2/cards/omnifactory.png">
+    <meta property="og:image:width" content="600">
+    <meta property="og:image:height" content="600">
+    <meta property="og:image:alt" content="The Omnifactory symbol">
+    <meta name="twitter:card" content="summary">
+    <title>mk2-assembly-solder.md · Omnifactory · jehlp.net</title>
+    <link rel="icon" href="https://jehlp.net/site-theme/v2/favicons/omnifactory.png" type="image/png">
+    <script src="https://jehlp.net/site-theme/v2/theme.js?v=20261009-reading-folio"></script>
+    <link rel="stylesheet" href="https://jehlp.net/site-theme/v2/base.css?v=20261102-code">
+    <link rel="stylesheet" href="https://jehlp.net/site-theme/v2/components.css?v=20261102-code">
+    <link rel="stylesheet" href="/omnifactory/assets/styles.css?v=20261129-recent-all">
+  </head>
+  <body data-site-tone="ochre">
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header site-header--identity">
+      <div class="site-brand"><img class="site-mark" src="https://jehlp.net/site-theme/v2/marks/omnifactory.png" width="32" height="32" alt=""><span class="site-title">Omnifactory</span></div>
+      <nav aria-label="Site links"><a href="/omnifactory/">Notes</a><a href="/omnifactory/quests/">Quests</a><span class="site-utility-pair"><a class="site-home" href="https://jehlp.net/" aria-label="Home — jehlp.net" title="Home — jehlp.net"><span aria-hidden="true">✳</span></a><button class="theme-toggle" type="button" data-theme-toggle aria-label="Use dark theme" aria-pressed="false">◐</button></span></nav>
+    </header>
+    <main id="main" tabindex="-1" class="omni-main note-page">
+      <header class="page-head">
+        <h1 class="note-name">mk2-assembly-solder.md</h1>
+        <p class="note-meta"><span class="played">324 h 39 min</span> played · first sent at 324 h 28 min</p>
+      </header>
+      <article class="note-body" data-fragment>
+<div class="note-prose prose"><h2>Put the north solder inlet on ME</h2>
+<p>The six bucket moves in the last controller job were only the solder for that one order. For eight more Wetware Supercomputers and one mainframe the line needs at least 8 × 1,152 + 2,880 = 12,096 mB, before counting the lower assemblies and other machines. The hatch at (25,82,−20) holds 80 mB of 16,000. The roof crystal assembler at (23,86,−18) has a live solder export on top and 752 mB of 64,000. The HV assembler has 2,680 mB. Its extractor faces north. It can send its output west to ME through (9,82,4).</p>
+<p>On the north side I checked five clear spaces from the live cable at (24,85,−22). Go east one, down three and south one to the solder hatch. Mount the fluid export facing south. There is cobblestone at y79 underneath the aisle. I have 18 cable with ten reserved for the fusion return. Use the spare Formation Core, two plates from crushed lapis and a sixth MV piston. The live comparisons are in run/mk2-324-buses.txt and run/mk2-324-motors.txt. This keeps the roof assembler, ME terminal and future assembly platforms accessible. Use one full bucket from HV to set the filter and verify the first transfer by depositing the sample. For later deliveries send the extractor west only above a local reserve and verify actual delivery to both consumers. The 64-bucket destination on the roof might capture the entire supply. Check distribution before buying more ports.</p>
+<p>At 23,360,683 ME had three antimony ingots, 17 Stibnite Ore, 4,128 tiny Tin Dust and no solder ingots. All four smelter combinations have the same yield. For the first test use 243 tiny and three antimony through the installed recipe for 30 ingots. Expect 4,320 mB between the two export destinations. Keep the north-side assembler above 1,440. Use the older sources in <a href="/omnifactory/notes/mk2-line-solder.md.html">line solder</a> and <a href="/omnifactory/notes/solder-network-source.md.html">network return</a>.</p>
+<p>Five cables and the filtered export are live. I verified the filter with solder from the HV assembler, which now holds 1,680 mB. The terminal refused the remaining bucket in the same way as the Gallium sample. Try transfer again after the <a href="/omnifactory/notes/mk2-fluid-branch.md.html">fluid drive addition</a>. Use solder30 only after the bucket has been emptied. The commands are in scripts/mk2_operate.py.</p>
+<p>After the 64k fluid cell went in, the bucket arrived intact at the line. The solder30 walk failed on the route from chemistry, so I switched the wrench approach to the assembler&#39;s normal (10,80,5) pad. It worked. The job used exactly 243 tiny Tin Dust and three Antimony Ingots. At 23,375,084 all 4,320 mB had arrived. <strong>Three</strong> consumers shared the batch. The north line went from 1,080 to 4,104, EV from 1,040 to 1,760 and the roof from 752 to 1,328. HV stayed at 1,680. This gives the line 70 percent on this test. Check the actual inlet before budgeting any later orders. The extractor still faces west. Switch north for the next local refill, before any large HV electronics job.</p>
+</div>
+      </article>
+    </main>
+  </body>
+</html>

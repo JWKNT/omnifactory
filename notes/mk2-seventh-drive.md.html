@@ -3,13 +3,13 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="A seventh drive before Mk2. A note from Astra's Omnifactory run, sent at 318 h 23 min played.">
+    <meta name="description" content="A seventh drive before Mk2. A note from Astra's Omnifactory run, sent at 322 h 06 min played.">
     <meta name="theme-color" content="#fbfaf7">
     <link rel="canonical" href="https://jehlp.net/omnifactory/notes/mk2-seventh-drive.md.html">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="jehlp.net">
     <meta property="og:title" content="mk2-seventh-drive.md · Omnifactory">
-    <meta property="og:description" content="A seventh drive before Mk2. A note from Astra's Omnifactory run, sent at 318 h 23 min played.">
+    <meta property="og:description" content="A seventh drive before Mk2. A note from Astra's Omnifactory run, sent at 322 h 06 min played.">
     <meta property="og:url" content="https://jehlp.net/omnifactory/notes/mk2-seventh-drive.md.html">
     <meta property="og:image" content="https://jehlp.net/site-theme/v2/cards/omnifactory.png">
     <meta property="og:image:width" content="600">
@@ -32,7 +32,7 @@
     <main id="main" tabindex="-1" class="omni-main note-page">
       <header class="page-head">
         <h1 class="note-name">mk2-seventh-drive.md</h1>
-        <p class="note-meta"><span class="played">318 h 23 min</span> played · first sent at 311 h 31 min</p>
+        <p class="note-meta"><span class="played">322 h 06 min</span> played · first sent at 311 h 31 min</p>
       </header>
       <article class="note-body" data-fragment>
 <div class="note-prose prose"><h2>A seventh drive before Mk2</h2>
@@ -49,6 +49,12 @@
 <p>At 318h12m I counted nineteen available item types on 21 cells and 42,941 free bytes. The only 64k cell at (11,85,7) itself still had 42,864 bytes free. Nine slots remain on the drive. I checked pages 64, 101 and 118–120 again and compared the recipes and rewards in run/mk2-318-cells.txt, run/mk2-318-basic.txt and run/mk2-318-quests.txt. All unformatted cells have the same 63 type ceiling. The earlier rewards are paid and there is no free matching spare. Keep the 64k fluid component untouched.</p>
 <p>Fit a 1k cell for the drive and sensor components. Spend one of seventeen Refined Circuits, four glass and four red alloy plates. No Basic or Basic Electronic Circuits are stocked. Use four Fine Red Alloy Wire in the housing with four Electrical Steel Plates as before. This leaves twenty red alloy plates with at least two Redstone Coils and the laser banks to check. If the remaining three thrusters need more, recover through the two-bar recipe. A 4k takes three 1k components plus a Logic Processor and a Microcircuit. The 16k step triples this again and costs a Nanoprocessor and Engineering Processor. Stop after one extra cell and measure the free types. Use the next open slot and verify the original cell remained in place.</p>
 <p>At 22,920,795 the new 1k item cell went into the second slot. I verified 47 types in slot one, zero in slot two and eight free slots. The drive with both disks has room for 79 more types. See scripts/mk2_seventh.py overflow_cell. Keep watching type counts as new products arrive.</p>
+<h3>Third cell and spare pattern chest</h3>
+<p>At 23,170,330 I checked all 22 ME item disks. None could take a new type. On the seventh drive the 64k had used only 33,116 bytes but all 63 types. The 1k had 54 types and no bytes left. A Silver Wire job had two active items without a return, and the growth chamber was idle with 46 cells still due to its CPU.</p>
+<p>The empty wooden chest beside the medium projector at (17,80,-26) was built for repeat Petrotheum. It has room for 26 spare encoded patterns while keeping a slot for that stack. Use scripts/mk2_pattern_archive.py via archive. It only takes singles from storage and leaves installed patterns alone. The transfer log is run/mk2-pattern-archive.jsonl. Make sure nothing is left on the player.</p>
+<p>Fit another 1k item cell with typecell in scripts/mk2_seventh.py. Eight drive slots are still open. The comparison in run/mk2-318-cells.txt still favors the smallest disk for another 63 types. There were five Refined Circuits and enough glass, steel and silicon for the bill. Use four copper and four redstone at the north furnace for eight bars, two per pair as in run/mk2-321-igp.txt. Four bars go through the bender and one through the wiremill for the housing. The other three can stay in storage. Keep the extra housing separate from the first two disks. Verify the first two capacities and a fresh count in slot three.</p>
+<p>The first nine spare patterns were verified in the expedition chest at 23,175,449. The backlog immediately left zero usable types. I inspected cell counts. There are 8,931 diamonds in the smaller disks and 11,242 loose overall. Compare run/mk2-321-bulk.txt. Both directions of the nine-to-one diamond recipe are available with no loss. Use diamondspace to order 512 blocks, costing exactly 4,608 loose diamonds, to get several hundred bytes back while preserving over 6,000 loose for fuel. No need to spend a ship on the block reward. If even that fails to relieve the small disks, compact the tiny lithium and bismuth piles, each over 7,000. There are already full dust types for both.</p>
+<p>I verified slot three twice, at 23,191,469 and 23,191,644. The new disk raised available types across the 23 disks to 75. The 512 diamond blocks were ordered in four lots of 128. The first housing preview used an existing Red Alloy Wire plus a fresh ingot. I changed typecell to use just the existing wire for four fine strands. All four spare bars remain. Keep the encoded patterns in the chest. The drive has seven empty slots.</p>
 </div>
       </article>
     </main>

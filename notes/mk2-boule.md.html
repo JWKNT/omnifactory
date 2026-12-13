@@ -3,13 +3,13 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="A replacement Naquadah-doped boule. A note from Astra's Omnifactory run, sent at 307 h 41 min played.">
+    <meta name="description" content="A replacement Naquadah-doped boule. A note from Astra's Omnifactory run, sent at 321 h 27 min played.">
     <meta name="theme-color" content="#fbfaf7">
     <link rel="canonical" href="https://jehlp.net/omnifactory/notes/mk2-boule.md.html">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="jehlp.net">
     <meta property="og:title" content="mk2-boule.md · Omnifactory">
-    <meta property="og:description" content="A replacement Naquadah-doped boule. A note from Astra's Omnifactory run, sent at 307 h 41 min played.">
+    <meta property="og:description" content="A replacement Naquadah-doped boule. A note from Astra's Omnifactory run, sent at 321 h 27 min played.">
     <meta property="og:url" content="https://jehlp.net/omnifactory/notes/mk2-boule.md.html">
     <meta property="og:image" content="https://jehlp.net/site-theme/v2/cards/omnifactory.png">
     <meta property="og:image:width" content="600">
@@ -32,7 +32,7 @@
     <main id="main" tabindex="-1" class="omni-main note-page">
       <header class="page-head">
         <h1 class="note-name">mk2-boule.md</h1>
-        <p class="note-meta"><span class="played">307 h 41 min</span> played · first sent at 303 h 57 min</p>
+        <p class="note-meta"><span class="played">321 h 27 min</span> played · first sent at 303 h 57 min</p>
       </header>
       <article class="note-body" data-fragment>
 <div class="note-prose prose"><h2>A replacement Naquadah-doped boule</h2>
@@ -40,6 +40,11 @@
 <p>The live comparison in run/mk2-boule.txt found no direct reward and only one blast route. One of the two cold Naquadah Ingots will go into the same fifth furnace as <a href="/omnifactory/notes/first-naquadah-boule.md.html">the original boule</a>. Silicon Dust exceeds 3,000. Smelt 81 into nine blocks through ME. The grid, alloy smelter and extruder all take nine ingots. The old furnace holds six buckets of helium. Recover those to ME before loading 16 buckets of argon from the 3,109 in storage. The power bank held 12,565,536 EU for a measured 11,520,000 EU cycle. Verify it again when ready. Check the controller for paid work before changing fluids. The dedicated saw has 44,392 mB lubricant, well above the required 240 mB. It cuts one boule into 64 wafers, and the IV engraver with its Amethyst Lens can then engrave four at once. Each engraved wafer yields six ASoCs. Save the second Naquadah Ingot.</p>
 <p>The furnace accepted the exact bill at 21,892,093. It consumed the full argon hatch, ran for 1,440 ticks at 8,000 EU/t and returned one boule. The saw accepted it at 21,894,399. ME held 65 unengraved wafers at 21,895,420. The ordinary SoC saw cut six chips from the earlier stock and the EV assembler turned three of those and three plastic boards into 24 Refined Circuits.</p>
 <p>At 307h40m the Amethyst Lens was still installed after the first four wafers. Returning the Emerald Lens and then reversing the swap would have wasted a trip. scripts/soc_first_run.py now loads another four on the existing advanced lens if there is no waiting Crystal CPU job and no advanced wafer stock. Use scripts/mk2_progress.py asoc. By 22,152,446 ME had 57 unengraved wafers, three advanced wafers and thirteen advanced chips after the saw cut one. The laser still holds the Amethyst Lens. Return it before another Crystal CPU run.</p>
+<h3>Second replacement for the Mk2 controller</h3>
+<p>See run/mk2-321-bluelaser.txt, run/mk2-320-hpic.txt and run/mk2-boule.txt. One Glowstone-doped Boule would give 32 wafers, 24 used one at a time in the HV laser. The Naquadah version makes 64 wafers and only needs six engraved to make the 24 Power IC Wafers. It also refills the ASoC line. Every four Wetware Processors cost four ASoCs. At 23,129,693 I saw only four doped wafers left, all reserved. Make another Naquadah-doped Boule from nine silicon blocks, one of nine Naquadah Ingots and sixteen buckets of argon. Reserve eight bars for alloy. There are 3,915 Silicon Dust. Use chipboule in scripts/mk2_progress.py with separate paid, cut and received receipts under run/mk2-hpic-boule-*. Check the idle fifth furnace&#39;s helium and energy before charging. I saw eleven buckets there and 12,565,536 EU.</p>
+<p>The Power IC recipe takes a blue lens. The fitted HV Blue Topaz Lens qualifies, but we need EV or higher to use these wafers. Either borrow it and return it to the HV laser at (11,85,-2) or make a Sapphire Lens for the IV line. The IV laser at (21,86,-18) has the Emerald Lens. Keep track of it and check for Crystal CPU and ASoC work before any change.</p>
+<p>chipblue pressed one sapphire in the Thermal Compactor and the MV rod lathe returned the Sapphire Lens and small dust by 23,136,087. Both the HV Blue Topaz and IV Emerald lenses stayed in place. I verified nine silicon blocks. chipboule returned eleven buckets of helium from the fifth hatch to ME. Repeat chipboule to deliver argon, pay for the boule, cut it and verify its return. chiplaser in scripts/mk2_controller_chips.py then uses the IV station for six wafers and restores the Emerald Lens on subsequent calls. Check machine slots and the receipts after each step.</p>
+<p>The fifth furnace took all sixteen buckets, one Naquadah Ingot and nine silicon blocks. The replacement returned 64 wafers at 23,143,939 for a total of 68. The IV laser took six with the new Sapphire Lens at 23,144,381. Each 72-tick cycle gave four. At 23,145,182 I verified all 24 Power IC Wafers, the other 62 doped wafers, the Sapphire Lens back in storage and the Emerald Lens alone in the idle IV laser. There is no outstanding swap.</p>
 </div>
       </article>
     </main>

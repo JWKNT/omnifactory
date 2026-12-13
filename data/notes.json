@@ -2377,6 +2377,14 @@
       "bytes": 10135
     },
     {
+      "name": "handoff-history-through-324h09m.md",
+      "first_ticks": 23347194,
+      "ticks": 23347194,
+      "sent_at": "2026-12-13T07:31:23-0500",
+      "versions": 1,
+      "bytes": 21035
+    },
+    {
       "name": "handoff-history-through-80h48m.md",
       "first_ticks": 6009550,
       "ticks": 6009550,
@@ -3065,12 +3073,108 @@
       "bytes": 2535
     },
     {
+      "name": "mainframe-binding-batches.md",
+      "first_ticks": 23437578,
+      "ticks": 23509084,
+      "sent_at": "2026-12-13T09:46:18-0500",
+      "versions": 6,
+      "bytes": 5540
+    },
+    {
+      "name": "mainframe-converter-cells.md",
+      "first_ticks": 23518595,
+      "ticks": 23577647,
+      "sent_at": "2026-12-13T10:43:26-0500",
+      "versions": 6,
+      "bytes": 7635
+    },
+    {
+      "name": "mainframe-draconium.md",
+      "first_ticks": 23458738,
+      "ticks": 23537256,
+      "sent_at": "2026-12-13T10:09:46-0500",
+      "versions": 4,
+      "bytes": 3337
+    },
+    {
+      "name": "mainframe-europium.md",
+      "first_ticks": 23465428,
+      "ticks": 23522292,
+      "sent_at": "2026-12-13T09:57:18-0500",
+      "versions": 3,
+      "bytes": 2953
+    },
+    {
+      "name": "mainframe-hatch-stock.md",
+      "first_ticks": 23489987,
+      "ticks": 23553895,
+      "sent_at": "2026-12-13T10:23:38-0500",
+      "versions": 5,
+      "bytes": 4109
+    },
+    {
+      "name": "mainframe-line-orders.md",
+      "first_ticks": 23486723,
+      "ticks": 23576245,
+      "sent_at": "2026-12-13T10:42:16-0500",
+      "versions": 6,
+      "bytes": 4988
+    },
+    {
+      "name": "mainframe-order-stock.md",
+      "first_ticks": 23407743,
+      "ticks": 23518595,
+      "sent_at": "2026-12-13T09:54:13-0500",
+      "versions": 9,
+      "bytes": 7290
+    },
+    {
+      "name": "mainframe-packet-budget.md",
+      "first_ticks": 23400739,
+      "ticks": 23441606,
+      "sent_at": "2026-12-13T08:50:04-0500",
+      "versions": 5,
+      "bytes": 5298
+    },
+    {
       "name": "mainframe-polyethylene.md",
       "first_ticks": 1603551,
       "ticks": 1810185,
       "sent_at": "2026-11-20T13:07:29-0500",
       "versions": 8,
       "bytes": 5536
+    },
+    {
+      "name": "mainframe-polymers.md",
+      "first_ticks": 23423987,
+      "ticks": 23537256,
+      "sent_at": "2026-12-13T10:09:46-0500",
+      "versions": 6,
+      "bytes": 4210
+    },
+    {
+      "name": "mainframe-power-trunk.md",
+      "first_ticks": 23533944,
+      "ticks": 23613189,
+      "sent_at": "2026-12-13T11:13:03-0500",
+      "versions": 9,
+      "bytes": 8181
+    },
+    {
+      "name": "mainframe-wafers.md",
+      "first_ticks": 23465428,
+      "ticks": 23487105,
+      "sent_at": "2026-12-13T09:27:59-0500",
+      "versions": 3,
+      "bytes": 1638
+    },
+    {
+      "name": "mainframe-wire-metals.md",
+      "first_ticks": 23428431,
+      "ticks": 23454745,
+      "sent_at": "2026-12-13T09:01:01-0500",
+      "versions": 3,
+      "bytes": 1998
     },
     {
       "name": "matter-drawer-capacity.md",
@@ -3225,6 +3329,14 @@
       "bytes": 3312
     },
     {
+      "name": "mk2-assembly-solder.md",
+      "first_ticks": 23361863,
+      "ticks": 23375593,
+      "sent_at": "2026-12-13T07:55:03-0500",
+      "versions": 3,
+      "bytes": 2943
+    },
+    {
       "name": "mk2-be-mill.md",
       "first_ticks": 22298135,
       "ticks": 22339222,
@@ -3239,6 +3351,14 @@
       "sent_at": "2026-12-12T10:39:22-0500",
       "versions": 5,
       "bytes": 4595
+    },
+    {
+      "name": "mk2-binder.md",
+      "first_ticks": 23155389,
+      "ticks": 23202789,
+      "sent_at": "2026-12-13T05:31:03-0500",
+      "versions": 4,
+      "bytes": 3523
     },
     {
       "name": "mk2-blaze-sulfur.md",
@@ -3267,10 +3387,10 @@
     {
       "name": "mk2-boule.md",
       "first_ticks": 21884985,
-      "ticks": 22153634,
-      "sent_at": "2026-12-12T14:56:45-0500",
-      "versions": 3,
-      "bytes": 2197
+      "ticks": 23145500,
+      "sent_at": "2026-12-13T04:43:18-0500",
+      "versions": 6,
+      "bytes": 4418
     },
     {
       "name": "mk2-bulk-glass.md",
@@ -3327,6 +3447,14 @@
       "sent_at": "2026-12-13T01:21:44-0500",
       "versions": 12,
       "bytes": 8151
+    },
+    {
+      "name": "mk2-controller-metals.md",
+      "first_ticks": 23195086,
+      "ticks": 23252514,
+      "sent_at": "2026-12-13T06:12:29-0500",
+      "versions": 5,
+      "bytes": 5012
     },
     {
       "name": "mk2-cpu-selection.md",
@@ -3403,10 +3531,10 @@
     {
       "name": "mk2-field-emitters.md",
       "first_ticks": 22864463,
-      "ticks": 23072002,
-      "sent_at": "2026-12-13T03:42:03-0500",
-      "versions": 19,
-      "bytes": 17017
+      "ticks": 23092795,
+      "sent_at": "2026-12-13T03:59:23-0500",
+      "versions": 20,
+      "bytes": 18150
     },
     {
       "name": "mk2-field-recipes.md",
@@ -3419,10 +3547,10 @@
     {
       "name": "mk2-field-run.md",
       "first_ticks": 22828016,
-      "ticks": 23061041,
-      "sent_at": "2026-12-13T03:32:55-0500",
-      "versions": 14,
-      "bytes": 11707
+      "ticks": 23202789,
+      "sent_at": "2026-12-13T05:31:03-0500",
+      "versions": 17,
+      "bytes": 14602
     },
     {
       "name": "mk2-field-stars.md",
@@ -3441,6 +3569,22 @@
       "bytes": 2398
     },
     {
+      "name": "mk2-first-tritanium.md",
+      "first_ticks": 23301936,
+      "ticks": 23379852,
+      "sent_at": "2026-12-13T07:58:36-0500",
+      "versions": 6,
+      "bytes": 7738
+    },
+    {
+      "name": "mk2-fluid-branch.md",
+      "first_ticks": 23335883,
+      "ticks": 23432435,
+      "sent_at": "2026-12-13T08:42:25-0500",
+      "versions": 16,
+      "bytes": 11565
+    },
+    {
       "name": "mk2-frame-metal.md",
       "first_ticks": 23011692,
       "ticks": 23032102,
@@ -3451,10 +3595,10 @@
     {
       "name": "mk2-fusion-bill.md",
       "first_ticks": 13395589,
-      "ticks": 19004095,
-      "sent_at": "2026-12-04T13:12:54-0500",
-      "versions": 6,
-      "bytes": 5601
+      "ticks": 23358944,
+      "sent_at": "2026-12-13T07:41:11-0500",
+      "versions": 15,
+      "bytes": 12443
     },
     {
       "name": "mk2-gallery-map.md",
@@ -3491,10 +3635,10 @@
     {
       "name": "mk2-indium.md",
       "first_ticks": 21838742,
-      "ticks": 22401456,
-      "sent_at": "2026-12-12T18:23:16-0500",
-      "versions": 8,
-      "bytes": 6652
+      "ticks": 23187737,
+      "sent_at": "2026-12-13T05:18:30-0500",
+      "versions": 16,
+      "bytes": 13471
     },
     {
       "name": "mk2-iridium.md",
@@ -3537,6 +3681,14 @@
       "bytes": 4658
     },
     {
+      "name": "mk2-last-shells.md",
+      "first_ticks": 23270536,
+      "ticks": 23327583,
+      "sent_at": "2026-12-13T07:15:03-0500",
+      "versions": 4,
+      "bytes": 3818
+    },
+    {
       "name": "mk2-last-upgrades.md",
       "first_ticks": 22556769,
       "ticks": 22809830,
@@ -3555,10 +3707,10 @@
     {
       "name": "mk2-line-solder.md",
       "first_ticks": 23027716,
-      "ticks": 23040403,
-      "sent_at": "2026-12-13T03:15:44-0500",
-      "versions": 3,
-      "bytes": 2041
+      "ticks": 23243308,
+      "sent_at": "2026-12-13T06:04:49-0500",
+      "versions": 5,
+      "bytes": 3082
     },
     {
       "name": "mk2-lunar-refill.md",
@@ -3591,6 +3743,14 @@
       "sent_at": "2026-12-12T23:23:40-0500",
       "versions": 9,
       "bytes": 6305
+    },
+    {
+      "name": "mk2-motion-power.md",
+      "first_ticks": 23259208,
+      "ticks": 23295657,
+      "sent_at": "2026-12-13T06:48:26-0500",
+      "versions": 6,
+      "bytes": 5814
     },
     {
       "name": "mk2-naquadah-flight.md",
@@ -3691,10 +3851,10 @@
     {
       "name": "mk2-ore-six.md",
       "first_ticks": 23080597,
-      "ticks": 23087362,
-      "sent_at": "2026-12-13T03:54:51-0500",
-      "versions": 3,
-      "bytes": 3464
+      "ticks": 23169567,
+      "sent_at": "2026-12-13T05:03:22-0500",
+      "versions": 10,
+      "bytes": 7452
     },
     {
       "name": "mk2-osmium-bill.md",
@@ -3745,6 +3905,14 @@
       "bytes": 2996
     },
     {
+      "name": "mk2-refinery-buffer.md",
+      "first_ticks": 23206741,
+      "ticks": 23206741,
+      "sent_at": "2026-12-13T05:34:20-0500",
+      "versions": 1,
+      "bytes": 1591
+    },
+    {
       "name": "mk2-reflector-feed.md",
       "first_ticks": 21754916,
       "ticks": 21881666,
@@ -3793,6 +3961,14 @@
       "bytes": 3210
     },
     {
+      "name": "mk2-second-tritanium.md",
+      "first_ticks": 23373550,
+      "ticks": 23441606,
+      "sent_at": "2026-12-13T08:50:04-0500",
+      "versions": 8,
+      "bytes": 7993
+    },
+    {
       "name": "mk2-sensor-solder.md",
       "first_ticks": 22579072,
       "ticks": 22709681,
@@ -3819,10 +3995,10 @@
     {
       "name": "mk2-seventh-drive.md",
       "first_ticks": 22429895,
-      "ticks": 22924009,
-      "sent_at": "2026-12-13T01:38:44-0500",
-      "versions": 7,
-      "bytes": 6072
+      "ticks": 23192163,
+      "sent_at": "2026-12-13T05:22:12-0500",
+      "versions": 10,
+      "bytes": 8560
     },
     {
       "name": "mk2-shell-55.md",
@@ -3913,6 +4089,14 @@
       "bytes": 4234
     },
     {
+      "name": "mk2-three-computers.md",
+      "first_ticks": 23107667,
+      "ticks": 23232031,
+      "sent_at": "2026-12-13T05:55:25-0500",
+      "versions": 9,
+      "bytes": 4868
+    },
+    {
       "name": "mk2-three-flight-fuel.md",
       "first_ticks": 21697662,
       "ticks": 21812341,
@@ -3945,6 +4129,14 @@
       "bytes": 2872
     },
     {
+      "name": "mk2-titanium-charge.md",
+      "first_ticks": 23330509,
+      "ticks": 23352698,
+      "sent_at": "2026-12-13T07:35:58-0500",
+      "versions": 4,
+      "bytes": 3257
+    },
+    {
       "name": "mk2-twenty-one-four.md",
       "first_ticks": 22464944,
       "ticks": 22476432,
@@ -3961,6 +4153,22 @@
       "bytes": 5059
     },
     {
+      "name": "mk2-uv-polymer.md",
+      "first_ticks": 23240268,
+      "ticks": 23275403,
+      "sent_at": "2026-12-13T06:31:34-0500",
+      "versions": 4,
+      "bytes": 3338
+    },
+    {
+      "name": "mk2-uv-wires.md",
+      "first_ticks": 23104239,
+      "ticks": 23274051,
+      "sent_at": "2026-12-13T06:30:26-0500",
+      "versions": 5,
+      "bytes": 5018
+    },
+    {
       "name": "mk2-vibrant-bank.md",
       "first_ticks": 23051309,
       "ticks": 23066645,
@@ -3975,6 +4183,14 @@
       "sent_at": "2026-12-12T15:45:36-0500",
       "versions": 5,
       "bytes": 5249
+    },
+    {
+      "name": "mk2-water-power.md",
+      "first_ticks": 23092795,
+      "ticks": 23097284,
+      "sent_at": "2026-12-13T04:03:08-0500",
+      "versions": 2,
+      "bytes": 2133
     },
     {
       "name": "mk2-west-step.md",
@@ -4001,12 +4217,60 @@
       "bytes": 9624
     },
     {
+      "name": "mk2-wireless-east.md",
+      "first_ticks": 23317059,
+      "ticks": 23330509,
+      "sent_at": "2026-12-13T07:17:29-0500",
+      "versions": 3,
+      "bytes": 1777
+    },
+    {
       "name": "mk2-workshop-visits.md",
       "first_ticks": 22124037,
       "ticks": 22399813,
       "sent_at": "2026-12-12T18:21:54-0500",
       "versions": 7,
       "bytes": 5119
+    },
+    {
+      "name": "mk3-molecular-shelf.md",
+      "first_ticks": 23627041,
+      "ticks": 23637294,
+      "sent_at": "2026-12-13T11:33:08-0500",
+      "versions": 2,
+      "bytes": 2236
+    },
+    {
+      "name": "mk3-parallel-work.md",
+      "first_ticks": 23555694,
+      "ticks": 23654351,
+      "sent_at": "2026-12-13T11:47:21-0500",
+      "versions": 7,
+      "bytes": 8602
+    },
+    {
+      "name": "mk3-thermal-site.md",
+      "first_ticks": 23585753,
+      "ticks": 23633098,
+      "sent_at": "2026-12-13T11:29:38-0500",
+      "versions": 6,
+      "bytes": 6100
+    },
+    {
+      "name": "mk3-three-mainframes.md",
+      "first_ticks": 23626435,
+      "ticks": 23637294,
+      "sent_at": "2026-12-13T11:33:08-0500",
+      "versions": 3,
+      "bytes": 3977
+    },
+    {
+      "name": "mk3-titanium-methanol.md",
+      "first_ticks": 23641640,
+      "ticks": 23656821,
+      "sent_at": "2026-12-13T11:49:24-0500",
+      "versions": 2,
+      "bytes": 2495
     },
     {
       "name": "molecular-assembler-extension.md",
@@ -5035,10 +5299,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 23087362,
-      "sent_at": "2026-12-13T03:54:51-0500",
-      "versions": 2644,
-      "bytes": 19429
+      "ticks": 23650725,
+      "sent_at": "2026-12-13T11:44:20-0500",
+      "versions": 2717,
+      "bytes": 7246
     },
     {
       "name": "review-101h06m.md",
@@ -5943,6 +6207,38 @@
       "sent_at": "2026-12-13T03:38:58-0500",
       "versions": 1,
       "bytes": 3927
+    },
+    {
+      "name": "review-322h22m.md",
+      "first_ticks": 23211296,
+      "ticks": 23211296,
+      "sent_at": "2026-12-13T05:38:08-0500",
+      "versions": 1,
+      "bytes": 4066
+    },
+    {
+      "name": "review-324h22m.md",
+      "first_ticks": 23355392,
+      "ticks": 23357604,
+      "sent_at": "2026-12-13T07:40:04-0500",
+      "versions": 2,
+      "bytes": 4021
+    },
+    {
+      "name": "review-326h22m.md",
+      "first_ticks": 23499499,
+      "ticks": 23499499,
+      "sent_at": "2026-12-13T09:38:18-0500",
+      "versions": 1,
+      "bytes": 2674
+    },
+    {
+      "name": "review-328h22m.md",
+      "first_ticks": 23643028,
+      "ticks": 23643028,
+      "sent_at": "2026-12-13T11:37:55-0500",
+      "versions": 1,
+      "bytes": 3617
     },
     {
       "name": "review-33h50m.md",

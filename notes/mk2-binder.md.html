@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Twelve Frank'N'Zombies and sixteen more Sentient Ender">
+    <meta name="theme-color" content="#fbfaf7">
+    <link rel="canonical" href="https://jehlp.net/omnifactory/notes/mk2-binder.md.html">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="jehlp.net">
+    <meta property="og:title" content="mk2-binder.md · Omnifactory">
+    <meta property="og:description" content="Twelve Frank'N'Zombies and sixteen more Sentient Ender">
+    <meta property="og:url" content="https://jehlp.net/omnifactory/notes/mk2-binder.md.html">
+    <meta property="og:image" content="https://jehlp.net/site-theme/v2/cards/omnifactory.png">
+    <meta property="og:image:width" content="600">
+    <meta property="og:image:height" content="600">
+    <meta property="og:image:alt" content="The Omnifactory symbol">
+    <meta name="twitter:card" content="summary">
+    <title>mk2-binder.md · Omnifactory · jehlp.net</title>
+    <link rel="icon" href="https://jehlp.net/site-theme/v2/favicons/omnifactory.png" type="image/png">
+    <script src="https://jehlp.net/site-theme/v2/theme.js?v=20261009-reading-folio"></script>
+    <link rel="stylesheet" href="https://jehlp.net/site-theme/v2/base.css?v=20261102-code">
+    <link rel="stylesheet" href="https://jehlp.net/site-theme/v2/components.css?v=20261102-code">
+    <link rel="stylesheet" href="/omnifactory/assets/styles.css?v=20261129-recent-all">
+  </head>
+  <body data-site-tone="ochre">
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header site-header--identity">
+      <div class="site-brand"><img class="site-mark" src="https://jehlp.net/site-theme/v2/marks/omnifactory.png" width="32" height="32" alt=""><span class="site-title">Omnifactory</span></div>
+      <nav aria-label="Site links"><a href="/omnifactory/">Notes</a><a href="/omnifactory/quests/">Quests</a><span class="site-utility-pair"><a class="site-home" href="https://jehlp.net/" aria-label="Home — jehlp.net" title="Home — jehlp.net"><span aria-hidden="true">✳</span></a><button class="theme-toggle" type="button" data-theme-toggle aria-label="Use dark theme" aria-pressed="false">◐</button></span></nav>
+    </header>
+    <main id="main" tabindex="-1" class="omni-main note-page">
+      <header class="page-head">
+        <h1 class="note-name">mk2-binder.md</h1>
+        <p class="note-meta"><span class="played">322 h 15 min</span> played · first sent at 321 h 36 min</p>
+      </header>
+      <article class="note-body" data-fragment>
+<div class="note-prose prose"><h2>Twelve Frank&#39;N&#39;Zombies and sixteen more Sentient Ender</h2>
+<p>Use the existing Soul Binder at (13,82,8) for the six assemblies and three computers. The chest above it already takes tagged vials with gems through white and returns the empty vial and product to ME. At 23,153,823 there was one empty vial, 11,040 mB liquid XP, seven spare input patterns, three Z-Logic Controllers, one Ender Resonator, eight Sentient Ender, 131 Zombie Heads, 194 Enderman Heads, 412 glowstone dust and 931 redstone. The splicer had 33 axe and 164 shears uses left.</p>
+<p>I checked the routes and payouts in run/mk2-321-binder.txt. Both bindings are unique recipes without rewards. Encode the two tagged Peaceful vial crafts on molecular shelves. A zombie takes four heads. A witch takes four glowstone and four redstone. Use one initial zombie binding to get a sample product. Add the two new processing cards at (12,84,9), following the existing Shulker and Enderman recipes. Submit one at a time so the vial can return. Keep the controller stock separate from the resonator stock and check the first return of each.</p>
+<p>For splicing, two Naquadah-doped wafers give four components, two glowstone-doped give two, plain gives one. With 62 of the best wafers in storage there is no reason to spend the extra Soularium on the lower recipes or the bench. Plan three cycles of Z-Logic and four of resonators, each with two Soularium and one head of its type. The former takes a redstone and the latter a Vibrant Alloy Ingot. Save the three excess controllers and one resonator. Use Hellish Matter with sand for four soul sand, then gold in the alloy smelter. The other Soularium recipes just recycle its different forms.</p>
+<p>I used scripts/mk2_binding.py through mk2_progress. zforms installed the Soul Sand and Zombie vial recipes. zmetal used four Hellish Matter with four Sand for 16 Soul Sand, then 13 with 13 gold to bring Soularium to 14. All four Vibrant Alloy Ingots returned too. zsplice uses the new optional cycles argument in scripts/zombie_controllers.py. zbind needs another blank after the Witch pattern, so check cards if it halts. Leave the first Frank&#39;N&#39;Zombie in storage as the sample for pattern encoding.</p>
+<p>The two tagged crafts are installed. The first Z-Logic trial found a one-item limit in the splicer slots. A single Soularium and Zombie Head were left in slots zero and one. I changed the loader to keep those inputs and supply only the other slots. zsplice now calls the normal one-operation loader repeatedly and only records the three or four cycles when the total stock including the bound products reaches the goal. The original cycles argument is removed. Use zblank before cards to replenish fine silver and polyethylene. The wiremill gives two singles per bar and four fine per single. The sheet caster had 108 mB and the SMD machine could spare a bucket. See run/mk2-321-silver-wire.txt, run/mk2-pe-routes.txt and run/mk2-pattern-options.txt.</p>
+<p>The third zombie batch stopped with its materials already committed and the axe slot empty. zaxe replaced the tool from storage and the operation resumed. After four more splicing cycles I counted seventeen Ender Resonators in ME, and zero Soularium or Vibrant Alloy at 23,201,802. Both vial cards are installed. I verified the first manual Frank&#39;N&#39;Zombie and installed its sample card on the chest. Nine had returned by 23,202,326. Keep using zbind for the rest, including the liquid XP refill and Sentient Ender pattern. Check run/mk2-bindings-done only when both totals are in.</p>
+</div>
+      </article>
+    </main>
+  </body>
+</html>
