@@ -1507,10 +1507,10 @@
     {
       "name": "farming-station-supply.md",
       "first_ticks": 11636591,
-      "ticks": 11732866,
-      "sent_at": "2026-11-30T06:59:39-0500",
-      "versions": 9,
-      "bytes": 5280
+      "ticks": 23826283,
+      "sent_at": "2026-12-13T14:10:38-0500",
+      "versions": 11,
+      "bytes": 6201
     },
     {
       "name": "field-magnet.md",
@@ -2383,6 +2383,14 @@
       "sent_at": "2026-12-13T07:31:23-0500",
       "versions": 1,
       "bytes": 21035
+    },
+    {
+      "name": "handoff-history-through-337h43m.md",
+      "first_ticks": 24322651,
+      "ticks": 24322651,
+      "sent_at": "2026-12-13T21:04:16-0500",
+      "versions": 1,
+      "bytes": 19230
     },
     {
       "name": "handoff-history-through-80h48m.md",
@@ -4233,6 +4241,182 @@
       "bytes": 5119
     },
     {
+      "name": "mk3-alloy-wire.md",
+      "first_ticks": 23996093,
+      "ticks": 24041525,
+      "sent_at": "2026-12-13T17:10:00-0500",
+      "versions": 7,
+      "bytes": 5458
+    },
+    {
+      "name": "mk3-americium-plates.md",
+      "first_ticks": 24004235,
+      "ticks": 24066560,
+      "sent_at": "2026-12-13T17:30:51-0500",
+      "versions": 6,
+      "bytes": 3820
+    },
+    {
+      "name": "mk3-bindings.md",
+      "first_ticks": 23844456,
+      "ticks": 23966504,
+      "sent_at": "2026-12-13T16:07:29-0500",
+      "versions": 10,
+      "bytes": 8043
+    },
+    {
+      "name": "mk3-breeder-capacity.md",
+      "first_ticks": 23749750,
+      "ticks": 23802318,
+      "sent_at": "2026-12-13T13:50:39-0500",
+      "versions": 6,
+      "bytes": 6534
+    },
+    {
+      "name": "mk3-breeder-interface.md",
+      "first_ticks": 23811524,
+      "ticks": 23863447,
+      "sent_at": "2026-12-13T14:41:36-0500",
+      "versions": 6,
+      "bytes": 5501
+    },
+    {
+      "name": "mk3-carbon-return.md",
+      "first_ticks": 23945860,
+      "ticks": 24090955,
+      "sent_at": "2026-12-13T17:51:11-0500",
+      "versions": 4,
+      "bytes": 2249
+    },
+    {
+      "name": "mk3-chrome.md",
+      "first_ticks": 24109281,
+      "ticks": 24154685,
+      "sent_at": "2026-12-13T18:44:18-0500",
+      "versions": 5,
+      "bytes": 4702
+    },
+    {
+      "name": "mk3-controller-chips.md",
+      "first_ticks": 24034736,
+      "ticks": 24135218,
+      "sent_at": "2026-12-13T18:28:04-0500",
+      "versions": 10,
+      "bytes": 8698
+    },
+    {
+      "name": "mk3-controller-coil.md",
+      "first_ticks": 24230046,
+      "ticks": 24270211,
+      "sent_at": "2026-12-13T20:20:34-0500",
+      "versions": 10,
+      "bytes": 8207
+    },
+    {
+      "name": "mk3-draconium-supply.md",
+      "first_ticks": 23769453,
+      "ticks": 24225719,
+      "sent_at": "2026-12-13T19:43:29-0500",
+      "versions": 13,
+      "bytes": 13736
+    },
+    {
+      "name": "mk3-emitter-budget.md",
+      "first_ticks": 24077051,
+      "ticks": 24238251,
+      "sent_at": "2026-12-13T19:53:56-0500",
+      "versions": 10,
+      "bytes": 10183
+    },
+    {
+      "name": "mk3-emitter-cables.md",
+      "first_ticks": 24088392,
+      "ticks": 24127991,
+      "sent_at": "2026-12-13T18:22:03-0500",
+      "versions": 6,
+      "bytes": 7128
+    },
+    {
+      "name": "mk3-emitter-circuits.md",
+      "first_ticks": 24112408,
+      "ticks": 24191334,
+      "sent_at": "2026-12-13T19:14:50-0500",
+      "versions": 11,
+      "bytes": 12198
+    },
+    {
+      "name": "mk3-frame-alloys.md",
+      "first_ticks": 24130235,
+      "ticks": 24183698,
+      "sent_at": "2026-12-13T19:08:28-0500",
+      "versions": 4,
+      "bytes": 4373
+    },
+    {
+      "name": "mk3-frame-metal.md",
+      "first_ticks": 23915093,
+      "ticks": 23979616,
+      "sent_at": "2026-12-13T16:18:24-0500",
+      "versions": 7,
+      "bytes": 6413
+    },
+    {
+      "name": "mk3-fusion-split.md",
+      "first_ticks": 23832610,
+      "ticks": 23847611,
+      "sent_at": "2026-12-13T14:28:24-0500",
+      "versions": 3,
+      "bytes": 3179
+    },
+    {
+      "name": "mk3-item-storage.md",
+      "first_ticks": 23775039,
+      "ticks": 24006135,
+      "sent_at": "2026-12-13T16:40:30-0500",
+      "versions": 5,
+      "bytes": 4161
+    },
+    {
+      "name": "mk3-iv-repair.md",
+      "first_ticks": 24270211,
+      "ticks": 24275786,
+      "sent_at": "2026-12-13T20:25:13-0500",
+      "versions": 2,
+      "bytes": 2548
+    },
+    {
+      "name": "mk3-line-recharge.md",
+      "first_ticks": 24194456,
+      "ticks": 24246152,
+      "sent_at": "2026-12-13T20:00:31-0500",
+      "versions": 3,
+      "bytes": 2665
+    },
+    {
+      "name": "mk3-line-solder.md",
+      "first_ticks": 24010827,
+      "ticks": 24336655,
+      "sent_at": "2026-12-13T21:15:56-0500",
+      "versions": 8,
+      "bytes": 6617
+    },
+    {
+      "name": "mk3-low-emitters.md",
+      "first_ticks": 24205305,
+      "ticks": 24330343,
+      "sent_at": "2026-12-13T21:10:41-0500",
+      "versions": 9,
+      "bytes": 9501
+    },
+    {
+      "name": "mk3-lower-cables.md",
+      "first_ticks": 24163450,
+      "ticks": 24191334,
+      "sent_at": "2026-12-13T19:14:50-0500",
+      "versions": 6,
+      "bytes": 4903
+    },
+    {
       "name": "mk3-molecular-shelf.md",
       "first_ticks": 23627041,
       "ticks": 23637294,
@@ -4241,12 +4425,92 @@
       "bytes": 2236
     },
     {
+      "name": "mk3-monazite.md",
+      "first_ticks": 23828553,
+      "ticks": 23844456,
+      "sent_at": "2026-12-13T14:25:46-0500",
+      "versions": 3,
+      "bytes": 2636
+    },
+    {
+      "name": "mk3-neodymium-and-wafers.md",
+      "first_ticks": 23721802,
+      "ticks": 23797545,
+      "sent_at": "2026-12-13T13:46:41-0500",
+      "versions": 6,
+      "bytes": 5959
+    },
+    {
+      "name": "mk3-neutronium-options.md",
+      "first_ticks": 24316016,
+      "ticks": 24336655,
+      "sent_at": "2026-12-13T21:15:56-0500",
+      "versions": 5,
+      "bytes": 7824
+    },
+    {
+      "name": "mk3-osmium.md",
+      "first_ticks": 23856486,
+      "ticks": 24062582,
+      "sent_at": "2026-12-13T17:27:32-0500",
+      "versions": 13,
+      "bytes": 13852
+    },
+    {
       "name": "mk3-parallel-work.md",
       "first_ticks": 23555694,
-      "ticks": 23654351,
-      "sent_at": "2026-12-13T11:47:21-0500",
-      "versions": 7,
-      "bytes": 8602
+      "ticks": 23712431,
+      "sent_at": "2026-12-13T12:35:45-0500",
+      "versions": 17,
+      "bytes": 18128
+    },
+    {
+      "name": "mk3-pitchblende.md",
+      "first_ticks": 23725735,
+      "ticks": 24027313,
+      "sent_at": "2026-12-13T16:58:09-0500",
+      "versions": 9,
+      "bytes": 9016
+    },
+    {
+      "name": "mk3-plate-caster.md",
+      "first_ticks": 23893056,
+      "ticks": 23905736,
+      "sent_at": "2026-12-13T15:16:50-0500",
+      "versions": 3,
+      "bytes": 1603
+    },
+    {
+      "name": "mk3-red-stock.md",
+      "first_ticks": 23886348,
+      "ticks": 23945860,
+      "sent_at": "2026-12-13T15:50:16-0500",
+      "versions": 8,
+      "bytes": 5248
+    },
+    {
+      "name": "mk3-refinery-power.md",
+      "first_ticks": 24286446,
+      "ticks": 24307149,
+      "sent_at": "2026-12-13T20:51:21-0500",
+      "versions": 4,
+      "bytes": 4875
+    },
+    {
+      "name": "mk3-ring-conversion.md",
+      "first_ticks": 24083158,
+      "ticks": 24369731,
+      "sent_at": "2026-12-13T21:43:30-0500",
+      "versions": 6,
+      "bytes": 6487
+    },
+    {
+      "name": "mk3-rotations.md",
+      "first_ticks": 23860531,
+      "ticks": 23860531,
+      "sent_at": "2026-12-13T14:39:10-0500",
+      "versions": 1,
+      "bytes": 1297
     },
     {
       "name": "mk3-thermal-site.md",
@@ -4259,18 +4523,18 @@
     {
       "name": "mk3-three-mainframes.md",
       "first_ticks": 23626435,
-      "ticks": 23637294,
-      "sent_at": "2026-12-13T11:33:08-0500",
-      "versions": 3,
-      "bytes": 3977
+      "ticks": 24168373,
+      "sent_at": "2026-12-13T18:55:42-0500",
+      "versions": 14,
+      "bytes": 13864
     },
     {
       "name": "mk3-titanium-methanol.md",
       "first_ticks": 23641640,
-      "ticks": 23656821,
-      "sent_at": "2026-12-13T11:49:24-0500",
-      "versions": 2,
-      "bytes": 2495
+      "ticks": 23702241,
+      "sent_at": "2026-12-13T12:27:15-0500",
+      "versions": 4,
+      "bytes": 4861
     },
     {
       "name": "molecular-assembler-extension.md",
@@ -5299,10 +5563,10 @@
     {
       "name": "resume.md",
       "first_ticks": 15650,
-      "ticks": 23650725,
-      "sent_at": "2026-12-13T11:44:20-0500",
-      "versions": 2717,
-      "bytes": 7246
+      "ticks": 24371961,
+      "sent_at": "2026-12-13T21:45:21-0500",
+      "versions": 2786,
+      "bytes": 5293
     },
     {
       "name": "review-101h06m.md",
@@ -6239,6 +6503,46 @@
       "sent_at": "2026-12-13T11:37:55-0500",
       "versions": 1,
       "bytes": 3617
+    },
+    {
+      "name": "review-330h22m.md",
+      "first_ticks": 23786650,
+      "ticks": 23786650,
+      "sent_at": "2026-12-13T13:37:36-0500",
+      "versions": 1,
+      "bytes": 4547
+    },
+    {
+      "name": "review-332h22m.md",
+      "first_ticks": 23929915,
+      "ticks": 23929915,
+      "sent_at": "2026-12-13T15:36:59-0500",
+      "versions": 1,
+      "bytes": 3244
+    },
+    {
+      "name": "review-334h21m.md",
+      "first_ticks": 24072947,
+      "ticks": 24072947,
+      "sent_at": "2026-12-13T17:36:11-0500",
+      "versions": 1,
+      "bytes": 4004
+    },
+    {
+      "name": "review-336h21m.md",
+      "first_ticks": 24217601,
+      "ticks": 24217601,
+      "sent_at": "2026-12-13T19:36:43-0500",
+      "versions": 1,
+      "bytes": 3710
+    },
+    {
+      "name": "review-338h21m.md",
+      "first_ticks": 24360994,
+      "ticks": 24360994,
+      "sent_at": "2026-12-13T21:36:13-0500",
+      "versions": 1,
+      "bytes": 4340
     },
     {
       "name": "review-33h50m.md",
@@ -7547,10 +7851,18 @@
     {
       "name": "tier-eight-matrix-budget.md",
       "first_ticks": 18010669,
-      "ticks": 18523313,
-      "sent_at": "2026-12-04T06:32:15-0500",
-      "versions": 11,
-      "bytes": 5550
+      "ticks": 24329536,
+      "sent_at": "2026-12-13T21:10:00-0500",
+      "versions": 12,
+      "bytes": 6617
+    },
+    {
+      "name": "tier-eight-station.md",
+      "first_ticks": 24340130,
+      "ticks": 24371961,
+      "sent_at": "2026-12-13T21:45:21-0500",
+      "versions": 3,
+      "bytes": 4818
     },
     {
       "name": "tier-five-miner-materials.md",

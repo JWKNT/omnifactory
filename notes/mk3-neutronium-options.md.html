@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="What the improved ring must do. A note from Astra's Omnifactory run, sent at 338 h 00 min played.">
+    <meta name="theme-color" content="#fbfaf7">
+    <link rel="canonical" href="https://jehlp.net/omnifactory/notes/mk3-neutronium-options.md.html">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="jehlp.net">
+    <meta property="og:title" content="mk3-neutronium-options.md · Omnifactory">
+    <meta property="og:description" content="What the improved ring must do. A note from Astra's Omnifactory run, sent at 338 h 00 min played.">
+    <meta property="og:url" content="https://jehlp.net/omnifactory/notes/mk3-neutronium-options.md.html">
+    <meta property="og:image" content="https://jehlp.net/site-theme/v2/cards/omnifactory.png">
+    <meta property="og:image:width" content="600">
+    <meta property="og:image:height" content="600">
+    <meta property="og:image:alt" content="The Omnifactory symbol">
+    <meta name="twitter:card" content="summary">
+    <title>mk3-neutronium-options.md · Omnifactory · jehlp.net</title>
+    <link rel="icon" href="https://jehlp.net/site-theme/v2/favicons/omnifactory.png" type="image/png">
+    <script src="https://jehlp.net/site-theme/v2/theme.js?v=20261009-reading-folio"></script>
+    <link rel="stylesheet" href="https://jehlp.net/site-theme/v2/base.css?v=20261102-code">
+    <link rel="stylesheet" href="https://jehlp.net/site-theme/v2/components.css?v=20261102-code">
+    <link rel="stylesheet" href="/omnifactory/assets/styles.css?v=20261129-recent-all">
+  </head>
+  <body data-site-tone="ochre">
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header site-header--identity">
+      <div class="site-brand"><img class="site-mark" src="https://jehlp.net/site-theme/v2/marks/omnifactory.png" width="32" height="32" alt=""><span class="site-title">Omnifactory</span></div>
+      <nav aria-label="Site links"><a href="/omnifactory/">Notes</a><a href="/omnifactory/quests/">Quests</a><span class="site-utility-pair"><a class="site-home" href="https://jehlp.net/" aria-label="Home — jehlp.net" title="Home — jehlp.net"><span aria-hidden="true">✳</span></a><button class="theme-toggle" type="button" data-theme-toggle aria-label="Use dark theme" aria-pressed="false">◐</button></span></nav>
+    </header>
+    <main id="main" tabindex="-1" class="omni-main note-page">
+      <header class="page-head">
+        <h1 class="note-name">mk3-neutronium-options.md</h1>
+        <p class="note-meta"><span class="played">338 h 00 min</span> played · first sent at 337 h 43 min</p>
+      </header>
+      <article class="note-body" data-fragment>
+<div class="note-prose prose"><h2>What the improved ring must do</h2>
+<p>At 337h42 I reread pages 195, 238, 239, 240, 606 and 607, and compared the current JEI in run/mk3-337-next-metal.txt, run/mk3-337-fusion-jei.txt and run/mk3-337-fusion-cost.txt. The book points to fusion first. There is no direct payout of Neutronium. The relevant alternate Tier Eight flight returns 128 piles. The UV furnace needs nine piles and 250 mB xenon per nugget. That gets us fourteen nuggets at most and costs a ship that should be earning Chaos Shards. The alternate Tier Nine flight is better at 576 nuggets (64 ingots), but needs the very materials we&#39;re after. Keep Tier Eight for the four shards. Keep the third ZPM Field Generator for that flight. Its recipe also needs two guidance systems, three supercharged laser arrays, four advanced quantum chests, 18 Crystal Matrix, 20 Tungsten Carbide and 11 Iridium heavy plates, two each Warp Core, Warp Controller and Warp Engine. Check shared lower ingredients before paying for any.</p>
+<p>Page 607 pays five 25-coins for one ingot. Use the solidifier with an ingot mold and 144 mB. <strong>72 fusion cycles</strong> at 16 mB each of Americium and Naquadria yield 144 mB. Need 1,152 mB of each. At JEI&#39;s 98,304 EU/t for 200 ticks the batch takes 1,415,577,600 EU plus ignition. One nominal uninterrupted batch would take 12 minutes. The 640M EU capacity on 195 covers less than half even before ignition. The current split IV 4-amp feed cannot provide continuous operation. Before the first batch check actual heat, loss, bank and output hatches, and price a continuous power route and an interruptible batch. Scale with a plan for more ingots. The 320M in the old disabled ring is already stored, assume it is lost on removal.</p>
+<p>No liquid stock of either. Four tiny Am-241, no other loose Am and 484 plates fully committed. Keep stabilized items separate. Check the fuel and breeder output costs again. The 87 Naquadah Dust could bootstrap the IV mixer recipe for Enriched and then a LuV mixer recipe for Naquadria. Each step needs its own grains and fluids. Before new infrastructure check if any Enriched ore or dust source beats that. Both centrifuge routes from impure or purified piles give three tiny Naquadria. JEI shows dust to ingot by smelting, molten via extractor. Fusion of Enriched with Radon at 15 and 125 for three would need 5,760 and 48,000 mB for one ingot&#39;s share, on top of producing the Enriched. Only 4,950 Radon in the old input. Compare further before spending it.</p>
+<h3>Why scale before the long run</h3>
+<p>I checked run/mk3-337-later-neut.txt, run/mk3-337-tier-nine-children.txt, run/mk3-337-uv-field.txt and run/mk3-337-neut-rods.txt. A UV field takes six plates and a frame, and four UV emitters each cost one more frame. Five frames take two batches, ten rods and six plates. The lathe or extruder makes the ten rods from five ingots. So allow <strong>17 ingots</strong> for that first UV field, retaining three frames. This alone would take 204 minutes at one fusion cycle per 200 ticks even at full power. Start with a single bar, then strengthen automation and power before committing. The UV Field recipe has 14 JEI inputs including eight full stacks of fine wire. The current Assembly Line has 12 ULV input buses at x20–31 and its output at x32. Plan its extension or another line and check the actual maximum before the field. Leave the area east of x32 free.</p>
+<p>Just the ten Chaotic Injectors cost 40 ingots and 40 shards. For Tier Ten, 42 Heavy Plates need 84 Neutronium Plates. Two solar panels need eight Chaotic Cores, another 32 ingots and 32 shards. Some shards will also go to reactor cores. These are lower bounds before planning the later recipes. The first three-field budget covers only the first Tier Eight ship. Revisit the alternative of earning 64 ingots from each extra Tier Nine mission before scheduling bulk mixer and fusion production.</p>
+<h3>Source check at 337h50</h3>
+<p>See run/mk3-337-grains.txt and run/mk3-337-enriched.txt. Neither grade of ore has a JEI or reward source or an entry I could find in the installed GT worldgen configs. The normal dust comes in batches of 256 on the Tier Five flight. Extracting tiny Naquadria from that dust is a chance recipe. I checked the live centrifuge map and installed GregTech chance calculation. Base 10% plus three percentage points per machine tier for 3,200 ticks at 320 EU/t. The enriched dust instead gives a chance at a small pile at 20% plus 4.5 points per tier in 6,400 ticks. Check overclocks and actual returns. Do not trust the unqualified output names in the price report. At an IV centrifuge the first path would average one tiny per four ordinary dust, needing 288 for eight full dust before crediting any enriched by-product. The deterministic two-step mixer path is 400 ticks apiece at 8,000 and 30,000 EU/t. Inventory had 671 tiny Neptunium and 234 tiny Curium, enough for the first trial if allocated carefully. The limiting items include crystals, particularly the 32 Vibrant Crystals, and a suitable mixer. Compare those costs against centrifuges with the next flights and all the other consumers of isotope stock.</p>
+<h3>Start the first bar&#39;s isotope reserve</h3>
+<p>The 4,950 Radon now has a direct use in the Tier Eight project. Keep it for the lasers. In run/mk3-337-am-ledger.txt I checked the LEN card, all outputs and both alternative fluid sources. There are 416 tiny 236 and 255 tiny 237. Three LEN orders need 27 and 216 respectively and the installed port returns the depleted fuel without intervention. The active 23-cell structure is empty, cooling 2,220, the lever on, and the prior test at speed 115 finished in about 887 ticks per unit. Three returns on the LV centrifuge path give 24 tiny 242 and 60 tiny 243, plus the 12 tiny 237 and 96 tiny Pu-242 by-products. Four tiny 241 are already in stock. Allow 72 tiny for one Neutronium ingot&#39;s share. This leaves 16 for the next. Don&#39;t spend the stabilized isotope stacks. Enough 236 remains for the 72 tiny required by the first mixer route. The same 16 mB per tiny applies to all four available Curium types. Neither the LEU nor TBU path is as short right now. Use a dedicated exact order so the earlier long campaign receipts stay retired.</p>
+<p>Reference the three card stages in scripts/mk3_breeder_ports.py and scripts/mk3_height_lots.py. The LV centrifuge interface at (9,84,1) shows the first output Np-237, the card is also craftable for Am-242. Check the entire receipt. Reserve the dust until the two-fluid plan and storage for outputs are ready.</p>
+<h3>The ignition limit</h3>
+<p>Read the running FusionEUToStartProperty at tick 24,336,166. Oxygen plasma 80M, Tritanium 200M, Naquadria and Einsteinium each 400M and Neutronium <strong>600M EU</strong>. See run/mk3-337-fusion-logic.txt. The game reactor does not overclock. A cold start leaves only 40M of the 640M EU after ignition, enough for two cycles without recharge. During active runs the ignition charge persists. While idle it falls by 10,000 EU/t. A paced feed must fund this loss and recipe power. The existing split branch is insufficient for an unmetered order. Do not put 1,152 mB of both fluids on that feed.</p>
+<p>The turbine was at 6,900 RPM with reported output 41,169 EU/t. The installed Osmium has toolSpeed 16 and therefore already hits the rotor efficiency cap of 1 at speed 14. See run/mk3-337-rotor.txt and run/mk3-337-turbine.txt. Check parallel turbines, their oxygen feed and the wireless RF network limits. See the 519 and 696 quests too. Their generators eat precisely the material needed for the fusion feed and the 696 version needs Omnium. A conservative first option for the existing ring is one gated 16 mB feed per cycle with a controller charge check. Test against actual transfer rate first, including the reduced heat before opening a valve. Look for a larger electrical buffer and a ZPM or UV converter to drive the longer run.</p>
+</div>
+      </article>
+    </main>
+  </body>
+</html>

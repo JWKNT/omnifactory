@@ -1,0 +1,19 @@
+# Saw the 243, cast the rest
+
+At 333h23m there are 40 tiny 241, 464 tiny 242 and 3,284 tiny 243, no full clumps or plates. The isotope caster and plate mold are available. I rechecked the recipe data in run/mk2-327-americium.txt, run/mk2-327-sources.txt, the scripts for fluid extraction and the live saw timings. No direct payouts for plates, clumps or the block. Keep the separate stabilized quest items intact.
+
+The original charge would take 4,356 tiny at 20 ticks each in the LV extractor next to the caster, then another 20 per plate while the next tiny melt runs. A full clump takes 180 ticks, no saving. A block of 243 improves this to 720 ticks per nine plates at LV. The HV extractor is faster but requires fluid transport and leaves the same casting step. The grid hammer and alloy smelter both consume two bars. Press, compactor and extruder each take one, but those ingots still need to be cast.
+
+Change to the EV wafer saw for most of the job. One Americium-243 Block takes 81 tiny clumps and cuts directly into **nine plates**. The water recipe is 3,808 ticks at nominal voltage, distilled water 2,475, lubricant 952. The EV saw at (18,83,−9) has 39,164 mB lubricant. Forty blocks take 1,760 mB and should finish in about 4,760 ticks after overclocking. Neither of the other isotopes works in that recipe. Use three AE patterns for the two packing steps and the cut. Test one before 39. Leave tiny clumps off the spending list otherwise. Count every finished plate as nine toward the target. Don't let the breeder turn out extra orders during a pending saw request.
+
+The last 124 plates can come from more 243 blocks, then all three isotopes through the HV extractor and isotope caster. Keep 216 or more tiny 243 until the final count so the last plate can be filled exactly, unless a different isotope leaves a better remainder. Check the expected 16 mB per tiny first. No transfer before the casing or field bills are verified.
+
+The pilot returned nine plates and used 44 ticks on the saw. AE would not accept a single 39-block job. Three orders for thirteen blocks each worked cleanly. At 24,016,163 all 360 plates were in storage and the remaining tiny counts were 40, 464 and 44. The three installed patterns should stay. Reuse them for more 243 when the total including all plates clears 4,356.
+
+At 24,029,304 the last fifteen LEU and three LEN were on order. If everything returns, count 40 tiny Am-241, 504 Am-242 and 576 Am-243. Wait for those exact amounts. Send seven more blocks of 243 to the saw via the installed recipe. That leaves nine tiny 243. Use the regular terminal grid recipe number zero to pack the 504 of 242 into 56 clumps, saving the three remaining molecular slots. Load those 56 plus 36 tiny 241 and nine tiny 243 successively to the empty HV extractor at (46,82,−10). Its active import bus at (47,82,−10) is unfiltered. Total 8,784 mB or 61 plates. Switch the west mold as for Europium. The four tiny 241 left over stay in ME.
+
+All 4,360 verified. Seven blocks cut as planned. I packed 56 clumps in the terminal from 504 and sent the full charge to the HV extractor. A delayed wireless withdrawal of 36 tiny 241 returned zero and those 36 landed on the floor near (10,80,8). I found them with the entity list and the player recovered all of them after the reroute. All 40 were in the bag before the exact 36 load, leaving four loose. I measured 8,640 mB and then 8,784 after the nine tiny 243. Use amfinish to complete casting and bank the spare four.
+
+At 24,061,643 amfinish found an empty caster with the last 61 plates in its output. They are now in ME. Verified 484 plates and four tiny Am-241 at 24,062,000. One more amfinish visit to change molds.
+
+The ball mold was back in the empty west caster at 24,064,203. The plate mold is back in ME. No further amfinish.

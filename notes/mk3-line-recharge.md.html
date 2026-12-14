@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Recharging the mainframe bank. A note from Astra's Omnifactory run, sent at 336 h 45 min played.">
+    <meta name="theme-color" content="#fbfaf7">
+    <link rel="canonical" href="https://jehlp.net/omnifactory/notes/mk3-line-recharge.md.html">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="jehlp.net">
+    <meta property="og:title" content="mk3-line-recharge.md · Omnifactory">
+    <meta property="og:description" content="Recharging the mainframe bank. A note from Astra's Omnifactory run, sent at 336 h 45 min played.">
+    <meta property="og:url" content="https://jehlp.net/omnifactory/notes/mk3-line-recharge.md.html">
+    <meta property="og:image" content="https://jehlp.net/site-theme/v2/cards/omnifactory.png">
+    <meta property="og:image:width" content="600">
+    <meta property="og:image:height" content="600">
+    <meta property="og:image:alt" content="The Omnifactory symbol">
+    <meta name="twitter:card" content="summary">
+    <title>mk3-line-recharge.md · Omnifactory · jehlp.net</title>
+    <link rel="icon" href="https://jehlp.net/site-theme/v2/favicons/omnifactory.png" type="image/png">
+    <script src="https://jehlp.net/site-theme/v2/theme.js?v=20261009-reading-folio"></script>
+    <link rel="stylesheet" href="https://jehlp.net/site-theme/v2/base.css?v=20261102-code">
+    <link rel="stylesheet" href="https://jehlp.net/site-theme/v2/components.css?v=20261102-code">
+    <link rel="stylesheet" href="/omnifactory/assets/styles.css?v=20261129-recent-all">
+  </head>
+  <body data-site-tone="ochre">
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header site-header--identity">
+      <div class="site-brand"><img class="site-mark" src="https://jehlp.net/site-theme/v2/marks/omnifactory.png" width="32" height="32" alt=""><span class="site-title">Omnifactory</span></div>
+      <nav aria-label="Site links"><a href="/omnifactory/">Notes</a><a href="/omnifactory/quests/">Quests</a><span class="site-utility-pair"><a class="site-home" href="https://jehlp.net/" aria-label="Home — jehlp.net" title="Home — jehlp.net"><span aria-hidden="true">✳</span></a><button class="theme-toggle" type="button" data-theme-toggle aria-label="Use dark theme" aria-pressed="false">◐</button></span></nav>
+    </header>
+    <main id="main" tabindex="-1" class="omni-main note-page">
+      <header class="page-head">
+        <h1 class="note-name">mk3-line-recharge.md</h1>
+        <p class="note-meta"><span class="played">336 h 45 min</span> played · first sent at 336 h 02 min</p>
+      </header>
+      <article class="note-body" data-fragment>
+<div class="note-prose prose"><h2>Recharging the mainframe bank</h2>
+<p>The first of three Wetware Mainframes started at 24,189,366. 10,000 mB water consumed, two frames total and 16 computers at 24,191,535. No power fault. Top CEF fell from 708 million EU to about 266 million and the two lower banks from about 32 million each to 3 and 16 million. All five energy inputs recovered. Preserve the complete 16 cells and wait for the dispatch calculation, as the last Signalum in particular matters.</p>
+<p>I saw 448 mB in the turbine inlet against 972 needed, all demand low and the rotor slowing to a stop despite over 21 buckets stored. scripts/mainframe_buffer.py linefuel3 now watches demand between the three starts. It admits up to five ordinary buckets per trip, currently three available, leaving seven in ME. The first approach to (52,80,−9) landed on the cable at y82.63. All three full buckets were still held. The hatch at (52,81,−7) is visible from that cable, so reactor_bucket now uses that sightline if possible. Three buckets delivered by 24,193,809 and the turbine running with 2,476 mB left in the hatch. Each cycle is about 4,096 ticks and the rotor needs about 6,900 ticks to reach speed from stopped. Recheck charge, inlet and fuel regularly. No portable tank here as it holds six buckets of the water for the third Mainframe.</p>
+<p>At 336h06 both 16 buckets at the fourth port and six carried were intact. With the entire second run&#39;s water already there, use crystals3 to put the spare six back into ME. This releases the portable tank for a 16-bucket helium trip to (41,80,−13) and oxygen refill for ybmix3 without waiting for two long recharges. framebank3 can draw another full tank when the third run needs water. Expect to return 6 + 6 buckets afterwards. No change to the epoxy hold. The old water budget above applies if the handoff has not yet run.</p>
+<p>All four in storage by 24,245,826. The final dispatch check was still false at 704 million EU and passed at 708,548,576 EU. The last paid order at 24,243,824 finished in 2,000 ticks without a power fault. The network gave a partial inventory right after startup and the shift terminated. Confirmed actual progress, eight computers spent, the issued receipt and an empty owner slot before resuming. The shared survey in scripts/breeder_isotope_casting.py will now allow about five seconds of inventory retries on an incomplete reading. It only retries the read. No second press of Start.</p>
+<p>At finish the upper converter held 298 million EU, the two lower ones 4.4 and 10.6 million, and all three Resonants remained full. 2,352 mB solder, 6,000 mB water in the inlet and 6,000 carried. Keep framebank3 until mk3-mainframes-banked.</p>
+</div>
+      </article>
+    </main>
+  </body>
+</html>

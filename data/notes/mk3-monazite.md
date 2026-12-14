@@ -1,0 +1,13 @@
+# One ore for two metal shortages
+
+At 330h56m I have one finished ten-ingot Europium run, 30 more Neodymium Ingots and 40 dust. Need 20 more equivalents to finish all ten runs, before the next magnetic rods. There are only four fresh Bastnasite Ore.
+
+The local comparison turned up a better source for this particular job. See run/mk3-331-nd.txt, run/mk3-331-direct.txt and run/mk3-331-monazite.txt. Direct Neodymium Ore costs six nickels for 32 and yields 64 Crushed. A nickel less buys enough Bastnasite for about 42 guaranteed dust. The 240 Centrifuged Bastnasite in ME could give Rare Earth, but the base mill chance is only 14 percent, then a 25 percent chance for a single small neodymium pile. We will need Yttrium from Rare Earth again. Save it for that campaign.
+
+Monazite costs five nickels for 32. Crucially a single ore makes **sixteen** crushed. The EV washer makes three tiny Thorium per crushed and the LuV thermal centrifuge yields three tiny Neodymium per washed. These two by-products are guaranteed in JEI. Every six ore should yield 32 dust of both, even before the bonus full Thorium Dust from the mill. Use a single quarter and leave fifteen quarters plus one nickel, enough for the remaining Pitchblende, the 72 protected Titanium and downstream needs. Recheck spare storage and Eu charge at each handoff. No need to run all 32 now.
+
+Use a new mill pattern on a mill with free space or feed the first six manually to the EV mill. Preserve the established Pitchblende chain. Put new primary-output patterns on the EV washer and LuV thermal, for a stock order of 96 from those 96 crushed. Check actual output amounts at each stage before scaling up. The couple of pattern blanks left are reserved for breeder port testing. Collect the new PE sheets first.
+
+At 23,834,233 the quarter was exchanged. I counted fifteen quarters, one nickel, 26 untouched ores and 96 crushed. The EV mill also paid three full Thorium Dust. Use moncards in scripts/mk2_operate.py to install and pay the washer and thermal patterns. The 96 primary outputs must remain undisturbed until receipt. Check 288 tiny Neodymium before packing. The thermal centrifuge shares a battery bank with Assembly Line orders. Avoid a peak load overlap.
+
+Both processing cards installed. At 23,844,049 all 96 centrifuged had returned, with exactly 288 tiny Neodymium. The washing step yielded 288 tiny Thorium, 270 packed while finishing and 18 still visible beside 35 full dust. Keep the other 26 ores in ME. ndbars caps its packing job at the actual shortfall. With ten runs planned, only 20 more full equivalents are required from this Monazite for now.

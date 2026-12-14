@@ -23,3 +23,9 @@ At tick 18,416,838 the sixth regular Crystal Matrix Plate was in storage. Two mo
 At tick 18,469,934 the Thermal Compactor had returned the seventh Crystal Matrix Plate. Five Nether Stars were already in stock for the eighth plate. Its bill is eleven fresh lattices and ten stars.
 
 At 257h16m the eighth regular Crystal Matrix Plate was in storage. This funds all four warp engines at two plates each. The ultimate table used eleven lattices and ten Nether Stars for the final ingot and the compactor returned its plate. Keep these eight for the engines. Price subsequent Quantum Fluxed Eternium Heavy Plating separately when its quest unlocks.
+
+## First ship allocation, 337h54m
+
+Page 589 already paid, all 64 ingots back, one heavy plate in stock, no regular plates or Warp Engines. I rechecked run/mk3-337-eight-components.txt and run/mk3-337-matrix-options.txt against the installed compactor card at (11,83,6). Budget 38 regular Crystal Matrix Plates from the 64 ingots, 34 to press and four for the two engines. Leave 26 ingots. This matches the [catalyst allowance](mk2-catalyst-budget.md). The IV and compactor recipes both give one per ingot. Use the compactor. The ZPM press is on the motion bank and can wait until after the Mk3 assembly. The older ship_matrix_power helper assumes page 241 is open. Check the slot order and measured charge before any loan or heat. Do not divert the upper battery bank or change x22 while the Assembly Line is active.
+
+The Tier Eight parts also include three Supercharged Laser Arrays, needing three buckets of Radon for the final step. Reserve those from the 4,950 mB at the north edge of the ring after the casing upgrade. Keep all the fluid hatch blocks in place.

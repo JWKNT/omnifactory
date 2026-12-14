@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="The 96-wire run. A note from Astra's Omnifactory run, sent at 333 h 54 min played.">
+    <meta name="theme-color" content="#fbfaf7">
+    <link rel="canonical" href="https://jehlp.net/omnifactory/notes/mk3-alloy-wire.md.html">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="jehlp.net">
+    <meta property="og:title" content="mk3-alloy-wire.md · Omnifactory">
+    <meta property="og:description" content="The 96-wire run. A note from Astra's Omnifactory run, sent at 333 h 54 min played.">
+    <meta property="og:url" content="https://jehlp.net/omnifactory/notes/mk3-alloy-wire.md.html">
+    <meta property="og:image" content="https://jehlp.net/site-theme/v2/cards/omnifactory.png">
+    <meta property="og:image:width" content="600">
+    <meta property="og:image:height" content="600">
+    <meta property="og:image:alt" content="The Omnifactory symbol">
+    <meta name="twitter:card" content="summary">
+    <title>mk3-alloy-wire.md · Omnifactory · jehlp.net</title>
+    <link rel="icon" href="https://jehlp.net/site-theme/v2/favicons/omnifactory.png" type="image/png">
+    <script src="https://jehlp.net/site-theme/v2/theme.js?v=20261009-reading-folio"></script>
+    <link rel="stylesheet" href="https://jehlp.net/site-theme/v2/base.css?v=20261102-code">
+    <link rel="stylesheet" href="https://jehlp.net/site-theme/v2/components.css?v=20261102-code">
+    <link rel="stylesheet" href="/omnifactory/assets/styles.css?v=20261129-recent-all">
+  </head>
+  <body data-site-tone="ochre">
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header site-header--identity">
+      <div class="site-brand"><img class="site-mark" src="https://jehlp.net/site-theme/v2/marks/omnifactory.png" width="32" height="32" alt=""><span class="site-title">Omnifactory</span></div>
+      <nav aria-label="Site links"><a href="/omnifactory/">Notes</a><a href="/omnifactory/quests/">Quests</a><span class="site-utility-pair"><a class="site-home" href="https://jehlp.net/" aria-label="Home — jehlp.net" title="Home — jehlp.net"><span aria-hidden="true">✳</span></a><button class="theme-toggle" type="button" data-theme-toggle aria-label="Use dark theme" aria-pressed="false">◐</button></span></nav>
+    </header>
+    <main id="main" tabindex="-1" class="omni-main note-page">
+      <header class="page-head">
+        <h1 class="note-name">mk3-alloy-wire.md</h1>
+        <p class="note-meta"><span class="played">333 h 54 min</span> played · first sent at 333 h 16 min</p>
+      </header>
+      <article class="note-body" data-fragment>
+<div class="note-prose prose"><h2>The 96-wire run</h2>
+<p>The audit after the first mainframe shows two unused Naquadah Alloy Wires and a 96-wire bill. Run 24 heats and keep the spare pair. No use before 98 total. The next ZPM fields need their own stock. I compared run/mk3-333-wire.txt and run/mk3-333-hot.txt with the earlier <a href="/omnifactory/notes/mk2-field-wire.md.html">field wire</a> run. There are no payouts for these. The wiremill and HV extruder have the same yield of two per ingot, so issue the final wire request on the existing pattern. Use the installed furnace and freezer paths. The Mk1 remains on plasma and the Mk2 has just finished casting.</p>
+<p>The 16 Osmium Ore have gone into a native request for 32 dust. I checked several returns. A preview for six Osmium Ingots while the dust job was starting would take nine Iridium Ore, so keep the exact ingredient check and wait for actual dust first. The 18 Iridium order paid the same number of dust at 23,995,221. Its east furnace is slower at 1,332 ticks each, but that is also how long I need for the separate 48 Draconium recipes in the reactor. Run them together.</p>
+<p>Use 24 of the 130 Naquadah Dust, eight at a time in the fifth furnace when a Draconium pair returns. This is 4.43 million EU per group, with 12.5 million available when full. Do not queue Draconium and Naquadah in the same interval. Six Osmiridium heats take eighteen cold Iridium, six cold Osmium and six buckets of helium. Fill that empty hatch from the 64 buckets in ME. Charge the empty 16-bucket argon hatch before starting the first four alloy heats. The sixth furnace gets the 24 wire heats, four at a time with at least 62 million EU available. Four need 61.44 million EU. Reserve it between scale batches. Keep checking power on the actual heats.</p>
+<p>At 23,997,237 all 32 Osmium Dust were in storage and the 128 Iridium Ore were untouched. Installed both wash and thermal recipes through the interface terminal. The preview for 256 centrifuged accepted only 128 ores. Use ircards once more when the thermal queue clears. Look for active orders before ir3.</p>
+<p>scripts/mk3_wire_alloy.py is loaded by mk2_operate.py. Use alloy3, which is also in the finite round, to order six cold Osmium, three groups of eight Naquadah, 24 Osmiridium and six groups of 16 wires. It uses stock and ticket checks. noble3 is a separate trip to charge the helium then argon hatch, once per empty hatch. Neither hatch needs filling again until empty. The fifth furnace is shared with Draconium. The sixth still handles the remaining scale pairs and may need a second argon refill after four orders.</p>
+<p>The Osmium order took six of the 32 dust at 23,998,218. I verified 16,000 mB of helium in the east hatch and 16,000 argon in the sixth. The first eight Naquadah started at 24,000,643 with ten Draconium bars already cold. Both alternate between heats automatically in mk3_round.py. Watch for the remaining two Naquadah receipts. The relative priorities of the EV wafer reactor and mill did not actually have to move for Draconium Dust. AE selected the right recipe at the original lower setting of −1. I saw the first dust job running at 2,000 EU/t for 500 ticks each. The 16 TBU already paid finished in the thermal line at about 24,000,300 and the 17th Pitchblende order began returning centrifuged ore.</p>
+<p>The first eight Naquadah all returned. By 24,004,500 I saw 24 with 106 dust left over, as planned. The Iridium job is working at the original 1,332 ticks per bar. Don&#39;t expect the Osmium job to show results while all 18 are still feeding the east furnace. The sixth is free until enough bars reach storage or a funded scale job begins.</p>
+<p>All 24 cold Naquadah verified. The mill was idle between Pitchblende deliveries and I stored its older crushed to impure Iridium card. The new centrifuged to dust pattern is installed. The remaining Pitchblende order is still running. ir3 is in mk3_round.py, gated on 2,432 centrifuged, no current Iridium or Osmium processing, and washer water and reserve power. alloy3 remains separate from ir3 and uses the older 576 dust stock first. A future processor order should count every new Wetware Processor as one spent alloy wire until the assemblies begin. This allows overlap with the later alloy heats.</p>
+<p>At 24,038,695 I counted two wires, 65 processors and 56 boards. The first four 16-wire orders and both argon charges are confirmed. The other 64 Draconium Wires need 64 scales, now in stock. The sixth stays reserved for both remaining Naquadah Alloy orders before running scales. Thermal centrifuge traffic is drawing on the same grid. The turbine is active with 41,169 EU/t and 32 buckets plasma in all, but the furnace recharged by about 5,000 EU/t in my last sample. Use loan3 in mk2_operate.py while the furnace is idle. scripts/mk3_alloy_loan.py swaps the second Hardened at (44,84,−17) with the full Resonant in the idle motion CEF at (22,85,−20). The --last-matching option preserves the other slots. Keep the loan through the scales, then use loan3 again once mk3-wires-done exists. Don&#39;t move the processor bank at x24 and don&#39;t start the line until the Resonant is back.</p>
+<p>Correction after the recovery at 24,040,171. The charge rate jumped to 35,000 EU/t and the bank reached 62.8 million. I did <strong>not</strong> move either capacitor. The fifth run held near full power in progress. Skip loan3 for now. If there is a new loan, check both physical banks and the mk3-alloy-loan receipt. The new assembly worker checks mk3-alloy-back too if that ever happens.</p>
+</div>
+      </article>
+    </main>
+  </body>
+</html>

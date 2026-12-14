@@ -1,0 +1,35 @@
+# A separate vanadium run for the twelve emitters
+
+Looked again at the [power trunk](mainframe-power-trunk.md) and JEI. See run/mk3-334-vg.txt, run/mk3-334-emitters.txt and the [emitter budget](mk3-emitter-budget.md). No recipe or quest offers a better source of the 84 fourfold cables than making the 336 wires from 168 ingots. The fifth furnace already knows the 3 Vanadium and 1 Gallium recipe for 4 hot ingots. It shares the automatic freezer. Keep one loose wire spare. The assembler takes 288 mB Silicone Rubber for a fourfold cable. The SBR version would need twice that volume.
+
+## Two route changes before paying
+
+The pattern source at (6,82,5) uses the LV mill with a base 400 ticks per ore and 200 per crushed. The HV mill interface at (42,82,−18) already has the second card. Store the LV copy of that card and move its first stage to (20,84,−12) EV in place of the redundant raw iron pattern also at (12,83,1). Leave the other iron milling card. The two mills should handle 75 ore and 150 crushed in less than 9,000 ticks if pipelined, down from up to 60,000. The HV centrifuge returns one Vanadium Magnetite Dust plus three tiny Vanadium per impure. The LV electrolyzer at (4,81,6) takes 304 ticks per pair, almost 23,000 ticks in all. Move its Magnetite Dust card from (3,81,6) to (17,82,−9) EV. This card has the Vanadium Dust in the second output, so verify both outputs. There are two slots at the EV. None of these moves should require a blank.
+
+## Buy three stacks of 32
+
+No matching ore or metal in storage except twelve tiny Vanadium. Three nickels buy 96 ordinary Vanadium Magnetite Ore. The same ore occurs in Nether magnetite veins but we have no ready mine. I considered buying two and adding a washing and extra pulverizing step. That would depend on getting twenty full dust by chance plus at least two more cards after the washer. Three nickels leave eleven quarters. Start with 75 ore for 150 crushed. Expect 75 Vanadium Dust from the Magnetite recipe and 450 tiny piles from the centrifuge. With twelve in stock pack 459 into 51 dust. That gives 126 and leaves three tiny and 21 ore. Use smaller matching lots. Process returned surplus before spending further ore.
+
+For 42 more Gallium after the controller compound is paid, use the proven two-stage EV mill and HV centrifuge Bauxite route at 18 tiny per variant 1 ore. ME has 489 matching ore. 21 ore give 378 tiny, preserving the twelve loose in storage. Check that no controller compound order remains active. Keep the Galena and Sphalerite lines out of this production. Their last washed stocks are committed to Indium.
+
+The existing install handles the 64-block saw and the wiremill simultaneously. At 24,096,362 the two duplicates were in ME and the EV mill held the crushing recipe. I used the Interface Terminal for the EV card. It could not see the LV expanded row, so I took both LV cards directly at (6,82,5) from (4,83,3). The HV and EV targets showed exactly one copy of each. scripts/mk3_vanadium.py checks for a carried card, uses the pending-pattern receipt and verifies both ends. No ore payment until all four changes are verified.
+
+## Covering the cables
+
+I measured 6,060 mB Silicone Rubber in the wrapper and none in ME. See run/mk3-334-cable-covers.txt. Per assembler recipe the total is 24,192 for 84 fourfold V-G, 6,048 for 84 YBCO, 1,728 for 48 Gold, 3,456 for 72 Aluminium, 1,728 for 36 Tungsten and 2,592 for 18 double Naquadah. 39,744 mB before inventory. Use the installed selector 24 with fourfold wire for a fourfold cable if the installed pattern accepts it. It costs the same insulation as four individual cables with one quarter as many machine cycles.
+
+Repeat five of the [silicone batches](mk3-three-mainframes.md). Each 54 polymer plus six sulfur gives 7,776 mB. Leave it in the wrapper. The reactor is full of methanol and hydrochloric acid, 64 buckets of each, and ME has another 178 buckets of acid. The 90 silicon required is easy with 4,859 in storage. Refill sulfur once from 144 Gypsum and replenish methanol with the selector three machine, 116 more buckets, while drawing polymer. Use the combined plasma reserve when deciding if carbon can go into chemicals. The turbine has a smaller local tank and also draws from ME. Cut off chemicals under 16 buckets. Keep at least 88 coal.
+
+All four pattern changes verified. The Interface Terminal transfer into the EV electrolyzer did not complete. I placed the card directly, checked the two outputs on the installed card, and cleared the pending receipt. Paid the three nickels and verified all 96 ore and eleven quarters. At 24,101,775 the first 16 had yielded 32 dust and 96 tiny Vanadium, with another 16 paid. While the CPU held that first order the tiny pile count did not change in ME. Wait for the whole return before judging yield. The mills are shared with Bauxite. Both 1x and 4x wires and cables are already patterned.
+
+Measured the fifth furnace at 12,565,536 EU. The estimated overclock is 7,680 EU/t for 456 ticks. Start with four ingots, then check actual duration, freezer and recharge. At that estimate three batches fit per charge, but allow recovery between orders if the bank falls behind.
+
+The installed 4x cable assembly card at (12,83,3) takes one 4x wire, confirmed from the pattern itself. Use it. Vanadium Dust needs 2,226 base ticks per bar. Give the east furnace small groups between Osmium runs, so we can run the alloy in parallel with more Vanadium. Do not let a single 126-bar order shut out Osmium for half an hour.
+
+The 75 ore target worked. EV electrolysis took the full 150 dust and returned 75 Vanadium Dust. The tiny piles packed into 51 more at 24,113,505 with three tiny left. 42 Gallium Ingots returned from the 21 Bauxite. The east furnace takes 284 ticks at 1,920 EU/t for each Vanadium Ingot. vheat3 should run while the eastern furnace still works. The wrapper received exactly 7,776 mB on the first batch. Selector 24 is right for one quadruple wire to one quadruple cable. Selector 26 instead takes four single wires. Do not change it.
+
+## Getting the hot and cold recipes apart
+
+There were three active cold ingot cards. Two call for three Vanadium and one Gallium. The other expects a hot ingot. All were priority zero. Setting the fifth furnace interface to +1 did not change the preview, likely because of the fourth furnace's identical pattern. The Interface Terminal could not take the freezer card. vcold3 stored that card from (43,81,−12) in person at (42,80,−12). Both existing furnace patterns include the automatic cold return. The hot-only card is in ME for any later loose ingots.
+
+First four accepted 24,125,066. They went to the fourth furnace, 1,920 EU/t for 1,276 ticks. Four cooled verified 24,126,493. The next twelve started on both machines. The fifth takes 456 ticks at 7,680 EU/t. Watch both banks, first concurrent reading was full on fourth, 12.4 million on fifth. The priority change should be undone by vheat3 after the last ingot. Inspect 34 and 41 along z−12 and the two converters before any new furnace patterns. No loose hot recipe is needed while that route works.
