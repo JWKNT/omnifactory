@@ -88,6 +88,25 @@
 .note-body > :is(.ui-code, .note-prose), .note-prose .ui-code { margin: .75rem 0; }
 .note-prose .ui-code { background: var(--paper); }
 
+/* Keep the full-page link and nearby results within reach on long notes. */
+.note-links nav { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
+.note-links nav a {
+  display: grid;
+  gap: .3rem;
+  padding: .5rem 0;
+  border-top: 1px solid var(--line);
+  font: var(--text-ui)/1.45 var(--ui);
+  text-decoration: none;
+  overflow-wrap: anywhere;
+}
+.note-links nav span:first-child { color: var(--muted); }
+.note-links nav span:nth-child(2) { font: 600 var(--text-ui)/1.4 var(--mono); color: var(--blue-dark); }
+.note-links nav span:nth-child(3) { display: none; }
+.note-links nav a:is(:hover, :focus-visible) span:nth-child(2) { text-decoration: underline; }
+@media screen and (min-width: 68rem) and (min-height: 38rem) {
+  .note-links { position: sticky; top: 1.5rem; }
+}
+
 /* Keep names, summaries and play time on one line where they fit. */
 @media (min-width: 60rem) {
   .listing > summary { grid-template-columns: 1rem minmax(0, 2fr) minmax(0, 3fr) 8rem; gap:1.25rem; padding:.7rem 0; }
@@ -99,7 +118,11 @@
     column-gap:2rem;
     padding-left:2.25rem;
   }
-  .listing[data-loaded="true"] .listing-fallback { grid-column:2; grid-row:1; text-align:right; }
+  .note-links { grid-area: 1 / 2; align-self: start; margin-top: .75rem; min-width: 0; }
+  .note-links nav { display: block; }
+  .note-links nav a { padding: .9rem 0; }
+  .note-links nav span:nth-child(3) { display: block; color: var(--muted-strong); }
+  .note-links .listing-fallback { margin-bottom: 1rem; }
   .listing-body > .note-body { grid-column:1; grid-row:1; min-width:0; }
 }
 @media (max-width: 42rem) {
@@ -108,7 +131,7 @@
   .listing-body { padding-left: 0; }
 }
 @media (prefers-reduced-motion: reduce) { .listing > summary::before { transition: none; } }
-@media print { .listing-fallback { display: none !important; } }
+@media print { .note-links, .listing-fallback { display: none !important; } }
 
 /* Quest book. The map follows the game's layout: one unit of the game's map is --u screen
    pixels. The four state colours follow the game's book: green, teal, red, grey. */

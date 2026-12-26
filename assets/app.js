@@ -17,8 +17,12 @@
       const fragment = new DOMParser().parseFromString(await response.text(), 'text/html').querySelector('[data-fragment]');
       if (!fragment) throw new Error('No note in the response');
       // Keep the original direct link available after the inline preview loads.
-      body.replaceChildren(body.querySelector('.listing-fallback'), document.importNode(fragment, true));
+      const aside = document.createElement('div');
+      aside.className = 'note-links';
+      aside.append(body.querySelector('.listing-fallback'));
+      body.replaceChildren(aside, document.importNode(fragment, true));
       details.dataset.loaded = 'true';
+      updateNeighbors(details);
       window.JehlpUI?.enhance(body);
     } catch {
       delete details.dataset.loaded;
@@ -28,9 +32,48 @@
     }
   }
 
+  // Use only the visible index. The linked notes still load on demand.
+  function updateNeighbors(details) {
+    const aside = details.querySelector('.note-links');
+    if (!aside) return;
+    aside.querySelector('nav')?.remove();
+    const nav = document.createElement('nav');
+    nav.setAttribute('aria-label', 'Adjacent notes');
+    for (const [property, label] of [['previousElementSibling', 'Previous result'], ['nextElementSibling', 'Next result']]) {
+      let item = details.parentElement[property];
+      while (item?.hidden) item = item[property];
+      const target = item?.querySelector('details[data-src]');
+      if (!target) continue;
+      const link = document.createElement('a');
+      link.href = '#' + encodeURIComponent(target.id);
+      // A manually closed note may still be the current fragment.
+      link.addEventListener('click', event => {
+        if (location.hash === link.hash && !event.metaKey && !event.ctrlKey && !event.shiftKey && !event.altKey) {
+          target.open = true;
+        }
+      });
+      const meta = document.createElement('span');
+      meta.textContent = label + ' · ' + target.querySelector('.listing-meta').textContent;
+      const name = document.createElement('span');
+      name.textContent = target.querySelector('.listing-name').textContent;
+      link.append(meta, name);
+      const summary = target.querySelector('.listing-summary');
+      if (summary) {
+        const text = document.createElement('span');
+        text.textContent = summary.textContent;
+        link.append(text);
+      }
+      nav.append(link);
+    }
+    if (nav.childElementCount) aside.append(nav);
+  }
+
   // toggle does not bubble; a capturing listener sees every disclosure.
   document.addEventListener('toggle', event => {
-    if (event.target.matches?.('details[data-src]') && event.target.open) load(event.target);
+    if (event.target.matches?.('details[data-src]') && event.target.open) {
+      if (event.target.dataset.loaded === 'true') updateNeighbors(event.target);
+      else load(event.target);
+    }
   }, true);
 
   // Only index visible summaries. Opening or filtering a note never fetches other notes.
@@ -71,6 +114,7 @@
       item.hidden = !found || Boolean(period && hour !== period);
       if (!item.hidden) shown++;
     }
+    document.querySelectorAll('.listings > li:not([hidden]) > details[open]').forEach(updateNeighbors);
     ranges.forEach((button, index) => {
       const total = matches.get(button.dataset.period) || 0;
       const display = total.toLocaleString('en-US');
