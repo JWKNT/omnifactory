@@ -16,7 +16,8 @@
       if (!response.ok) throw new Error(`HTTP ${response.status}`);
       const fragment = new DOMParser().parseFromString(await response.text(), 'text/html').querySelector('[data-fragment]');
       if (!fragment) throw new Error('No note in the response');
-      body.replaceChildren(document.importNode(fragment, true));
+      // Keep the original direct link available after the inline preview loads.
+      body.replaceChildren(body.querySelector('.listing-fallback'), document.importNode(fragment, true));
       details.dataset.loaded = 'true';
       window.JehlpUI?.enhance(body);
     } catch {
@@ -40,14 +41,22 @@
     item,
     text: [...item.querySelector('summary').children].map(field => field.textContent).join(' ').toLowerCase()
   }));
+  const ranges = [...document.querySelectorAll('.time-filter button')];
+  let period = '';
+  function setPeriod(value) {
+    period = value;
+    for (const button of ranges) button.setAttribute('aria-pressed', String(button.dataset.period === period));
+    filter();
+  }
+  for (const button of ranges) button.addEventListener('click', () => setPeriod(button.dataset.period));
   function filter() {
     const words = input.value.toLowerCase().trim().split(/\s+/);
     let shown = 0;
     for (const { item, text } of entries) {
-      item.hidden = !words.every(word => text.includes(word));
+      item.hidden = Boolean(period && item.dataset.period !== period) || !words.every(word => text.includes(word));
       if (!item.hidden) shown++;
     }
-    status.textContent = !words[0] ? '' : !shown ? 'No matching notes' :
+    status.textContent = !period && !words[0] ? '' : !shown ? 'No matching notes' :
       `${shown.toLocaleString('en-US')} ${shown === 1 ? 'match' : 'matches'}`;
   }
   if (input) {
@@ -69,7 +78,7 @@
     if (!target?.matches('details[data-src]')) return;
     if (input && target.closest('li').hidden) {
       input.value = '';
-      filter();
+      setPeriod('');
     }
     target.open = true;
     target.scrollIntoView({ block: 'start' });

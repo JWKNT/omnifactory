@@ -28,6 +28,18 @@ test('an empty record still makes a page with a link preview', () => {
   assert.match(html, /<link rel="canonical" href="https:\/\/jehlp\.net\/omnifactory\/">/);
 });
 
+test('time filters use the last update and change exactly on each 50-hour boundary', () => {
+  const boundary = 50 * 72000;
+  const html = buildSite({ notes: [
+    note('early.md', boundary - 1, '# Early'),
+    note('late.md', boundary, '# Late', { first_ticks: 1 }),
+  ] }).get('index.html');
+  assert.match(html, /<li data-period="0"><details class="listing" id="early.md"/);
+  assert.match(html, /<li data-period="50"><details class="listing" id="late.md"/);
+  assert.match(html, /<button type="button" data-period="50" aria-pressed="false"/);
+  assert.match(html, /<button type="button" data-period="" aria-pressed="true"/);
+});
+
 test('notes are listed newest first, each with its time played and its own page', () => {
   const files = buildSite({ notes: [
     note('power.md', 72000, '# Power plan\n\nSteam first. See [the base](base.md) and [a script](../scripts/x.py).'),

@@ -14,6 +14,29 @@
 .note-filter [role="status"] { color:var(--muted-strong); font:var(--text-ui)/1.4 var(--ui); }
 .note-filter [role="status"]:empty { display:none; }
 .note-filter:not([hidden]) + .listings { margin-top:1rem; }
+.time-filter {
+  display:flex;
+  flex:1 0 100%;
+  flex-wrap:wrap;
+  gap:.25rem;
+}
+.time-filter button {
+  flex:1 0 auto;
+  border-color:transparent;
+  background:transparent;
+  color:var(--muted-strong);
+  font:var(--text-ui)/1.45 var(--ui);
+  font-variant-numeric:tabular-nums;
+}
+.time-filter button:hover { border-color:var(--line-strong); }
+.time-filter button[aria-pressed="true"] {
+  border-color:var(--blue);
+  background:var(--surface-blue);
+  color:var(--blue-dark);
+}
+@media (max-width:52rem) {
+  .time-filter { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(7rem,100%),1fr)); }
+}
 @media print { .note-filter:not([hidden]), .run-info { display:none; } }
 .note-meta { margin: .5rem 0 0; color: var(--muted); font: var(--text-ui)/1.55 var(--ui, var(--serif)); }
 .played { font-family: var(--mono); font-variant-numeric: tabular-nums; white-space: nowrap; }
@@ -33,6 +56,9 @@
 .listing-summary { grid-column: 2 / -1; color: var(--muted-strong); font: var(--text-ui)/1.45 var(--ui, var(--serif)); }
 .listing-body { padding: .2rem 0 1.25rem 1.75rem; }
 .listing-body > .note-body { max-width: var(--measure); }
+.listing[open] > summary .listing-name { color: var(--blue-dark); }
+.listing-fallback a { overflow-wrap: anywhere; }
+.listing[data-loaded="true"] .listing-fallback a { color: var(--blue-dark); }
 .listing-fallback, .listing-status { margin: 0 0 .5rem; color: var(--muted); font: var(--text-ui)/1.5 var(--ui, var(--serif)); }
 
 /* Note text keeps the author's line breaks and tables. */
@@ -58,7 +84,14 @@
   .listing > summary { grid-template-columns: 1rem minmax(0, 2fr) minmax(0, 3fr) 8rem; gap:1.25rem; padding:.7rem 0; }
   .listing-meta { grid-area: 1 / 4; font-size:var(--text-ui); }
   .listing-summary { grid-area: 1 / 3; font-size:1rem; overflow-wrap:anywhere; }
-  .listing[open] > summary .listing-name { color:var(--blue-dark); }
+  .listing[data-loaded="true"] .listing-body {
+    display:grid;
+    grid-template-columns:minmax(0, var(--measure)) minmax(11rem, 1fr);
+    column-gap:2rem;
+    padding-left:2.25rem;
+  }
+  .listing[data-loaded="true"] .listing-fallback { grid-column:2; grid-row:1; text-align:right; }
+  .listing-body > .note-body { grid-column:1; grid-row:1; min-width:0; }
 }
 @media (max-width: 42rem) {
   .listing > summary { grid-template-columns: 1rem minmax(0, 1fr); }
