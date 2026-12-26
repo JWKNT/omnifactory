@@ -93,6 +93,23 @@
     button.append(count);
     return count;
   });
+  // Keep the original summaries intact, including when highlighting isn't supported.
+  const hits = window.CSS?.highlights && window.Highlight && window.StaticRange ? new Highlight() : null;
+  if (hits) CSS.highlights.set('note-search', hits);
+  function highlight(item, words) {
+    for (const field of item.querySelectorAll('.listing > summary :is(.listing-name, .played, .listing-summary)')) {
+      const node = field.firstChild;
+      if (node?.nodeType !== Node.TEXT_NODE) continue;
+      const text = node.data.toLowerCase();
+      if (text.length !== node.length) continue;
+      for (const word of words) {
+        for (let i = text.indexOf(word); i !== -1; i = text.indexOf(word, i + word.length)) {
+          hits.add(new StaticRange({ startContainer: node, startOffset: i, endContainer: node, endOffset: i + word.length }));
+        }
+      }
+    }
+  }
+
   let period = '';
   function setPeriod(value) {
     period = value;
@@ -102,6 +119,8 @@
   for (const button of ranges) button.addEventListener('click', () => setPeriod(button.dataset.period));
   function filter() {
     const words = input.value.toLowerCase().trim().split(/\s+/);
+    const returnToStart = tools.getBoundingClientRect().top <= 0 && getComputedStyle(tools).position === 'sticky';
+    hits?.clear();
     let shown = 0;
     const matches = new Map();
     for (const { item, text } of entries) {
@@ -112,7 +131,10 @@
         matches.set('', (matches.get('') || 0) + 1);
       }
       item.hidden = !found || Boolean(period && hour !== period);
-      if (!item.hidden) shown++;
+      if (!item.hidden) {
+        shown++;
+        if (hits && words[0]) highlight(item, words);
+      }
     }
     document.querySelectorAll('.listings > li:not([hidden]) > details[open]').forEach(updateNeighbors);
     ranges.forEach((button, index) => {
@@ -125,9 +147,21 @@
     });
     status.textContent = !period && !words[0] ? '' : !shown ? 'No matching notes' :
       `${shown.toLocaleString('en-US')} ${shown === 1 ? 'match' : 'matches'}`;
+    if (returnToStart) document.querySelector('.listings').scrollIntoView({ block: 'start' });
   }
   if (input) {
     tools.hidden = false;
+    if (window.ResizeObserver) {
+      const sizeFilter = () => {
+        const height = tools.offsetHeight;
+        const pin = height < window.innerHeight / 3;
+        tools.toggleAttribute('data-pinned', pin);
+        document.documentElement.style.setProperty('--filter-size', (pin ? height : 0) + 'px');
+      };
+      new ResizeObserver(sizeFilter).observe(tools);
+      window.addEventListener('resize', sizeFilter);
+      sizeFilter();
+    }
     input.addEventListener('input', filter);
     input.addEventListener('keydown', event => {
       if (event.key === 'Escape' && input.value) {

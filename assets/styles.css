@@ -14,6 +14,21 @@
 .note-filter [role="status"] { color:var(--muted-strong); font:var(--text-ui)/1.4 var(--ui); }
 .note-filter [role="status"]:empty { display:none; }
 .note-filter:not([hidden]) + .listings { margin-top:1rem; }
+::highlight(note-search) {
+  color: var(--ink);
+  background-color: color-mix(in srgb, var(--tone-ochre) 32%, var(--paper));
+}
+@media screen and (min-width:68rem) and (min-height:38rem) {
+  :root:has(.note-index) { scroll-padding-top: var(--filter-size, 0px); }
+  .note-filter:not([hidden]) {
+    padding-block:.65rem;
+    background:var(--paper);
+    border-bottom:1px solid var(--line-strong);
+  }
+  .note-filter[data-pinned] { position:sticky; top:0; z-index:3; }
+  .note-filter:not([hidden]) + .listings { margin-top:0; border-top:0; }
+  .note-index .note-links { top:calc(1.5rem + var(--filter-size, 0px)); }
+}
 .time-filter {
   display:flex;
   flex:1 0 100%;
