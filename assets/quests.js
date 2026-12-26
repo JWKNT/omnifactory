@@ -155,10 +155,38 @@
 
   const centre = q => [q.x + q.w / 2, q.y + q.h / 2];
 
+  // Trace only the links already drawn on this map. The detail dialog
+  // remains the full, accessible account of prerequisites and rewards.
+  const trace = el('div', { class: 'qb-trace', 'aria-hidden': 'true' });
+  progressEl.append(trace);
+  function traceNode(node) {
+    for (const item of canvas.querySelectorAll('[data-traced]')) delete item.dataset.traced;
+    trace.replaceChildren();
+    if (!node) return;
+    node.dataset.traced = 'origin';
+    const id = node.dataset.quest;
+    const neighbours = new Map();
+    for (const edge of canvas.querySelectorAll('.qb-edge')) {
+      const { from, to } = edge.dataset;
+      if (from !== id && to !== id) continue;
+      edge.dataset.traced = 'link';
+      neighbours.set(from === id ? to : from, from === id ? '→' : '←');
+    }
+    trace.append(el('strong', { text: book.quests[id].name }),
+      el('span', { class: 'qb-state', 'data-state': node.dataset.state, text: STATE[node.dataset.state] }));
+    for (const other of canvas.querySelectorAll('.qb-node')) {
+      const direction = neighbours.get(other.dataset.quest);
+      if (!direction) continue;
+      other.dataset.traced = 'neighbour';
+      trace.append(el('div', { class: 'qb-connection' }, el('span', { text: direction }), book.quests[other.dataset.quest].name));
+    }
+  }
+
   function drawMap() {
     const entries = rules.visible(book, done(), line);
     const sized = entries.filter(q => q.w > 0 && q.h > 0);
     canvas.replaceChildren();
+    trace.replaceChildren();
     if (!sized.length) { box = null; return; }
     const minX = Math.min(...entries.map(q => q.x)) - PAD, minY = Math.min(...entries.map(q => q.y)) - PAD;
     const maxX = Math.max(...entries.map(q => q.x + q.w)) + PAD, maxY = Math.max(...entries.map(q => q.y + q.h)) + PAD;
@@ -192,6 +220,8 @@
       path.setAttribute('x1', x1); path.setAttribute('y1', y1); path.setAttribute('x2', x2); path.setAttribute('y2', y2);
       path.setAttribute('class', 'qb-edge');
       path.dataset.state = edge.state;
+      path.dataset.from = edge.from.id;
+      path.dataset.to = edge.to.id;
       if (edge.implicit) path.dataset.implicit = '';
       svg.append(path);
     }
@@ -206,6 +236,12 @@
       node.style.setProperty('--y', q.y - minY);
       node.style.setProperty('--nw', q.w);
       node.style.setProperty('--nh', q.h);
+      node.addEventListener('pointerenter', event => {
+        if (event.pointerType === 'mouse' && !mapEl.classList.contains('is-dragging')) traceNode(node);
+      });
+      node.addEventListener('pointerleave', () => traceNode(canvas.querySelector('.qb-node:focus-visible')));
+      node.addEventListener('focus', () => traceNode(node));
+      node.addEventListener('blur', () => traceNode(null));
       canvas.append(node);
     }
   }
@@ -241,7 +277,7 @@
     const fit = fitUnit();
     if (fit == null) return;
     const least = matchMedia('(pointer: coarse)').matches ? 1.5 : 1.25;
-    canvas.style.setProperty('--u', unit = Math.min(2, Math.max(fit, least)));
+    canvas.style.setProperty('--u', unit = Math.max(fit, least));
     const sized = rules.buttons(book, done(), line);
     const latest = sized.filter(q => done()[q.id]).sort((a, b) => done()[b.id][0] - done()[a.id][0])[0];
     const first = latest || sized.find(q => stateOf(q.id) === 'open') || sized[0];
@@ -285,6 +321,7 @@
 
   function applyView() {
     mapEl.hidden = view !== 'map';
+    if (mapEl.hidden) traceNode(null);
     listEl.hidden = view !== 'list';
     zoomGroup.hidden = view !== 'map';
     for (const button of root.querySelectorAll('[data-view]')) button.setAttribute('aria-pressed', String(button.dataset.view === view));
