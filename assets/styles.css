@@ -2,7 +2,19 @@
    tokens, type roles, the header, controls and code colors. */
 .omni-main { width: min(58rem, calc(100% - 2 * var(--gutter, 1.5rem))); margin: 0 auto; padding: clamp(1.75rem, 4vw, 3rem) 0 4rem; }
 .page-head h1 { margin: 0; font-weight: 700; letter-spacing: -.015em; }
-.page-head .lede { margin: .6rem 0 0; }
+.note-index { width: var(--site-frame-width); padding-top: 2rem; }
+.note-index .page-head, .note-filter:not([hidden]) { display:flex; align-items:baseline; gap:.5rem 1.5rem; flex-wrap:wrap; }
+.note-index .page-head { justify-content:space-between; }
+.run-info { border-top:0; color:var(--muted-strong); font:var(--text-ui)/1.55 var(--ui); }
+.run-info[open] { flex:1 0 min(26rem, 100%); max-width:var(--measure); }
+.run-info p { margin:.5rem 0 0; }
+.note-filter { margin-top:1.25rem; }
+.note-filter label { flex:1; min-width:min(20rem, 100%); }
+.note-filter input { width:100%; }
+.note-filter [role="status"] { color:var(--muted-strong); font:var(--text-ui)/1.4 var(--ui); }
+.note-filter [role="status"]:empty { display:none; }
+.note-filter:not([hidden]) + .listings { margin-top:1rem; }
+@media print { .note-filter:not([hidden]), .run-info { display:none; } }
 .note-meta { margin: .5rem 0 0; color: var(--muted); font: var(--text-ui)/1.55 var(--ui, var(--serif)); }
 .played { font-family: var(--mono); font-variant-numeric: tabular-nums; white-space: nowrap; }
 .empty { margin: 1.75rem 0 0; padding-top: 1rem; border-top: 1px solid var(--line-strong); color: var(--muted-strong); text-align: left; }
@@ -41,6 +53,13 @@
 .note-body > :is(.ui-code, .note-prose), .note-prose .ui-code { margin: .75rem 0; }
 .note-prose .ui-code { background: var(--paper); }
 
+/* Keep names, summaries and play time on one line where they fit. */
+@media (min-width: 60rem) {
+  .listing > summary { grid-template-columns: 1rem minmax(0, 2fr) minmax(0, 3fr) 8rem; gap:1.25rem; padding:.7rem 0; }
+  .listing-meta { grid-area: 1 / 4; font-size:var(--text-ui); }
+  .listing-summary { grid-area: 1 / 3; font-size:1rem; overflow-wrap:anywhere; }
+  .listing[open] > summary .listing-name { color:var(--blue-dark); }
+}
 @media (max-width: 42rem) {
   .listing > summary { grid-template-columns: 1rem minmax(0, 1fr); }
   .listing-meta { grid-column: 2; text-align: left; white-space: normal; }

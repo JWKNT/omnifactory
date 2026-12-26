@@ -32,10 +32,45 @@
     if (event.target.matches?.('details[data-src]') && event.target.open) load(event.target);
   }, true);
 
+  // Only index visible summaries. Opening or filtering a note never fetches other notes.
+  const tools = document.querySelector('.note-filter');
+  const input = tools?.querySelector('input');
+  const status = tools?.querySelector('[role="status"]');
+  const entries = [...document.querySelectorAll('.listings > li')].map(item => ({
+    item,
+    text: [...item.querySelector('summary').children].map(field => field.textContent).join(' ').toLowerCase()
+  }));
+  function filter() {
+    const words = input.value.toLowerCase().trim().split(/\s+/);
+    let shown = 0;
+    for (const { item, text } of entries) {
+      item.hidden = !words.every(word => text.includes(word));
+      if (!item.hidden) shown++;
+    }
+    status.textContent = !words[0] ? '' : !shown ? 'No matching notes' :
+      `${shown.toLocaleString('en-US')} ${shown === 1 ? 'match' : 'matches'}`;
+  }
+  if (input) {
+    tools.hidden = false;
+    input.addEventListener('input', filter);
+    input.addEventListener('keydown', event => {
+      if (event.key === 'Escape' && input.value) {
+        event.preventDefault();
+        input.value = '';
+        filter();
+      }
+    });
+    filter();
+  }
+
   // A link to #note opens that note's panel.
   function openFromHash() {
     const target = location.hash ? document.getElementById(decodeURIComponent(location.hash.slice(1))) : null;
     if (!target?.matches('details[data-src]')) return;
+    if (input && target.closest('li').hidden) {
+      input.value = '';
+      filter();
+    }
     target.open = true;
     target.scrollIntoView({ block: 'start' });
   }
