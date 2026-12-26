@@ -42,6 +42,14 @@
     text: [...item.querySelector('summary').children].map(field => field.textContent).join(' ').toLowerCase()
   }));
   const ranges = [...document.querySelectorAll('.time-filter button')];
+  const labels = ranges.map(button => button.getAttribute('aria-label') || button.textContent);
+  const counts = ranges.map(button => {
+    const count = document.createElement('span');
+    count.className = 'period-count';
+    count.setAttribute('aria-hidden', 'true');
+    button.append(count);
+    return count;
+  });
   let period = '';
   function setPeriod(value) {
     period = value;
@@ -52,10 +60,25 @@
   function filter() {
     const words = input.value.toLowerCase().trim().split(/\s+/);
     let shown = 0;
+    const matches = new Map();
     for (const { item, text } of entries) {
-      item.hidden = Boolean(period && item.dataset.period !== period) || !words.every(word => text.includes(word));
+      const hour = item.dataset.period;
+      const found = words.every(word => text.includes(word));
+      if (found) {
+        matches.set(hour, (matches.get(hour) || 0) + 1);
+        matches.set('', (matches.get('') || 0) + 1);
+      }
+      item.hidden = !found || Boolean(period && hour !== period);
       if (!item.hidden) shown++;
     }
+    ranges.forEach((button, index) => {
+      const total = matches.get(button.dataset.period) || 0;
+      const display = total.toLocaleString('en-US');
+      counts[index].textContent = display;
+      const label = `${labels[index]}, ${display} ${total === 1 ? 'note' : 'notes'}`;
+      button.setAttribute('aria-label', label);
+      button.title = label;
+    });
     status.textContent = !period && !words[0] ? '' : !shown ? 'No matching notes' :
       `${shown.toLocaleString('en-US')} ${shown === 1 ? 'match' : 'matches'}`;
   }

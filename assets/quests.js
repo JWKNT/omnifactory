@@ -120,15 +120,20 @@
       button.dataset.state = quests.length && complete === quests.length ? 'complete' : complete ? 'started' : 'none';
       const count = $('[data-count]', button);
       count.textContent = `${complete}/${quests.length}`;
+      if (quests.length && progress.ticks != null) {
+        button.style.setProperty('--completion', `${complete / quests.length * 100}%`);
+      }
       count.setAttribute('aria-label', `${complete} of ${quests.length} quests complete`);
     }
   }
 
-  // The total under the lines, and the last quests completed, each a link into the book.
+  // The total and the latest completions use the existing visibility rules.
   function drawProgress() {
     const { total, complete, ticks } = rules.summary(book, progress);
     if (ticks == null) return;
-    $('[data-total]', progressEl).textContent = `${number(complete)} of ${number(total)} quests complete`;
+    const summary = $('[data-total]', progressEl);
+    summary.textContent = `${number(complete)} of ${number(total)} quests complete`;
+    if (total) summary.style.setProperty('--completion', `${complete / total * 100}%`);
     const recent = rules.recent(book, progress).filter(([id]) => inBook(id) && lineOf(id));
     const list = $('[data-recent]', progressEl);
     list.replaceChildren(...recent.map(([id, at]) => el('li', null,

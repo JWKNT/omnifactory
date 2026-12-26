@@ -21,6 +21,10 @@
   gap:.25rem;
 }
 .time-filter button {
+  display:flex;
+  align-items:baseline;
+  justify-content:center;
+  gap:.625rem;
   flex:1 0 auto;
   border-color:transparent;
   background:transparent;
@@ -28,14 +32,19 @@
   font:var(--text-ui)/1.45 var(--ui);
   font-variant-numeric:tabular-nums;
 }
-.time-filter button:hover { border-color:var(--line-strong); }
+.time-filter button + button { border-left-color:var(--line); }
+.period-count { font:var(--text-meta)/1.4 var(--mono); color:var(--muted); }
+.time-filter [aria-pressed="true"] .period-count { color:inherit; }
+.time-filter button:not([aria-pressed="true"]):hover { border-color:var(--line-strong); }
 .time-filter button[aria-pressed="true"] {
   border-color:var(--blue);
   background:var(--surface-blue);
   color:var(--blue-dark);
 }
-@media (max-width:52rem) {
-  .time-filter { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(7rem,100%),1fr)); }
+@media (max-width:74rem) {
+  .time-filter { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(8.5rem,100%),1fr)); }
+  .time-filter button { justify-content:space-between; }
+  .time-filter button + button:not([aria-pressed="true"], :hover) { border-left-color:transparent; }
 }
 @media print { .note-filter:not([hidden]), .run-info { display:none; } }
 .note-meta { margin: .5rem 0 0; color: var(--muted); font: var(--text-ui)/1.55 var(--ui, var(--serif)); }
@@ -128,6 +137,46 @@
 .qb-line-count { color: var(--muted); font: var(--text-meta)/1.4 var(--mono); font-variant-numeric: tabular-nums; }
 .qb-line[data-state="complete"] .qb-line-count { color: var(--q-complete); }
 .qb-line[aria-pressed="true"] .qb-line-count { color: inherit; }
+
+/* Use the same numerator and denominator as each printed count. */
+.qb-total::after, .qb-line-count::after {
+  display: block;
+  height: .25rem;
+  background: var(--line);
+  content: "";
+}
+.qb-total::before, .qb-line-count::before {
+  display: block;
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: var(--completion, 0%);
+  height: .25rem;
+  background: var(--q-complete);
+  content: "";
+}
+.qb-total, .qb-line-count { position: relative; }
+.qb-total::after { margin-top: .625rem; }
+.qb-line-count { min-width: 4.25rem; text-align: right; }
+.qb-line-count::after { margin-top: .25rem; }
+.qb:not(:has(.qb-progress:not([hidden]))) .qb-line-count::after { display: none; }
+
+/* Show the recent completions next to the map when all three columns fit. */
+@media (min-width: 80rem) {
+  .quest-page { container-type: inline-size; }
+  .qb { grid-template-columns: 16.5rem minmax(0, 1fr); gap: 1.25rem; }
+  .qb-line { align-items: center; padding-block: .625rem; }
+  .qb-recent > li { padding-block: .875rem; gap: .25rem; }
+  .qb-recent-title { font-size: 1.125rem; padding-top: 1rem; margin-top: 1.5rem; }
+  .qb-total { font-weight: 600; color: var(--ink); }
+}
+@container (min-width: 75rem) {
+  .qb:has(.qb-progress:not([hidden])) {
+    grid-template-columns: 16.5rem minmax(0, 1fr) 13.5rem;
+  }
+  .qb:has(.qb-progress:not([hidden])) .qb-panel { grid-row: 1; }
+  .qb-progress { grid-column: 3; grid-row: 1; }
+}
 
 .qb-line-head h2 { margin: 0; font-size: 1.35rem; line-height: 1.25; }
 .qb-line-desc { max-width: var(--measure); margin: .4rem 0 0; text-align: left; hyphens: manual; color: var(--muted-strong); font: var(--text-ui)/1.5 var(--ui, var(--serif)); }
